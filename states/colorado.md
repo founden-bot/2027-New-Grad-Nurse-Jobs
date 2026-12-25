@@ -1,0 +1,42 @@
+---
+title: "New grad nurse jobs and residencies in Colorado (2027)"
+description: "27 open new grad nurse jobs and nurse residencies in Colorado, at Intermountain Health, Denver Health, AdventHealth and others. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Colorado (2027)
+
+**27 open at 11 employers, newest first. Updated Dec 25, 2026.**
+
+Read from the hospitals' own job sites. [Colorado on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/colorado?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
+
+| Employer | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Banner Health | [New Grad Registered Nurse RN MedSurg Float Pool](https://nursingjobs.now/jobs/banner-health/new-grad-registered-nurse-rn-medsurg-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Banner North Colorado Medical Center (1801 16th St) | $32.65 to $54.41/hr | Dec 17 |
+| Intermountain Health | [New Grad RN Acuity Adaptable](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-acuity-adaptable?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Lutheran Hospital | $37.45 to $57.29/hr | Dec 15 |
+| United Surgical Partners International | [Registered Nurse PreOp PACU - New Grads Welcome! - Colorado Springs, CO](https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-preop-pacu-new-grads-welcome-colorado-springs-co?utm_source=github&utm_medium=new-grad-nurse-list) | Colorado Springs, CO |  | Dec 14 |
+| Fresenius Medical Care | [New Graduate RN - Walsenburg, CO](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-rn-walsenburg-co?utm_source=github&utm_medium=new-grad-nurse-list) | Walsenburg, CO | $32.95 to $49.78/hr | Dec 14 |
+| AdventHealth | [RMR Nurse Resident Hiring Event- Denver College of Nursing](https://nursingjobs.now/jobs/adventhealth/rmr-nurse-resident-hiring-event-denver-college-of-nursing?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $34.60 to $59.83/hr | Dec 9 |
+| AdventHealth | [New Grad RN](https://nursingjobs.now/jobs/adventhealth/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, CO and 4 more places | $34.60 to $59.83/hr | Dec 9 |
+| AdventHealth | [AdventHealth Nurse Resident Hiring Event at Top Golf](https://nursingjobs.now/jobs/adventhealth/adventhealth-nurse-resident-hiring-event-at-top-golf?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $34.60 to $59.83/hr | Dec 9 |
+| Intermountain Health | [Perioperative Services Registered Nurse NEW GRAD](https://nursingjobs.now/jobs/intermountain-health/perioperative-services-registered-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Joseph Hospital | $37.45 to $57.29/hr | Dec 8 |
+| Denver Health | [New Graduate Registered Nurse (RN) - Acute Care Float Pool](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-acute-care-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion C - 790 Delaware Street, Denver, CO | $36 to $57.77/hr | Dec 7 |
+| Denver Health | [New Graduate Registered Nurse (RN) - Ortho Trauma](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-ortho-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion B - 780 Delaware Street, Denver, CO | $36 to $57.77/hr | Dec 4 |
+| Denver Health | [New Graduate Registered Nurse (RN) - Med/Surg/8A](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-med-surg-8a?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion A - 777 Bannock Street, Denver, CO | $36 to $57.77/hr | Dec 4 |
+| Denver Health | [New Graduate Registered Nurse (RN) - 9A Medicine/Oncology](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-9a-medicine-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion A - 777 Bannock Street, Denver, CO | $36 to $57.77/hr | Dec 4 |
+| Universal Health Services | [Registered Nurse (New Grads Welcome!) - Behavioral Health (Nights)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Highlands Ranch, CO | $38.87 to $58.31/hr | Dec 1 |
+| Universal Health Services | [Registered Nurse (New Grads Welcome!) - Behavioral Health (Days)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-days?utm_source=github&utm_medium=new-grad-nurse-list) | Highlands Ranch, CO | $38.87 to $58.31/hr | Dec 1 |
+| Universal Health Services | [Registered Nurse (New Grads Welcome!) - Behavioral Health (Part-Time/Nights)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-part-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Highlands Ranch, CO | $38.87 to $58.31/hr | Nov 24 |
+| Intermountain Health | [Acuity Adaptable New Grad RN](https://nursingjobs.now/jobs/intermountain-health/acuity-adaptable-new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Lutheran Hospital | $37.45 to $57.29/hr | Nov 19 |
+| Intermountain Health | [New Graduate RN Surgical Trauma Mixed Acuity](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-surgical-trauma-mixed-acuity?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Lutheran Hospital | $37.45 to $57.29/hr | Nov 18 |
+| Intermountain Health | [New Graduate Respiratory Oncology Ortho RN](https://nursingjobs.now/jobs/intermountain-health/new-graduate-respiratory-oncology-ortho-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Joseph Hospital | $37.45 to $57.29/hr | Nov 17 |
+| Intermountain Health | [New Graduate RN Med Surg](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Joseph Hospital | $37.45 to $57.29/hr | Nov 17 |
+| Intermountain Health | [New Grad RN Cardiovascular Telemetry](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-cardiovascular-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Joseph Hospital | $37.45 to $57.29/hr | Nov 17 |
+| Intermountain Health | [New Grad Registered Nurse](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Good Samaritan Hospital | $37.45/hr | Nov 14 |
+| Denver Health | [New Graduate Registered Nurse (RN) - Med/Surg 7A](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-med-surg-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion A - 777 Bannock Street, Denver, CO | $36 to $57.77/hr | Nov 13 |
+| Denver Health | [New Graduate Registered Nurse (RN) - Behavioral Health Float Pool](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-behavioral-health-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion C - 790 Delaware Street, Denver, CO | $36 to $57.77/hr | Nov 10 |
+| Montrose Regional Health | [New Grad - Registered Nurse (RN) - Med/Surg - Full Time - Nights](https://nursingjobs.now/jobs/montrose-regional-health/new-grad-registered-nurse-rn-med-surg-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Montrose, CO | $32.15 to $51.44/hr | Nov 4 |
+| CommonSpirit Health | [Nurse Resident RN Colorado](https://nursingjobs.now/jobs/commonspirit-health/nurse-resident-rn-colorado?utm_source=github&utm_medium=new-grad-nurse-list) | Centennial, CO | $35.01 to $59/hr | Oct 26 |
+| Craig Hospital | [New Grad RN Residency](https://nursingjobs.now/jobs/craig-hospital/new-grad-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Englewood, CO | $36.93 to $53.18/hr | May 19 |
+| Vail Health | [Registered Nurse Resident](https://nursingjobs.now/jobs/vail-health/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Vail, Colorado | $40/hr | Jan 26, 2026 |

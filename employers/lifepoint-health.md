@@ -1,0 +1,29 @@
+---
+title: "LifePoint Health: new grad nurse jobs and nurse residencies (2027)"
+description: "14 open new grad nurse jobs and nurse residencies at LifePoint Health. Updated every day."
+---
+
+# LifePoint Health: new grad nurse jobs and nurse residencies (2027)
+
+**14 open, newest first. Updated Dec 25, 2026.**
+
+Read from its own job site. [LifePoint Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/lifepoint-health?utm_source=github&utm_medium=new-grad-nurse-list).
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
+
+| Employer | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| LifePoint Health | [Graduate Nurse (GN)](https://nursingjobs.now/jobs/lifepoint-health/graduate-nurse-gn?utm_source=github&utm_medium=new-grad-nurse-list) | Roaring Spring, PA and 1 more place |  | Dec 22 |
+| LifePoint Health | [Registered Nurse (RN) New Grad Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-grad-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  | Dec 21 |
+| LifePoint Health | [Registered Nurse (RN) New Grad](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, AL and 1 more place |  | Dec 18 |
+| LifePoint Health | [Registered Nurse (RN) New Graduate Neuro Science](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-graduate-neuro-science?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  | Dec 9 |
+| LifePoint Health | [Registered Nurse (RN) New Grad Medical Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-grad-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  | Dec 7 |
+| LifePoint Health | [Registered Nurse (RN), Telemetry - New Grad](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-telemetry-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Wilson, NC |  | Dec 5 |
+| LifePoint Health | [Registered Nurse (RN), ICU - New Grad](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Wilson, NC |  | Dec 5 |
+| LifePoint Health | [Registered Nurse (RN) New Graduate Post Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-graduate-post-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  | Dec 4 |
+| LifePoint Health | [Registered Nurse (RN) New Graduate IMCU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-graduate-imcu?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  | Dec 4 |
+| LifePoint Health | [RN New Grad](https://nursingjobs.now/jobs/lifepoint-health/rn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, AL and 1 more place |  | Nov 23 |
+| LifePoint Health | [RN New Grad/Nurse Residency](https://nursingjobs.now/jobs/lifepoint-health/rn-new-grad-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Martinsville, VA and 1 more place |  | Oct 23 |
+| LifePoint Health | [Registered Nurse (RN), Psych - New Grad](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-psych-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Wilson, NC |  | Oct 21 |
+| LifePoint Health | [Registered Nurse (RN) New Grad Nephrology Oncology](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-grad-nephrology-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  | Sep 19 |
+| LifePoint Health | [New Graduate (RN) Nurse Residency Program](https://nursingjobs.now/jobs/lifepoint-health/new-graduate-rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Gallatin, TN |  | Apr 27 |

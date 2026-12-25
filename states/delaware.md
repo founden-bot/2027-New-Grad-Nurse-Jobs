@@ -1,0 +1,22 @@
+---
+title: "New grad nurse jobs and residencies in Delaware (2027)"
+description: "7 open new grad nurse jobs and nurse residencies in Delaware, at BAYADA Home Health Care, ChristianaCare, Fresenius Medical Care. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Delaware (2027)
+
+**7 open at 3 employers, newest first. Updated Dec 25, 2026.**
+
+Read from the hospitals' own job sites. [Delaware on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/delaware?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
+
+| Employer | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| BAYADA Home Health Care | [Nurse Residency Program - LPN Graduates](https://nursingjobs.now/jobs/bayada/nurse-residency-program-lpn-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | New Castle, DE |  | Dec 11 |
+| BAYADA Home Health Care | [Nurse Residency Program - RN Grads](https://nursingjobs.now/jobs/bayada/nurse-residency-program-rn-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Newark, DE |  | Dec 8 |
+| Fresenius Medical Care | [New Graduate Registered Nurse - Dover, DE](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-dover-de?utm_source=github&utm_medium=new-grad-nurse-list) | Dover, DE |  | Dec 3 |
+| ChristianaCare | [Nurse Residency Program: Progressive Care Track](https://nursingjobs.now/jobs/christianacare/nurse-residency-program-progressive-care-track?utm_source=github&utm_medium=new-grad-nurse-list) | Christiana Hospital; Wilmington Hospital | $39.38/hr | Nov 25 |
+| ChristianaCare | [Nurse Residency Program: Medical or Surgical Track (Wilmington & Newark)](https://nursingjobs.now/jobs/christianacare/nurse-residency-program-medical-or-surgical-track-wilmington-newark?utm_source=github&utm_medium=new-grad-nurse-list) | Christiana Hospital; Wilmington Hospital | $39.38/hr | Nov 25 |
+| ChristianaCare | [Nurse Residency Program: Float Pool Track](https://nursingjobs.now/jobs/christianacare/nurse-residency-program-float-pool-track?utm_source=github&utm_medium=new-grad-nurse-list) | Christiana Hospital; Wilmington Hospital | $39.38/hr | Nov 25 |
+| BAYADA Home Health Care | [New Graduate LPN - Nurse Residency](https://nursingjobs.now/jobs/bayada/new-graduate-lpn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Milford, DE | $27/hr | Nov 25 |

@@ -1,0 +1,11 @@
+title: New Grad Nurse Jobs and Nurse Residencies, 2027
+description: New grad RN jobs, graduate nurse (GN) jobs and nurse residencies for 2027 graduates, by state, employer and start date. Updated every day.
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /2027-New-Grad-Nurse-Jobs
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py

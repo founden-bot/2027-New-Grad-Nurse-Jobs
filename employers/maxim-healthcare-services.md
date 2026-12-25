@@ -1,0 +1,22 @@
+---
+title: "Maxim Healthcare Services: new grad nurse jobs and nurse residencies (2027)"
+description: "7 open new grad nurse jobs and nurse residencies at Maxim Healthcare Services. Updated every day."
+---
+
+# Maxim Healthcare Services: new grad nurse jobs and nurse residencies (2027)
+
+**7 open, newest first. Updated Dec 25, 2026.**
+
+Read from its own job site. [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/maxim-healthcare-services?utm_source=github&utm_medium=new-grad-nurse-list).
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
+
+| Employer | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Maxim Healthcare Services | [LPN/LVN Novice Nurse- New Nursing Graduates!](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-lvn-novice-nurse-new-nursing-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Philadelphia, PA |  | Dec 22 |
+| Maxim Healthcare Services | [RN / LPN New Grad Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-lpn-new-grad-homecare?utm_source=github&utm_medium=new-grad-nurse-list) | Holyoke, MA and 1 more place | $48/hr | Dec 15 |
+| Maxim Healthcare Services | [Homecare RN - Recent Graduate](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-rn-recent-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC | $32/hr | Dec 14 |
+| Maxim Healthcare Services | [Registered Nurse - Homecare - New Grads](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-homecare-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | San Francisco, CA and 1 more place |  | Dec 10 |
+| Maxim Healthcare Services | [New Graduate Registered Nurse (RN) – Homecare / Worcester, MA / $45-$50/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/new-graduate-registered-nurse-rn-homecare-worcester-ma-45-50-hr?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA | $45 to $50/hr | Dec 8 |
+| Maxim Healthcare Services | [New Graduate Licensed Practical Nurse (LPN) – Homecare / $35–$40/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/new-graduate-licensed-practical-nurse-lpn-homecare-35-40-hr?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA | $40 to $43/hr | Dec 8 |
+| Maxim Healthcare Services | [RN - New Graduate](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Rapids, MI | $33 to $37/hr | Dec 2 |

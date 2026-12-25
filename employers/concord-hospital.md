@@ -1,0 +1,20 @@
+---
+title: "Concord Hospital: new grad nurse jobs and nurse residencies (2027)"
+description: "5 open new grad nurse jobs and nurse residencies at Concord Hospital. Updated every day."
+---
+
+# Concord Hospital: new grad nurse jobs and nurse residencies (2027)
+
+**5 open, newest first. Updated Dec 25, 2026.**
+
+Read from its own job site. [Concord Hospital on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/concord-hospital?utm_source=github&utm_medium=new-grad-nurse-list).
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
+
+| Employer | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Concord Hospital | [RN / Telemetry / Nights 7 pm - 7 am / New Night Rate / New Grads Welcome](https://nursingjobs.now/jobs/concord-hospital/rn-telemetry-nights-7-pm-7-am-new-night-rate-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Laconia, New Hampshire; Franklin, New Hampshire |  | Nov 4 |
+| Concord Hospital | [RN / Surgical Specialties / Day/Nights / New Grads Welcome to Apply](https://nursingjobs.now/jobs/concord-hospital/rn-surgical-specialties-day-nights-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, New Hampshire |  | Jul 23 |
+| Concord Hospital | [RN / Full Time Nights / New Grads Welcome to Apply!](https://nursingjobs.now/jobs/concord-hospital/rn-full-time-nights-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, New Hampshire |  | Jul 15 |
+| Concord Hospital | [RN / Surgical Specialties / Full Time Nights / New Grad's RN Welcome to Apply](https://nursingjobs.now/jobs/concord-hospital/rn-surgical-specialties-full-time-nights-new-grad-s-rn-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, New Hampshire |  | Jun 8 |
+| Concord Hospital | [New Graduate Nurse Residency Program / Laconia](https://nursingjobs.now/jobs/concord-hospital/new-graduate-nurse-residency-program-laconia?utm_source=github&utm_medium=new-grad-nurse-list) | Laconia, New Hampshire |  | Mar 31 |

@@ -1,0 +1,39 @@
+---
+title: "SSM Health: new grad nurse jobs and nurse residencies (2027)"
+description: "24 open new grad nurse jobs and nurse residencies at SSM Health. Updated every day."
+---
+
+# SSM Health: new grad nurse jobs and nurse residencies (2027)
+
+**24 open, newest first. Updated Dec 25, 2026.**
+
+Read from its own job site. [SSM Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/ssm-health?utm_source=github&utm_medium=new-grad-nurse-list).
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
+
+| Employer | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| SSM Health | [Graduate Nurse - Neurology](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-neurology?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO |  | Dec 23 |
+| SSM Health | [Graduate Nurse - Medical Surgical](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO and 2 more places |  | Dec 23 |
+| SSM Health | [Graduate Nurse - Registered Nurse (RN)](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Midwest City, OK and 1 more place |  | Dec 21 |
+| SSM Health | [Graduate Nurse - Behavioral Health](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list) | Wentzville, MO |  | Dec 21 |
+| SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI and 1 more place |  | Dec 18 |
+| SSM Health | [Graduate Nurse - Registered Nurse](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Baraboo, WI and 2 more places |  | Dec 13 |
+| SSM Health | [Graduate Nurse Opportunities](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Vernon, IL and 4 more places | $34.41 to $55.06/hr | Dec 11 |
+| SSM Health | [Graduate Nurse - Telemetry](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  | Dec 11 |
+| SSM Health | [Graduate Nurse - Registered Nurse - Cardiovascular Care Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-cardiovascular-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI |  | Dec 7 |
+| SSM Health | [Graduate Nurse - Vascular, Ear, Nose, and Throat](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-vascular-ear-nose-and-throat?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  | Nov 24 |
+| SSM Health | [Graduate Nurse - Telemetry and Stroke](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-telemetry-and-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  | Nov 24 |
+| SSM Health | [Graduate Nurse - Stepdown](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  | Nov 24 |
+| SSM Health | [Graduate Nurse - Progressive Care Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Vernon, IL | $31.21 to $49.94/hr | Nov 24 |
+| SSM Health | [Graduate Nurse - Emergency Department](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Centralia, IL | $34.41 to $55.06/hr | Nov 24 |
+| SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure - Intensive Care Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure-intensive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI |  | Nov 17 |
+| SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure - Medical Surgical](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Janesville, WI and 1 more place |  | Nov 12 |
+| SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure - Stepdown / Critical Care](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure-stepdown-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI |  | Oct 30 |
+| SSM Health | [Graduate Nurse - Orthopedics](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  | Oct 15 |
+| SSM Health | [Graduate Nurse - Observation Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-observation-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  | Oct 15 |
+| SSM Health | [Graduate Nurse - Inpatient Hospice](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-inpatient-hospice?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  | Oct 15 |
+| SSM Health | [Graduate Nurse - Registered Nurse - Medical Surgical](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI |  | Oct 8 |
+| SSM Health | [Graduate Nurse - Registered Nurse - St. Mary's Madison](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-st-mary-s-madison?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI |  | Sep 10 |
+| SSM Health | [Graduate Nurse - Registered Nurse - Monroe](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-monroe?utm_source=github&utm_medium=new-grad-nurse-list) | Monroe, WI |  | Sep 10 |
+| SSM Health | [Graduate Nurse - Registered Nurse - Janesville](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-janesville?utm_source=github&utm_medium=new-grad-nurse-list) | Janesville, WI |  | Sep 10 |
