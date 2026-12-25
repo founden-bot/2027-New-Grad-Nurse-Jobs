@@ -9,6 +9,8 @@ description: "16 open new grad nurse jobs and nurse residencies in Tennessee, at
 
 Read from the hospitals' own job sites. [Tennessee on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/tennessee?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+Before you sign: [what Tennessee law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/tennessee.html).
+
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Posted |

@@ -9,6 +9,8 @@ description: "59 open new grad nurse jobs and nurse residencies in New York, at 
 
 Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-york?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+Before you sign: [what New York law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/new-york.html).
+
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Posted |
