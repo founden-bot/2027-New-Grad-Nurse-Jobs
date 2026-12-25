@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Oklahoma (2027)"
-description: "19 open new grad nurse jobs and nurse residencies in Oklahoma, at INTEGRIS Health, Mercy, Ardent Health and others. Updated every day."
+description: "20 open new grad nurse jobs and nurse residencies in Oklahoma, at INTEGRIS Health, Mercy, Ardent Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Oklahoma (2027)
 
-**19 open at 8 employers, newest first. Updated Dec 25, 2026.**
+**20 open at 8 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -15,6 +15,7 @@ Before you sign: [what Oklahoma law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| INTEGRIS Health | [Nurse Resident - Winter Grad - Woodward Hospital Swing Bed - Nights](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-woodward-hospital-swing-bed-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Woodward, OK |  | Dec 24 |
 | SSM Health | [Graduate Nurse - Registered Nurse (RN)](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Midwest City, OK and 1 more place |  | Dec 21 |
 | INTEGRIS Health | [Nurse Resident - Winter Grad - Woodward Med Surg - Days](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-woodward-med-surg-days?utm_source=github&utm_medium=new-grad-nurse-list) | Woodward, OK |  | Dec 18 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Sapulpa, OK](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-sapulpa-ok?utm_source=github&utm_medium=new-grad-nurse-list) | Sapulpa, OK |  | Dec 11 |

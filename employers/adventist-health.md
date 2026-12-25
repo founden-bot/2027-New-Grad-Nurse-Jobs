@@ -1,11 +1,11 @@
 ---
 title: "Adventist Health: new grad nurse jobs and nurse residencies (2027)"
-description: "8 open new grad nurse jobs and nurse residencies at Adventist Health. Updated every day."
+description: "7 open new grad nurse jobs and nurse residencies at Adventist Health. Updated every day."
 ---
 
 # Adventist Health: new grad nurse jobs and nurse residencies (2027)
 
-**8 open, newest first. Updated Dec 25, 2026.**
+**7 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Adventist Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/adventist-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -13,7 +13,6 @@ Read from its own job site. [Adventist Health on NursingJobs.Now](https://nursin
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Adventist Health | [RN Resident - MedSurg Acute, Full-time, Night Shift](https://nursingjobs.now/jobs/adventist-health/rn-resident-medsurg-acute-full-time-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Los Angeles, CA | $51.09 to $70.07/hr | Dec 23 |
 | Adventist Health | [RN Resident, Pediatrics, Full Time, Night](https://nursingjobs.now/jobs/adventist-health/rn-resident-pediatrics-full-time-night?utm_source=github&utm_medium=new-grad-nurse-list) | San Luis Obispo, CA | $52.17 to $83.56/hr | Dec 22 |
 | Adventist Health | [RN Resident, NICU, Full Time, Night](https://nursingjobs.now/jobs/adventist-health/rn-resident-nicu-full-time-night?utm_source=github&utm_medium=new-grad-nurse-list) | San Luis Obispo, CA | $52.17 to $83.56/hr | Dec 22 |
 | Adventist Health | [RN Resident, L&D, Full-Time, Night](https://nursingjobs.now/jobs/adventist-health/rn-resident-l-d-full-time-night?utm_source=github&utm_medium=new-grad-nurse-list) | Templeton, CA | $52.17 to $83.56/hr | Dec 21 |

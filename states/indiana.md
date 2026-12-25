@@ -13,7 +13,7 @@ Read from the hospitals' own job sites. [Indiana on NursingJobs.Now](https://nur
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Miramar Beach, FL and 2 more places | $35.97 to $53.44/hr | Dec 23 |
+| Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Hoffman Estates, IL and 2 more places | $35.97 to $56.11/hr | Dec 24 |
 | Powers Health | [Registered Nurse- Med Surg- New grads welcome on days!](https://nursingjobs.now/jobs/powers-health/registered-nurse-med-surg-new-grads-welcome-on-days?utm_source=github&utm_medium=new-grad-nurse-list) | Munster, IN | $33.50 to $53.63/hr | Dec 15 |
 | Franciscan Health | [New Graduate RN Acute Care Specialty Units](https://nursingjobs.now/jobs/franciscan-health/new-graduate-rn-acute-care-specialty-units?utm_source=github&utm_medium=new-grad-nurse-list) | Indianapolis, IN |  | Dec 1 |
 | CSL Plasma | [New Grads & Experienced Welcome! Medical Staff Associate ( RN , LPN , or Paramedic ) - Evansville, IN](https://nursingjobs.now/jobs/csl-plasma/new-grads-experienced-welcome-medical-staff-associate-rn-lpn-or-paramedic-evansville-in?utm_source=github&utm_medium=new-grad-nurse-list) | Evansville, IN |  | Nov 30 |

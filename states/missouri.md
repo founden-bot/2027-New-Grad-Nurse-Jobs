@@ -15,11 +15,13 @@ Before you sign: [what Missouri law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| SSM Health | [Graduate Nurse Opportunities](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO and 4 more places | $34.41 to $55.06/hr | Dec 24 |
+| SSM Health | [Graduate Nurse - Stepdown](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO and 1 more place |  | Dec 23 |
 | SSM Health | [Graduate Nurse - Neurology](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-neurology?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO |  | Dec 23 |
 | SSM Health | [Graduate Nurse - Medical Surgical](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO and 2 more places |  | Dec 23 |
+| SSM Health | [Graduate Nurse - Behavioral Health](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO |  | Dec 23 |
 | Mercy | [RN or Graduate Nurse Resident - Surgical (PT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-surgical-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  | Dec 23 |
 | Mercy | [Graduate Nurse Resident (Non-Exempt)](https://nursingjobs.now/jobs/mercy/graduate-nurse-resident-non-exempt?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  | Dec 23 |
-| SSM Health | [Graduate Nurse - Behavioral Health](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list) | Wentzville, MO |  | Dec 21 |
 | Mercy | [RN or Graduate Nurse Resident - Oncology (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-oncology-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  | Dec 21 |
 | Mercy | [RN or Graduate Nurse Resident - ICU (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-icu-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  | Dec 21 |
 | Mercy | [New Graduate Nurse - Emergency Department (Nights)](https://nursingjobs.now/jobs/mercy/new-graduate-nurse-emergency-department-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  | Dec 21 |
@@ -32,7 +34,6 @@ Before you sign: [what Missouri law lets an employer ask back from a nurse who l
 | Mercy | [RN/GN (PCU) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-pcu-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  | Dec 14 |
 | Mercy | [RN GN Cardiac Stepdown- FT Days](https://nursingjobs.now/jobs/mercy/rn-gn-cardiac-stepdown-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  | Dec 14 |
 | Mercy | [Mercy Joplin New Graduate Nurse - ICU/Step Down](https://nursingjobs.now/jobs/mercy/mercy-joplin-new-graduate-nurse-icu-step-down?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Joplin |  | Dec 14 |
-| SSM Health | [Graduate Nurse Opportunities](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Vernon, IL and 4 more places | $34.41 to $55.06/hr | Dec 11 |
 | SSM Health | [Graduate Nurse - Telemetry](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  | Dec 11 |
 | Mercy | [Registered Nurse (GN/RN) - ARU (FT, Days)](https://nursingjobs.now/jobs/mercy/registered-nurse-gn-rn-aru-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  | Dec 11 |
 | Mercy | [RN - Graduate Nurse Residency, Mercy Hospital South](https://nursingjobs.now/jobs/mercy/rn-graduate-nurse-residency-mercy-hospital-south?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  | Dec 10 |
@@ -49,7 +50,6 @@ Before you sign: [what Missouri law lets an employer ask back from a nurse who l
 | Mercy | [RN/GN (Med A) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-med-a-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  | Nov 25 |
 | SSM Health | [Graduate Nurse - Vascular, Ear, Nose, and Throat](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-vascular-ear-nose-and-throat?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  | Nov 24 |
 | SSM Health | [Graduate Nurse - Telemetry and Stroke](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-telemetry-and-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  | Nov 24 |
-| SSM Health | [Graduate Nurse - Stepdown](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  | Nov 24 |
 | Mercy | [Registered Nurse or Graduate Nurse- Cardiac Medical Intermediate 4B](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-cardiac-medical-intermediate-4b?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  | Nov 24 |
 | Mercy | [RN or Graduate Nurse Resident (RN/GN) - Cardiac Pavilion (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-cardiac-pavilion-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  | Nov 24 |
 | Mercy | [Mercy Joplin New Graduate Nurse - MedSurg Opportunities!](https://nursingjobs.now/jobs/mercy/mercy-joplin-new-graduate-nurse-medsurg-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Joplin |  | Nov 24 |

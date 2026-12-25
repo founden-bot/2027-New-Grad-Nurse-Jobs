@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in New Jersey (2027)"
-description: "32 open new grad nurse jobs and nurse residencies in New Jersey, at BAYADA Home Health Care, Care Options for Kids, AtlantiCare and others. Updated every day."
+description: "31 open new grad nurse jobs and nurse residencies in New Jersey, at BAYADA Home Health Care, Care Options for Kids, AtlantiCare and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in New Jersey (2027)
 
-**32 open at 12 employers, newest first. Updated Dec 25, 2026.**
+**31 open at 11 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [New Jersey on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-jersey?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -15,7 +15,7 @@ Before you sign: [what New Jersey law lets an employer ask back from a nurse who
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Hunterdon Health Care System | [RN Resident](https://nursingjobs.now/jobs/hunterdon-health-care-system/rn-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Flemington, NJ | $43.50 to $63.25/hr | Dec 23 |
+| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 5 more places | $25 to $29/hr | Dec 24 |
 | Star Pediatrics by Abound Health | [Pediatric Homecare Nurses – New Grads Welcome](https://nursingjobs.now/jobs/star-pediatrics-by-abound-health/pediatric-homecare-nurses-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | East Orange, NJ; Edison, NJ; Paramus, NJ; Union City, NJ; Wayne, NJ; Westfield, NJ | $33 to $45/hr | Dec 22 |
 | BAYADA Home Health Care | [New Grad Residency - Registered Nurse RN](https://nursingjobs.now/jobs/bayada/new-grad-residency-registered-nurse-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Voorhees, NJ 08043 | $30 to $34/hr | Dec 18 |
 | BAYADA Home Health Care | [Licensed Practical Nurse - New Grad LPN](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-new-grad-lpn?utm_source=github&utm_medium=new-grad-nurse-list) | Voorhees, NJ 08043 | $28/hr | Dec 18 |
@@ -35,7 +35,6 @@ Before you sign: [what New Jersey law lets an employer ask back from a nurse who
 | Care Options for Kids | [New Graduate Licensed Practical Nurse](https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-licensed-practical-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Laurel, NJ and 1 more place |  | Nov 5 |
 | Care Options for Kids | [New Graduate LPN](https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-lpn?utm_source=github&utm_medium=new-grad-nurse-list) | Freehold, NJ |  | Nov 5 |
 | Care Options for Kids | [New Grad Pediatric Nurse (RN) - Evening Shifts](https://nursingjobs.now/jobs/care-options-for-kids/new-grad-pediatric-nurse-rn-evening-shifts?utm_source=github&utm_medium=new-grad-nurse-list) | Neptune, NJ |  | Nov 5 |
-| BAYADA Home Health Care | [LPN, Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, NC 28304 and 2 more places | $25 to $29/hr | Nov 5 |
 | BAYADA Home Health Care | [Registered Nurse (RN) - New Grad Residency](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tinton Falls, NJ 07701 | $32/hr | Nov 3 |
 | BAYADA Home Health Care | [Licensed Practical Nurse- Full-Time New Grad Residency](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-full-time-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tinton Falls, NJ 07701 | $30/hr | Nov 3 |
 | BAYADA Home Health Care | [New Grad RN](https://nursingjobs.now/jobs/bayada/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Sewell, NJ 08080 and 1 more place | $30 to $32/hr | Oct 20 |

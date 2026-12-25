@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in New York (2027)"
-description: "59 open new grad nurse jobs and nurse residencies in New York, at Rochester Regional Health, Finger Lakes Health, NYU Langone Health and others. Updated every day."
+description: "58 open new grad nurse jobs and nurse residencies in New York, at Rochester Regional Health, Finger Lakes Health, NYU Langone Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in New York (2027)
 
-**59 open at 25 employers, newest first. Updated Dec 25, 2026.**
+**58 open at 24 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-york?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -16,7 +16,6 @@ Before you sign: [what New York law lets an employer ask back from a nurse who l
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
 | Saratoga Hospital | [Registered Nurse/Graduate Nurse (RN/GN) - Medical/Surgical/Telemetry D1](https://nursingjobs.now/jobs/saratoga-hospital/registered-nurse-graduate-nurse-rn-gn-medical-surgical-telemetry-d1?utm_source=github&utm_medium=new-grad-nurse-list) | Saratoga Springs, NY | $38 to $60/hr | Dec 23 |
-| Northwell Health | [Registered Nurse Fellowship](https://nursingjobs.now/jobs/northwell-health/registered-nurse-fellowship?utm_source=github&utm_medium=new-grad-nurse-list) | New Hyde Park, NY | $62.04 to $93.97/hr | Dec 22 |
 | Rochester Regional Health | [New Graduate Nurse: RGH Adult ED Fellowship - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/new-graduate-nurse-rgh-adult-ed-fellowship-rochester-ny?utm_source=github&utm_medium=new-grad-nurse-list) | Rochester, NY |  | Dec 21 |
 | University of Rochester Medical Center | [Adult Critical Care Nurse Residency Program RN level 1(Hiring Now For Summer 2027 )](https://nursingjobs.now/jobs/university-of-rochester-medical-center/adult-critical-care-nurse-residency-program-rn-level-1-hiring-now-for-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Strong Memorial Hospital | $39.25 to $52.99/hr | Dec 18 |
 | Oswego Health | [Graduate Nurse - Med/Surg](https://nursingjobs.now/jobs/oswego-health/graduate-nurse-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Oswego, NY | $34.68/hr | Dec 17 |

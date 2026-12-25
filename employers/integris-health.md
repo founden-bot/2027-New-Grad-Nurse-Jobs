@@ -1,11 +1,11 @@
 ---
 title: "INTEGRIS Health: new grad nurse jobs and nurse residencies (2027)"
-description: "6 open new grad nurse jobs and nurse residencies at INTEGRIS Health. Updated every day."
+description: "7 open new grad nurse jobs and nurse residencies at INTEGRIS Health. Updated every day."
 ---
 
 # INTEGRIS Health: new grad nurse jobs and nurse residencies (2027)
 
-**6 open, newest first. Updated Dec 25, 2026.**
+**7 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [INTEGRIS Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/integris-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -13,6 +13,7 @@ Read from its own job site. [INTEGRIS Health on NursingJobs.Now](https://nursing
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| INTEGRIS Health | [Nurse Resident - Winter Grad - Woodward Hospital Swing Bed - Nights](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-woodward-hospital-swing-bed-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Woodward, OK |  | Dec 24 |
 | INTEGRIS Health | [Nurse Resident - Winter Grad - Woodward Med Surg - Days](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-woodward-med-surg-days?utm_source=github&utm_medium=new-grad-nurse-list) | Woodward, OK |  | Dec 18 |
 | INTEGRIS Health | [Nurse Resident -Southwest Only](https://nursingjobs.now/jobs/integris-health/nurse-resident-southwest-only?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  | Dec 9 |
 | INTEGRIS Health | [Nurse Resident - Winter Grad - Woodward ER](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-woodward-er?utm_source=github&utm_medium=new-grad-nurse-list) | Woodward, OK |  | Dec 9 |

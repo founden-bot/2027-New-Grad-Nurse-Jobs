@@ -22,6 +22,44 @@
    "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-i-new-grad-adult-psych-days?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "SSM Health",
+   "title": "Graduate Nurse Opportunities",
+   "places": [
+    "Saint Louis, MO",
+    "Mount Vernon, IL",
+    "Centralia, IL",
+    "Saint Charles, MO",
+    "Bridgeton, MO"
+   ],
+   "states": [
+    "MO",
+    "IL"
+   ],
+   "pay_per_hour": {
+    "low": 34.41,
+    "high": 55.06
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/ssm-health/graduate-nurse-opportunities?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "INTEGRIS Health",
+   "title": "Nurse Resident - Winter Grad - Woodward Hospital Swing Bed - Nights",
+   "places": [
+    "Woodward, OK"
+   ],
+   "states": [
+    "OK"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-woodward-hospital-swing-bed-nights?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Fresenius Medical Care",
    "title": "New Graduate Nurse - RN - Meridianville, AL",
    "places": [
@@ -35,6 +73,199 @@
    "apply_by": null,
    "posted": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-meridianville-al?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Cleveland Clinic",
+   "title": "New Grad RN Resident - Med/Surg &Telemetry",
+   "places": [
+    "Cleveland, OH",
+    "Stuart, FL"
+   ],
+   "states": [
+    "OH",
+    "FL"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "BAYADA Home Health Care",
+   "title": "Registered Nurse | RN New Grad Residency | St. Paul",
+   "places": [
+    "Saint Paul, MN 55102"
+   ],
+   "states": [
+    "MN"
+   ],
+   "pay_per_hour": {
+    "low": 35,
+    "high": 37
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/bayada/registered-nurse-rn-new-grad-residency-st-paul?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "BAYADA Home Health Care",
+   "title": "RN Nurse Residency Program | New Grad | Minneapolis",
+   "places": [
+    "Minneapolis, MN 55402"
+   ],
+   "states": [
+    "MN"
+   ],
+   "pay_per_hour": {
+    "low": 35,
+    "high": 37
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program-new-grad-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "BAYADA Home Health Care",
+   "title": "RN Nurse Residency Program",
+   "places": [
+    "Saint Cloud, MN 56301",
+    "Moorhead, MN 56560",
+    "Duluth, MN 55802",
+    "Fayetteville, NC 28301",
+    "Carbondale, PA 18407"
+   ],
+   "states": [
+    "MN",
+    "NC",
+    "PA"
+   ],
+   "pay_per_hour": {
+    "low": 26,
+    "high": 26
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "BAYADA Home Health Care",
+   "title": "New Graduate LPN | Nurse Residency Program | St. Paul",
+   "places": [
+    "Saint Paul, MN 55102"
+   ],
+   "states": [
+    "MN"
+   ],
+   "pay_per_hour": {
+    "low": 25,
+    "high": 27
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/bayada/new-graduate-lpn-nurse-residency-program-st-paul?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "BAYADA Home Health Care",
+   "title": "New Grad LPN - Nurse Residency in Minneapolis",
+   "places": [
+    "Minneapolis, MN 55401"
+   ],
+   "states": [
+    "MN"
+   ],
+   "pay_per_hour": {
+    "low": 25,
+    "high": 27
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/bayada/new-grad-lpn-nurse-residency-in-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "BAYADA Home Health Care",
+   "title": "LPN Nurse Residency Program",
+   "places": [
+    "Duluth, MN 55802",
+    "Saint Cloud, MN 56301",
+    "Moorhead, MN 56560",
+    "Fayetteville, NC 28304",
+    "Newfield, NJ 08344",
+    "State College, PA 16801"
+   ],
+   "states": [
+    "MN",
+    "NC",
+    "NJ",
+    "PA"
+   ],
+   "pay_per_hour": {
+    "low": 25,
+    "high": 29
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Ascension",
+   "title": "Registered Nurse Resident",
+   "places": [
+    "Hoffman Estates, IL",
+    "Evansville, IN",
+    "Indianapolis, IN; Anderson, IN; Carmel, IN; Fishers, IN; Kokomo, IN"
+   ],
+   "states": [
+    "IL",
+    "IN"
+   ],
+   "pay_per_hour": {
+    "low": 35.97,
+    "high": 56.11
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Ascension",
+   "title": "New Grad Registered Nurse Bariatrics",
+   "places": [
+    "Jacksonville, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay_per_hour": {
+    "low": 35.97,
+    "high": 50.77
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-bariatrics?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "University of Maryland Medical System",
+   "title": "Registered Nurse (RN), New Graduate, MS Oncology",
+   "places": [
+    "Glen Burnie, MD"
+   ],
+   "states": [
+    "MD"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-ms-oncology?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "University Hospitals",
@@ -69,21 +300,6 @@
    "apply_by": null,
    "posted": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-ed-new-grad?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "University Hospitals",
-   "title": "Registered Nurse (RN) Cardio Thoracic ICU (New Grad)",
-   "places": [
-    "Cleveland, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-cardio-thoracic-icu-new-grad?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Trinity Health",
@@ -171,6 +387,22 @@
   },
   {
    "hospital": "SSM Health",
+   "title": "Graduate Nurse - Stepdown",
+   "places": [
+    "Bridgeton, MO",
+    "Saint Louis, MO"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/ssm-health/graduate-nurse-stepdown?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "SSM Health",
    "title": "Graduate Nurse - Neurology",
    "places": [
     "Bridgeton, MO"
@@ -202,22 +434,19 @@
    "url": "https://nursingjobs.now/jobs/ssm-health/graduate-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Providence",
-   "title": "RN Resident - Central PS - February 2027 Cohort",
+   "hospital": "SSM Health",
+   "title": "Graduate Nurse - Behavioral Health",
    "places": [
-    "Seattle, WA"
+    "Bridgeton, MO"
    ],
    "states": [
-    "WA"
+    "MO"
    ],
-   "pay_per_hour": {
-    "low": 48.85,
-    "high": 89.91
-   },
-   "start": "February 2027",
+   "pay_per_hour": null,
+   "start": null,
    "apply_by": null,
    "posted": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/providence/rn-resident-central-ps-february-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list"
+   "url": "https://nursingjobs.now/jobs/ssm-health/graduate-nurse-behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Pediatric Home Service",
@@ -356,24 +585,6 @@
    "apply_by": null,
    "posted": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-registered-nurse-i-ortho-trauma-general-surgery-unit-baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hunterdon Health Care System",
-   "title": "RN Resident",
-   "places": [
-    "Flemington, NJ"
-   ],
-   "states": [
-    "NJ"
-   ],
-   "pay_per_hour": {
-    "low": 43.5,
-    "high": 63.25
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/hunterdon-health-care-system/rn-resident?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "HonorHealth",
@@ -580,27 +791,6 @@
   },
   {
    "hospital": "Ascension",
-   "title": "Registered Nurse Resident",
-   "places": [
-    "Miramar Beach, FL",
-    "Evansville, IN",
-    "Indianapolis, IN; Anderson, IN; Carmel, IN; Fishers, IN; Kokomo, IN"
-   ],
-   "states": [
-    "FL",
-    "IN"
-   ],
-   "pay_per_hour": {
-    "low": 35.97,
-    "high": 53.44
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Ascension",
    "title": "RN Resident",
    "places": [
     "Chicago, IL"
@@ -616,24 +806,6 @@
    "apply_by": null,
    "posted": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/ascension/rn-resident?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Adventist Health",
-   "title": "RN Resident - MedSurg Acute, Full-time, Night Shift",
-   "places": [
-    "Los Angeles, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "pay_per_hour": {
-    "low": 51.09,
-    "high": 70.07
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/adventist-health/rn-resident-medsurg-acute-full-time-night-shift?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "WVU Medicine",
@@ -840,24 +1012,6 @@
    "url": "https://nursingjobs.now/jobs/sanford-health/rn-inpatient-oncology-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Northwell Health",
-   "title": "Registered Nurse Fellowship",
-   "places": [
-    "New Hyde Park, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "pay_per_hour": {
-    "low": 62.04,
-    "high": 93.97
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/northwell-health/registered-nurse-fellowship?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "North Mississippi Health Services",
    "title": "Graduate Registered Nurse",
    "places": [
@@ -1036,21 +1190,6 @@
    "apply_by": null,
    "posted": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/lifepoint-health/graduate-nurse-gn?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Johns Hopkins Medicine",
-   "title": "New Grad RN - Telemetry/Progressive Care - Columbia, MD",
-   "places": [
-    "Columbia, MD"
-   ],
-   "states": [
-    "MD"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-telemetry-progressive-care-columbia-md?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Intermountain Health",
@@ -1375,21 +1514,6 @@
    "apply_by": null,
    "posted": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-rn?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "SSM Health",
-   "title": "Graduate Nurse - Behavioral Health",
-   "places": [
-    "Wentzville, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/ssm-health/graduate-nurse-behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Rochester Regional Health",
@@ -2053,21 +2177,6 @@
    "url": "https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-observation-unit?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident - Nursery",
-   "places": [
-    "Vero Beach, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-19",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-nursery?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Allegheny Health Network",
    "title": "RN - Telemetry/Med Surg (NEW GRAD) Canonsburg - Canonsburg, PA",
    "places": [
@@ -2506,8 +2615,7 @@
    "hospital": "Cleveland Clinic",
    "title": "New Grad RN Resident – Coronary Care Unit",
    "places": [
-    "Mayfield Hts, OH",
-    "Canton, OH"
+    "Mayfield Hts, OH"
    ],
    "states": [
     "OH"
@@ -4366,24 +4474,6 @@
    "url": "https://nursingjobs.now/jobs/orlando-health/graduate-nurse-variable-ft-health-central-multisystem-pcu-days?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Nationwide Children's Hospital",
-   "title": "Staff RN - Emergency Departments, Two Locations (Open to New Grads - July 2027 Start Date)",
-   "places": [
-    "7853 Pacer Dr, Delaware, OH; Main Campus, Columbus, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": {
-    "low": 36.9,
-    "high": 36.9
-   },
-   "start": "July 2027",
-   "apply_by": null,
-   "posted": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/nationwide-childrens-hospital/staff-rn-emergency-departments-two-locations-open-to-new-grads-july-2027-start-date?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Memorial Healthcare System (South Florida)",
    "title": "RN Fellowship Spring Cohort - CVICU - Full Time - MRH",
    "places": [
@@ -5590,29 +5680,6 @@
   },
   {
    "hospital": "SSM Health",
-   "title": "Graduate Nurse Opportunities",
-   "places": [
-    "Mount Vernon, IL",
-    "Centralia, IL",
-    "Saint Louis, MO",
-    "Saint Charles, MO",
-    "Bridgeton, MO"
-   ],
-   "states": [
-    "IL",
-    "MO"
-   ],
-   "pay_per_hour": {
-    "low": 34.41,
-    "high": 55.06
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/ssm-health/graduate-nurse-opportunities?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "SSM Health",
    "title": "Graduate Nurse - Telemetry",
    "places": [
     "Saint Louis, MO"
@@ -5856,21 +5923,6 @@
    "apply_by": null,
    "posted": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/rn-resident-orthopaedic-and-spine?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
-   "title": "RN Resident - Geriatric Psych",
-   "places": [
-    "Cleveland, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/rn-resident-geriatric-psych?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Cleveland Clinic",
@@ -7178,24 +7230,6 @@
    "url": "https://nursingjobs.now/jobs/atlantic-health/atlantic-health-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Ascension",
-   "title": "New Grad Registered Nurse Bariatrics",
-   "places": [
-    "Jacksonville, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": {
-    "low": 35.97,
-    "high": 50.77
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-08",
-   "url": "https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-bariatrics?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "AdventHealth",
    "title": "Nurse Residency Program - Illinois Locations",
    "places": [
@@ -8496,23 +8530,6 @@
    "apply_by": null,
    "posted": "2026-12-02",
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-and-telemetry?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident - Med/Surg & Telemetry",
-   "places": [
-    "Cleveland, OH",
-    "Stuart, FL"
-   ],
-   "states": [
-    "OH",
-    "FL"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-02",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Beth Israel Lahey Health",
@@ -9983,21 +10000,6 @@
    "apply_by": null,
    "posted": "2026-11-24",
    "url": "https://nursingjobs.now/jobs/ssm-health/graduate-nurse-telemetry-and-stroke?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "SSM Health",
-   "title": "Graduate Nurse - Stepdown",
-   "places": [
-    "Saint Louis, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-24",
-   "url": "https://nursingjobs.now/jobs/ssm-health/graduate-nurse-stepdown?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "SSM Health",
@@ -13439,28 +13441,6 @@
    "url": "https://nursingjobs.now/jobs/calvert-health-system/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "BAYADA Home Health Care",
-   "title": "LPN, Nurse Residency Program",
-   "places": [
-    "Fayetteville, NC 28304",
-    "Newfield, NJ 08344",
-    "State College, PA 16801"
-   ],
-   "states": [
-    "NC",
-    "NJ",
-    "PA"
-   ],
-   "pay_per_hour": {
-    "low": 25,
-    "high": 29
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-05",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Wellstar Health System",
    "title": "New Graduate Nurse - Registered Nurse (RN) Residency - Columbia County / Grovetown - All Specialties",
    "places": [
@@ -13891,26 +13871,6 @@
    "apply_by": null,
    "posted": "2026-11-03",
    "url": "https://nursingjobs.now/jobs/bayada/registered-nurse-rn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "BAYADA Home Health Care",
-   "title": "RN, Nurse Residency Program",
-   "places": [
-    "Fayetteville, NC 28301",
-    "Carbondale, PA 18407"
-   ],
-   "states": [
-    "NC",
-    "PA"
-   ],
-   "pay_per_hour": {
-    "low": 26,
-    "high": 26
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-03",
-   "url": "https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "BAYADA Home Health Care",

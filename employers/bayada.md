@@ -1,11 +1,11 @@
 ---
 title: "BAYADA Home Health Care: new grad nurse jobs and nurse residencies (2027)"
-description: "43 open new grad nurse jobs and nurse residencies at BAYADA Home Health Care. Updated every day."
+description: "47 open new grad nurse jobs and nurse residencies at BAYADA Home Health Care. Updated every day."
 ---
 
 # BAYADA Home Health Care: new grad nurse jobs and nurse residencies (2027)
 
-**43 open, newest first. Updated Dec 25, 2026.**
+**47 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [BAYADA Home Health Care on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/bayada?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -13,6 +13,12 @@ Read from its own job site. [BAYADA Home Health Care on NursingJobs.Now](https:/
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| BAYADA Home Health Care | [Registered Nurse / RN New Grad Residency / St. Paul](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-new-grad-residency-st-paul?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Paul, MN 55102 | $35 to $37/hr | Dec 24 |
+| BAYADA Home Health Care | [RN Nurse Residency Program / New Grad / Minneapolis](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program-new-grad-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN 55402 | $35 to $37/hr | Dec 24 |
+| BAYADA Home Health Care | [RN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Cloud, MN 56301 and 4 more places | $26/hr | Dec 24 |
+| BAYADA Home Health Care | [New Graduate LPN / Nurse Residency Program / St. Paul](https://nursingjobs.now/jobs/bayada/new-graduate-lpn-nurse-residency-program-st-paul?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Paul, MN 55102 | $25 to $27/hr | Dec 24 |
+| BAYADA Home Health Care | [New Grad LPN - Nurse Residency in Minneapolis](https://nursingjobs.now/jobs/bayada/new-grad-lpn-nurse-residency-in-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN 55401 | $25 to $27/hr | Dec 24 |
+| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 5 more places | $25 to $29/hr | Dec 24 |
 | BAYADA Home Health Care | [Nurse Residency - RN](https://nursingjobs.now/jobs/bayada/nurse-residency-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Warwick, RI 02886 |  | Dec 22 |
 | BAYADA Home Health Care | [LPN - Nurse Residency](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Providence, RI 02901 |  | Dec 22 |
 | BAYADA Home Health Care | [RN Residency, New Grad](https://nursingjobs.now/jobs/bayada/rn-residency-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Greensboro, NC 27401 and 1 more place |  | Dec 18 |
@@ -37,9 +43,7 @@ Read from its own job site. [BAYADA Home Health Care on NursingJobs.Now](https:/
 | BAYADA Home Health Care | [New Grad- Registered Nurse](https://nursingjobs.now/jobs/bayada/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Toms River, NJ 08754 and 2 more places | $30 to $34/hr | Nov 17 |
 | BAYADA Home Health Care | [New Grad LPN](https://nursingjobs.now/jobs/bayada/new-grad-lpn?utm_source=github&utm_medium=new-grad-nurse-list) | Toms River, NJ 08755 and 1 more place | $27 to $29/hr | Nov 17 |
 | BAYADA Home Health Care | [RN Nurse Residency Program for Private Duty Nursing](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program-for-private-duty-nursing?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia, MO 65202 and 1 more place |  | Nov 6 |
-| BAYADA Home Health Care | [LPN, Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, NC 28304 and 2 more places | $25 to $29/hr | Nov 5 |
 | BAYADA Home Health Care | [Registered Nurse (RN) - New Grad Residency](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tinton Falls, NJ 07701 | $32/hr | Nov 3 |
-| BAYADA Home Health Care | [RN, Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, NC 28301 and 1 more place | $26/hr | Nov 3 |
 | BAYADA Home Health Care | [Licensed Practical Nurse- Full-Time New Grad Residency](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-full-time-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tinton Falls, NJ 07701 | $30/hr | Nov 3 |
 | BAYADA Home Health Care | [New Grad RN](https://nursingjobs.now/jobs/bayada/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Sewell, NJ 08080 and 1 more place | $30 to $32/hr | Oct 20 |
 | BAYADA Home Health Care | [RN New Grad Residency](https://nursingjobs.now/jobs/bayada/rn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Raleigh, NC 27601 | $28 to $30/hr | Oct 6 |

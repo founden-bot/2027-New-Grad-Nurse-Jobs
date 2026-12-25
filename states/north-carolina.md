@@ -13,6 +13,8 @@ Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](http
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| BAYADA Home Health Care | [RN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Cloud, MN 56301 and 4 more places | $26/hr | Dec 24 |
+| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 5 more places | $25 to $29/hr | Dec 24 |
 | Duke Health | [Registered Nurse New Graduate - 9100 Inpatient Surgical/Oncology Durham, NC](https://nursingjobs.now/jobs/duke-health/registered-nurse-new-graduate-9100-inpatient-surgical-oncology-durham-nc?utm_source=github&utm_medium=new-grad-nurse-list) | Durham, NC |  | Dec 22 |
 | LifePoint Health | [Registered Nurse (RN) New Grad Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-grad-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  | Dec 21 |
 | BAYADA Home Health Care | [RN Residency, New Grad](https://nursingjobs.now/jobs/bayada/rn-residency-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Greensboro, NC 27401 and 1 more place |  | Dec 18 |
@@ -37,8 +39,6 @@ Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](http
 | BAYADA Home Health Care | [Registered Nurse, New Graduate RN](https://nursingjobs.now/jobs/bayada/registered-nurse-new-graduate-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC 28205 | $28 to $32/hr | Dec 4 |
 | Cone Health | [2027 Summer RN New Grad Residency](https://nursingjobs.now/jobs/cone-health/2027-summer-rn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Greensboro, NC |  | Dec 1 |
 | Advocate Health | [Registered Nurse (RN) - New Graduate - Hugh Chatham Adult Acute Care](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-graduate-hugh-chatham-adult-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Elkin, NC | $38.20 to $57.30/hr | Nov 24 |
-| BAYADA Home Health Care | [LPN, Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, NC 28304 and 2 more places | $25 to $29/hr | Nov 5 |
-| BAYADA Home Health Care | [RN, Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, NC 28301 and 1 more place | $26/hr | Nov 3 |
 | AdventHealth | [Nurse Residency AdventHealth Polk, NC](https://nursingjobs.now/jobs/adventhealth/nurse-residency-adventhealth-polk-nc?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, NC | $31.96 to $50.62/hr | Oct 30 |
 | Southeastern Health | [New Grad RN 2027](https://nursingjobs.now/jobs/southeastern-health/new-grad-rn-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Lumberton, NC |  | Oct 28 |
 | LifePoint Health | [Registered Nurse (RN), Psych - New Grad](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-psych-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Wilson, NC |  | Oct 21 |

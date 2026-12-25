@@ -13,7 +13,8 @@ Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.n
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Miramar Beach, FL and 2 more places | $35.97 to $53.44/hr | Dec 23 |
+| Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Hoffman Estates, IL and 2 more places | $35.97 to $56.11/hr | Dec 24 |
+| Ascension | [New Grad Registered Nurse Bariatrics](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-bariatrics?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, FL | $35.97 to $50.77/hr | Dec 24 |
 | Ascension | [RN Resident](https://nursingjobs.now/jobs/ascension/rn-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Chicago, IL | $39.75 to $56.11/hr | Dec 23 |
 | Ascension | [Registered Nurse Resident Telemetry](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Chicago, IL and 1 more place | $39.75 to $56.11/hr | Dec 22 |
 | Ascension | [New Grad Registered Nurse Residency Renal](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-renal?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr | Dec 22 |
@@ -22,7 +23,6 @@ Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.n
 | Ascension | [New Grad Registered Nurse Residency Neurology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-neurology?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr | Dec 21 |
 | Ascension | [Registered Nurse Resident Neurology Oncology](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-neurology-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr | Dec 16 |
 | Ascension | [New Grad Registered Nurse Residency Med Surg](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr | Dec 15 |
-| Ascension | [New Grad Registered Nurse Bariatrics](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-bariatrics?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, FL | $35.97 to $50.77/hr | Dec 8 |
 | Ascension | [Registered Nurse Resident Cardiac Tele](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-cardiac-tele?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr | Dec 2 |
 | Ascension | [New Grad Registered Nurse Residency Ortho Neuro](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-ortho-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr | Oct 26 |
 | Ascension | [New Grad Registered Nurse](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tulsa, OK; Owasso, OK; Bartlesville, OK; Sapulpa, OK; Jenks, OK; Broken Arrow, OK | $31.28 to $45/hr | Oct 19 |
