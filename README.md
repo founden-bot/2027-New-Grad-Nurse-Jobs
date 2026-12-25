@@ -11,7 +11,7 @@ Read the job page before you apply: by when you must hold your license, whether 
 118 of these jobs are at 13 employers whose own job sites are down since the iCIMS outage of December 17, 2026. They stay here as last read, and [this list](https://github.com/founden-bot/icims-outage-hospitals) says how to apply meanwhile.
 
 - Still in nursing school? Externships and student nurse jobs have their own list: [Nurse Externships and Student Nurse Jobs, Summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
-- When hospitals take applications: [Nurse Residency Application Dates 2027](application-dates.md), 73 windows
+- When hospitals take applications: [Nurse Residency Application Dates 2027](application-dates.md), 88 windows
 - New jobs by email, once a week: [nursingjobs.now/alerts](https://nursingjobs.now/alerts?utm_source=github&utm_medium=new-grad-nurse-list)
 - The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)
 
@@ -31,22 +31,22 @@ Only the jobs whose title names a start are counted here.
 
 ## Application dates ahead
 
-The nearest 12 of 73. [Every date, with what each program asks](application-dates.md).
+The nearest 12 of 88. [Every date, with what each program asks](application-dates.md).
 
 | Hospital | Apply | Starts |
 |---|---|---|
+| [VA Altoona](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Altoona, PA | by Dec 31, 2026 | March 1, 2027 |
+| [VA Southern Nevada](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Las Vegas, NV | by Dec 31, 2026 | Late July 2027 |
 | [VA Salt Lake City](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Salt Lake City, UT | by Jan 29, 2027 | March 22, 2027 |
 | [AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list), Daytona Beach area and Tavares, FL | open now, until Feb 5, 2027 | January or March 2027 |
 | [AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list), Ocala, FL | open now, until Feb 5, 2027 | February or March 2027 |
+| [VA Madison](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Madison, WI | by Feb 19, 2027 | August 23, 2027 |
 | [VA Boise](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Boise, ID | by Feb 26, 2027 | July 25, 2027 |
 | [AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list), Tampa Bay area and west Florida | open now, until Mar 15, 2027 | April 19, May 17 or June 28, 2027 |
+| [VA Boston](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Boston, MA | by Apr 1, 2027 | September 7, 2027 |
+| [VA Southern Arizona](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Tucson, AZ | by Apr 1, 2027 | August 2027 |
 | [AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list), Ocala, FL | open now, until May 14, 2027 | April to June 2027 |
-| [VA Salt Lake City](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Salt Lake City, UT | by Jun 11, 2027 | July 26, 2027 |
-| [St. Jude Children's Research Hospital](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Memphis, TN | Jan 1, 2027 to Feb 1, 2027 | late June 2027 |
-| [Kaiser Permanente](https://nursingjobs.now/nurse-residency-programs/kaiser-permanente?utm_source=github&utm_medium=new-grad-nurse-list), Northern California | Jan 3, 2027 to Jan 5, 2027 | April 5, 2027 |
-| [Pomona Valley Hospital Medical Center](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Pomona, CA | Jan 4, 2027 to Jan 10, 2027 | March 22, 2027 |
-| [AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list), Daytona Beach area and Tavares, FL | Jan 4, 2027 to Apr 30, 2027 | May or June 2027 |
-| [Atrium Health](https://nursingjobs.now/nurse-residency-programs/advocate-health?utm_source=github&utm_medium=new-grad-nurse-list), Charlotte area, NC | Jan 4, 2027 to May 1, 2027 | June to October 2027 |
+| [VA Montana](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Montana | by May 21, 2027 | October 11, 2027 |
 
 ## Guides
 
