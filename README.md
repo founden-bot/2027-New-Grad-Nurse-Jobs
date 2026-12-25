@@ -30,18 +30,18 @@ Only the jobs whose title names a start are counted here.
 
 ## Application dates ahead
 
-Residencies that publish a fixed application window, read from each hospital's program page on Dec 20, 2026. [Add them to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?utm_source=github&utm_medium=new-grad-nurse-list).
+The first and last day to apply, where a hospital's program page or its job posting gives one, last checked on Dec 20, 2026. [Add them to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?utm_source=github&utm_medium=new-grad-nurse-list).
 
-| Hospital | Apply from | Until | Starts |
-|---|---|---|---|
-| St. Jude Children's Research Hospital, Memphis, TN | Jan 1, 2027 | Feb 1, 2027 | Late June 2027 |
-| Renown Health, Reno, NV | Jan 8, 2027 | Jan 17, 2027 | March 1 or May 10, 2027 |
-| Children's Health, Dallas, TX | Jan 18, 2027 | Jan 27, 2027 | July 2027 |
-| UT Southwestern Medical Center, Dallas, TX | Jan 25, 2027 | Feb 5, 2027 | July 12, 2027 |
-| Children's Hospital Colorado, Denver area, CO | Feb 15, 2027 | Mar 5, 2027 | August 16, 2027 |
-| Renown Health, Reno, NV | Mar 26, 2027 | Apr 4, 2027 | July 19 or September 13, 2027 |
-| Children's Hospital Colorado, Denver area, CO | Jun 28, 2027 | Jul 16, 2027 | November 8, 2027 |
-| St. Jude Children's Research Hospital, Memphis, TN | Aug 1, 2027 | Sep 1, 2027 | Late January 2028 |
+| Hospital | Apply | Starts |
+|---|---|---|
+| [St. Jude Children's Research Hospital](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Memphis, TN | Jan 1, 2027 to Feb 1, 2027 | Late June 2027 |
+| [Renown Health](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Reno, NV | Jan 8, 2027 to Jan 17, 2027 | March 1 or May 10, 2027 |
+| [Children's Health](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Dallas, TX | Jan 18, 2027 to Jan 27, 2027 | July 2027 |
+| [UT Southwestern Medical Center](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Dallas, TX | Jan 25, 2027 to Feb 5, 2027 | July 12, 2027 |
+| [Children's Hospital Colorado](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Denver area, CO | Feb 15, 2027 to Mar 5, 2027 | August 16, 2027 |
+| [Renown Health](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Reno, NV | Mar 26, 2027 to Apr 4, 2027 | July 19 or September 13, 2027 |
+| [Children's Hospital Colorado](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Denver area, CO | Jun 28, 2027 to Jul 16, 2027 | November 8, 2027 |
+| [St. Jude Children's Research Hospital](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Memphis, TN | Aug 1, 2027 to Sep 1, 2027 | Late January 2028 |
 
 ## Guides
 
