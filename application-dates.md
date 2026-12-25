@@ -1,13 +1,13 @@
 ---
 title: "Nurse Residency Application Dates 2027"
-description: "When Kaiser Permanente, AdventHealth, Providence and others take applications: 67 windows with first day, last day and start date."
+description: "When Kaiser Permanente, AdventHealth, Providence and others take applications: 73 windows with first day, last day and start date."
 ---
 
 # Nurse Residency Application Dates 2027
 
-**67 application windows at 23 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 25, 2026.**
+**73 application windows at 26 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 25, 2026.**
 
-The shortest is open for 3 days. Confirm the day and the hour on the hospital's own page before you count on it.
+The shortest is open for a single day. Confirm the day and the hour on the hospital's own page before you count on it.
 
 [Add these dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?utm_source=github&utm_medium=new-grad-nurse-list) · [The same dates on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates) · [All new grad nurse jobs and nurse residencies](README.md)
 
@@ -32,11 +32,14 @@ The shortest is open for 3 days. Confirm the day and the hour on the hospital's 
 - **[Renown Health](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Reno, NV: Jan 8, 2027 to Jan 17, 2027. Starts March 1 or May 10, 2027. For March graduates and those who have already graduated or hold a license. Look for job 184600 during the window.
 - **[Providence](https://nursingjobs.now/nurse-residency-programs/providence?utm_source=github&utm_medium=new-grad-nurse-list)**, Anchorage, AK: From Jan 11, 2027. Starts July 16, 2027. For graduates with less than 12 months of RN experience. Providence gives no last day to apply.
 - **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-programs/kaiser-permanente?utm_source=github&utm_medium=new-grad-nurse-list)**, Georgia: Jan 11, 2027 to Jan 20, 2027. Starts March 15, 2027. Clinic jobs, for nurses with less than 12 months of RN experience. RN license needed by March 5. Closes at 8:59 p.m. Pacific time.
+- **[Vanderbilt University Medical Center](https://nursingjobs.now/nurse-residency-programs/vanderbilt-university-medical-center?utm_source=github&utm_medium=new-grad-nurse-list)**, Nashville, TN: Jan 13, 2027 to Feb 15, 2027. Starts July 19 or July 26, 2027. For ADN, BSN and higher degrees. Places still open after this day are filled later. Current staff can apply a week earlier.
+- **[Children's National Hospital](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Washington, DC: Jan 16, 2027 to Jan 24, 2027. Starts Summer 2027. For graduates with less than a year of clinical experience. Attach a cover letter, résumé, transcript and two reference letters, one from clinical faculty.
 - **[Children's Health](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Dallas, TX: Jan 18, 2027 to Jan 27, 2027. Starts July 2027. For new BSN graduates with less than a year of experience. The program lists an 8 a.m. opening and a 5 p.m. cutoff.
 - **[Cook Children's](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Fort Worth, TX: Jan 19, 2027 to Feb 2, 2027. Starts July 12, 2027. For BSN and entry-level MSN graduates of December 2026 to May 2027. Pick one track. Closes at 5 p.m.
 - **[Loma Linda University Health](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Loma Linda, CA: Jan 25, 2027 to Jan 28, 2027. Starts June 7, 2027. Opens at 8 a.m. and closes one minute after midnight on January 29, so the 28th is the last full day. California RN license needed by May 17.
 - **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-programs/kaiser-permanente?utm_source=github&utm_medium=new-grad-nurse-list)**, Maryland, DC and Northern Virginia: Jan 25, 2027 to Feb 1, 2027. Starts March 22, 2027. Clinic jobs, for graduates of the last two years. RN license needed by March 12. Closes at 8:59 p.m. Pacific time.
 - **[UT Southwestern Medical Center](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Dallas, TX: Jan 25, 2027 to Feb 5, 2027. Starts July 12, 2027. Choose the Nurse Residency Program for new graduates. The RN fellowship has a separate application period.
+- **[Seattle Children's](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Seattle, WA: On Jan 28, 2027, that day only. Starts April 26, 2027. Open from 2 a.m. to 11:59 p.m. Pacific time. You can apply before graduation: NCLEX by April 7, Washington or multistate RN license by April 21.
 
 ## Opening in February 2027
 
@@ -65,11 +68,13 @@ The shortest is open for 3 days. Confirm the day and the hour on the hospital's 
 - **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-programs/kaiser-permanente?utm_source=github&utm_medium=new-grad-nurse-list)**, Hawaii: Apr 9, 2027 to Apr 11, 2027. Starts July 19, 2027. At Moanalua Medical Center, for nurses with less than 6 months of paid RN work. RN license needed by June 28. Closes at 8:59 p.m. Pacific time.
 - **[AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list)**, Tampa Bay area and west Florida: Apr 15, 2027 to Jul 15, 2027. Starts July 26, August 23 or September 20, 2027. For Tampa, Wesley Chapel, North Pinellas, Riverview, Zephyrhills, Dade City, Sebring, Lake Wales and Port Charlotte, among others.
 - **[Scripps Health](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, San Diego, CA: Apr 18, 2027 to Apr 20, 2027. Starts August 9, 2027. Opens at noon and closes at 11:59 p.m. two days later. Current Scripps employees have a week.
+- **[Seattle Children's](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Seattle, WA: On Apr 22, 2027, that day only. Starts August 2, 2027. Open from 2 a.m. to 11:59 p.m. Pacific time. You can apply before graduation: NCLEX by July 14, Washington or multistate RN license by July 28.
 - **[Stanford Health Care](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Palo Alto, CA: Apr 26, 2027 to May 2, 2027. Starts September 27, 2027. ADN, BSN and master's graduates of the last 18 months. California RN license needed by July 30.
 
 ## Opening in May 2027
 
 - **[AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list)**, Greater Orlando, FL: May 10, 2027 to May 16, 2027. Starts July to September 2027. One week to apply, for its hospitals in and around Orlando, AdventHealth for Children and AdventHealth for Women included.
+- **[Vanderbilt University Medical Center](https://nursingjobs.now/nurse-residency-programs/vanderbilt-university-medical-center?utm_source=github&utm_medium=new-grad-nurse-list)**, Nashville, TN: May 11, 2027 to Jun 7, 2027. Starts November 1, 2027. For ADN, BSN and higher degrees. Places still open after this day are filled later. Current staff can apply a week earlier.
 - **[Northwell Health](https://nursingjobs.now/employers/northwell-health?utm_source=github&utm_medium=new-grad-nurse-list)**, New York area: May 19, 2027 to May 21, 2027. Starts August 2, 2027. For new graduates and experienced RNs. Which units take part (emergency, critical care, pediatrics, operating room, oncology) differs per round. Three days to apply.
 - **[Texas Health Resources](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Dallas and Fort Worth area, TX: From May 20, 2027. Starts October 18, 2027. The day its graduate nurse positions are posted. It gives no last day to apply.
 - **[Providence](https://nursingjobs.now/nurse-residency-programs/providence?utm_source=github&utm_medium=new-grad-nurse-list)**, Anchorage, AK: From May 24, 2027. Starts November 1, 2027. For graduates with less than 12 months of RN experience. Providence gives no last day to apply.
@@ -91,6 +96,7 @@ The shortest is open for 3 days. Confirm the day and the hour on the hospital's 
 - **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-programs/kaiser-permanente?utm_source=github&utm_medium=new-grad-nurse-list)**, Southern California: Jul 13, 2027 to Jul 15, 2027. Starts October 25, 2027. For nurses with less than 6 months of paid RN work. RN license needed by October 4. Closes at 8:59 p.m. Pacific time.
 - **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-programs/kaiser-permanente?utm_source=github&utm_medium=new-grad-nurse-list)**, Hawaii: Jul 13, 2027 to Jul 15, 2027. Starts October 25, 2027. At Moanalua Medical Center, for nurses with less than 6 months of paid RN work. RN license needed by October 4. Closes at 8:59 p.m. Pacific time.
 - **[AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list)**, Tampa Bay area and west Florida: Jul 15, 2027 to Oct 15, 2027. Starts October 18, November 29 or December 27, 2027. For Tampa, Wesley Chapel, North Pinellas, Riverview, Zephyrhills, Dade City, Sebring, Lake Wales and Port Charlotte, among others.
+- **[Seattle Children's](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Seattle, WA: On Jul 22, 2027, that day only. Starts October 25, 2027. Open from 2 a.m. to 11:59 p.m. Pacific time. You can apply before graduation: NCLEX by October 6, Washington or multistate RN license by October 20.
 - **[Renown Health](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Reno, NV: Jul 23, 2027 to Aug 1, 2027. Starts November 8, 2027 or January 2028. The program lists September and October graduates for this round. Search for job 184600 during the window.
 - **[AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list)**, Daytona Beach area and Tavares, FL: Jul 26, 2027 to Oct 15, 2027. Starts November 2027. For Daytona Beach, DeLand, New Smyrna Beach, Palm Coast, Fish Memorial and Waterman.
 
@@ -109,5 +115,5 @@ The shortest is open for 3 days. Confirm the day and the hour on the hospital's 
 ## Opening in October 2027
 
 - **[VA Greater Los Angeles](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Greater Los Angeles, CA: Oct 1, 2027 to Oct 7, 2027. Starts March 20, 2028. Opens at 10 a.m. and closes on this day or once 120 people have applied. For US citizens.
-- **[Renown Health](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Reno, NV: Oct 15, 2027 to Oct 24, 2027. Starts March 2028. The program lists December and January graduates for this round. Search for job 184600 during the window.
+- **[Renown Health](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Reno, NV: Oct 15, 2027 to Oct 24, 2027. Starts January or March 2028. The program lists December and January graduates for this round. Search for job 184600 during the window.
 
