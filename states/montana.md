@@ -5,7 +5,7 @@ description: "5 open new grad nurse jobs and nurse residencies in Montana, at In
 
 # New grad nurse jobs and residencies in Montana (2027)
 
-**5 open at 4 employers, newest first. Updated Dec 25, 2026.**
+**5 open at 4 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Montana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/montana?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

@@ -5,7 +5,7 @@ description: "61 open new grad nurse jobs and nurse residencies in Georgia, at P
 
 # New grad nurse jobs and residencies in Georgia (2027)
 
-**61 open at 16 employers, newest first. Updated Dec 25, 2026.**
+**61 open at 16 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/georgia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -45,7 +45,7 @@ Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nur
 | Sanzie HealthCare Services | [\*New Grad Home Health Registered Nurse](https://nursingjobs.now/jobs/sanzie-healthcare-services/new-grad-home-health-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Lula, GA and 9 more places | $50 to $70/hr | Oct 19 |
 | Trinity Health | [New Graduate Nurse Nurse Opportunity](https://nursingjobs.now/jobs/trinity-health/new-graduate-nurse-nurse-opportunity?utm_source=github&utm_medium=new-grad-nurse-list) | Athens, GA |  | Oct 8 |
 | Shepherd Center | [Nurse Residency Program](https://nursingjobs.now/jobs/shepherd-center/nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | Oct 6 |
-| Northeast Georgia Health System | [RN Residency Program: Fall 2027 Cohort](https://nursingjobs.now/jobs/northeast-georgia-health-system/rn-residency-program-fall-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Gainesville, GA; Demorest +4 more |  | Sep 23 |
+| Northeast Georgia Health System | [RN Residency Program: Fall 2027 Cohort](https://nursingjobs.now/jobs/northeast-georgia-health-system/rn-residency-program-fall-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Gainesville, GA; Demorest, GA; Dahlonega, GA; Braselton, GA; Winder, GA |  | Sep 23 |
 | AdventHealth | [Calhoun, GA Heritage Nurse Residency FALL](https://nursingjobs.now/jobs/adventhealth/calhoun-ga-heritage-nurse-residency-fall?utm_source=github&utm_medium=new-grad-nurse-list) | Calhoun, GA | $30.70 to $50.42/hr | Sep 6 |
 | AdventHealth | [Nurse Residency AdventHealth Redmond Rome, GA](https://nursingjobs.now/jobs/adventhealth/nurse-residency-adventhealth-redmond-rome-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Rome, GA | $35/hr | Sep 3 |
 | AdventHealth | [Nurse Residency AdventHealth Gordon Calhoun, GA](https://nursingjobs.now/jobs/adventhealth/nurse-residency-adventhealth-gordon-calhoun-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Calhoun, GA | $35/hr | Sep 2 |
@@ -66,8 +66,8 @@ Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nur
 | Phoebe Putney Health System | [Fall 2026 New Graduate RN Albany - Albany, GA](https://nursingjobs.now/jobs/phoebe-putney-health-system/fall-2026-new-graduate-rn-albany-albany-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Albany, GA |  | Aug 4 |
 | Phoebe Putney Health System | [Fall 2026 New Graduate LPN Albany Campus - Albany, GA](https://nursingjobs.now/jobs/phoebe-putney-health-system/fall-2026-new-graduate-lpn-albany-campus-albany-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Albany, GA |  | Aug 4 |
 | Wellstar Health System | [Wellstar Medical College of Georgia /RN New Graduate Nurse Residency Program / Augusta, Ga (2026 Graduates)](https://nursingjobs.now/jobs/wellstar-health-system/wellstar-medical-college-of-georgia-rn-new-graduate-nurse-residency-program-augusta-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Grovetown, GA |  | Jul 27 |
-| Northeast Georgia Health System | [RN Residency Program: Winter 2027 Cohort](https://nursingjobs.now/jobs/northeast-georgia-health-system/rn-residency-program-winter-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Gainesville, GA; Demorest +4 more |  | Jul 20 |
-| Northeast Georgia Health System | [RN Residency Program: Summer 2027 Cohort](https://nursingjobs.now/jobs/northeast-georgia-health-system/rn-residency-program-summer-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Gainesville, GA; Demorest +4 more |  | Jul 20 |
+| Northeast Georgia Health System | [RN Residency Program: Winter 2027 Cohort](https://nursingjobs.now/jobs/northeast-georgia-health-system/rn-residency-program-winter-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Gainesville, GA; Demorest, GA; Dahlonega, GA; Braselton, GA; Winder, GA |  | Jul 20 |
+| Northeast Georgia Health System | [RN Residency Program: Summer 2027 Cohort](https://nursingjobs.now/jobs/northeast-georgia-health-system/rn-residency-program-summer-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Gainesville, GA; Demorest, GA; Dahlonega, GA; Braselton, GA; Winder, GA |  | Jul 20 |
 | ScionHealth | [Nurse Residency Winter Program](https://nursingjobs.now/jobs/scionhealth/nurse-residency-winter-program?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, GA |  | Jul 8 |
 | Advocate Health | [New Graduate Registered Nurse (RN)- Ortho Trauma](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-ortho-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr | May 12 |
 | Advocate Health | [New Graduate RN (Registered Nurse), Medical Surgical](https://nursingjobs.now/jobs/advocate-health/new-graduate-rn-registered-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr | Jan 11, 2026 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Illinois (2027)"
-description: "26 open new grad nurse jobs and nurse residencies in Illinois, at Ascension, OSF HealthCare, Endeavor Health and others. Updated every day."
+description: "27 open new grad nurse jobs and nurse residencies in Illinois, at Ascension, OSF HealthCare, Endeavor Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Illinois (2027)
 
-**26 open at 13 employers, newest first. Updated Dec 25, 2026.**
+**27 open at 14 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/illinois?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -36,6 +36,7 @@ Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nu
 | AdventHealth | [Chicago, IL Heritage Nurse Residency FALL](https://nursingjobs.now/jobs/adventhealth/chicago-il-heritage-nurse-residency-fall?utm_source=github&utm_medium=new-grad-nurse-list) | Hinsdale, IL | $33.94 to $57.08/hr | Sep 6 |
 | Sarah Bush Lincoln | [Winter Nurse Residency \*December 2026 grads!](https://nursingjobs.now/jobs/sarah-bush-lincoln/winter-nurse-residency-december-2026-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Sarah Bush Lincoln Health Center | $39.12 to $60.64/hr | Aug 28 |
 | OSF HealthCare | [Registered Nurse RN December 2026 New Graduates](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-december-2026-new-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | PEORIA, IL | $40.80 to $53.70/hr | Aug 27 |
+| Southern Illinois Healthcare | [Registered Nurse Resident](https://nursingjobs.now/jobs/southern-illinois-healthcare/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | IL | $31.25 to $49.06/hr | Jul 13 |
 | OSF HealthCare | [Heartland Community College RN Apprentice May 2027 Nursing Graduates](https://nursingjobs.now/jobs/osf-healthcare/heartland-community-college-rn-apprentice-may-2027-nursing-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | BLOOMINGTON, IL | $18.50/hr | Apr 28 |
 | BJC HealthCare | [New Graduate Nurse at Alton Memorial Hospital](https://nursingjobs.now/jobs/bjc-healthcare/new-graduate-nurse-at-alton-memorial-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Alton, IL | $32 to $48.28/hr | Jan 8, 2026 |
 | Blessing Hospital | [New Graduate Nurse (RN) at Blessing Health](https://nursingjobs.now/jobs/blessing-hospital/new-graduate-nurse-rn-at-blessing-health?utm_source=github&utm_medium=new-grad-nurse-list) | Quincy, IL | $32.28 to $53.50/hr | Nov 11, 2025 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Virginia (2027)"
-description: "51 open new grad nurse jobs and nurse residencies in Virginia, at Centra Health, Sentara Health, Inova and others. Updated every day."
+description: "52 open new grad nurse jobs and nurse residencies in Virginia, at Centra Health, Sentara Health, Inova and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Virginia (2027)
 
-**51 open at 10 employers, newest first. Updated Dec 25, 2026.**
+**52 open at 11 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/virginia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -36,6 +36,7 @@ Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nu
 | VCU Health | [New Graduate Registered Nurse (RN) - Cellular Immunotherapies and Transplant Inpatient Unit - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-registered-nurse-rn-cellular-immunotherapies-and-transplant-inpatient-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr | Dec 9 |
 | VCU Health | [New Graduate RN - Acute Neuroscience/Progressive Care - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-rn-acute-neuroscience-progressive-care-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr | Dec 8 |
 | VCU Health | [New Graduate RN – Cardiology - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-rn-cardiology-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr | Dec 1 |
+| Carilion Clinic | [Rise RN Nurse Residency](https://nursingjobs.now/jobs/carilion-clinic/rise-rn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | VA | $33.52 to $50.28/hr | Dec 1 |
 | Fresenius Medical Care | [New Graduate Nurse - Suffolk, VA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-suffolk-va?utm_source=github&utm_medium=new-grad-nurse-list) | Suffolk, VA |  | Nov 25 |
 | Fresenius Medical Care | [New Graduate Nurse - Norfolk, VA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-norfolk-va?utm_source=github&utm_medium=new-grad-nurse-list) | Norfolk, VA |  | Nov 25 |
 | Fresenius Medical Care | [New Graduate Nurse - Franklin, VA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-franklin-va?utm_source=github&utm_medium=new-grad-nurse-list) | Franklin, VA |  | Nov 25 |

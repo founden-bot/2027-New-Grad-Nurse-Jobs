@@ -5,7 +5,7 @@ description: "41 open new grad nurse jobs and nurse residencies in South Carolin
 
 # New grad nurse jobs and residencies in South Carolina (2027)
 
-**41 open at 8 employers, newest first. Updated Dec 25, 2026.**
+**41 open at 8 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/south-carolina?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

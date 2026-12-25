@@ -5,7 +5,7 @@ description: "90 open new grad nurse jobs and nurse residencies in Florida, at O
 
 # New grad nurse jobs and residencies in Florida (2027)
 
-**90 open at 16 employers, newest first. Updated Dec 25, 2026.**
+**90 open at 16 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/florida?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -54,7 +54,7 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 | Orlando Health | [Nurse Resident, Acute Care - Surgical Oncology](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-surgical-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  | Nov 30 |
 | Orlando Health | [Nurse Resident - Digestive Health : Med Surg Unit - ORMC - Nights](https://nursingjobs.now/jobs/orlando-health/nurse-resident-digestive-health-med-surg-unit-ormc-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  | Nov 30 |
 | Moffitt Cancer Center | [3N- Nurse Resident RN I-Night Shift](https://nursingjobs.now/jobs/moffitt-cancer-center/3n-nurse-resident-rn-i-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Magnolia Hospital | $36.63 to $54.93/hr | Nov 30 |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA and 65 more places |  | Nov 27 |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  | Nov 27 |
 | UnitedHealth Group | [RN HH Graduate Nurse](https://nursingjobs.now/jobs/unitedhealth-group/rn-hh-graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Ocala, FL | $32.65 to $48.97/hr | Nov 25 |
 | Orlando Health | [Nurse Resident, Ortho Spine- Orlando Regional Medical Center](https://nursingjobs.now/jobs/orlando-health/nurse-resident-ortho-spine-orlando-regional-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  | Nov 25 |
 | Orlando Health | [Nurse Resident- South Lake Hospital- MedSurg- Days](https://nursingjobs.now/jobs/orlando-health/nurse-resident-south-lake-hospital-medsurg-days?utm_source=github&utm_medium=new-grad-nurse-list) | CLERMONT, FL |  | Nov 24 |
@@ -97,7 +97,7 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 | Halifax Health | [RN Resident- Cardiac Intermediate Care](https://nursingjobs.now/jobs/halifax-health/rn-resident-cardiac-intermediate-care?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach and 1 more place |  | Jul 27 |
 | Tenet Healthcare | [West Boca Medical Center New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/west-boca-medical-center-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | Boca Raton, FL |  | Mar 13 |
 | Tenet Healthcare | [St. Mary's Medical Center New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/st-mary-s-medical-center-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | West Palm Beach, FL |  | Mar 13 |
-| Tenet Healthcare | [Palm Beach Health Network New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-health-network-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | Delray Beach, FL; Palm Beach Gardens +3 more |  | Mar 13 |
+| Tenet Healthcare | [Palm Beach Health Network New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-health-network-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | Delray Beach, FL; Palm Beach Gardens, FL; West Palm Beach, FL; Boca Raton, FL |  | Mar 13 |
 | Tenet Healthcare | [Palm Beach Gardens Medical Center New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-gardens-medical-center-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | Palm Beach Gardens, FL |  | Mar 13 |
 | Tenet Healthcare | [Good Samaritan Medical Center New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/good-samaritan-medical-center-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | West Palm Beach, FL |  | Mar 13 |
 | Tenet Healthcare | [Delray Medical Center New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/delray-medical-center-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | Delray Beach, FL |  | Mar 13 |

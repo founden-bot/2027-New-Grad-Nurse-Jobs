@@ -5,7 +5,7 @@ description: "11 open new grad nurse jobs and nurse residencies at Mercy Health 
 
 # Mercy Health (Ohio and Kentucky): new grad nurse jobs and nurse residencies (2027)
 
-**11 open, newest first. Updated Dec 25, 2026.**
+**11 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [Mercy Health (Ohio and Kentucky) on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/mercy-health-ohio-kentucky?utm_source=github&utm_medium=new-grad-nurse-list).
 

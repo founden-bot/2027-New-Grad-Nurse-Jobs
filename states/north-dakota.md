@@ -5,7 +5,7 @@ description: "6 open new grad nurse jobs and nurse residencies in North Dakota, 
 
 # New grad nurse jobs and residencies in North Dakota (2027)
 
-**6 open at 3 employers, newest first. Updated Dec 25, 2026.**
+**6 open at 3 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [North Dakota on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/north-dakota?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

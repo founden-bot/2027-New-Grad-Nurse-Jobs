@@ -5,7 +5,7 @@ description: "17 open new grad nurse jobs and nurse residencies at Piedmont Heal
 
 # Piedmont Healthcare: new grad nurse jobs and nurse residencies (2027)
 
-**17 open, newest first. Updated Dec 25, 2026.**
+**17 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [Piedmont Healthcare on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/piedmont-healthcare?utm_source=github&utm_medium=new-grad-nurse-list).
 

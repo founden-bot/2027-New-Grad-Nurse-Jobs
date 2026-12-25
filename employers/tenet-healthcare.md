@@ -5,7 +5,7 @@ description: "24 open new grad nurse jobs and nurse residencies at Tenet Healthc
 
 # Tenet Healthcare: new grad nurse jobs and nurse residencies (2027)
 
-**24 open, newest first. Updated Dec 25, 2026.**
+**24 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [Tenet Healthcare on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/tenet-healthcare?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -27,7 +27,7 @@ Read from its own job site. [Tenet Healthcare on NursingJobs.Now](https://nursin
 | Tenet Healthcare | [New Graduate Registered Nurse (RN) - Behavioral Health](https://nursingjobs.now/jobs/tenet-healthcare/new-graduate-registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list) | Natick, MA | $32.85 to $70.66/hr | Aug 11 |
 | Tenet Healthcare | [West Boca Medical Center New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/west-boca-medical-center-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | Boca Raton, FL |  | Mar 13 |
 | Tenet Healthcare | [St. Mary's Medical Center New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/st-mary-s-medical-center-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | West Palm Beach, FL |  | Mar 13 |
-| Tenet Healthcare | [Palm Beach Health Network New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-health-network-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | Delray Beach, FL; Palm Beach Gardens +3 more |  | Mar 13 |
+| Tenet Healthcare | [Palm Beach Health Network New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-health-network-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | Delray Beach, FL; Palm Beach Gardens, FL; West Palm Beach, FL; Boca Raton, FL |  | Mar 13 |
 | Tenet Healthcare | [Palm Beach Gardens Medical Center New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-gardens-medical-center-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | Palm Beach Gardens, FL |  | Mar 13 |
 | Tenet Healthcare | [Good Samaritan Medical Center New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/good-samaritan-medical-center-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | West Palm Beach, FL |  | Mar 13 |
 | Tenet Healthcare | [Delray Medical Center New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/delray-medical-center-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | Delray Beach, FL |  | Mar 13 |

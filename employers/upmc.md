@@ -5,7 +5,7 @@ description: "68 open new grad nurse jobs and nurse residencies at UPMC. Updated
 
 # UPMC: new grad nurse jobs and nurse residencies (2027)
 
-**68 open, newest first. Updated Dec 25, 2026.**
+**68 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [UPMC on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/upmc?utm_source=github&utm_medium=new-grad-nurse-list).
 

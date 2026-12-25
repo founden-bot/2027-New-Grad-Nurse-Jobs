@@ -5,7 +5,7 @@ description: "32 open new grad nurse jobs and nurse residencies at University Ho
 
 # University Hospitals: new grad nurse jobs and nurse residencies (2027)
 
-**32 open, newest first. Updated Dec 25, 2026.**
+**32 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [University Hospitals on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/university-hospitals?utm_source=github&utm_medium=new-grad-nurse-list).
 

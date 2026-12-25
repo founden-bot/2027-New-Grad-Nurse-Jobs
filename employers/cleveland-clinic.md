@@ -5,7 +5,7 @@ description: "87 open new grad nurse jobs and nurse residencies at Cleveland Cli
 
 # Cleveland Clinic: new grad nurse jobs and nurse residencies (2027)
 
-**87 open, newest first. Updated Dec 25, 2026.**
+**87 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [Cleveland Clinic on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/cleveland-clinic?utm_source=github&utm_medium=new-grad-nurse-list).
 

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Tennessee (2027)"
-description: "15 open new grad nurse jobs and nurse residencies in Tennessee, at Ballad Health, East Tennessee Children's Hospital, Tenet Healthcare and others. Updated every day."
+description: "16 open new grad nurse jobs and nurse residencies in Tennessee, at Ballad Health, East Tennessee Children's Hospital, Tenet Healthcare and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Tennessee (2027)
 
-**15 open at 8 employers, newest first. Updated Dec 25, 2026.**
+**16 open at 8 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Tennessee on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/tennessee?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -23,6 +23,7 @@ Read from the hospitals' own job sites. [Tennessee on NursingJobs.Now](https://n
 | Tenet Healthcare | [Graduate Nurse Residency Program Bartlett](https://nursingjobs.now/jobs/tenet-healthcare/graduate-nurse-residency-program-bartlett?utm_source=github&utm_medium=new-grad-nurse-list) | Bartlett, TN |  | Oct 29 |
 | Vanderbilt University Medical Center | [Licensed Practical Nurse - Home Care Academy - New Graduates Welcome! ($2500 Sign-on Bonus)](https://nursingjobs.now/jobs/vanderbilt-university-medical-center/licensed-practical-nurse-home-care-academy-new-graduates-welcome-2500-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | Nashville, TN |  | Oct 20 |
 | Ascension | [New Graduate Nurse Residency](https://nursingjobs.now/jobs/ascension/new-graduate-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Nashville, TN | $35.97 to $50.77/hr | Sep 28 |
+| Vanderbilt University Medical Center | [Nurse Residency Program Winter 2027](https://nursingjobs.now/jobs/vanderbilt-university-medical-center/nurse-residency-program-winter-2027?utm_source=github&utm_medium=new-grad-nurse-list) | TN |  | Aug 10 |
 | Ballad Health | [RN – Nurse Resident (New Grad) May 2027 - Multiple Locations](https://nursingjobs.now/jobs/ballad-health/rn-nurse-resident-new-grad-may-2027-multiple-locations?utm_source=github&utm_medium=new-grad-nurse-list) | Johnson City, TN |  | Jun 5 |
 | Ballad Health | [RN – Nurse Resident (New Grad) December 2026 - Multiple Locations](https://nursingjobs.now/jobs/ballad-health/rn-nurse-resident-new-grad-december-2026-multiple-locations?utm_source=github&utm_medium=new-grad-nurse-list) | Johnson City, TN |  | Jun 5 |
 | Ballad Health | [LPN - Nurse Resident (New Grad) May 2027 - Multiple Locations](https://nursingjobs.now/jobs/ballad-health/lpn-nurse-resident-new-grad-may-2027-multiple-locations?utm_source=github&utm_medium=new-grad-nurse-list) | Johnson City, TN |  | Jun 5 |

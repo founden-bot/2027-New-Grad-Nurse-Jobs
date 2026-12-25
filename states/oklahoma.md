@@ -5,7 +5,7 @@ description: "20 open new grad nurse jobs and nurse residencies in Oklahoma, at 
 
 # New grad nurse jobs and residencies in Oklahoma (2027)
 
-**20 open at 8 employers, newest first. Updated Dec 25, 2026.**
+**20 open at 8 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -29,7 +29,7 @@ Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nu
 | Saint Francis Health System | [New Grad Registered Nurse, RN - Float Pool](https://nursingjobs.now/jobs/saint-francis-health-system/new-grad-registered-nurse-rn-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Muskogee Campus - Hospital |  | Nov 4 |
 | Mercy | [RN - Medical Surgical (3 North) / New Grads Welcome / Nights / $5,000 Sign-On Bonus](https://nursingjobs.now/jobs/mercy/rn-medical-surgical-3-north-new-grads-welcome-nights-5-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Ada |  | Nov 2 |
 | Mercy | [RN Oncology/Neurology Full-time Nights (New Graduate Nurses Welcome to Apply)](https://nursingjobs.now/jobs/mercy/rn-oncology-neurology-full-time-nights-new-graduate-nurses-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  | Oct 23 |
-| Ascension | [New Grad Registered Nurse](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tulsa, OK; Owasso +5 more | $31.28 to $45/hr | Oct 19 |
+| Ascension | [New Grad Registered Nurse](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tulsa, OK; Owasso, OK; Bartlesville, OK; Sapulpa, OK; Jenks, OK; Broken Arrow, OK | $31.28 to $45/hr | Oct 19 |
 | INTEGRIS Health | [Nurse Resident - Winter Grad - Woodward Surgery - FT Days](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-woodward-surgery-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Woodward, OK; OK |  | Sep 29 |
 | Ardent Health | [New Grad RN Nurse Residency / Fall 2026](https://nursingjobs.now/jobs/ardent-health/new-grad-rn-nurse-residency-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | TULSA, OK and 1 more place |  | Sep 1 |
 | Ardent Health | [New Grad RN / Fall 2026](https://nursingjobs.now/jobs/ardent-health/new-grad-rn-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | TULSA, OK and 1 more place |  | Sep 1 |

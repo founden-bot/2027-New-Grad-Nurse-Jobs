@@ -1,7 +1,7 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-25",
+ "updated": "2026-12-24",
  "jobs": [
   {
    "hospital": "University of Maryland Medical System",
@@ -223,7 +223,7 @@
    "hospital": "Pediatric Home Service",
    "title": "New Grads | Pediatric RNs & LPNs near Kansas City Kansas & Topeka",
    "places": [
-    "Atchison, KS; Bern +16 more"
+    "Atchison, KS; Bern, KS; Blue Rapids, KS; Gardner, KS; Garnett, KS; Kansas City, KS; Lawrence, KS; Leavenworth, KS; Louisburg, KS; Manhattan, KS; Olathe, KS; Overland Park, KS; Ozawkie, KS; Paola, KS; Prairie Village, KS; Shawnee, KS; Tonganoxie, KS"
    ],
    "states": [
     "KS"
@@ -238,7 +238,7 @@
    "hospital": "Pediatric Home Service",
    "title": "New Grads | Pediatric Home Health RNs & LPNs near Wichita, KS",
    "places": [
-    "Arkansas City, KS; Augusta +10 more"
+    "Arkansas City, KS; Augusta, KS; Cheney, KS; Clay Center, KS; Derby, KS; Emporia, KS; Goddard, KS; Hutchinson, KS; Salina, KS; Wellington, KS; Wichita, KS"
    ],
    "states": [
     "KS"
@@ -253,7 +253,7 @@
    "hospital": "Pediatric Home Service",
    "title": "New Grads | Pediatric Home Health RNs & LPNs near Western Kansas",
    "places": [
-    "Dodge City, KS; Garden City +6 more"
+    "Dodge City, KS; Garden City, KS; Kinsley, KS; Liberal, KS; Long Island, KS; Mcpherson, KS; Ulysses, KS"
    ],
    "states": [
     "KS"
@@ -379,7 +379,7 @@
    "hospital": "HonorHealth",
    "title": "RN Med/Surg | Nights | New Grads Welcome",
    "places": [
-    "Osborn Medical Center - 7400 E Osborn Rd Scottsdale, AZ"
+    "Osborn Medical Center - 7400 E Osborn Rd Scottsdale, AZ 85251"
    ],
    "states": [
     "AZ"
@@ -394,7 +394,7 @@
    "hospital": "HonorHealth",
    "title": "RN Med/Surg BMT IP- New Grads May Apply",
    "places": [
-    "Shea Medical Center - 9003 E Shea Blvd Scottsdale, AZ"
+    "Shea Medical Center - 9003 E Shea Blvd Scottsdale, AZ 85260"
    ],
    "states": [
     "AZ"
@@ -584,7 +584,7 @@
    "places": [
     "Miramar Beach, FL",
     "Evansville, IN",
-    "Indianapolis, IN; Anderson +4 more"
+    "Indianapolis, IN; Anderson, IN; Carmel, IN; Fishers, IN; Kokomo, IN"
    ],
    "states": [
     "FL",
@@ -807,7 +807,7 @@
    "hospital": "Star Pediatrics by Abound Health",
    "title": "Pediatric Homecare Nurses – New Grads Welcome",
    "places": [
-    "East Orange, NJ; Edison +5 more"
+    "East Orange, NJ; Edison, NJ; Paramus, NJ; Union City, NJ; Wayne, NJ; Westfield, NJ"
    ],
    "states": [
     "NJ"
@@ -1215,7 +1215,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Nurse Residency - RN",
    "places": [
-    "Warwick, RI"
+    "Warwick, RI 02886"
    ],
    "states": [
     "RI"
@@ -1230,7 +1230,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "LPN - Nurse Residency",
    "places": [
-    "Providence, RI"
+    "Providence, RI 02901"
    ],
    "states": [
     "RI"
@@ -1970,7 +1970,9 @@
    "hospital": "Bay Area Hospital",
    "title": "RN Bridge Program: February 2027 Nurse Residency 9-month Program",
    "places": [],
-   "states": [],
+   "states": [
+    "OR"
+   ],
    "pay_per_hour": {
     "low": 47.82,
     "high": 71.26
@@ -2183,7 +2185,7 @@
    "hospital": "OhioHealth",
    "title": "OR/Surgery RN Residency w/call",
    "places": [
-    "Riverside Methodist Hospital; Doctors Hospital; OPG Med Surg Bone and Joint; Grant Medical Center"
+    "RIVERSIDE METHODIST HOSPITAL; DOCTORS HOSPITAL; OPG MED SURG BONE AND JOINT; GRANT MEDICAL CENTER"
    ],
    "states": [
     "OH"
@@ -2201,7 +2203,7 @@
    "hospital": "OhioHealth",
    "title": "Medical-Surgical/Intermediate Care Nurse Residency - Marion",
    "places": [
-    "Marion General Hospital"
+    "MARION GENERAL HOSPITAL"
    ],
    "states": [
     "OH"
@@ -2219,7 +2221,7 @@
    "hospital": "OhioHealth",
    "title": "Medical-Surgical/Intermediate Care Nurse Residency - Mansfield/Shelby",
    "places": [
-    "Mansfield Hospital; Shelby Hospital"
+    "MANSFIELD HOSPITAL; SHELBY HOSPITAL"
    ],
    "states": [
     "OH"
@@ -2237,7 +2239,7 @@
    "hospital": "OhioHealth",
    "title": "Medical-Surgical/Intermediate Care Nurse Residency - Columbus/Central Ohio",
    "places": [
-    "Riverside Methodist Hospital"
+    "RIVERSIDE METHODIST HOSPITAL"
    ],
    "states": [
     "OH"
@@ -2255,7 +2257,7 @@
    "hospital": "OhioHealth",
    "title": "Critical Care/ED Nurse Residency - Marion General/Hardin Memorial",
    "places": [
-    "Marion General Hospital"
+    "MARION GENERAL HOSPITAL"
    ],
    "states": [
     "OH"
@@ -2273,7 +2275,7 @@
    "hospital": "OhioHealth",
    "title": "Critical Care/ED Nurse Residency - Mansfield/Shelby",
    "places": [
-    "Mansfield Hospital"
+    "MANSFIELD HOSPITAL"
    ],
    "states": [
     "OH"
@@ -2291,7 +2293,7 @@
    "hospital": "OhioHealth",
    "title": "Critical Care/ED Nurse Residency - Columbus/Central Ohio",
    "places": [
-    "Riverside Methodist Hospital"
+    "RIVERSIDE METHODIST HOSPITAL"
    ],
    "states": [
     "OH"
@@ -2645,8 +2647,8 @@
    "hospital": "BAYADA Home Health Care",
    "title": "RN Residency, New Grad",
    "places": [
-    "Greensboro, NC",
-    "Mount Airy, NC"
+    "Greensboro, NC 27401",
+    "Mount Airy, NC 27030"
    ],
    "states": [
     "NC"
@@ -2661,7 +2663,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Graduate, RN | Home Care",
    "places": [
-    "Winston Salem, NC"
+    "Winston Salem, NC 27103"
    ],
    "states": [
     "NC"
@@ -2676,7 +2678,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Grad Residency - Registered Nurse RN",
    "places": [
-    "Voorhees, NJ"
+    "Voorhees, NJ 08043"
    ],
    "states": [
     "NJ"
@@ -2694,7 +2696,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Licensed Practical Nurse - New Grad LPN",
    "places": [
-    "Voorhees, NJ"
+    "Voorhees, NJ 08043"
    ],
    "states": [
     "NJ"
@@ -2712,7 +2714,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "LPN Residency, New Grad | Home Care",
    "places": [
-    "Mount Airy, NC"
+    "Mount Airy, NC 27030"
    ],
    "states": [
     "NC"
@@ -2727,7 +2729,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "LPN New Graduate Residency | Home Care",
    "places": [
-    "Greensboro, NC"
+    "Greensboro, NC 27402"
    ],
    "states": [
     "NC"
@@ -2742,7 +2744,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "LPN New Graduate Program | Home Care",
    "places": [
-    "Winston Salem, NC"
+    "Winston Salem, NC 27127"
    ],
    "states": [
     "NC"
@@ -2838,7 +2840,9 @@
    "hospital": "Premier Health",
    "title": "Premier Health RN Residency Program",
    "places": [],
-   "states": [],
+   "states": [
+    "OH"
+   ],
    "pay_per_hour": null,
    "start": null,
    "apply_by": null,
@@ -3152,7 +3156,7 @@
    "hospital": "Pediatric Home Service",
    "title": "New Graduate Pediatric RN/LPN Opportunities | Missouri",
    "places": [
-    "Adrian, MO; Arnold +16 more"
+    "Adrian, MO; Arnold, MO; Ashland, MO; Belle, MO; Blue Springs, MO; Cadet, MO; Cape Girardeau, MO; Catawissa, MO; Chesterfield, MO; Florissant, MO; Granby, MO; Green Ridge, MO; Jonesburg, MO; O Fallon, MO; Piedmont, MO; Saint Louis, MO; Weatherby, MO"
    ],
    "states": [
     "MO"
@@ -3302,7 +3306,9 @@
    "hospital": "Medical Health Associates of Western New York",
    "title": "Graduate Nurse",
    "places": [],
-   "states": [],
+   "states": [
+    "NY"
+   ],
    "pay_per_hour": null,
    "start": null,
    "apply_by": null,
@@ -4253,7 +4259,9 @@
    "hospital": "SolutionHealth",
    "title": "Graduate Nurse - CICU - Full Time (January 2027 Cohort)",
    "places": [],
-   "states": [],
+   "states": [
+    "NH"
+   ],
    "pay_per_hour": null,
    "start": "January 2027",
    "apply_by": null,
@@ -4360,7 +4368,7 @@
    "hospital": "Nationwide Children's Hospital",
    "title": "Staff RN - Emergency Departments, Two Locations (Open to New Grads - July 2027 Start Date)",
    "places": [
-    "7853 Pacer Dr, Delaware +3 more"
+    "7853 Pacer Dr, Delaware, OH; Main Campus, Columbus, OH"
    ],
    "states": [
     "OH"
@@ -4907,6 +4915,36 @@
   },
   {
    "hospital": "Mercy",
+   "title": "RN/GN (PCU) - full time, nights - Mercy Jefferson",
+   "places": [
+    "Mercy Hospital Jefferson"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-gn-pcu-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "RN GN Cardiac Stepdown- FT Days",
+   "places": [
+    "Mercy Hospital South"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-gn-cardiac-stepdown-ft-days?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
    "title": "Mercy Joplin New Graduate Nurse - ICU/Step Down",
    "places": [
     "Mercy Joplin"
@@ -5284,6 +5322,21 @@
    "url": "https://nursingjobs.now/jobs/jefferson-health/rn-new-grad-rn-resource-team-full-time-nights-jefferson-lansdale?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - Medical Cardiology",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-medical-cardiology?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Fresenius Medical Care",
    "title": "New Graduate RN - Walsenburg, CO",
    "places": [
@@ -5636,6 +5689,21 @@
    "url": "https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-a4-cardiac-telemetry-ft-days?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Mercy",
+   "title": "Registered Nurse (GN/RN) - ARU (FT, Days)",
+   "places": [
+    "Mercy Hospital Southeast"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-gn-rn-aru-ft-days?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Mary Free Bed Rehabilitation Hospital",
    "title": "New Grad Registered Nurse (RN) - Inpatient Acute Care",
    "places": [
@@ -5942,12 +6010,15 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Nurse Residency Program - LPN Graduates",
    "places": [
-    "New Castle, DE"
+    "New Castle, DE 19720"
    ],
    "states": [
     "DE"
    ],
-   "pay_per_hour": null,
+   "pay_per_hour": {
+    "low": 40,
+    "high": 40
+   },
    "start": null,
    "apply_by": null,
    "posted": "2026-12-11",
@@ -5957,8 +6028,8 @@
    "hospital": "BAYADA Home Health Care",
    "title": "LPN New Grad Nurse Residency Program",
    "places": [
-    "Garden City, NY",
-    "Hauppauge, NY"
+    "Garden City, NY 11530",
+    "Hauppauge, NY 11749"
    ],
    "states": [
     "NY"
@@ -6088,7 +6159,10 @@
    "states": [
     "CA"
    ],
-   "pay_per_hour": null,
+   "pay_per_hour": {
+    "low": 40,
+    "high": 50
+   },
    "start": null,
    "apply_by": null,
    "posted": "2026-12-10",
@@ -6111,6 +6185,36 @@
    "apply_by": null,
    "posted": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/kaweah-health/registered-nurse-m-s-renal-4n-full-time-night-and-day-shifts-sign-on-bonus-up-to-10k-and?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - Transplant Medicine",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-10",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-transplant-medicine?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - New Opportunity !! Medical Observation Unit",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-10",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-new-opportunity-medical-observation-unit?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "FirstHealth of the Carolinas",
@@ -6242,10 +6346,11 @@
    "hospital": "Nebraska Methodist Health System",
    "title": "Summer Nurse Fellowship",
    "places": [
-    "Methodist Hospital - Omaha, NE; Methodist Jennie Edmundson Hospital - Council Bluffs +3 more"
+    "Methodist Hospital - Omaha, NE; Methodist Jennie Edmundson Hospital - Council Bluffs, IA; Methodist Fremont Hospital - Fremont, NE; Methodist Women's Hospital - Omaha, NE"
    ],
    "states": [
-    "NE"
+    "NE",
+    "IA"
    ],
    "pay_per_hour": null,
    "start": null,
@@ -7023,12 +7128,15 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Nurse Residency Program - RN Grads",
    "places": [
-    "Newark, DE"
+    "Newark, DE 19711"
    ],
    "states": [
     "DE"
    ],
-   "pay_per_hour": null,
+   "pay_per_hour": {
+    "low": 43,
+    "high": 43
+   },
    "start": null,
    "apply_by": null,
    "posted": "2026-12-08",
@@ -7038,8 +7146,8 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Graduate Residency for Private Duty Nursing",
    "places": [
-    "Columbia, MO",
-    "Creve Coeur, MO"
+    "Columbia, MO 65202",
+    "Creve Coeur, MO 63141"
    ],
    "states": [
     "MO"
@@ -7111,7 +7219,7 @@
    "hospital": "UMass Memorial Health",
    "title": "UMass Memorial Medical Center -RN New Graduate Residency Program- March 2027",
    "places": [
-    "Worcester, MA University Campus; Marlborough +2 more"
+    "Worcester, MA University Campus; Marlborough, MA; Worcester, MA Memorial Campus"
    ],
    "states": [
     "MA"
@@ -7126,7 +7234,7 @@
    "hospital": "Singing River Health System",
    "title": "New Grad Registered Nurse | Nurse Residency Program",
    "places": [
-    "Pascagoula, MS; Gulfport +2 more"
+    "Pascagoula, MS; Gulfport, MS; Ocean Springs, MS"
    ],
    "states": [
     "MS"
@@ -7261,7 +7369,9 @@
    "hospital": "ECU Health",
    "title": "ECU Health New Graduate RN Nurse Residency Program (RN) - 2027 Graduates",
    "places": [],
-   "states": [],
+   "states": [
+    "NC"
+   ],
    "pay_per_hour": {
     "low": 34,
     "high": 39
@@ -7275,7 +7385,7 @@
    "hospital": "Denver Health",
    "title": "New Graduate Registered Nurse (RN) - Acute Care Float Pool",
    "places": [
-    "Main Campus - Pavilion C - 790 Delaware Street, Denver, CO"
+    "Main Campus - Pavilion C - 790 Delaware Street, Denver, CO 80204"
    ],
    "states": [
     "CO"
@@ -7672,7 +7782,7 @@
    "hospital": "Denver Health",
    "title": "New Graduate Registered Nurse (RN) - Ortho Trauma",
    "places": [
-    "Main Campus - Pavilion B - 780 Delaware Street, Denver, CO"
+    "Main Campus - Pavilion B - 780 Delaware Street, Denver, CO 80204"
    ],
    "states": [
     "CO"
@@ -7690,7 +7800,7 @@
    "hospital": "Denver Health",
    "title": "New Graduate Registered Nurse (RN) - Med/Surg/8A",
    "places": [
-    "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO"
+    "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204"
    ],
    "states": [
     "CO"
@@ -7708,7 +7818,7 @@
    "hospital": "Denver Health",
    "title": "New Graduate Registered Nurse (RN) - 9A Medicine/Oncology",
    "places": [
-    "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO"
+    "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204"
    ],
    "states": [
     "CO"
@@ -7789,7 +7899,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Registered Nurse, New Graduate RN",
    "places": [
-    "Charlotte, NC"
+    "Charlotte, NC 28205"
    ],
    "states": [
     "NC"
@@ -7946,6 +8056,21 @@
    "apply_by": null,
    "posted": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-med-surg-7b?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - Medicine Units",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-03",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-medicine-units?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Hartford HealthCare",
@@ -8150,7 +8275,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Registered Nurse | RN New Grad Residency | St. Paul",
    "places": [
-    "Saint Paul, MN"
+    "Saint Paul, MN 55102"
    ],
    "states": [
     "MN"
@@ -8168,7 +8293,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "RN Nurse Residency Program | New Grad | Minneapolis",
    "places": [
-    "Minneapolis, MN"
+    "Minneapolis, MN 55402"
    ],
    "states": [
     "MN"
@@ -8186,11 +8311,11 @@
    "hospital": "BAYADA Home Health Care",
    "title": "RN Nurse Residency Program",
    "places": [
-    "Saint Cloud, MN",
-    "Moorhead, MN",
-    "Duluth, MN",
-    "Fayetteville, NC",
-    "Carbondale, PA"
+    "Saint Cloud, MN 56301",
+    "Moorhead, MN 56560",
+    "Duluth, MN 55802",
+    "Fayetteville, NC 28301",
+    "Carbondale, PA 18407"
    ],
    "states": [
     "MN",
@@ -8210,7 +8335,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Graduate LPN | Nurse Residency Program | St. Paul",
    "places": [
-    "Saint Paul, MN"
+    "Saint Paul, MN 55102"
    ],
    "states": [
     "MN"
@@ -8228,7 +8353,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Grad LPN - Nurse Residency in Minneapolis",
    "places": [
-    "Minneapolis, MN"
+    "Minneapolis, MN 55401"
    ],
    "states": [
     "MN"
@@ -8246,12 +8371,12 @@
    "hospital": "BAYADA Home Health Care",
    "title": "LPN Nurse Residency Program",
    "places": [
-    "Duluth, MN",
-    "Saint Cloud, MN",
-    "Moorhead, MN",
-    "Fayetteville, NC",
-    "Newfield, NJ",
-    "State College, PA"
+    "Duluth, MN 55802",
+    "Saint Cloud, MN 56301",
+    "Moorhead, MN 56560",
+    "Fayetteville, NC 28304",
+    "Newfield, NJ 08344",
+    "State College, PA 16801"
    ],
    "states": [
     "MN",
@@ -8305,8 +8430,8 @@
    "hospital": "Universal Health Services",
    "title": "Registered Nurse (RN) - New Graduate",
    "places": [
-    "South Attleboro, MA",
-    "Cape Girardeau, MO"
+    "SOUTH ATTLEBORO, MA",
+    "CAPE GIRARDEAU, MO"
    ],
    "states": [
     "MA",
@@ -8325,8 +8450,8 @@
    "hospital": "St. Luke's University Health Network",
    "title": "Graduate Nurse and Registered Nurse Emergency Department Internship - Summer 2027 Cohort (Opportunities At Select Campuses)",
    "places": [
-    "Easton, PA - 1872 St Lukes Blvd; Coaldale +10 more",
-    "Orwigsburg, PA - 100 Paramount Blvd; Coaldale +9 more"
+    "Easton, PA - 1872 St Lukes Blvd; Coaldale, PA - 360 W Ruddle St; Lehighton, PA - 500 St. Luke's Drive; Stroudsburg, PA - 100 St. Lukes Lane; Quakertown, PA - 3000 John Fries Highway; Allentown, PA - 1736 Hamilton St; Easton, PA - 250 S 21st St; Orwigsburg, PA - 100 Paramount Blvd; Sellersville, PA - 700 Lawn Ave; Bethlehem, PA - 801 Ostrum St; Allentown, PA - 421 Chew St",
+    "Orwigsburg, PA - 100 Paramount Blvd; Coaldale, PA - 360 W Ruddle St; Lehighton, PA - 500 St. Luke's Drive; Quakertown, PA - 3000 John Fries Highway; Stroudsburg, PA - 100 St. Lukes Lane; Easton, PA - 1872 St Lukes Blvd; Allentown, PA - 1736 Hamilton St; Easton, PA - 250 S 21st St; Bethlehem, PA - 801 Ostrum St; Allentown, PA - 421 Chew St"
    ],
    "states": [
     "PA"
@@ -8417,6 +8542,21 @@
    "apply_by": null,
    "posted": "2026-12-02",
    "url": "https://nursingjobs.now/jobs/henry-ford-health/nurse-resident-7w-cardiology-unit?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - Step Down Medicine",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-02",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-step-down-medicine?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Dana-Farber Cancer Institute",
@@ -8586,7 +8726,7 @@
    "hospital": "Universal Health Services",
    "title": "Registered Nurse (New Grads Welcome!) - Behavioral Health (Nights)",
    "places": [
-    "Highlands Ranch, CO"
+    "HIGHLANDS RANCH, CO"
    ],
    "states": [
     "CO"
@@ -8604,7 +8744,7 @@
    "hospital": "Universal Health Services",
    "title": "Registered Nurse (New Grads Welcome!) - Behavioral Health (Days)",
    "places": [
-    "Highlands Ranch, CO"
+    "HIGHLANDS RANCH, CO"
    ],
    "states": [
     "CO"
@@ -8655,7 +8795,7 @@
    "hospital": "St. Luke's University Health Network",
    "title": "Graduate Nurse, Acute Care (Med Surg) Internship, Opportunities at Multiple Campuses (Full Time)",
    "places": [
-    "Orwigsburg, PA - 100 Paramount Blvd; Coaldale +10 more"
+    "Orwigsburg, PA - 100 Paramount Blvd; Coaldale, PA - 360 W Ruddle St; Lehighton, PA - 500 St. Luke's Drive; Stroudsburg, PA - 100 St. Lukes Lane; Quakertown, PA - 3000 John Fries Highway; Easton, PA - 1872 St Lukes Blvd; Allentown, PA - 1736 Hamilton St; Easton, PA - 250 S 21st St; Sellersville, PA - 700 Lawn Ave; Bethlehem, PA - 801 Ostrum St; Allentown, PA - 421 Chew St"
    ],
    "states": [
     "PA"
@@ -8670,7 +8810,7 @@
    "hospital": "St. Luke's University Health Network",
    "title": "Graduate Nurse, Acute Care (Med Surg) Internship, Opportunities at All Campuses (Full Time)",
    "places": [
-    "Easton, PA - 250 S 21st St; Coaldale +10 more"
+    "Easton, PA - 250 S 21st St; Coaldale, PA - 360 W Ruddle St; Lehighton, PA - 500 St. Luke's Drive; Stroudsburg, PA - 100 St. Lukes Lane; Quakertown, PA - 3000 John Fries Highway; Easton, PA - 1872 St Lukes Blvd; Allentown, PA - 1736 Hamilton St; Orwigsburg, PA - 100 Paramount Blvd; Sellersville, PA - 700 Lawn Ave; Bethlehem, PA - 801 Ostrum St; Allentown, PA - 421 Chew St"
    ],
    "states": [
     "PA"
@@ -8685,7 +8825,7 @@
    "hospital": "St. Luke's University Health Network",
    "title": "Graduate Nurse and Registered Nurse- Labor & Delivery Internship- Full Time Nights- Summer 2027 Cohort",
    "places": [
-    "Allentown, PA - 1736 Hamilton St; Sellersville +3 more"
+    "Allentown, PA - 1736 Hamilton St; Sellersville, PA - 700 Lawn Ave; Quakertown, PA - 3000 John Fries Highway; Easton, PA - 1872 St Lukes Blvd"
    ],
    "states": [
     "PA"
@@ -8700,7 +8840,7 @@
    "hospital": "St. Luke's University Health Network",
    "title": "Graduate Nurse and Registered Nurse Operating Room Internship (Opportunities at Multiple Campuses)",
    "places": [
-    "Orwigsburg, PA - 100 Paramount Blvd; Coaldale +9 more"
+    "Orwigsburg, PA - 100 Paramount Blvd; Coaldale, PA - 360 W Ruddle St; Lehighton, PA - 500 St. Luke's Drive; Quakertown, PA - 3000 John Fries Highway; Stroudsburg, PA - 100 St. Lukes Lane; Easton, PA - 1872 St Lukes Blvd; Allentown, PA - 1736 Hamilton St; Easton, PA - 250 S 21st St; Bethlehem, PA - 801 Ostrum St; Allentown, PA - 421 Chew St"
    ],
    "states": [
     "PA"
@@ -8715,7 +8855,7 @@
    "hospital": "St. Luke's University Health Network",
    "title": "Graduate Nurse and Registered Nurse Operating Room Internship (Opportunities at All Campuses)",
    "places": [
-    "Easton, PA - 1872 St Lukes Blvd; Coaldale +9 more"
+    "Easton, PA - 1872 St Lukes Blvd; Coaldale, PA - 360 W Ruddle St; Lehighton, PA - 500 St. Luke's Drive; Quakertown, PA - 3000 John Fries Highway; Stroudsburg, PA - 100 St. Lukes Lane; Allentown, PA - 1736 Hamilton St; Easton, PA - 250 S 21st St; Orwigsburg, PA - 100 Paramount Blvd; Bethlehem, PA - 801 Ostrum St; Allentown, PA - 421 Chew St"
    ],
    "states": [
     "PA"
@@ -8730,7 +8870,7 @@
    "hospital": "St. Luke's University Health Network",
    "title": "Graduate Nurse and Registered Nurse NICU Internship - Full Time Nights - Summer 2027 Cohort",
    "places": [
-    "Allentown, PA - 1736 Hamilton St; Sellersville +3 more"
+    "Allentown, PA - 1736 Hamilton St; Sellersville, PA - 700 Lawn Ave; Quakertown, PA - 3000 John Fries Highway; Easton, PA - 1872 St Lukes Blvd"
    ],
    "states": [
     "PA"
@@ -8745,8 +8885,8 @@
    "hospital": "St. Luke's University Health Network",
    "title": "Graduate Nurse and Registered Nurse Critical Care Internship/Fellowship (Opportunities at Multiple Campuses) Summer 2027 Cohort",
    "places": [
-    "Lehighton, PA - 500 St. Luke's Drive; Coaldale +9 more",
-    "Easton, PA - 1872 St Lukes Blvd; Coaldale +8 more"
+    "Lehighton, PA - 500 St. Luke's Drive; Coaldale, PA - 360 W Ruddle St; Quakertown, PA - 3000 John Fries Highway; Stroudsburg, PA - 100 St. Lukes Lane; Easton, PA - 1872 St Lukes Blvd; Allentown, PA - 1736 Hamilton St; Easton, PA - 250 S 21st St; Orwigsburg, PA - 100 Paramount Blvd; Sellersville, PA - 700 Lawn Ave; Bethlehem, PA - 801 Ostrum St",
+    "Easton, PA - 1872 St Lukes Blvd; Coaldale, PA - 360 W Ruddle St; Lehighton, PA - 500 St. Luke's Drive; Quakertown, PA - 3000 John Fries Highway; Stroudsburg, PA - 100 St. Lukes Lane; Orwigsburg, PA - 100 Paramount Blvd; Allentown, PA - 1736 Hamilton St; Sellersville, PA - 700 Lawn Ave; Bethlehem, PA - 801 Ostrum St"
    ],
    "states": [
     "PA"
@@ -8761,7 +8901,7 @@
    "hospital": "St. Luke's University Health Network",
    "title": "Graduate Nurse and Registered Nurse Behavioral Health Internship, In-Patient Network",
    "places": [
-    "Allentown, PA - 421 Chew St; Sellersville +3 more"
+    "Allentown, PA - 421 Chew St; Sellersville, PA - 807 Lawn Avenue; Quakertown, PA - 1021 Park Ave; Lehighton, PA - 211 N. 12th St"
    ],
    "states": [
     "PA"
@@ -9108,7 +9248,9 @@
    "hospital": "Carilion Clinic",
    "title": "Rise RN Nurse Residency",
    "places": [],
-   "states": [],
+   "states": [
+    "VA"
+   ],
    "pay_per_hour": {
     "low": 33.52,
     "high": 50.28
@@ -9264,6 +9406,21 @@
   },
   {
    "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - ICU",
+   "places": [
+    "Torrington, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-30",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-icu?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Hartford HealthCare",
    "title": "Registered Nurse (GN, RN) - New grads welcome",
    "places": [
     "New Britain, CT"
@@ -9311,16 +9468,17 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Nurse - Nurse Residency Program",
    "places": [
-    "Willow Grove, PA",
-    "Lansdale, PA",
-    "Philadelphia, PA"
+    "Willow Grove, PA 19090",
+    "Lansdale, PA 19446",
+    "Philadelphia, PA 19143",
+    "Philadelphia, PA 19142"
    ],
    "states": [
     "PA"
    ],
    "pay_per_hour": {
     "low": 27,
-    "high": 30
+    "high": 29
    },
    "start": null,
    "apply_by": null,
@@ -9331,8 +9489,10 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Nurse - New Grad",
    "places": [
-    "Philadelphia, PA",
-    "Sellersville, PA"
+    "Philadelphia, PA 19154",
+    "Sellersville, PA 18960",
+    "Philadelphia, PA 19120",
+    "Philadelphia, PA 19124"
    ],
    "states": [
     "PA"
@@ -9383,72 +9543,72 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Residency Program - New Nurse Graduates",
    "places": [
-    "Upper Darby, PA",
-    "Chester, PA",
-    "Broomall, PA",
-    "Newtown Square, PA",
-    "Columbia, PA",
-    "Mount Joy, PA",
-    "Elizabethtown, PA",
-    "Manheim, PA",
-    "Ephrata, PA",
-    "Lititz, PA",
-    "Spring Grove, PA",
-    "Seven Valleys, PA",
-    "Red Lion, PA",
-    "Hanover, PA",
-    "Dover, PA",
-    "Dallastown, PA",
-    "Lebanon, PA",
-    "York, PA",
-    "Lancaster, PA",
-    "Towanda, PA",
-    "Selinsgrove, PA",
-    "Lock Haven, PA",
-    "Bloomsburg, PA",
-    "Williamsport, PA",
-    "Greensburg, PA",
-    "Butler, PA",
-    "Monroeville, PA",
-    "Washington, PA",
-    "Pittsburgh, PA",
-    "Downingtown, PA",
-    "Phoenixville, PA",
-    "Pottstown, PA",
-    "Coatesville, PA",
-    "West Chester, PA",
-    "Girard, PA",
-    "North East, PA",
-    "Meadville, PA",
-    "Oil City, PA",
-    "Erie, PA",
-    "Scranton, PA",
-    "Clarks Summit, PA",
-    "Wilkes Barre, PA",
-    "Blairsville, PA",
-    "Somerset, PA",
-    "Johnstown, PA",
-    "Indiana, PA",
-    "Mount Pocono, PA",
-    "Easton, PA",
-    "Bethlehem, PA",
-    "Allentown, PA",
-    "Lehighton, PA",
-    "Bedford, PA",
-    "Altoona, PA",
-    "State College, PA",
-    "Lewistown, PA",
-    "Huntingdon, PA",
-    "Clearfield, PA",
-    "Newton, MA",
-    "Foxborough, MA",
-    "Alafaya, FL",
-    "Titusville, FL",
-    "Clarcona, FL",
-    "Kissimmee, FL",
-    "Haines City, FL",
-    "Tucson, AZ",
-    "Phoenix, AZ"
+    "Upper Darby, PA 19082",
+    "Chester, PA 19013",
+    "Broomall, PA 19008",
+    "Newtown Square, PA 19073",
+    "Columbia, PA 17512",
+    "Mount Joy, PA 17552",
+    "Elizabethtown, PA 17022",
+    "Manheim, PA 17545",
+    "Ephrata, PA 17522",
+    "Lititz, PA 17543",
+    "Spring Grove, PA 17362",
+    "Seven Valleys, PA 17360",
+    "Red Lion, PA 17356",
+    "Hanover, PA 17331",
+    "Dover, PA 17315",
+    "Dallastown, PA 17313",
+    "Lebanon, PA 17042",
+    "York, PA 17315",
+    "Lancaster, PA 17601",
+    "Towanda, PA 18848",
+    "Selinsgrove, PA 17870",
+    "Lock Haven, PA 17745",
+    "Bloomsburg, PA 17815",
+    "Williamsport, PA 17701",
+    "Greensburg, PA 15601",
+    "Butler, PA 16001",
+    "Monroeville, PA 15140",
+    "Washington, PA 15301",
+    "Pittsburgh, PA 15122",
+    "Downingtown, PA 19335",
+    "Phoenixville, PA 19453",
+    "Pottstown, PA 19464",
+    "Coatesville, PA 19320",
+    "West Chester, PA 19380",
+    "Girard, PA 16417",
+    "North East, PA 16428",
+    "Meadville, PA 16335",
+    "Oil City, PA 16301",
+    "Erie, PA 16501",
+    "Scranton, PA 18501",
+    "Clarks Summit, PA 18411",
+    "Wilkes Barre, PA 18705",
+    "Blairsville, PA 15717",
+    "Somerset, PA 15501",
+    "Johnstown, PA 15901",
+    "Indiana, PA 15701",
+    "Mount Pocono, PA 18344",
+    "Easton, PA 18040",
+    "Bethlehem, PA 18015",
+    "Allentown, PA 18101",
+    "Lehighton, PA 18235",
+    "Bedford, PA 15522",
+    "Altoona, PA 16602",
+    "State College, PA 16801",
+    "Lewistown, PA 17044",
+    "Huntingdon, PA 16652",
+    "Clearfield, PA 16830",
+    "Newton, MA 02458",
+    "Foxborough, MA 02035",
+    "Alafaya, FL 32820",
+    "Titusville, FL 32780",
+    "Clarcona, FL 32710",
+    "Kissimmee, FL 34741",
+    "Haines City, FL 33844",
+    "Tucson, AZ 85701",
+    "Phoenix, AZ 85001"
    ],
    "states": [
     "PA",
@@ -9577,6 +9737,21 @@
    "url": "https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-may-2027-new-graduates?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Mercy",
+   "title": "RN/GN (Med A) - full time, nights - Mercy Jefferson",
+   "places": [
+    "Mercy Hospital Jefferson"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-25",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-gn-med-a-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Innovive Health",
    "title": "New Graduate Licensed Practical Nurse (Massachusetts)",
    "places": [
@@ -9590,6 +9765,21 @@
    "apply_by": null,
    "posted": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/innovive-health/new-graduate-licensed-practical-nurse-massachusetts?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - Bone & Joint Inpatient",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-25",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-bone-joint-inpatient?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Fresenius Medical Care",
@@ -9832,7 +10022,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Graduate LPN - Nurse Residency",
    "places": [
-    "Milford, DE"
+    "Milford, DE 19963"
    ],
    "states": [
     "DE"
@@ -9868,7 +10058,7 @@
    "hospital": "Universal Health Services",
    "title": "Registered Nurse (New Grads Welcome!) - Behavioral Health (Part-Time/Nights)",
    "places": [
-    "Highlands Ranch, CO"
+    "HIGHLANDS RANCH, CO"
    ],
    "states": [
     "CO"
@@ -10286,6 +10476,36 @@
   },
   {
    "hospital": "Mercy",
+   "title": "RN/GN - Neuro Trauma Intermediate 6D",
+   "places": [
+    "Mercy Hospital Springfield"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-23",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-gn-neuro-trauma-intermediate-6d?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "RN/GN - Medical ICU 6A",
+   "places": [
+    "Mercy Hospital Springfield"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-23",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-gn-medical-icu-6a?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
    "title": "RN or Graduate Nurse Resident - Neuro (PT, Nights)",
    "places": [
     "Mercy Hospital Southeast"
@@ -10343,6 +10563,21 @@
    "apply_by": null,
    "posted": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/mercy/lpn-or-lpn-graduate-nurse-resident-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "GN/RN - Med/Surg - full time, nights - Mercy Jefferson",
+   "places": [
+    "Mercy Hospital Jefferson"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-23",
+   "url": "https://nursingjobs.now/jobs/mercy/gn-rn-med-surg-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "LifePoint Health",
@@ -10464,7 +10699,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Grad Registered Nurse - Homecare 1:1",
    "places": [
-    "Mays Landing, NJ"
+    "Mays Landing, NJ 08330"
    ],
    "states": [
     "NJ"
@@ -10482,7 +10717,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Grad Licensed Practical Nurse - Homecare 1:1",
    "places": [
-    "Cape May Court House, NJ"
+    "Cape May Court House, NJ 08210"
    ],
    "states": [
     "NJ"
@@ -10500,7 +10735,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Homecare LPN - New Grad Residency Program",
    "places": [
-    "Egg Harbor Township, NJ"
+    "Egg Harbor Township, NJ 08234"
    ],
    "states": [
     "NJ"
@@ -10805,6 +11040,36 @@
    "apply_by": null,
    "posted": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/powers-health/registered-nurse-4-south-renal-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "RN/GN (Behavioral Health) - Full time, Nights - Mercy Jefferson",
+   "places": [
+    "Mercy Hospital Jefferson"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-19",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-gn-behavioral-health-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "GN/RN (Neuro) - part time, nights - Mercy Jefferson",
+   "places": [
+    "Mercy Hospital Jefferson"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-19",
+   "url": "https://nursingjobs.now/jobs/mercy/gn-rn-neuro-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "MaineGeneral Health",
@@ -11241,6 +11506,21 @@
   },
   {
    "hospital": "Mercy",
+   "title": "Trauma Surgical Nursing - GN or RN - Days or Nights - Mercy Hospital St Louis",
+   "places": [
+    "Mercy Hospital St Louis"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-17",
+   "url": "https://nursingjobs.now/jobs/mercy/trauma-surgical-nursing-gn-or-rn-days-or-nights-mercy-hospital-st-louis?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
    "title": "Mercy NICU July 2027 RN Residency",
    "places": [
     "Mercy Hospital St Louis"
@@ -11358,9 +11638,9 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Grad- Registered Nurse",
    "places": [
-    "Toms River, NJ",
-    "New Brunswick, NJ",
-    "Monroe, NJ"
+    "Toms River, NJ 08754",
+    "New Brunswick, NJ 08903",
+    "Monroe, NJ 08831"
    ],
    "states": [
     "NJ"
@@ -11378,8 +11658,8 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Grad LPN",
    "places": [
-    "Toms River, NJ",
-    "Sewell, NJ"
+    "Toms River, NJ 08755",
+    "Sewell, NJ 08080"
    ],
    "states": [
     "NJ"
@@ -11616,7 +11896,7 @@
    "hospital": "Denver Health",
    "title": "New Graduate Registered Nurse (RN) - Med/Surg 7A",
    "places": [
-    "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO"
+    "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204"
    ],
    "states": [
     "CO"
@@ -11713,6 +11993,21 @@
    "url": "https://nursingjobs.now/jobs/mercy/new-grad-rn-med-surg-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - Neuro Surgical",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-12",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-neuro-surgical?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Beacon Health System",
    "title": "Graduate Nurse KAL",
    "places": [
@@ -11759,6 +12054,21 @@
    "apply_by": null,
    "posted": "2026-11-11",
    "url": "https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/rn-resident?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "LPN GN - Ortho 3C part time nights",
+   "places": [
+    "Mercy Hospital Springfield"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-11",
+   "url": "https://nursingjobs.now/jobs/mercy/lpn-gn-ortho-3c-part-time-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Mary Free Bed Rehabilitation Hospital",
@@ -12135,7 +12445,7 @@
    "hospital": "Denver Health",
    "title": "New Graduate Registered Nurse (RN) - Behavioral Health Float Pool",
    "places": [
-    "Main Campus - Pavilion C - 790 Delaware Street, Denver, CO"
+    "Main Campus - Pavilion C - 790 Delaware Street, Denver, CO 80204"
    ],
    "states": [
     "CO"
@@ -12594,10 +12904,11 @@
    "hospital": "UVM Health",
    "title": "New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort",
    "places": [
-    "Burlington, VT; Elizabethtown +6 more"
+    "Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT"
    ],
    "states": [
-    "VT"
+    "VT",
+    "NY"
    ],
    "pay_per_hour": null,
    "start": "Spring 2027",
@@ -12642,10 +12953,11 @@
    "hospital": "Porter Medical Center",
    "title": "New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort",
    "places": [
-    "Burlington, VT; Elizabethtown +6 more"
+    "Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT"
    ],
    "states": [
-    "VT"
+    "VT",
+    "NY"
    ],
    "pay_per_hour": null,
    "start": "Spring 2027",
@@ -12813,7 +13125,7 @@
    "hospital": "Elizabethtown Community Hospital",
    "title": "New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort",
    "places": [
-    "Burlington, VT; Elizabethtown +6 more"
+    "Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT"
    ],
    "states": [
     "VT",
@@ -12829,7 +13141,7 @@
    "hospital": "Champlain Valley Physicians Hospital",
    "title": "New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort",
    "places": [
-    "Burlington, VT; Elizabethtown +6 more"
+    "Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT"
    ],
    "states": [
     "VT",
@@ -12845,10 +13157,11 @@
    "hospital": "Central Vermont Medical Center",
    "title": "New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort",
    "places": [
-    "Burlington, VT; Elizabethtown +6 more"
+    "Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT"
    ],
    "states": [
-    "VT"
+    "VT",
+    "NY"
    ],
    "pay_per_hour": null,
    "start": "Spring 2027",
@@ -12875,7 +13188,7 @@
    "hospital": "Alice Hyde Medical Center",
    "title": "New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort",
    "places": [
-    "Burlington, VT; Elizabethtown +6 more"
+    "Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT"
    ],
    "states": [
     "VT",
@@ -12951,6 +13264,21 @@
    "url": "https://nursingjobs.now/jobs/mercy/lpn-or-lpn-graduate-nurse-resident-cdu-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Mercy",
+   "title": "LPN GN-Neuro- PT Days",
+   "places": [
+    "Mercy Hospital South"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-06",
+   "url": "https://nursingjobs.now/jobs/mercy/lpn-gn-neuro-pt-days?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "MaineGeneral Health",
    "title": "3 West - Med/Surg Registered Nurse (RN) - 36 hours/week NEW GRADUATES WELCOME!",
    "places": [
@@ -12984,8 +13312,8 @@
    "hospital": "BAYADA Home Health Care",
    "title": "RN Nurse Residency Program for Private Duty Nursing",
    "places": [
-    "Columbia, MO",
-    "Saint Louis, MO"
+    "Columbia, MO 65202",
+    "Saint Louis, MO 63101"
    ],
    "states": [
     "MO"
@@ -13511,6 +13839,21 @@
    "url": "https://nursingjobs.now/jobs/montrose-regional-health/new-grad-registered-nurse-rn-med-surg-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Mercy",
+   "title": "RN or GN - Stepdown Unit (Critical Care)",
+   "places": [
+    "Mercy Hospital St Louis"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-04",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-or-gn-stepdown-unit-critical-care?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Geisinger",
    "title": "RN - Registered Nurse, Experienced and Graduate Nurses (Geisinger Wyoming Valley and Geisinger South Wilkes Barre, Wilkes-Barre)",
    "places": [
@@ -13613,7 +13956,7 @@
    "hospital": "Universal Health Services",
    "title": "Graduate Nurse: FT Nights",
    "places": [
-    "Auburn Hills, MI"
+    "AUBURN HILLS, MI"
    ],
    "states": [
     "MI"
@@ -13688,6 +14031,21 @@
    "url": "https://nursingjobs.now/jobs/orlando-health/nurse-resident-ortho-trauma-orlando-regional-medical-center?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Mercy",
+   "title": "Registered Nurse (RN/GN) - Neuro (FT, Nights)",
+   "places": [
+    "Mercy Hospital Southeast"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-03",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-rn-gn-neuro-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Essentia Health",
    "title": "New Grad Registered Nurse - Nurse Resident - Brainerd, MN",
    "places": [
@@ -13736,7 +14094,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Registered Nurse (RN) - New Grad Residency",
    "places": [
-    "Tinton Falls, NJ"
+    "Tinton Falls, NJ 07701"
    ],
    "states": [
     "NJ"
@@ -13754,7 +14112,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Licensed Practical Nurse- Full-Time New Grad Residency",
    "places": [
-    "Tinton Falls, NJ"
+    "Tinton Falls, NJ 07701"
    ],
    "states": [
     "NJ"
@@ -13815,6 +14173,21 @@
   },
   {
    "hospital": "Mercy",
+   "title": "Registered Nurse (RN/GN) - Cardiac Pavilion (PT, Nights)",
+   "places": [
+    "Mercy Hospital Southeast"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-02",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-rn-gn-cardiac-pavilion-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
    "title": "RN - Medical Surgical (3 North) | New Grads Welcome | Nights | $5,000 Sign-On Bonus",
    "places": [
     "Mercy Hospital Ada"
@@ -13872,6 +14245,21 @@
    "apply_by": null,
    "posted": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/lmh-health/new-grad-rn-emergency-department-nights?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - Medicine (Per Diem)",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-02",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-medicine-per-diem?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Arkansas Children's",
@@ -14050,6 +14438,21 @@
    "apply_by": null,
    "posted": "2026-10-29",
    "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-residency-program-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - Bone and Joint Inpatient",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-29",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-bone-and-joint-inpatient?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Finger Lakes Health",
@@ -14470,6 +14873,36 @@
   },
   {
    "hospital": "Mercy",
+   "title": "RN/GN (PCU) - part time, nights - Mercy Jefferson",
+   "places": [
+    "Mercy Hospital Jefferson"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-23",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-gn-pcu-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "RN/GN (Behavioral Health) - PRN - Mercy Jefferson",
+   "places": [
+    "Mercy Hospital Jefferson"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-23",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-gn-behavioral-health-prn-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
    "title": "RN Oncology/Neurology Full-time Nights (New Graduate Nurses Welcome to Apply)",
    "places": [
     "Mercy Hospital Oklahoma City"
@@ -14482,6 +14915,21 @@
    "apply_by": null,
    "posted": "2026-10-23",
    "url": "https://nursingjobs.now/jobs/mercy/rn-oncology-neurology-full-time-nights-new-graduate-nurses-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "Nursing Opportunities - GN/LPN/RN - 6b - Medical Pulmonology",
+   "places": [
+    "Mercy Hospital Springfield"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-23",
+   "url": "https://nursingjobs.now/jobs/mercy/nursing-opportunities-gn-lpn-rn-6b-medical-pulmonology?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "LifePoint Health",
@@ -14918,6 +15366,21 @@
    "url": "https://nursingjobs.now/jobs/mainegeneral-health/terrace-west-med-surg-registered-nurse-rn-36-hours-week-7p-7a-new-graduates-welcome?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - Oncology",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-20",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-oncology?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Halifax Health",
    "title": "RN Resident- Deltona Medical Surgical Unit",
    "places": [
@@ -14936,8 +15399,8 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Grad RN",
    "places": [
-    "Sewell, NJ",
-    "Glassboro, NJ"
+    "Sewell, NJ 08080",
+    "Glassboro, NJ 08028"
    ],
    "states": [
     "NJ"
@@ -15000,7 +15463,9 @@
    "hospital": "ECU Health",
    "title": "ECU Health New Graduate Nurse Residency Program (RN) - 2026 Grads Only",
    "places": [],
-   "states": [],
+   "states": [
+    "NC"
+   ],
    "pay_per_hour": {
     "low": 34,
     "high": 39
@@ -15029,7 +15494,7 @@
    "hospital": "Ascension",
    "title": "New Grad Registered Nurse",
    "places": [
-    "Tulsa, OK; Owasso +5 more"
+    "Tulsa, OK; Owasso, OK; Bartlesville, OK; Sapulpa, OK; Jenks, OK; Broken Arrow, OK"
    ],
    "states": [
     "OK"
@@ -15526,6 +15991,36 @@
   },
   {
    "hospital": "Mercy",
+   "title": "Registered Nurse (RN/GN) Career Path Program - Med/Surg to Specialty - Days or Nights - Mercy St. Louis",
+   "places": [
+    "Mercy Hospital St Louis"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-07",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-rn-gn-career-path-program-med-surg-to-specialty-days-or-nights-mercy-st?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "RN/GN (Neuro) - Part time, nights - Mercy Jefferson",
+   "places": [
+    "Mercy Hospital Jefferson"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-07",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-gn-neuro-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
    "title": "New Grad Nursing - Graduate Nurse (GN) Residency Program - Mercy Hospital St Louis",
    "places": [
     "Mercy Hospital St Louis"
@@ -15538,6 +16033,21 @@
    "apply_by": null,
    "posted": "2026-10-07",
    "url": "https://nursingjobs.now/jobs/mercy/new-grad-nursing-graduate-nurse-gn-residency-program-mercy-hospital-st-louis?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "Mercy's Innovation Unit Expansion - Orthopedics Nursing - RN, GN, LPN or GPN - Days or Nights - Mercy Hospital St Louis",
+   "places": [
+    "Mercy Hospital St Louis"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-07",
+   "url": "https://nursingjobs.now/jobs/mercy/mercy-s-innovation-unit-expansion-orthopedics-nursing-rn-gn-lpn-or-gpn-days-or-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Freeman Health System",
@@ -15738,7 +16248,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "RN New Grad Residency",
    "places": [
-    "Raleigh, NC"
+    "Raleigh, NC 27601"
    ],
    "states": [
     "NC"
@@ -15756,7 +16266,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "LPN New Grad Residency",
    "places": [
-    "Raleigh, NC"
+    "Raleigh, NC 27601"
    ],
    "states": [
     "NC"
@@ -15858,6 +16368,21 @@
    "url": "https://nursingjobs.now/jobs/providence/rn-resident-acute-care-unit?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Mercy",
+   "title": "RN/GN - Part time, nights - Mercy Jefferson",
+   "places": [
+    "Mercy Hospital Jefferson"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-05",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-gn-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Baptist Health (Kentucky)",
    "title": "New-Graduate Registered Nurse Fall/Winter 2026",
    "places": [
@@ -15876,8 +16401,8 @@
    "hospital": "BAYADA Home Health Care",
    "title": "RN New Grad, Nurse Residency Program",
    "places": [
-    "Fort Wayne, IN",
-    "Indianapolis, IN"
+    "Fort Wayne, IN 46802",
+    "Indianapolis, IN 46201"
    ],
    "states": [
     "IN"
@@ -15895,8 +16420,8 @@
    "hospital": "BAYADA Home Health Care",
    "title": "LPN, New Grad Nurse Residency",
    "places": [
-    "Fort Wayne, IN",
-    "Indianapolis, IN"
+    "Fort Wayne, IN 46802",
+    "Indianapolis, IN 46201"
    ],
    "states": [
     "IN"
@@ -16329,7 +16854,7 @@
    "hospital": "CentraCare",
    "title": "Graduate Nurse Residency Program",
    "places": [
-    "MN; Saint Cloud, MN; Paynesville +5 more"
+    "MN; Saint Cloud, MN; Paynesville, MN; Long Prairie, MN; Melrose, MN; Sauk Centre, MN; Willmar, MN"
    ],
    "states": [
     "MN"
@@ -16477,6 +17002,21 @@
    "apply_by": null,
    "posted": "2026-09-30",
    "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-albuquerque-nm?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "Registered Nurse (RN/GN) - Neuro (FT, Days)",
+   "places": [
+    "Mercy Hospital Southeast"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-09-30",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-rn-gn-neuro-ft-days?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Freeman Health System",
@@ -16653,6 +17193,21 @@
    "url": "https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-graduate-nurse-adult-surgical-ft-night?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) Medicine-to-ED Bridge Program",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-09-28",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-medicine-to-ed-bridge-program?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "CHRISTUS Health",
    "title": "RN - Nurse Residency - February 8,2027 - Offering $10K Sign-on Bonus + Relo - Corpus Christi, TX",
    "places": [
@@ -16770,7 +17325,7 @@
    "hospital": "Ascension",
    "title": "Graduate Nurse Residency",
    "places": [
-    "Indianapolis, IN; Fishers +4 more"
+    "Indianapolis, IN; Fishers, IN; Kokomo, IN; Carmel, IN; Anderson, IN"
    ],
    "states": [
     "IN"
@@ -16917,7 +17472,7 @@
    "hospital": "Northeast Georgia Health System",
    "title": "RN Residency Program: Fall 2027 Cohort",
    "places": [
-    "Gainesville, GA; Demorest +4 more"
+    "Gainesville, GA; Demorest, GA; Dahlonega, GA; Braselton, GA; Winder, GA"
    ],
    "states": [
     "GA"
@@ -16942,6 +17497,96 @@
    "apply_by": null,
    "posted": "2026-09-23",
    "url": "https://nursingjobs.now/jobs/essentia-health/new-grad-rn-nurse-resident-detroit-lakes-mn?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "Registered Nurse (RN/GN) - Surgical (PT, Nights)",
+   "places": [
+    "Mercy Hospital Southeast"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-09-22",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-rn-gn-surgical-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "RN/GN-Cardiac Intermediate 4D",
+   "places": [
+    "Mercy Hospital Springfield"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-09-22",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-gn-cardiac-intermediate-4d?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "RN/GN 7H Burn Unit",
+   "places": [
+    "Mercy Hospital Springfield"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-09-22",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-gn-7h-burn-unit?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "RN/GN - Neuro Trauma ICU 4E",
+   "places": [
+    "Mercy Hospital Springfield"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-09-22",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-gn-neuro-trauma-icu-4e?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "Nursing Opportunities - GN/LPN/RN 6C - Medical Neurology",
+   "places": [
+    "Mercy Hospital Springfield"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-09-22",
+   "url": "https://nursingjobs.now/jobs/mercy/nursing-opportunities-gn-lpn-rn-6c-medical-neurology?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "GN/RN Stepdown (4D) to ICU Pathway",
+   "places": [
+    "Mercy Hospital Springfield"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-09-22",
+   "url": "https://nursingjobs.now/jobs/mercy/gn-rn-stepdown-4d-to-icu-pathway?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "MaineGeneral Health",
@@ -17143,6 +17788,21 @@
    "apply_by": null,
    "posted": "2026-09-18",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-neuro-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - Medicine Step Down",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-09-18",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-medicine-step-down?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "GBMC HealthCare",
@@ -17361,7 +18021,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Nurse Residency- New Grad RN",
    "places": [
-    "Manchester, NH"
+    "Manchester, NH 03101"
    ],
    "states": [
     "NH"
@@ -17643,7 +18303,7 @@
    "hospital": "Lehigh Valley Health Network",
    "title": "Graduate Nurse",
    "places": [
-    "Allentown, PA; Easton +7 more"
+    "Allentown, PA; Easton, PA; Dickson City, PA; Pottsville, PA; Bethlehem, PA; East Stroudsburg, PA; Hazleton, PA; Lehighton, PA"
    ],
    "states": [
     "PA"
@@ -17884,6 +18544,21 @@
    "apply_by": null,
    "posted": "2026-09-02",
    "url": "https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-north-central-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN,GN) - Surgical Svc",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-09-02",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-surgical-svc?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "AtlantiCare",
@@ -19194,7 +19869,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Grad Registered Nurse - RN Nurse Residency",
    "places": [
-    "Mount Laurel, NJ"
+    "Mount Laurel, NJ 08054"
    ],
    "states": [
     "NJ"
@@ -19212,7 +19887,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Grad Licensed Practical Nurse - LPN Nurse Residency",
    "places": [
-    "Mount Laurel, NJ"
+    "Mount Laurel, NJ 08054"
    ],
    "states": [
     "NJ"
@@ -19248,7 +19923,9 @@
    "hospital": "Vanderbilt University Medical Center",
    "title": "Nurse Residency Program Winter 2027",
    "places": [],
-   "states": [],
+   "states": [
+    "TN"
+   ],
    "pay_per_hour": null,
    "start": "Winter 2027",
    "apply_by": null,
@@ -19851,6 +20528,21 @@
    "url": "https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-neuro-trauma-med-surg-7-east?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - Surgical Cardiology",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-07-30",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-surgical-cardiology?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Halifax Health",
    "title": "RN Resident- Adult Psychiatry",
    "places": [
@@ -20170,7 +20862,7 @@
    "hospital": "Northeast Georgia Health System",
    "title": "RN Residency Program: Winter 2027 Cohort",
    "places": [
-    "Gainesville, GA; Demorest +4 more"
+    "Gainesville, GA; Demorest, GA; Dahlonega, GA; Braselton, GA; Winder, GA"
    ],
    "states": [
     "GA"
@@ -20185,7 +20877,7 @@
    "hospital": "Northeast Georgia Health System",
    "title": "RN Residency Program: Summer 2027 Cohort",
    "places": [
-    "Gainesville, GA; Demorest +4 more"
+    "Gainesville, GA; Demorest, GA; Dahlonega, GA; Braselton, GA; Winder, GA"
    ],
    "states": [
     "GA"
@@ -20410,7 +21102,9 @@
    "hospital": "Southern Illinois Healthcare",
    "title": "Registered Nurse Resident",
    "places": [],
-   "states": [],
+   "states": [
+    "IL"
+   ],
    "pay_per_hour": {
     "low": 31.25,
     "high": 49.06
@@ -20460,7 +21154,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Grad Registered Nurse (RN)",
    "places": [
-    "Hamilton, NJ"
+    "Hamilton, NJ 08610"
    ],
    "states": [
     "NJ"
@@ -20478,7 +21172,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Grad Licensed Practical Nurse (LPN)",
    "places": [
-    "Hamilton, NJ"
+    "Hamilton, NJ 08610"
    ],
    "states": [
     "NJ"
@@ -20556,7 +21250,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "New Grad Licensed Practical Nurse - Nurse Residency Program",
    "places": [
-    "Iselin, NJ"
+    "Iselin, NJ 08830"
    ],
    "states": [
     "NJ"
@@ -20681,6 +21375,21 @@
    "apply_by": null,
    "posted": "2026-06-24",
    "url": "https://nursingjobs.now/jobs/coxhealth/experienced-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Corewell Health",
+   "title": "RN or GN Med Surg",
+   "places": [
+    "Royal Oak, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-06-17",
+   "url": "https://nursingjobs.now/jobs/corewell-health/rn-or-gn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "North Kansas City Hospital",
@@ -20884,8 +21593,8 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Licensed Practical Nurse Residency Program (LPN)",
    "places": [
-    "Paramus, NJ",
-    "Wayne, NJ"
+    "Paramus, NJ 07652",
+    "Wayne, NJ 07470"
    ],
    "states": [
     "NJ"
@@ -21791,7 +22500,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "Licensed Practical Nurse - New Grad",
    "places": [
-    "Charlotte, NC"
+    "Charlotte, NC 28212"
    ],
    "states": [
     "NC"
@@ -21809,7 +22518,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "LPN - New Grad",
    "places": [
-    "Gastonia, NC"
+    "Gastonia, NC 28054"
    ],
    "states": [
     "NC"
@@ -22010,7 +22719,7 @@
    "hospital": "Tenet Healthcare",
    "title": "Palm Beach Health Network New Graduate RN's - Now Hiring!",
    "places": [
-    "Delray Beach, FL; Palm Beach Gardens +3 more"
+    "Delray Beach, FL; Palm Beach Gardens, FL; West Palm Beach, FL; Boca Raton, FL"
    ],
    "states": [
     "FL"
@@ -22193,7 +22902,7 @@
    "hospital": "Vail Health",
    "title": "Registered Nurse Resident",
    "places": [
-    "Vail, Colorado"
+    "Vail, Colorado, United States"
    ],
    "states": [
     "CO"
@@ -22550,7 +23259,9 @@
    "hospital": "Pine Rest Christian Mental Health Services",
    "title": "Psych Graduate Nurse",
    "places": [],
-   "states": [],
+   "states": [
+    "MI"
+   ],
    "pay_per_hour": null,
    "start": null,
    "apply_by": null,
@@ -22690,7 +23401,7 @@
    "hospital": "BAYADA Home Health Care",
    "title": "RN New Grad Nurse",
    "places": [
-    "Hickory, NC"
+    "Hickory, NC 28601"
    ],
    "states": [
     "NC"

@@ -5,7 +5,7 @@ description: "25 open new grad nurse jobs and nurse residencies in California, a
 
 # New grad nurse jobs and residencies in California (2027)
 
-**25 open at 6 employers, newest first. Updated Dec 25, 2026.**
+**25 open at 6 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [California on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/california?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -22,7 +22,7 @@ Read from the hospitals' own job sites. [California on NursingJobs.Now](https://
 | United Surgical Partners International | [Registered Nurse New Grad - Westlake Village, CA](https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-westlake-village-ca?utm_source=github&utm_medium=new-grad-nurse-list) | Westlake Village, CA | $46.23 to $69.34/hr | Dec 17 |
 | Universal Health Services | [New Graduate & New to Specialty Registered Nurse Program - Emergency Department](https://nursingjobs.now/jobs/universal-health-services/new-graduate-new-to-specialty-registered-nurse-program-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | MURRIETA, CA | $50.50/hr | Dec 14 |
 | Palomar Health | [Nurse Resident- IMC](https://nursingjobs.now/jobs/palomar-health/nurse-resident-imc?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr | Dec 14 |
-| Maxim Healthcare Services | [Registered Nurse - Homecare - New Grads](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-homecare-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | San Francisco, CA and 1 more place |  | Dec 10 |
+| Maxim Healthcare Services | [Registered Nurse - Homecare - New Grads](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-homecare-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | San Francisco, CA and 1 more place | $40 to $50/hr | Dec 10 |
 | Kaweah Health | [Registered Nurse- M/S Renal 4N: Full Time Night and Day Shifts, Sign on Bonus up to $10k and Relocation Assistance Available. New Grad Nurses Welcome to Apply!](https://nursingjobs.now/jobs/kaweah-health/registered-nurse-m-s-renal-4n-full-time-night-and-day-shifts-sign-on-bonus-up-to-10k-and?utm_source=github&utm_medium=new-grad-nurse-list) | Visalia, California | $48.30 to $72.45/hr | Dec 10 |
 | Palomar Health | [Nurse Resident- Surgery](https://nursingjobs.now/jobs/palomar-health/nurse-resident-surgery?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr | Dec 8 |
 | Palomar Health | [Nurse Resident- Intensive Care Unit](https://nursingjobs.now/jobs/palomar-health/nurse-resident-intensive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr | Dec 4 |

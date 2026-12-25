@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Michigan (2027)"
-description: "52 open new grad nurse jobs and nurse residencies in Michigan, at Munson Healthcare, Corewell Health, Beacon Health System and others. Updated every day."
+description: "54 open new grad nurse jobs and nurse residencies in Michigan, at Munson Healthcare, Corewell Health, Beacon Health System and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Michigan (2027)
 
-**52 open at 15 employers, newest first. Updated Dec 25, 2026.**
+**54 open at 16 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/michigan?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -44,7 +44,7 @@ Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nu
 | Corewell Health | [RN New Grad Float Pool](https://nursingjobs.now/jobs/corewell-health/rn-new-grad-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Rapids, MI |  | Nov 5 |
 | Corewell Health | [New Grad Float RN](https://nursingjobs.now/jobs/corewell-health/new-grad-float-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Greenville, MI |  | Nov 5 |
 | Corewell Health | [RN Post Surgical New Graduate](https://nursingjobs.now/jobs/corewell-health/rn-post-surgical-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | St Joseph, MI |  | Nov 4 |
-| Universal Health Services | [Graduate Nurse: FT Nights](https://nursingjobs.now/jobs/universal-health-services/graduate-nurse-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Auburn Hills, MI |  | Nov 3 |
+| Universal Health Services | [Graduate Nurse: FT Nights](https://nursingjobs.now/jobs/universal-health-services/graduate-nurse-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | AUBURN HILLS, MI |  | Nov 3 |
 | Hurley Medical Center | [Graduate Nurse-Rehab](https://nursingjobs.now/jobs/hurley-medical-center/graduate-nurse-rehab?utm_source=github&utm_medium=new-grad-nurse-list) | Flint, MI |  | Oct 22 |
 | Munson Healthcare | [Registered Nurse/Graduate Nurse - Emergency Department - FT/Night](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-graduate-nurse-emergency-department-ft-night?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  | Oct 15 |
 | University of Michigan Health-Sparrow | [Nurse Residency - Emergency Department](https://nursingjobs.now/jobs/university-of-michigan-health-sparrow/nurse-residency-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Lansing, MI |  | Sep 30 |
@@ -58,10 +58,12 @@ Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nu
 | DaVita | [New Grad RN - Acute Dialysis](https://nursingjobs.now/jobs/davita/new-grad-rn-acute-dialysis?utm_source=github&utm_medium=new-grad-nurse-list) | Battle Creek, MI |  | Sep 3 |
 | Munson Healthcare | [Graduate Nurse - Maternity - FT Nights](https://nursingjobs.now/jobs/munson-healthcare/graduate-nurse-maternity-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  | Aug 13 |
 | Trinity Health | [Registered Nurse RN – New Grad & Experienced – Emergency (ED)](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-new-grad-experienced-emergency-ed?utm_source=github&utm_medium=new-grad-nurse-list) | Ann Arbor, MI |  | Jul 7 |
+| Corewell Health | [RN or GN Med Surg](https://nursingjobs.now/jobs/corewell-health/rn-or-gn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Royal Oak, MI |  | Jun 17 |
 | Munson Healthcare | [Graduate Nurse - A7 Dedicated Stroke & Neuro- FT/Night](https://nursingjobs.now/jobs/munson-healthcare/graduate-nurse-a7-dedicated-stroke-neuro-ft-night?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  | Jun 2 |
 | Trinity Health | [RN Residency - Registered Nurse - Trinity Health Grand Rapids](https://nursingjobs.now/jobs/trinity-health/rn-residency-registered-nurse-trinity-health-grand-rapids?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Rapids, MI |  | Jun 1 |
 | Grandvue Medical Care Facility | [Graduate Nurse](https://nursingjobs.now/jobs/grandvue-medical-care-facility/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | East Jordan, MI |  | Apr 13 |
 | Munson Healthcare | [Graduate Nurse - D4 Orthopedics - FT Nights](https://nursingjobs.now/jobs/munson-healthcare/graduate-nurse-d4-orthopedics-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  | Apr 1 |
 | University of Michigan Health-Sparrow | [New Graduate RN for Med Surg and Stepdown](https://nursingjobs.now/jobs/university-of-michigan-health-sparrow/new-graduate-rn-for-med-surg-and-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Lansing, MI |  | Feb 25, 2026 |
 | Munson Healthcare | [Graduate Nurse - C2 Medical Observation - FT Nights](https://nursingjobs.now/jobs/munson-healthcare/graduate-nurse-c2-medical-observation-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  | Jan 15, 2026 |
+| Pine Rest Christian Mental Health Services | [Psych Graduate Nurse](https://nursingjobs.now/jobs/pine-rest-christian-mental-health-services/psych-graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | MI |  | Oct 23, 2025 |
 | Beacon Health System | [Graduate Nurse Full-time Days](https://nursingjobs.now/jobs/beacon-health-system/graduate-nurse-full-time-days?utm_source=github&utm_medium=new-grad-nurse-list) | Kalamazoo, MI |  | Jul 7, 2025 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in New Hampshire (2027)"
-description: "20 open new grad nurse jobs and nurse residencies in New Hampshire, at Concord Hospital, North Country Healthcare, Beth Israel Lahey Health and others. Updated every day."
+description: "21 open new grad nurse jobs and nurse residencies in New Hampshire, at Concord Hospital, North Country Healthcare, SolutionHealth and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in New Hampshire (2027)
 
-**20 open at 9 employers, newest first. Updated Dec 25, 2026.**
+**21 open at 9 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [New Hampshire on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-hampshire?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -17,6 +17,7 @@ Read from the hospitals' own job sites. [New Hampshire on NursingJobs.Now](https
 | North Country Healthcare | [Registered Nurse- New Graduate- UCVH- Med/Surg (Full time- Onsite)](https://nursingjobs.now/jobs/north-country-healthcare/registered-nurse-new-graduate-ucvh-med-surg-full-time-onsite?utm_source=github&utm_medium=new-grad-nurse-list) | Colebrook, NH | $41.39/hr | Dec 17 |
 | North Country Healthcare | [Registered Nurse- New Graduate- UCVH- ED (Full Time- Onsite)](https://nursingjobs.now/jobs/north-country-healthcare/registered-nurse-new-graduate-ucvh-ed-full-time-onsite?utm_source=github&utm_medium=new-grad-nurse-list) | Colebrook, NH | $41.39/hr | Dec 17 |
 | SolutionHealth | [Graduate Nurse- FITCH- Full Time](https://nursingjobs.now/jobs/solutionhealth/graduate-nurse-fitch-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Manchester, NH |  | Dec 15 |
+| SolutionHealth | [Graduate Nurse - CICU - Full Time (January 2027 Cohort)](https://nursingjobs.now/jobs/solutionhealth/graduate-nurse-cicu-full-time-january-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | NH |  | Dec 15 |
 | Covenant Health (New England) | [RN Resident](https://nursingjobs.now/jobs/covenant-health-new-england/rn-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Nashua, NH |  | Nov 23 |
 | Valley Regional Hospital | [New Graduate Registered Nurse - (RN) - Med/Surg Inpatient, Nights](https://nursingjobs.now/jobs/valley-regional-hospital/new-graduate-registered-nurse-rn-med-surg-inpatient-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Claremont, NH | $39.92 to $55.88/hr | Nov 20 |
 | Encompass Health | [Registered Nurse Residency](https://nursingjobs.now/jobs/encompass-health/registered-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA and 4 more places |  | Nov 4 |
@@ -25,7 +26,7 @@ Read from the hospitals' own job sites. [New Hampshire on NursingJobs.Now](https
 | Beth Israel Lahey Health | [Registered Nurse New Grad Resident - Days](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-new-grad-resident-days?utm_source=github&utm_medium=new-grad-nurse-list) | Exeter, NH | $35 to $63.15/hr | Oct 28 |
 | SolutionHealth | [RN Residency Program - March 2027 Cohort](https://nursingjobs.now/jobs/solutionhealth/rn-residency-program-march-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Nashua, NH |  | Oct 13 |
 | Beth Israel Lahey Health | [Registered Nurse - New Grad Resident - Nights - Float Pool](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-new-grad-resident-nights-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Exeter, NH | $35 to $63.15/hr | Sep 28 |
-| BAYADA Home Health Care | [Nurse Residency- New Grad RN](https://nursingjobs.now/jobs/bayada/nurse-residency-new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Manchester, NH |  | Sep 16 |
+| BAYADA Home Health Care | [Nurse Residency- New Grad RN](https://nursingjobs.now/jobs/bayada/nurse-residency-new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Manchester, NH 03101 |  | Sep 16 |
 | Concord Hospital | [RN / Surgical Specialties / Day/Nights / New Grads Welcome to Apply](https://nursingjobs.now/jobs/concord-hospital/rn-surgical-specialties-day-nights-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, New Hampshire |  | Jul 23 |
 | Concord Hospital | [RN / Full Time Nights / New Grads Welcome to Apply!](https://nursingjobs.now/jobs/concord-hospital/rn-full-time-nights-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, New Hampshire |  | Jul 15 |
 | Concord Hospital | [RN / Surgical Specialties / Full Time Nights / New Grad's RN Welcome to Apply](https://nursingjobs.now/jobs/concord-hospital/rn-surgical-specialties-full-time-nights-new-grad-s-rn-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, New Hampshire |  | Jun 8 |

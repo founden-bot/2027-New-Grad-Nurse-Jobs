@@ -5,7 +5,7 @@ description: "12 open new grad nurse jobs and nurse residencies in Kansas, at Pe
 
 # New grad nurse jobs and residencies in Kansas (2027)
 
-**12 open at 8 employers, newest first. Updated Dec 25, 2026.**
+**12 open at 8 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kansas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -13,9 +13,9 @@ Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nurs
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Pediatric Home Service | [New Grads / Pediatric RNs & LPNs near Kansas City Kansas & Topeka](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-rns-lpns-near-kansas-city-kansas-topeka?utm_source=github&utm_medium=new-grad-nurse-list) | Atchison, KS; Bern +16 more |  | Dec 23 |
-| Pediatric Home Service | [New Grads / Pediatric Home Health RNs & LPNs near Wichita, KS](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-home-health-rns-lpns-near-wichita-ks?utm_source=github&utm_medium=new-grad-nurse-list) | Arkansas City, KS; Augusta +10 more |  | Dec 23 |
-| Pediatric Home Service | [New Grads / Pediatric Home Health RNs & LPNs near Western Kansas](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-home-health-rns-lpns-near-western-kansas?utm_source=github&utm_medium=new-grad-nurse-list) | Dodge City, KS; Garden City +6 more |  | Dec 23 |
+| Pediatric Home Service | [New Grads / Pediatric RNs & LPNs near Kansas City Kansas & Topeka](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-rns-lpns-near-kansas-city-kansas-topeka?utm_source=github&utm_medium=new-grad-nurse-list) | Atchison, KS; Bern, KS; Blue Rapids, KS; Gardner, KS; Garnett, KS; Kansas City, KS; Lawrence, KS; Leavenworth, KS; Louisburg, KS; Manhattan, KS; Olathe, KS; Overland Park, KS; Ozawkie, KS; Paola, KS; Prairie Village, KS; Shawnee, KS; Tonganoxie, KS |  | Dec 23 |
+| Pediatric Home Service | [New Grads / Pediatric Home Health RNs & LPNs near Wichita, KS](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-home-health-rns-lpns-near-wichita-ks?utm_source=github&utm_medium=new-grad-nurse-list) | Arkansas City, KS; Augusta, KS; Cheney, KS; Clay Center, KS; Derby, KS; Emporia, KS; Goddard, KS; Hutchinson, KS; Salina, KS; Wellington, KS; Wichita, KS |  | Dec 23 |
+| Pediatric Home Service | [New Grads / Pediatric Home Health RNs & LPNs near Western Kansas](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-home-health-rns-lpns-near-western-kansas?utm_source=github&utm_medium=new-grad-nurse-list) | Dodge City, KS; Garden City, KS; Kinsley, KS; Liberal, KS; Long Island, KS; Mcpherson, KS; Ulysses, KS |  | Dec 23 |
 | The University of Kansas Health System | [New Graduate Nurse - Olathe Campus](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/new-graduate-nurse-olathe-campus?utm_source=github&utm_medium=new-grad-nurse-list) | Olathe, KS |  | Dec 20 |
 | The University of Kansas Health System | [New Graduate Nurse - Kansas City Campus](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/new-graduate-nurse-kansas-city-campus?utm_source=github&utm_medium=new-grad-nurse-list) | Kansas City, KS |  | Dec 20 |
 | AdventHealth | [Nurse Residency Program - Kansas Locations](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-kansas-locations?utm_source=github&utm_medium=new-grad-nurse-list) | Lenexa, KS and 3 more places | $32.83 to $61.05/hr | Nov 11 |

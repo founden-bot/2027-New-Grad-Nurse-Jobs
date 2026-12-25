@@ -5,7 +5,7 @@ description: "6 open new grad nurse jobs and nurse residencies at Mary Free Bed 
 
 # Mary Free Bed Rehabilitation Hospital: new grad nurse jobs and nurse residencies (2027)
 
-**6 open, newest first. Updated Dec 25, 2026.**
+**6 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [Mary Free Bed Rehabilitation Hospital on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/mary-free-bed-rehabilitation-hospital?utm_source=github&utm_medium=new-grad-nurse-list).
 

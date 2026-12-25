@@ -5,7 +5,7 @@ description: "7 open new grad nurse jobs and nurse residencies in Maine, at Main
 
 # New grad nurse jobs and residencies in Maine (2027)
 
-**7 open at 2 employers, newest first. Updated Dec 25, 2026.**
+**7 open at 2 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Maine on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/maine?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

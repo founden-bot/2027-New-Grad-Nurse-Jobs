@@ -5,7 +5,7 @@ description: "6 open new grad nurse jobs and nurse residencies at Emory Healthca
 
 # Emory Healthcare: new grad nurse jobs and nurse residencies (2027)
 
-**6 open, newest first. Updated Dec 25, 2026.**
+**6 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [Emory Healthcare on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/emory-healthcare?utm_source=github&utm_medium=new-grad-nurse-list).
 

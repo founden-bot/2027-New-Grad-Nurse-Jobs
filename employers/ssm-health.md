@@ -5,7 +5,7 @@ description: "24 open new grad nurse jobs and nurse residencies at SSM Health. U
 
 # SSM Health: new grad nurse jobs and nurse residencies (2027)
 
-**24 open, newest first. Updated Dec 25, 2026.**
+**24 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [SSM Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/ssm-health?utm_source=github&utm_medium=new-grad-nurse-list).
 

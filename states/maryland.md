@@ -5,7 +5,7 @@ description: "31 open new grad nurse jobs and nurse residencies in Maryland, at 
 
 # New grad nurse jobs and residencies in Maryland (2027)
 
-**31 open at 8 employers, newest first. Updated Dec 25, 2026.**
+**31 open at 8 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/maryland?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

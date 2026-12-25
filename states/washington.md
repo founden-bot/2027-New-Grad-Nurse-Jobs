@@ -5,7 +5,7 @@ description: "12 open new grad nurse jobs and nurse residencies in Washington, a
 
 # New grad nurse jobs and residencies in Washington (2027)
 
-**12 open at 3 employers, newest first. Updated Dec 25, 2026.**
+**12 open at 3 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Washington on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/washington?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

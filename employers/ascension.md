@@ -5,7 +5,7 @@ description: "16 open new grad nurse jobs and nurse residencies at Ascension. Up
 
 # Ascension: new grad nurse jobs and nurse residencies (2027)
 
-**16 open, newest first. Updated Dec 25, 2026.**
+**16 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/ascension?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -25,7 +25,7 @@ Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.n
 | Ascension | [New Grad Registered Nurse Bariatrics](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-bariatrics?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, FL | $35.97 to $50.77/hr | Dec 8 |
 | Ascension | [Registered Nurse Resident Cardiac Tele](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-cardiac-tele?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr | Dec 2 |
 | Ascension | [New Grad Registered Nurse Residency Ortho Neuro](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-ortho-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr | Oct 26 |
-| Ascension | [New Grad Registered Nurse](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tulsa, OK; Owasso +5 more | $31.28 to $45/hr | Oct 19 |
+| Ascension | [New Grad Registered Nurse](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tulsa, OK; Owasso, OK; Bartlesville, OK; Sapulpa, OK; Jenks, OK; Broken Arrow, OK | $31.28 to $45/hr | Oct 19 |
 | Ascension | [New Graduate Nurse Residency](https://nursingjobs.now/jobs/ascension/new-graduate-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Nashville, TN | $35.97 to $50.77/hr | Sep 28 |
 | Ascension | [Graduate Nurse Resident](https://nursingjobs.now/jobs/ascension/graduate-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Evansville, IN | $33.44 to $40.26/hr | Sep 28 |
-| Ascension | [Graduate Nurse Residency](https://nursingjobs.now/jobs/ascension/graduate-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Indianapolis, IN; Fishers +4 more | $31.10 to $40.26/hr | Sep 28 |
+| Ascension | [Graduate Nurse Residency](https://nursingjobs.now/jobs/ascension/graduate-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Indianapolis, IN; Fishers, IN; Kokomo, IN; Carmel, IN; Anderson, IN | $31.10 to $40.26/hr | Sep 28 |

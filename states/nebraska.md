@@ -5,7 +5,7 @@ description: "10 open new grad nurse jobs and nurse residencies in Nebraska, at 
 
 # New grad nurse jobs and residencies in Nebraska (2027)
 
-**10 open at 6 employers, newest first. Updated Dec 25, 2026.**
+**10 open at 6 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Nebraska on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/nebraska?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -18,7 +18,7 @@ Read from the hospitals' own job sites. [Nebraska on NursingJobs.Now](https://nu
 | Pediatric Home Service | [New Graduate Pediatric RN/LPN / 1:1 Home Health / Western Nebraska](https://nursingjobs.now/jobs/pediatric-home-service/new-graduate-pediatric-rn-lpn-1-1-home-health-western-nebraska?utm_source=github&utm_medium=new-grad-nurse-list) | Omaha, NE |  | Dec 17 |
 | Pediatric Home Service | [New Graduate Pediatric RN/LPN / 1:1 Home Health / Grand Island, NE](https://nursingjobs.now/jobs/pediatric-home-service/new-graduate-pediatric-rn-lpn-1-1-home-health-grand-island-ne?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Island, NE |  | Dec 17 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Omaha, NE](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-omaha-ne?utm_source=github&utm_medium=new-grad-nurse-list) | Omaha, NE |  | Dec 11 |
-| Nebraska Methodist Health System | [Summer Nurse Fellowship](https://nursingjobs.now/jobs/nebraska-methodist-health-system/summer-nurse-fellowship?utm_source=github&utm_medium=new-grad-nurse-list) | Methodist Hospital - Omaha, NE; Methodist Jennie Edmundson Hospital - Council Bluffs +3 more |  | Dec 9 |
+| Nebraska Methodist Health System | [Summer Nurse Fellowship](https://nursingjobs.now/jobs/nebraska-methodist-health-system/summer-nurse-fellowship?utm_source=github&utm_medium=new-grad-nurse-list) | Methodist Hospital - Omaha, NE; Methodist Jennie Edmundson Hospital - Council Bluffs, IA; Methodist Fremont Hospital - Fremont, NE; Methodist Women's Hospital - Omaha, NE |  | Dec 9 |
 | Great Plains Health | [New Grad Nurse - Surgery](https://nursingjobs.now/jobs/great-plains-health/new-grad-nurse-surgery?utm_source=github&utm_medium=new-grad-nurse-list) | North Platte, NE |  | Oct 21 |
 | Great Plains Health | [New Grad Nurse - Same Day Services](https://nursingjobs.now/jobs/great-plains-health/new-grad-nurse-same-day-services?utm_source=github&utm_medium=new-grad-nurse-list) | North Platte, NE |  | Oct 21 |
 | Great Plains Health | [New Grad Nurse - Med Surg](https://nursingjobs.now/jobs/great-plains-health/new-grad-nurse-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | North Platte, NE |  | Oct 21 |
