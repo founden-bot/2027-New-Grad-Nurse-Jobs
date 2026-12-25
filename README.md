@@ -54,6 +54,7 @@ The nearest 12 of 94. [Every date, with what each program asks](application-date
 ## Guides
 
 - [Nurse residency programs, hospital by hospital](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list)
+- [Compare 2027 new-grad sign-on bonuses & hospital clawbacks](https://nursingjobs.now/sign-on-bonus-comparison?track=new-grad-rn&utm_source=github&utm_medium=new-grad-nurse-list)
 - [New grad jobs that take an associate degree (ADN)](https://nursingjobs.now/adn-new-grad-nurse-jobs?utm_source=github&utm_medium=new-grad-nurse-list)
 - [Nurse interview questions, with answers](https://nursingjobs.now/nurse-interview-questions?utm_source=github&utm_medium=new-grad-nurse-list)
 - [Free NCLEX-RN practice questions with sourced answers](https://nursingjobs.now/nclex-practice-questions?utm_source=github&utm_medium=new-grad-nurse-list)
