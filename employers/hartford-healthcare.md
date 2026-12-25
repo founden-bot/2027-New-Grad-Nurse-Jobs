@@ -5,7 +5,7 @@ description: "30 open new grad nurse jobs and nurse residencies at Hartford Heal
 
 # Hartford HealthCare: new grad nurse jobs and nurse residencies (2027)
 
-**30 open, newest first. Updated Dec 24, 2026.**
+**30 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Hartford HealthCare on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/hartford-healthcare?utm_source=github&utm_medium=new-grad-nurse-list).
 

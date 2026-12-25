@@ -1,11 +1,11 @@
 ---
 title: "SSM Health: new grad nurse jobs and nurse residencies (2027)"
-description: "24 open new grad nurse jobs and nurse residencies at SSM Health. Updated every day."
+description: "23 open new grad nurse jobs and nurse residencies at SSM Health. Updated every day."
 ---
 
 # SSM Health: new grad nurse jobs and nurse residencies (2027)
 
-**24 open, newest first. Updated Dec 24, 2026.**
+**23 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [SSM Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/ssm-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -26,7 +26,6 @@ Read from its own job site. [SSM Health on NursingJobs.Now](https://nursingjobs.
 | SSM Health | [Graduate Nurse - Telemetry and Stroke](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-telemetry-and-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  | Nov 24 |
 | SSM Health | [Graduate Nurse - Stepdown](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  | Nov 24 |
 | SSM Health | [Graduate Nurse - Progressive Care Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Vernon, IL | $31.21 to $49.94/hr | Nov 24 |
-| SSM Health | [Graduate Nurse - Emergency Department](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Centralia, IL | $34.41 to $55.06/hr | Nov 24 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure - Intensive Care Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure-intensive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI |  | Nov 17 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure - Medical Surgical](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Janesville, WI and 1 more place |  | Nov 12 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure - Stepdown / Critical Care](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure-stepdown-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI |  | Oct 30 |

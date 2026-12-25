@@ -5,7 +5,7 @@ description: "24 open new grad nurse jobs and nurse residencies at Tenet Healthc
 
 # Tenet Healthcare: new grad nurse jobs and nurse residencies (2027)
 
-**24 open, newest first. Updated Dec 24, 2026.**
+**24 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Tenet Healthcare on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/tenet-healthcare?utm_source=github&utm_medium=new-grad-nurse-list).
 

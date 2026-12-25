@@ -5,7 +5,7 @@ description: "8 open new grad nurse jobs and nurse residencies at Adventist Heal
 
 # Adventist Health: new grad nurse jobs and nurse residencies (2027)
 
-**8 open, newest first. Updated Dec 24, 2026.**
+**8 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Adventist Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/adventist-health?utm_source=github&utm_medium=new-grad-nurse-list).
 

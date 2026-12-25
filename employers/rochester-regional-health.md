@@ -5,7 +5,7 @@ description: "18 open new grad nurse jobs and nurse residencies at Rochester Reg
 
 # Rochester Regional Health: new grad nurse jobs and nurse residencies (2027)
 
-**18 open, newest first. Updated Dec 24, 2026.**
+**18 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Rochester Regional Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/rochester-regional-health?utm_source=github&utm_medium=new-grad-nurse-list).
 

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Georgia (2027)"
-description: "61 open new grad nurse jobs and nurse residencies in Georgia, at Piedmont Healthcare, Advocate Health, Emory Healthcare and others. Updated every day."
+description: "60 open new grad nurse jobs and nurse residencies in Georgia, at Piedmont Healthcare, Advocate Health, Emory Healthcare and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Georgia (2027)
 
-**61 open at 16 employers, newest first. Updated Dec 24, 2026.**
+**60 open at 16 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/georgia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -37,7 +37,6 @@ Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nur
 | Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Critical Care](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | Dec 17 |
 | Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Acute Care](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | Dec 17 |
 | Children's Healthcare of Atlanta | [Nurse Residency Program, May 2027 New Grad RNs](https://nursingjobs.now/jobs/childrens-healthcare-of-atlanta/nurse-residency-program-may-2027-new-grad-rns?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | Dec 7 |
-| Fresenius Medical Care | [New Graduate Nurse - Dallas, GA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-dallas-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Dallas, GA |  | Nov 25 |
 | Upson Regional Medical Center | [RN Nurse Resident - January 2027 Residency](https://nursingjobs.now/jobs/upson-regional-medical-center/rn-nurse-resident-january-2027-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Thomaston, GA |  | Nov 16 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Warner Robins, GA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-warner-robins-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Warner Robins, GA |  | Nov 9 |
 | Wellstar Health System | [New Graduate Nurse - Registered Nurse (RN) Residency - Columbia County / Grovetown - All Specialties](https://nursingjobs.now/jobs/wellstar-health-system/new-graduate-nurse-registered-nurse-rn-residency-columbia-county-grovetown-all-specialties?utm_source=github&utm_medium=new-grad-nurse-list) | Grovetown, GA |  | Nov 4 |

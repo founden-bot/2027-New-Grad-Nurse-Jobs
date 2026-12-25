@@ -1,11 +1,11 @@
 ---
 title: "Cleveland Clinic: new grad nurse jobs and nurse residencies (2027)"
-description: "87 open new grad nurse jobs and nurse residencies at Cleveland Clinic. Updated every day."
+description: "86 open new grad nurse jobs and nurse residencies at Cleveland Clinic. Updated every day."
 ---
 
 # Cleveland Clinic: new grad nurse jobs and nurse residencies (2027)
 
-**87 open, newest first. Updated Dec 24, 2026.**
+**86 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Cleveland Clinic on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/cleveland-clinic?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -90,7 +90,6 @@ Read from its own job site. [Cleveland Clinic on NursingJobs.Now](https://nursin
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg and Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-and-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Dec 2 |
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg & Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH and 1 more place |  | Dec 2 |
 | Cleveland Clinic | [New Grad RN Resident – Urology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-urology?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Dec 1 |
-| Cleveland Clinic | [New Grad RN Resident - Med/Surg and Oncology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-and-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Dec 1 |
 | Cleveland Clinic | [New Grad RN Resident - Emergency Deparment](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-deparment?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Nov 30 |
 | Cleveland Clinic | [New Grad RN Resident - Neurosciences Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neurosciences-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Nov 27 |
 | Cleveland Clinic | [New Grad RN Resident – Float Pool](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Nov 23 |

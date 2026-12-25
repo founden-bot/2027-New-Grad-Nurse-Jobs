@@ -5,7 +5,7 @@ description: "21 open new grad nurse jobs and nurse residencies in New Hampshire
 
 # New grad nurse jobs and residencies in New Hampshire (2027)
 
-**21 open at 9 employers, newest first. Updated Dec 24, 2026.**
+**21 open at 9 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [New Hampshire on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-hampshire?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Oklahoma (2027)"
-description: "20 open new grad nurse jobs and nurse residencies in Oklahoma, at INTEGRIS Health, Mercy, Ardent Health and others. Updated every day."
+description: "19 open new grad nurse jobs and nurse residencies in Oklahoma, at INTEGRIS Health, Mercy, Ardent Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Oklahoma (2027)
 
-**20 open at 8 employers, newest first. Updated Dec 24, 2026.**
+**19 open at 8 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -24,7 +24,6 @@ Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nu
 | Mercy | [Nurse Resident - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-labor-birth-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  | Dec 2 |
 | INTEGRIS Health | [Nurse Resident - Winter Grad -Southwest Med Surg - Nights](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-southwest-med-surg-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  | Nov 23 |
 | Mercy | [New Grad RN – Med Surg / Nights](https://nursingjobs.now/jobs/mercy/new-grad-rn-med-surg-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Ada |  | Nov 12 |
-| INTEGRIS Health | [Nurse Resident - Winter Grad - Edmond Med Surg Full Time Nights](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-edmond-med-surg-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  | Nov 11 |
 | Stillwater Medical | [RN New Grads Apply Here](https://nursingjobs.now/jobs/stillwater-medical/rn-new-grads-apply-here?utm_source=github&utm_medium=new-grad-nurse-list) | Stillwater, OK |  | Nov 9 |
 | Saint Francis Health System | [New Grad Registered Nurse, RN - Float Pool](https://nursingjobs.now/jobs/saint-francis-health-system/new-grad-registered-nurse-rn-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Muskogee Campus - Hospital |  | Nov 4 |
 | Mercy | [RN - Medical Surgical (3 North) / New Grads Welcome / Nights / $5,000 Sign-On Bonus](https://nursingjobs.now/jobs/mercy/rn-medical-surgical-3-north-new-grads-welcome-nights-5-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Ada |  | Nov 2 |

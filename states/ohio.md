@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Ohio (2027)"
-description: "153 open new grad nurse jobs and nurse residencies in Ohio, at Cleveland Clinic, University Hospitals, Mercy Health (Ohio and Kentucky) and others. Updated every day."
+description: "152 open new grad nurse jobs and nurse residencies in Ohio, at Cleveland Clinic, University Hospitals, Mercy Health (Ohio and Kentucky) and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Ohio (2027)
 
-**153 open at 16 employers, newest first. Updated Dec 24, 2026.**
+**152 open at 16 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/ohio?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -113,7 +113,6 @@ Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursin
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg and Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-and-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Dec 2 |
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg & Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH and 1 more place |  | Dec 2 |
 | Cleveland Clinic | [New Grad RN Resident – Urology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-urology?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Dec 1 |
-| Cleveland Clinic | [New Grad RN Resident - Med/Surg and Oncology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-and-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Dec 1 |
 | University Hospitals | [New Grad RN (Med/Psych)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-med-psych?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Nov 30 |
 | TriHealth | [New Grad Nurse Residency Program RN - Good Samaritan Hospital](https://nursingjobs.now/jobs/trihealth/new-grad-nurse-residency-program-rn-good-samaritan-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Cincinnati, OH |  | Nov 30 |
 | TriHealth | [New Grad Nurse Residency Program RN - Bethesda North Hospital](https://nursingjobs.now/jobs/trihealth/new-grad-nurse-residency-program-rn-bethesda-north-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Montgomery, OH |  | Nov 30 |

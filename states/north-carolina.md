@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in North Carolina (2027)"
-description: "58 open new grad nurse jobs and nurse residencies in North Carolina, at BAYADA Home Health Care, LifePoint Health, Advocate Health and others. Updated every day."
+description: "55 open new grad nurse jobs and nurse residencies in North Carolina, at BAYADA Home Health Care, LifePoint Health, FirstHealth of the Carolinas and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in North Carolina (2027)
 
-**58 open at 18 employers, newest first. Updated Dec 24, 2026.**
+**55 open at 18 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -35,12 +35,10 @@ Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](http
 | LifePoint Health | [Registered Nurse (RN) New Graduate IMCU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-graduate-imcu?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  | Dec 4 |
 | Fresenius Medical Care | [New Graduate Nurse - Greensboro, NC](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-greensboro-nc?utm_source=github&utm_medium=new-grad-nurse-list) | Greensboro, NC |  | Dec 4 |
 | BAYADA Home Health Care | [Registered Nurse, New Graduate RN](https://nursingjobs.now/jobs/bayada/registered-nurse-new-graduate-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC 28205 | $28 to $32/hr | Dec 4 |
-| BAYADA Home Health Care | [RN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Cloud, MN 56301 and 4 more places | $26/hr | Dec 3 |
-| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 5 more places | $25 to $29/hr | Dec 3 |
 | Cone Health | [2027 Summer RN New Grad Residency](https://nursingjobs.now/jobs/cone-health/2027-summer-rn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Greensboro, NC |  | Dec 1 |
-| Fresenius Medical Care | [New Graduate Nurse - Four Oaks, NC](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-four-oaks-nc?utm_source=github&utm_medium=new-grad-nurse-list) | Four Oaks, NC |  | Nov 24 |
 | Advocate Health | [Registered Nurse (RN) - New Graduate - Hugh Chatham Adult Acute Care](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-graduate-hugh-chatham-adult-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Elkin, NC | $38.20 to $57.30/hr | Nov 24 |
-| Advocate Health | [New Graduate Registered Nurse (RN) Post Surgical Care 2](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-post-surgical-care-2?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, NC | $38.20 to $57.30/hr | Nov 19 |
+| BAYADA Home Health Care | [LPN, Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, NC 28304 and 2 more places | $25 to $29/hr | Nov 5 |
+| BAYADA Home Health Care | [RN, Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, NC 28301 and 1 more place | $26/hr | Nov 3 |
 | AdventHealth | [Nurse Residency AdventHealth Polk, NC](https://nursingjobs.now/jobs/adventhealth/nurse-residency-adventhealth-polk-nc?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, NC | $31.96 to $50.62/hr | Oct 30 |
 | Southeastern Health | [New Grad RN 2027](https://nursingjobs.now/jobs/southeastern-health/new-grad-rn-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Lumberton, NC |  | Oct 28 |
 | LifePoint Health | [Registered Nurse (RN), Psych - New Grad](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-psych-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Wilson, NC |  | Oct 21 |
@@ -55,7 +53,6 @@ Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](http
 | LifePoint Health | [Registered Nurse (RN) New Grad Nephrology Oncology](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-grad-nephrology-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  | Sep 19 |
 | FirstHealth of the Carolinas | [RN-New Grad -Medical Surgical](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/rn-new-grad-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Raeford, NC |  | Sep 18 |
 | Iredell Memorial Hospital | [Registered Nurse (RN) / New Graduates 2027](https://nursingjobs.now/jobs/iredell-memorial-hospital/registered-nurse-rn-new-graduates-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Statesville, NC |  | Sep 17 |
-| Advocate Health | [New Graduate Registered Nurse (RN) - Observation](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, NC | $38.20 to $57.30/hr | Sep 8 |
 | AdventHealth | [Hendersonville, NC Heritage Nurse Residency FALL](https://nursingjobs.now/jobs/adventhealth/hendersonville-nc-heritage-nurse-residency-fall?utm_source=github&utm_medium=new-grad-nurse-list) | Hendersonville, NC | $31.96 to $50.62/hr | Sep 6 |
 | FirstHealth of the Carolinas | [New Grad- RN ( December 2026)](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/new-grad-rn-december-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Pinehurst, NC |  | Sep 4 |
 | AdventHealth | [Nurse Residency AdventHealth Hendersonville North Carolina](https://nursingjobs.now/jobs/adventhealth/nurse-residency-adventhealth-hendersonville-north-carolina?utm_source=github&utm_medium=new-grad-nurse-list) | Hendersonville, NC | $31.96 to $50.62/hr | Sep 2 |

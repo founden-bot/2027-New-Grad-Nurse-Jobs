@@ -5,7 +5,7 @@ description: "32 open new grad nurse jobs and nurse residencies in New Jersey, a
 
 # New grad nurse jobs and residencies in New Jersey (2027)
 
-**32 open at 12 employers, newest first. Updated Dec 24, 2026.**
+**32 open at 12 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [New Jersey on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-jersey?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -22,7 +22,6 @@ Read from the hospitals' own job sites. [New Jersey on NursingJobs.Now](https://
 | Atlantic Health | [Atlantic Health Nurse Residency Program](https://nursingjobs.now/jobs/atlantic-health/atlantic-health-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Morristown, NJ | $43/hr | Dec 8 |
 | Valley Health System (New Jersey) | [Labor & Delivery RN Fellowship, Full Time Nights](https://nursingjobs.now/jobs/valley-health-system-nj/labor-delivery-rn-fellowship-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Paramus, NJ | $47.80 to $59.75/hr | Dec 3 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - Morristown, NJ](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-morristown-nj?utm_source=github&utm_medium=new-grad-nurse-list) | Morristown, NJ |  | Dec 3 |
-| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 5 more places | $25 to $29/hr | Dec 3 |
 | St. Luke's University Health Network | [Graduate Nurse & Registered Nurse Internship Opportunities - Warren Campus, NJ (Full Time)](https://nursingjobs.now/jobs/st-lukes-university-health-network/graduate-nurse-registered-nurse-internship-opportunities-warren-campus-nj-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Phillipsburg, NJ - 185 Roseberry St | $41.40 to $60.31/hr | Dec 2 |
 | United Surgical Partners International | [New Grad Registered Nurse - Lakewood, NJ](https://nursingjobs.now/jobs/united-surgical-partners-international/new-grad-registered-nurse-lakewood-nj?utm_source=github&utm_medium=new-grad-nurse-list) | Lakewood, NJ | $38.03/hr | Dec 1 |
 | BAYADA Home Health Care | [New Grad Registered Nurse - Homecare 1:1](https://nursingjobs.now/jobs/bayada/new-grad-registered-nurse-homecare-1-1?utm_source=github&utm_medium=new-grad-nurse-list) | Mays Landing, NJ 08330 | $30 to $32/hr | Nov 23 |
@@ -34,6 +33,7 @@ Read from the hospitals' own job sites. [New Jersey on NursingJobs.Now](https://
 | Care Options for Kids | [New Graduate Licensed Practical Nurse](https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-licensed-practical-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Laurel, NJ and 1 more place |  | Nov 5 |
 | Care Options for Kids | [New Graduate LPN](https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-lpn?utm_source=github&utm_medium=new-grad-nurse-list) | Freehold, NJ |  | Nov 5 |
 | Care Options for Kids | [New Grad Pediatric Nurse (RN) - Evening Shifts](https://nursingjobs.now/jobs/care-options-for-kids/new-grad-pediatric-nurse-rn-evening-shifts?utm_source=github&utm_medium=new-grad-nurse-list) | Neptune, NJ |  | Nov 5 |
+| BAYADA Home Health Care | [LPN, Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, NC 28304 and 2 more places | $25 to $29/hr | Nov 5 |
 | BAYADA Home Health Care | [Registered Nurse (RN) - New Grad Residency](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tinton Falls, NJ 07701 | $32/hr | Nov 3 |
 | BAYADA Home Health Care | [Licensed Practical Nurse- Full-Time New Grad Residency](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-full-time-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tinton Falls, NJ 07701 | $30/hr | Nov 3 |
 | BAYADA Home Health Care | [New Grad RN](https://nursingjobs.now/jobs/bayada/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Sewell, NJ 08080 and 1 more place | $30 to $32/hr | Oct 20 |

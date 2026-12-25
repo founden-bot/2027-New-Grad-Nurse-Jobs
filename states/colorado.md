@@ -5,7 +5,7 @@ description: "27 open new grad nurse jobs and nurse residencies in Colorado, at 
 
 # New grad nurse jobs and residencies in Colorado (2027)
 
-**27 open at 11 employers, newest first. Updated Dec 24, 2026.**
+**27 open at 11 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Colorado on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/colorado?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

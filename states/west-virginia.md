@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in West Virginia (2027)"
-description: "16 open new grad nurse jobs and nurse residencies in West Virginia, at WVU Medicine, Marshall Health Network. Updated every day."
+description: "17 open new grad nurse jobs and nurse residencies in West Virginia, at WVU Medicine, Marshall Health Network. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in West Virginia (2027)
 
-**16 open at 2 employers, newest first. Updated Dec 24, 2026.**
+**17 open at 2 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [West Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/west-virginia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -23,6 +23,7 @@ Read from the hospitals' own job sites. [West Virginia on NursingJobs.Now](https
 | WVU Medicine | [UHC-Graduate Nurse OR](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-or?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  | Nov 10 |
 | WVU Medicine | [UHC-Graduate Nurse-LPN Non Specific Unite](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-lpn-non-specific-unite?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  | Nov 4 |
 | WVU Medicine | [UHC Graduate Nurse Non Specific Unit](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-non-specific-unit?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  | Nov 4 |
+| WVU Medicine | [UHC- Graduate Nurse- Days-7 North](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-days-7-north?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  | Nov 3 |
 | WVU Medicine | [UHC - Graduate Nurse- Long Term Care (Nights)](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-long-term-care-nights?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  | Oct 27 |
 | WVU Medicine | [UHC-Graduate Nurse -6 North](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-6-north?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  | Oct 21 |
 | WVU Medicine | [UHC:Graduate Nurse (RN) Nights North](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-rn-nights-north?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  | Oct 16 |

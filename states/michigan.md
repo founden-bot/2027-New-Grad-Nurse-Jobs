@@ -5,7 +5,7 @@ description: "54 open new grad nurse jobs and nurse residencies in Michigan, at 
 
 # New grad nurse jobs and residencies in Michigan (2027)
 
-**54 open at 16 employers, newest first. Updated Dec 24, 2026.**
+**54 open at 16 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/michigan?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

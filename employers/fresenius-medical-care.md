@@ -1,11 +1,11 @@
 ---
 title: "Fresenius Medical Care: new grad nurse jobs and nurse residencies (2027)"
-description: "36 open new grad nurse jobs and nurse residencies at Fresenius Medical Care. Updated every day."
+description: "34 open new grad nurse jobs and nurse residencies at Fresenius Medical Care. Updated every day."
 ---
 
 # Fresenius Medical Care: new grad nurse jobs and nurse residencies (2027)
 
-**36 open, newest first. Updated Dec 24, 2026.**
+**34 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Fresenius Medical Care on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/fresenius-medical-care?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -42,8 +42,6 @@ Read from its own job site. [Fresenius Medical Care on NursingJobs.Now](https://
 | Fresenius Medical Care | [New Graduate Nurse - Georgetown, SC](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-georgetown-sc?utm_source=github&utm_medium=new-grad-nurse-list) | Georgetown, SC |  | Nov 25 |
 | Fresenius Medical Care | [New Graduate Nurse - Franklin, VA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-franklin-va?utm_source=github&utm_medium=new-grad-nurse-list) | Franklin, VA |  | Nov 25 |
 | Fresenius Medical Care | [New Graduate Nurse - Evansville, IN](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-evansville-in?utm_source=github&utm_medium=new-grad-nurse-list) | Evansville, IN |  | Nov 25 |
-| Fresenius Medical Care | [New Graduate Nurse - Dallas, GA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-dallas-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Dallas, GA |  | Nov 25 |
-| Fresenius Medical Care | [New Graduate Nurse - Four Oaks, NC](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-four-oaks-nc?utm_source=github&utm_medium=new-grad-nurse-list) | Four Oaks, NC |  | Nov 24 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Warner Robins, GA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-warner-robins-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Warner Robins, GA |  | Nov 9 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - St Petersburg, FL](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-st-petersburg-fl?utm_source=github&utm_medium=new-grad-nurse-list) | St Petersburg, FL |  | Nov 9 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Shreveport, LA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-shreveport-la?utm_source=github&utm_medium=new-grad-nurse-list) | Shreveport, LA |  | Nov 9 |

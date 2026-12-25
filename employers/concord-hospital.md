@@ -5,7 +5,7 @@ description: "5 open new grad nurse jobs and nurse residencies at Concord Hospit
 
 # Concord Hospital: new grad nurse jobs and nurse residencies (2027)
 
-**5 open, newest first. Updated Dec 24, 2026.**
+**5 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Concord Hospital on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/concord-hospital?utm_source=github&utm_medium=new-grad-nurse-list).
 

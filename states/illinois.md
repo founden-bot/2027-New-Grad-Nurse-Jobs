@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Illinois (2027)"
-description: "27 open new grad nurse jobs and nurse residencies in Illinois, at Ascension, OSF HealthCare, Endeavor Health and others. Updated every day."
+description: "26 open new grad nurse jobs and nurse residencies in Illinois, at Ascension, OSF HealthCare, Endeavor Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Illinois (2027)
 
-**27 open at 14 employers, newest first. Updated Dec 24, 2026.**
+**26 open at 14 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/illinois?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -28,7 +28,6 @@ Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nu
 | Ascension | [Registered Nurse Resident Cardiac Tele](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-cardiac-tele?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr | Dec 2 |
 | OSF HealthCare | [Registered Nurse RN May 2027 New Graduates](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-may-2027-new-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | PEORIA, IL | $40.80 to $53.70/hr | Nov 25 |
 | SSM Health | [Graduate Nurse - Progressive Care Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Vernon, IL | $31.21 to $49.94/hr | Nov 24 |
-| SSM Health | [Graduate Nurse - Emergency Department](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Centralia, IL | $34.41 to $55.06/hr | Nov 24 |
 | Endeavor Health | [RN Resident-Rot- LOH Nursing Admin](https://nursingjobs.now/jobs/endeavor-health/rn-resident-rot-loh-nursing-admin?utm_source=github&utm_medium=new-grad-nurse-list) | LOH Naperville Main Hospital | $37.25 to $57.74/hr | Nov 19 |
 | Advocate Health | [Registered Nurse (RN) NEW GRAD M/S Float DEC GRADS](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-grad-m-s-float-dec-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Libertyville, IL | $38.20 to $57.30/hr | Nov 4 |
 | BJC HealthCare | [New Graduate Nurse at Memorial Hospital Belleville - Shiloh](https://nursingjobs.now/jobs/bjc-healthcare/new-graduate-nurse-at-memorial-hospital-belleville-shiloh?utm_source=github&utm_medium=new-grad-nurse-list) | Belleville, IL | $32 to $48.28/hr | Oct 28 |

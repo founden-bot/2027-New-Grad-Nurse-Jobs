@@ -5,7 +5,7 @@ description: "136 open new grad nurse jobs and nurse residencies in Missouri, at
 
 # New grad nurse jobs and residencies in Missouri (2027)
 
-**136 open at 20 employers, newest first. Updated Dec 24, 2026.**
+**136 open at 20 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Missouri on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/missouri?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

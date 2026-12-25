@@ -1,11 +1,11 @@
 ---
 title: "Advocate Health: new grad nurse jobs and nurse residencies (2027)"
-description: "39 open new grad nurse jobs and nurse residencies at Advocate Health. Updated every day."
+description: "37 open new grad nurse jobs and nurse residencies at Advocate Health. Updated every day."
 ---
 
 # Advocate Health: new grad nurse jobs and nurse residencies (2027)
 
-**39 open, newest first. Updated Dec 24, 2026.**
+**37 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Advocate Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/advocate-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -18,7 +18,6 @@ Read from its own job site. [Advocate Health on NursingJobs.Now](https://nursing
 | Advocate Health | [New Grad Registered Nurse (RN - Post Surgical](https://nursingjobs.now/jobs/advocate-health/new-grad-registered-nurse-rn-post-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr | Dec 9 |
 | Advocate Health | [New Graduate Registered Nurse (RN) - Med/Surg](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Oconomowoc, WI | $38.20 to $57.30/hr | Dec 2 |
 | Advocate Health | [Registered Nurse (RN) - New Graduate - Hugh Chatham Adult Acute Care](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-graduate-hugh-chatham-adult-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Elkin, NC | $38.20 to $57.30/hr | Nov 24 |
-| Advocate Health | [New Graduate Registered Nurse (RN) Post Surgical Care 2](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-post-surgical-care-2?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, NC | $38.20 to $57.30/hr | Nov 19 |
 | Advocate Health | [New Graduate Registered Nurse (RN) - Progressive Care Unit](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Grafton, WI | $38.20 to $57.30/hr | Nov 13 |
 | Advocate Health | [Registered Nurse (RN) NEW GRAD M/S Float DEC GRADS](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-grad-m-s-float-dec-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Libertyville, IL | $38.20 to $57.30/hr | Nov 4 |
 | Advocate Health | [New Graduate Registered Nurse (RN) - MS1 General Surgical Unit](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-ms1-general-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Grafton, WI | $38.20 to $57.30/hr | Oct 31 |
@@ -30,7 +29,6 @@ Read from its own job site. [Advocate Health on NursingJobs.Now](https://nursing
 | Advocate Health | [New Graduate Registered Nurse (RN), Intensive Care Unit (ICU)](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-intensive-care-unit-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Green Bay, WI | $38.20 to $57.30/hr | Sep 21 |
 | Advocate Health | [New Graduate Registered Nurse (RN), Emergency Department (ED)](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-emergency-department-ed?utm_source=github&utm_medium=new-grad-nurse-list) | Two Rivers, WI | $38.20 to $57.30/hr | Sep 21 |
 | Advocate Health | [New Grad Registered Nurse (RN) - Med Surg Tele](https://nursingjobs.now/jobs/advocate-health/new-grad-registered-nurse-rn-med-surg-tele?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr | Sep 18 |
-| Advocate Health | [New Graduate Registered Nurse (RN) - Observation](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, NC | $38.20 to $57.30/hr | Sep 8 |
 | Advocate Health | [New Graduate Registered Nurse (RN) / Rehab Hospital Unit 1 & 2](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-rehab-hospital-unit-1-2?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr | Aug 29 |
 | Advocate Health | [New Graduate Registered Nurse (RN) / Level 1 Trauma Emergency Department (ER)](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-level-1-trauma-emergency-department-er?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr | Aug 29 |
 | Advocate Health | [New Graduate Registered Nurse (RN) / Critical Care Unit (CCU)](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-critical-care-unit-ccu?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr | Aug 29 |

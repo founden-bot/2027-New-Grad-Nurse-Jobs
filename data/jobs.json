@@ -1,7 +1,7 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "jobs": [
   {
    "hospital": "University of Maryland Medical System",
@@ -863,6 +863,7 @@
    "places": [
     "Tupelo - Women's Center",
     "NMMC - Tupelo",
+    "Tupelo - North MS Health Services",
     "NMMC - Tupelo Emergency Services",
     "Amory Gilmore Medical Center",
     "Baldwyn - Nursing Facility"
@@ -2402,7 +2403,7 @@
     "high": 45
    },
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-01-21",
    "posted": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-operating-room-wynnewood-pa?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -3527,7 +3528,7 @@
    ],
    "pay_per_hour": null,
    "start": "Summer 2027",
-   "apply_by": null,
+   "apply_by": "2027-01-15",
    "posted": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-women-s-services?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -3542,7 +3543,7 @@
    ],
    "pay_per_hour": null,
    "start": "Summer 2027",
-   "apply_by": null,
+   "apply_by": "2027-01-15",
    "posted": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-operating-room?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -3557,7 +3558,7 @@
    ],
    "pay_per_hour": null,
    "start": "Summer 2027",
-   "apply_by": null,
+   "apply_by": "2027-01-15",
    "posted": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-oncology?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -3572,7 +3573,7 @@
    ],
    "pay_per_hour": null,
    "start": "Summer 2027",
-   "apply_by": null,
+   "apply_by": "2027-01-15",
    "posted": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-emergency-services?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -3587,7 +3588,7 @@
    ],
    "pay_per_hour": null,
    "start": "Summer 2027",
-   "apply_by": null,
+   "apply_by": "2027-01-15",
    "posted": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-critical-care?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -3602,7 +3603,7 @@
    ],
    "pay_per_hour": null,
    "start": "Summer 2027",
-   "apply_by": null,
+   "apply_by": "2027-01-15",
    "posted": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-acute-care?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -6354,7 +6355,7 @@
    ],
    "pay_per_hour": null,
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-02-10",
    "posted": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/nebraska-methodist-health-system/summer-nurse-fellowship?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -7226,7 +7227,7 @@
    ],
    "pay_per_hour": null,
    "start": "March 2027",
-   "apply_by": null,
+   "apply_by": "2027-01-15",
    "posted": "2026-12-07",
    "url": "https://nursingjobs.now/jobs/umass-memorial-health/umass-memorial-medical-center-rn-new-graduate-residency-program-march-2027?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -8272,128 +8273,6 @@
    "url": "https://nursingjobs.now/jobs/banner-health/rn-new-graduate-neurology-pcu?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "BAYADA Home Health Care",
-   "title": "Registered Nurse | RN New Grad Residency | St. Paul",
-   "places": [
-    "Saint Paul, MN 55102"
-   ],
-   "states": [
-    "MN"
-   ],
-   "pay_per_hour": {
-    "low": 35,
-    "high": 37
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/bayada/registered-nurse-rn-new-grad-residency-st-paul?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "BAYADA Home Health Care",
-   "title": "RN Nurse Residency Program | New Grad | Minneapolis",
-   "places": [
-    "Minneapolis, MN 55402"
-   ],
-   "states": [
-    "MN"
-   ],
-   "pay_per_hour": {
-    "low": 35,
-    "high": 37
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program-new-grad-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "BAYADA Home Health Care",
-   "title": "RN Nurse Residency Program",
-   "places": [
-    "Saint Cloud, MN 56301",
-    "Moorhead, MN 56560",
-    "Duluth, MN 55802",
-    "Fayetteville, NC 28301",
-    "Carbondale, PA 18407"
-   ],
-   "states": [
-    "MN",
-    "NC",
-    "PA"
-   ],
-   "pay_per_hour": {
-    "low": 26,
-    "high": 26
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "BAYADA Home Health Care",
-   "title": "New Graduate LPN | Nurse Residency Program | St. Paul",
-   "places": [
-    "Saint Paul, MN 55102"
-   ],
-   "states": [
-    "MN"
-   ],
-   "pay_per_hour": {
-    "low": 25,
-    "high": 27
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/bayada/new-graduate-lpn-nurse-residency-program-st-paul?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "BAYADA Home Health Care",
-   "title": "New Grad LPN - Nurse Residency in Minneapolis",
-   "places": [
-    "Minneapolis, MN 55401"
-   ],
-   "states": [
-    "MN"
-   ],
-   "pay_per_hour": {
-    "low": 25,
-    "high": 27
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/bayada/new-grad-lpn-nurse-residency-in-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "BAYADA Home Health Care",
-   "title": "LPN Nurse Residency Program",
-   "places": [
-    "Duluth, MN 55802",
-    "Saint Cloud, MN 56301",
-    "Moorhead, MN 56560",
-    "Fayetteville, NC 28304",
-    "Newfield, NJ 08344",
-    "State College, PA 16801"
-   ],
-   "states": [
-    "MN",
-    "NC",
-    "NJ",
-    "PA"
-   ],
-   "pay_per_hour": {
-    "low": 25,
-    "high": 29
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "University Hospitals",
    "title": "Registered Nurse (RN) Medical Oncology (New Grad)",
    "places": [
@@ -9180,7 +9059,7 @@
     "high": 45
    },
    "start": null,
-   "apply_by": null,
+   "apply_by": "2026-12-31",
    "posted": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-nurse-graduates-all-main-line-health-hospitals-bryn-mawr-pa?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -9228,21 +9107,6 @@
    "apply_by": null,
    "posted": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-urology?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident - Med/Surg and Oncology",
-   "places": [
-    "Cleveland, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-01",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-and-oncology?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Carilion Clinic",
@@ -9917,21 +9781,6 @@
    "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-evansville-in?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Fresenius Medical Care",
-   "title": "New Graduate Nurse - Dallas, GA",
-   "places": [
-    "Dallas, GA"
-   ],
-   "states": [
-    "GA"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-dallas-ga?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Finger Lakes Health",
    "title": "RN New Grad Residency Program February 2027 Med/Surg III North",
    "places": [
@@ -10169,24 +10018,6 @@
    "url": "https://nursingjobs.now/jobs/ssm-health/graduate-nurse-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "SSM Health",
-   "title": "Graduate Nurse - Emergency Department",
-   "places": [
-    "Centralia, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay_per_hour": {
-    "low": 34.41,
-    "high": 55.06
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-24",
-   "url": "https://nursingjobs.now/jobs/ssm-health/graduate-nurse-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Orlando Health",
    "title": "Nurse Resident- South Lake Hospital- MedSurg- Days",
    "places": [
@@ -10305,21 +10136,6 @@
    "apply_by": null,
    "posted": "2026-11-24",
    "url": "https://nursingjobs.now/jobs/halifax-health/rn-resident-halifax-behavioral-services-child-adolescents?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Fresenius Medical Care",
-   "title": "New Graduate Nurse - Four Oaks, NC",
-   "places": [
-    "Four Oaks, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-24",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-four-oaks-nc?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Centra Health",
@@ -11188,24 +11004,6 @@
    "apply_by": null,
    "posted": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/baptist-health-kentucky/new-graduate-registered-nurse-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Advocate Health",
-   "title": "New Graduate Registered Nurse (RN) Post Surgical Care 2",
-   "places": [
-    "Concord, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "pay_per_hour": {
-    "low": 38.2,
-    "high": 57.3
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-19",
-   "url": "https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-post-surgical-care-2?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Western Missouri Medical Center",
@@ -12105,21 +11903,6 @@
    "url": "https://nursingjobs.now/jobs/kaweah-health/registered-nurse-acute-psych-various-shifts-sign-on-bonus-up-to-10k-and-relocation?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "INTEGRIS Health",
-   "title": "Nurse Resident - Winter Grad - Edmond Med Surg Full Time Nights",
-   "places": [
-    "Oklahoma City, OK"
-   ],
-   "states": [
-    "OK"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-11",
-   "url": "https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-edmond-med-surg-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Centra Health",
    "title": "2026 DECEMBER RN NEW GRAD ONLY-BMH Med Surg-PT/7a-7p",
    "places": [
@@ -12981,24 +12764,6 @@
    "url": "https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-d4-orthopedics-ft-days?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "MultiCare Health System",
-   "title": "RN Resident /Fellow Valley Spokane L&D February 22nd cohort",
-   "places": [
-    "Spokane Valley, Washington"
-   ],
-   "states": [
-    "WA"
-   ],
-   "pay_per_hour": {
-    "low": 43.85,
-    "high": 80.58
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-09",
-   "url": "https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-valley-spokane-l-d-february-22nd-cohort?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Inova",
    "title": "Registered Nurse Fellow (RN) Cardiac Telemetry",
    "places": [
@@ -13422,24 +13187,6 @@
   },
   {
    "hospital": "GBMC HealthCare",
-   "title": "Unit 58 Post-Surgery Ortho/Neurosurgery & ENT New Graduate Registered Nurse 1 - 7p-730a $7,500 SIGN-ON BONUS!",
-   "places": [
-    "GBMC Hospital"
-   ],
-   "states": [
-    "MD"
-   ],
-   "pay_per_hour": {
-    "low": 32.18,
-    "high": 49.46
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-05",
-   "url": "https://nursingjobs.now/jobs/gbmc-healthcare/unit-58-post-surgery-ortho-neurosurgery-ent-new-graduate-registered-nurse-1-7p-730a-7-500?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "GBMC HealthCare",
    "title": "Unit 42 (Medicine/Telemetry/Oncology), New Graduate Registered Nurse 1 - Nightshift (7pm-7:30am) with $5,000 SIGN-ON BONUS!",
    "places": [
     "GBMC Hospital"
@@ -13692,6 +13439,28 @@
    "url": "https://nursingjobs.now/jobs/calvert-health-system/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "BAYADA Home Health Care",
+   "title": "LPN, Nurse Residency Program",
+   "places": [
+    "Fayetteville, NC 28304",
+    "Newfield, NJ 08344",
+    "State College, PA 16801"
+   ],
+   "states": [
+    "NC",
+    "NJ",
+    "PA"
+   ],
+   "pay_per_hour": {
+    "low": 25,
+    "high": 29
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-05",
+   "url": "https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Wellstar Health System",
    "title": "New Graduate Nurse - Registered Nurse (RN) Residency - Columbia County / Grovetown - All Specialties",
    "places": [
@@ -13938,6 +13707,21 @@
    "url": "https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-grad-m-s-float-dec-grads?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "WVU Medicine",
+   "title": "UHC- Graduate Nurse- Days-7 North",
+   "places": [
+    "United Hospital Center (UHC)"
+   ],
+   "states": [
+    "WV"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-03",
+   "url": "https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-days-7-north?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "University Hospitals",
    "title": "Registered Nurse (RN) Surgical Oncology / MICU Stepdown (New Grad)",
    "places": [
@@ -14107,6 +13891,26 @@
    "apply_by": null,
    "posted": "2026-11-03",
    "url": "https://nursingjobs.now/jobs/bayada/registered-nurse-rn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "BAYADA Home Health Care",
+   "title": "RN, Nurse Residency Program",
+   "places": [
+    "Fayetteville, NC 28301",
+    "Carbondale, PA 18407"
+   ],
+   "states": [
+    "NC",
+    "PA"
+   ],
+   "pay_per_hour": {
+    "low": 26,
+    "high": 26
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-03",
+   "url": "https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "BAYADA Home Health Care",
@@ -15892,7 +15696,7 @@
    ],
    "pay_per_hour": null,
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-01-08",
    "posted": "2026-10-08",
    "url": "https://nursingjobs.now/jobs/trinity-health/new-graduate-nurse-nurse-opportunity?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -18328,24 +18132,6 @@
    "apply_by": null,
    "posted": "2026-09-09",
    "url": "https://nursingjobs.now/jobs/iu-health/clinical-nurse-resident-rn-new-upcoming-grads?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Advocate Health",
-   "title": "New Graduate Registered Nurse (RN) - Observation",
-   "places": [
-    "Concord, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "pay_per_hour": {
-    "low": 38.2,
-    "high": 57.3
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-09-08",
-   "url": "https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-observation?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "UPMC",
@@ -21985,231 +21771,6 @@
    "apply_by": null,
    "posted": "2026-05-22",
    "url": "https://nursingjobs.now/jobs/scionhealth/rn-float-pool-ft-nights-new-grads-welcome-watertown-wi?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad RN CCU ICU South Aug - Dec Grad",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-rn-ccu-icu-south-aug-dec-grad?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad RN - IMCU P3 North Aug-Dec Grad",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-rn-imcu-p3-north-aug-dec-grad?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad RN - Cath lab - Aug-Dec Grad",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-rn-cath-lab-aug-dec-grad?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad Aug-Dec RN, J8 Orthopedics- North",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-j8-orthopedics-north?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad Aug-Dec RN, Gen Surg-Med Surg - South",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-gen-surg-med-surg-south?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad Aug-Dec RN C7 PCU/Tele - North",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-c7-pcu-tele-north?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad Aug-Dec RN C3 CVPCU - North",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-c3-cvpcu-north?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad Aug- Dec RN P6 Surgical, North",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-p6-surgical-north?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad Aug- Dec RN P5 Neuro/Tele - North",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-p5-neuro-tele-north?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad Aug- Dec RN C6 PCU/Tele - North",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-c6-pcu-tele-north?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad Aug- Dec RN A5 Observation - North",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-a5-observation-north?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad Aug- Dec RN - PCU/Tele - South",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-pcu-tele-south?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad Aug- Dec RN - Med/ Tele 2E - South",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-med-tele-2e-south?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad Aug- Dec RN - A4 Med/Tele - North",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-a4-med-tele-north?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hendrick Medical Center",
-   "title": "New Grad Aug - Dec RN P7 PCU/Tele - North",
-   "places": [
-    "Abilene, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-p7-pcu-tele-north?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Sanford Health",

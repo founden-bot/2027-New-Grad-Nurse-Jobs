@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Minnesota (2027)"
-description: "20 open new grad nurse jobs and nurse residencies in Minnesota, at BAYADA Home Health Care, Essentia Health, Fairview Health Services and others. Updated every day."
+description: "14 open new grad nurse jobs and nurse residencies in Minnesota, at Essentia Health, Fairview Health Services, Sanford Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Minnesota (2027)
 
-**20 open at 8 employers, newest first. Updated Dec 24, 2026.**
+**14 open at 7 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Minnesota on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/minnesota?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -17,12 +17,6 @@ Read from the hospitals' own job sites. [Minnesota on NursingJobs.Now](https://n
 | Fairview Health Services | [RN Outpatient Observation (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-outpatient-observation-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr | Dec 14 |
 | Fairview Health Services | [RN Med/Surg Float Pool (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-med-surg-float-pool-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr | Dec 14 |
 | Fairview Health Services | [RN Heart Center (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-heart-center-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr | Dec 11 |
-| BAYADA Home Health Care | [Registered Nurse / RN New Grad Residency / St. Paul](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-new-grad-residency-st-paul?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Paul, MN 55102 | $35 to $37/hr | Dec 3 |
-| BAYADA Home Health Care | [RN Nurse Residency Program / New Grad / Minneapolis](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program-new-grad-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN 55402 | $35 to $37/hr | Dec 3 |
-| BAYADA Home Health Care | [RN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Cloud, MN 56301 and 4 more places | $26/hr | Dec 3 |
-| BAYADA Home Health Care | [New Graduate LPN / Nurse Residency Program / St. Paul](https://nursingjobs.now/jobs/bayada/new-graduate-lpn-nurse-residency-program-st-paul?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Paul, MN 55102 | $25 to $27/hr | Dec 3 |
-| BAYADA Home Health Care | [New Grad LPN - Nurse Residency in Minneapolis](https://nursingjobs.now/jobs/bayada/new-grad-lpn-nurse-residency-in-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN 55401 | $25 to $27/hr | Dec 3 |
-| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 5 more places | $25 to $29/hr | Dec 3 |
 | Essentia Health | [RN - New Grad Nurse Resident - Duluth, MN](https://nursingjobs.now/jobs/essentia-health/rn-new-grad-nurse-resident-duluth-mn?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN |  | Nov 17 |
 | Essentia Health | [New Grad Registered Nurse - Nurse Resident - Brainerd, MN](https://nursingjobs.now/jobs/essentia-health/new-grad-registered-nurse-nurse-resident-brainerd-mn?utm_source=github&utm_medium=new-grad-nurse-list) | Brainerd, MN |  | Nov 3 |
 | Allina Health | [RN New Graduate](https://nursingjobs.now/jobs/allina-health/rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN | $44.64/hr | Oct 6 |

@@ -5,7 +5,7 @@ description: "5 open new grad nurse jobs and nurse residencies at CoxHealth. Upd
 
 # CoxHealth: new grad nurse jobs and nurse residencies (2027)
 
-**5 open, newest first. Updated Dec 24, 2026.**
+**5 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [CoxHealth on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/coxhealth?utm_source=github&utm_medium=new-grad-nurse-list).
 

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Texas (2027)"
-description: "52 open new grad nurse jobs and nurse residencies in Texas, at Hendrick Medical Center, Tenet Healthcare, Ascension and others. Updated every day."
+description: "37 open new grad nurse jobs and nurse residencies in Texas, at Tenet Healthcare, Ascension, Ardent Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Texas (2027)
 
-**52 open at 13 employers, newest first. Updated Dec 24, 2026.**
+**37 open at 12 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/texas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -44,21 +44,6 @@ Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursi
 | Ardent Health | [New Grad RN Nurse Residency / Fall 2026](https://nursingjobs.now/jobs/ardent-health/new-grad-rn-nurse-residency-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | TULSA, OK and 1 more place |  | Sep 1 |
 | Ardent Health | [Graduate Nurse / GN BSA Fall/Winter 2026](https://nursingjobs.now/jobs/ardent-health/graduate-nurse-gn-bsa-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Amarillo, TX |  | Aug 5 |
 | Ardent Health | [Graduate Nurse / GN Med Surg](https://nursingjobs.now/jobs/ardent-health/graduate-nurse-gn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Amarillo, TX |  | Jul 28 |
-| Hendrick Medical Center | [New Grad RN CCU ICU South Aug - Dec Grad](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-rn-ccu-icu-south-aug-dec-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
-| Hendrick Medical Center | [New Grad RN - IMCU P3 North Aug-Dec Grad](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-rn-imcu-p3-north-aug-dec-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
-| Hendrick Medical Center | [New Grad RN - Cath lab - Aug-Dec Grad](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-rn-cath-lab-aug-dec-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
-| Hendrick Medical Center | [New Grad Aug-Dec RN, J8 Orthopedics- North](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-j8-orthopedics-north?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
-| Hendrick Medical Center | [New Grad Aug-Dec RN, Gen Surg-Med Surg - South](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-gen-surg-med-surg-south?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
-| Hendrick Medical Center | [New Grad Aug-Dec RN C7 PCU/Tele - North](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-c7-pcu-tele-north?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
-| Hendrick Medical Center | [New Grad Aug-Dec RN C3 CVPCU - North](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-c3-cvpcu-north?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
-| Hendrick Medical Center | [New Grad Aug- Dec RN P6 Surgical, North](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-p6-surgical-north?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
-| Hendrick Medical Center | [New Grad Aug- Dec RN P5 Neuro/Tele - North](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-p5-neuro-tele-north?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
-| Hendrick Medical Center | [New Grad Aug- Dec RN C6 PCU/Tele - North](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-c6-pcu-tele-north?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
-| Hendrick Medical Center | [New Grad Aug- Dec RN A5 Observation - North](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-a5-observation-north?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
-| Hendrick Medical Center | [New Grad Aug- Dec RN - PCU/Tele - South](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-pcu-tele-south?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
-| Hendrick Medical Center | [New Grad Aug- Dec RN - Med/ Tele 2E - South](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-med-tele-2e-south?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
-| Hendrick Medical Center | [New Grad Aug- Dec RN - A4 Med/Tele - North](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-a4-med-tele-north?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
-| Hendrick Medical Center | [New Grad Aug - Dec RN P7 PCU/Tele - North](https://nursingjobs.now/jobs/hendrick-medical-center/new-grad-aug-dec-rn-p7-pcu-tele-north?utm_source=github&utm_medium=new-grad-nurse-list) | Abilene, TX |  | May 22 |
 | Tenet Healthcare | [Registered Nurse New Graduate - Resolute Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-resolute-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | New Braunfels, TX |  | Feb 17, 2026 |
 | Tenet Healthcare | [Registered Nurse New Graduate - Westover Hills Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-westover-hills-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Apr 18, 2025 |
 | Tenet Healthcare | [Registered Nurse New Graduate - St. Luke's Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-st-luke-s-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Apr 4, 2025 |

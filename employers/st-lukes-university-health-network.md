@@ -5,7 +5,7 @@ description: "10 open new grad nurse jobs and nurse residencies at St. Luke's Un
 
 # St. Luke's University Health Network: new grad nurse jobs and nurse residencies (2027)
 
-**10 open, newest first. Updated Dec 24, 2026.**
+**10 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [St. Luke's University Health Network on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/st-lukes-university-health-network?utm_source=github&utm_medium=new-grad-nurse-list).
 

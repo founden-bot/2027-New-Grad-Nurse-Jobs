@@ -5,7 +5,7 @@ description: "16 open new grad nurse jobs and nurse residencies at Ascension. Up
 
 # Ascension: new grad nurse jobs and nurse residencies (2027)
 
-**16 open, newest first. Updated Dec 24, 2026.**
+**16 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/ascension?utm_source=github&utm_medium=new-grad-nurse-list).
 

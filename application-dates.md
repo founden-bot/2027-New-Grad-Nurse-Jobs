@@ -1,11 +1,11 @@
 ---
 title: "Nurse Residency Application Dates 2027"
-description: "When Kaiser Permanente, AdventHealth, Providence and others take applications: 88 windows with first day, last day and start date."
+description: "When Kaiser Permanente, AdventHealth, Providence and others take applications: 94 windows with first day, last day and start date."
 ---
 
 # Nurse Residency Application Dates 2027
 
-**88 application windows at 41 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 25, 2026.**
+**94 application windows at 46 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 25, 2026.**
 
 The shortest is open for a single day. Confirm the day and the hour on the hospital's own page before you count on it.
 
@@ -17,11 +17,17 @@ Dates that hospitals publish later come into your calendar by themselves if you 
 
 ## Open now
 
+- **[Main Line Health](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-nurse-graduates-all-main-line-health-hospitals-bryn-mawr-pa?utm_source=github&utm_medium=new-grad-nurse-list)**, Bryn Mawr, PA: By Dec 31, 2026. Nurse Residency Program / Nurse Graduates - All Main Line Health Hospitals - Bryn Mawr, PA
 - **[VA Altoona](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Altoona, PA: By Dec 31, 2026. Starts March 1, 2027. For new BSN graduates. A year of paid training, all of it protected learning time.
 - **[VA Southern Nevada](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Las Vegas, NV: By Dec 31, 2026. Starts late July 2027. The whole application must arrive by 5 p.m. For US citizens with a BSN or entry-level MSN and a GPA of 3.0.
+- **[Trinity Health](https://nursingjobs.now/jobs/trinity-health/new-graduate-nurse-nurse-opportunity?utm_source=github&utm_medium=new-grad-nurse-list)**, Athens, GA: By Jan 8, 2027. New Graduate Nurse Nurse Opportunity
+- **[Emory Healthcare](https://nursingjobs.now/nurse-residency-programs/emory-healthcare?utm_source=github&utm_medium=new-grad-nurse-list)**, Atlanta, GA: By Jan 15, 2027. Starts Summer 2027. 6 open jobs close on this day.
+- **[UMass Memorial Health](https://nursingjobs.now/jobs/umass-memorial-health/umass-memorial-medical-center-rn-new-graduate-residency-program-march-2027?utm_source=github&utm_medium=new-grad-nurse-list)**, Worcester, MA and 1 more: By Jan 15, 2027. Starts March 2027. UMass Memorial Medical Center -RN New Graduate Residency Program- March 2027
+- **[Main Line Health](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-operating-room-wynnewood-pa?utm_source=github&utm_medium=new-grad-nurse-list)**, Wynnewood, PA: By Jan 21, 2027. Nurse Residency Program / Operating Room - Wynnewood, PA
 - **[VA Salt Lake City](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Salt Lake City, UT: By Jan 29, 2027. Starts March 22, 2027. Five places, for BSN graduates. Applications are read as they arrive and can close before this day.
 - **[AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list)**, Daytona Beach area and Tavares, FL: Open now, until Feb 5, 2027. Starts January or March 2027. For Daytona Beach, DeLand, New Smyrna Beach, Palm Coast, Fish Memorial and Waterman.
 - **[AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list)**, Ocala, FL: Open now, until Feb 5, 2027. Starts February or March 2027. Apply by January 8 to start in February, by February 5 to start in March.
+- **[Nebraska Methodist Health System](https://nursingjobs.now/jobs/nebraska-methodist-health-system/summer-nurse-fellowship?utm_source=github&utm_medium=new-grad-nurse-list)**, Omaha, NE and 2 more: By Feb 10, 2027. Summer Nurse Fellowship
 - **[VA Madison](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Madison, WI: By Feb 19, 2027. Starts August 23, 2027. For spring graduates with a BSN or direct-entry MSN. For US citizens.
 - **[VA Boise](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Boise, ID: By Feb 26, 2027. Starts July 25, 2027. For BSN and entry-level MSN graduates with a GPA of 3.0 or higher, in their first RN role. For US citizens.
 - **[AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list)**, Tampa Bay area and west Florida: Open now, until Mar 15, 2027. Starts April 19, May 17 or June 28, 2027. For Tampa, Wesley Chapel, North Pinellas, Riverview, Zephyrhills, Dade City, Sebring, Lake Wales and Port Charlotte, among others.
