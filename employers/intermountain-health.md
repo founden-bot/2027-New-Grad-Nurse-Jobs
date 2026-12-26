@@ -1,11 +1,11 @@
 ---
 title: "Intermountain Health: new grad nurse jobs and nurse residencies (2027)"
-description: "20 open new grad nurse jobs and nurse residencies at Intermountain Health. Updated every day."
+description: "16 open new grad nurse jobs and nurse residencies at Intermountain Health. Updated every day."
 ---
 
 # Intermountain Health: new grad nurse jobs and nurse residencies (2027)
 
-**20 open, newest first. Updated Dec 25, 2026.**
+**16 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own job site. [Intermountain Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/intermountain-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -13,11 +13,7 @@ Read from its own job site. [Intermountain Health on NursingJobs.Now](https://nu
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Intermountain Health | [Registered Nurse New Graduate Medical Oncology](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-medical-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Intermountain Medical Center | $32.27/hr | Dec 22 |
-| Intermountain Health | [Registered Nurse New Graduate Endoscopy](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-endoscopy?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Intermountain Medical Center | $32.27/hr | Dec 22 |
-| Intermountain Health | [Registered Nurse New Graduate Labor and Delivery](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-labor-and-delivery?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Riverton Hospital | $32.27/hr | Dec 21 |
 | Intermountain Health | [New Graduate RN Surgical](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr | Dec 21 |
-| Intermountain Health | [New Grad Registered Nurse ICU](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Cedar City Hospital | $32.27/hr | Dec 18 |
 | Intermountain Health | [Resource Pool New Grad RNs](https://nursingjobs.now/jobs/intermountain-health/resource-pool-new-grad-rns?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr | Dec 17 |
 | Intermountain Health | [New Grad RN Acuity Adaptable](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-acuity-adaptable?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Lutheran Hospital | $37.45 to $57.29/hr | Dec 15 |
 | Intermountain Health | [Perioperative Services Registered Nurse NEW GRAD](https://nursingjobs.now/jobs/intermountain-health/perioperative-services-registered-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Joseph Hospital | $37.45 to $57.29/hr | Dec 8 |

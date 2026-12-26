@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in North Carolina (2027)"
-description: "55 open new grad nurse jobs and nurse residencies in North Carolina, at BAYADA Home Health Care, LifePoint Health, FirstHealth of the Carolinas and others. Updated every day."
+description: "56 open new grad nurse jobs and nurse residencies in North Carolina, at BAYADA Home Health Care, LifePoint Health, FirstHealth of the Carolinas and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in North Carolina (2027)
 
-**55 open at 18 employers, newest first. Updated Dec 25, 2026.**
+**56 open at 19 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -39,6 +39,7 @@ Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](http
 | BAYADA Home Health Care | [Registered Nurse, New Graduate RN](https://nursingjobs.now/jobs/bayada/registered-nurse-new-graduate-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC 28205 | $28 to $32/hr | Dec 4 |
 | Cone Health | [2027 Summer RN New Grad Residency](https://nursingjobs.now/jobs/cone-health/2027-summer-rn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Greensboro, NC |  | Dec 1 |
 | Advocate Health | [Registered Nurse (RN) - New Graduate - Hugh Chatham Adult Acute Care](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-graduate-hugh-chatham-adult-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Elkin, NC | $38.20 to $57.30/hr | Nov 24 |
+| CarolinaEast Health System | [RN/LPN New Graduate Nurse Residency - May 2027 Graduates](https://nursingjobs.now/jobs/carolinaeast-health-system/rn-lpn-new-graduate-nurse-residency-may-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | New Bern, NC |  | Nov 2 |
 | AdventHealth | [Nurse Residency AdventHealth Polk, NC](https://nursingjobs.now/jobs/adventhealth/nurse-residency-adventhealth-polk-nc?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, NC | $31.96 to $50.62/hr | Oct 30 |
 | Southeastern Health | [New Grad RN 2027](https://nursingjobs.now/jobs/southeastern-health/new-grad-rn-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Lumberton, NC |  | Oct 28 |
 | LifePoint Health | [Registered Nurse (RN), Psych - New Grad](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-psych-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Wilson, NC |  | Oct 21 |

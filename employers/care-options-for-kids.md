@@ -5,7 +5,7 @@ description: "10 open new grad nurse jobs and nurse residencies at Care Options 
 
 # Care Options for Kids: new grad nurse jobs and nurse residencies (2027)
 
-**10 open, newest first. Updated Dec 25, 2026.**
+**10 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own job site. [Care Options for Kids on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/care-options-for-kids?utm_source=github&utm_medium=new-grad-nurse-list).
 

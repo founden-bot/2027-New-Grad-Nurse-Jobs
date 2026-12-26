@@ -5,7 +5,7 @@ description: "1 open new grad nurse jobs and nurse residencies in District of Co
 
 # New grad nurse jobs and residencies in District of Columbia (2027)
 
-**1 open at 1 employer, newest first. Updated Dec 25, 2026.**
+**1 open at 1 employer, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites.
 

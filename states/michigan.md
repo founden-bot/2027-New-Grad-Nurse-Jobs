@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Michigan (2027)"
-description: "54 open new grad nurse jobs and nurse residencies in Michigan, at Munson Healthcare, Corewell Health, Beacon Health System and others. Updated every day."
+description: "59 open new grad nurse jobs and nurse residencies in Michigan, at Munson Healthcare, Bronson Healthcare, Corewell Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Michigan (2027)
 
-**54 open at 16 employers, newest first. Updated Dec 25, 2026.**
+**59 open at 17 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/michigan?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -47,6 +47,11 @@ Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nu
 | Universal Health Services | [Graduate Nurse: FT Nights](https://nursingjobs.now/jobs/universal-health-services/graduate-nurse-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | AUBURN HILLS, MI |  | Nov 3 |
 | Hurley Medical Center | [Graduate Nurse-Rehab](https://nursingjobs.now/jobs/hurley-medical-center/graduate-nurse-rehab?utm_source=github&utm_medium=new-grad-nurse-list) | Flint, MI |  | Oct 22 |
 | Munson Healthcare | [Registered Nurse/Graduate Nurse - Emergency Department - FT/Night](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-graduate-nurse-emergency-department-ft-night?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  | Oct 15 |
+| Bronson Healthcare | [BMH Bronson Hospital Graduate Nurse](https://nursingjobs.now/jobs/bronson-healthcare/bmh-bronson-hospital-graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | MI |  | Oct 8 |
+| Bronson Healthcare | [Graduate Nurse (GN) Bronson South Haven Hospital Inpatient Opportunities](https://nursingjobs.now/jobs/bronson-healthcare/graduate-nurse-gn-bronson-south-haven-hospital-inpatient-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | MI |  | Oct 7 |
+| Bronson Healthcare | [Graduate Nurse (GN) Bronson Lakeview Hospital Opportunities](https://nursingjobs.now/jobs/bronson-healthcare/graduate-nurse-gn-bronson-lakeview-hospital-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | MI |  | Oct 7 |
+| Bronson Healthcare | [Graduate Nurse ( GN ) Bronson Battle Creek Hospital Inpatient Opportunities](https://nursingjobs.now/jobs/bronson-healthcare/graduate-nurse-gn-bronson-battle-creek-hospital-inpatient-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | MI |  | Oct 7 |
+| Bronson Healthcare | [Bronson Healthcare Group Graduate Nurse/RN Residency](https://nursingjobs.now/jobs/bronson-healthcare/bronson-healthcare-group-graduate-nurse-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | MI |  | Oct 7 |
 | University of Michigan Health-Sparrow | [Nurse Residency - Emergency Department](https://nursingjobs.now/jobs/university-of-michigan-health-sparrow/nurse-residency-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Lansing, MI |  | Sep 30 |
 | Munson Healthcare | [Registered Nurse/Graduate Nurse - Adult Surgical - FT Night](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-graduate-nurse-adult-surgical-ft-night?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  | Sep 28 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse- C4 Surgical Telemetry - PT Days](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-c4-surgical-telemetry-pt-days?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  | Sep 9 |

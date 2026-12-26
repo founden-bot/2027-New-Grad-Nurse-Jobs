@@ -5,7 +5,7 @@ description: "58 open new grad nurse jobs and nurse residencies in New York, at 
 
 # New grad nurse jobs and residencies in New York (2027)
 
-**58 open at 24 employers, newest first. Updated Dec 25, 2026.**
+**58 open at 24 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-york?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

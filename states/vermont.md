@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Vermont (2027)"
-description: "11 open new grad nurse jobs and nurse residencies in Vermont, at Alice Hyde Medical Center, Brattleboro Memorial Hospital, Central Vermont Medical Center and others. Updated every day."
+description: "12 open new grad nurse jobs and nurse residencies in Vermont, at Alice Hyde Medical Center, Brattleboro Memorial Hospital, Central Vermont Medical Center and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Vermont (2027)
 
-**11 open at 11 employers, newest first. Updated Dec 25, 2026.**
+**12 open at 12 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [Vermont on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/vermont?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -21,6 +21,7 @@ Read from the hospitals' own job sites. [Vermont on NursingJobs.Now](https://nur
 | Champlain Valley Physicians Hospital | [New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort](https://nursingjobs.now/jobs/champlain-valley-physicians-hospital/new-graduate-nurse-residency-vermont-new-york-winter-spring-27-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT |  | Nov 9 |
 | Central Vermont Medical Center | [New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort](https://nursingjobs.now/jobs/central-vermont-medical-center/new-graduate-nurse-residency-vermont-new-york-winter-spring-27-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT |  | Nov 9 |
 | Alice Hyde Medical Center | [New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort](https://nursingjobs.now/jobs/alice-hyde-medical-center/new-graduate-nurse-residency-vermont-new-york-winter-spring-27-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT |  | Nov 9 |
+| Mt. Ascutney Hospital and Health Center | [Nurse Residency Program (RN), Medical Surgical Unit - Full Time Nights](https://nursingjobs.now/jobs/mt-ascutney-hospital-and-health-center/nurse-residency-program-rn-medical-surgical-unit-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Windsor, VT |  | Nov 4 |
 | Southwestern Vermont Health Care | [Registered Nurse (RN)- New Graduate Residency Program, Med Surg or ER, Nights](https://nursingjobs.now/jobs/southwestern-vermont-health-care/registered-nurse-rn-new-graduate-residency-program-med-surg-or-er-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Bennington, VT | $32/hr | Oct 1 |
 | Rutland Regional Medical Center | [RN New Graduate Internship Program - Progressive Care Unit](https://nursingjobs.now/jobs/rutland-regional-medical-center/rn-new-graduate-internship-program-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Rutland, VT | $37.34 to $63.16/hr | Sep 29 |
 | Gifford Health Care | [New Grad LPN and RN Residency Program - Med/Surg](https://nursingjobs.now/jobs/gifford-health-care/new-grad-lpn-and-rn-residency-program-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Randolph, VT | $25.22 to $48.38/hr | Aug 26, 2024 |

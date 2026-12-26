@@ -5,7 +5,7 @@ description: "15 open new grad nurse jobs and nurse residencies in South Dakota,
 
 # New grad nurse jobs and residencies in South Dakota (2027)
 
-**15 open at 2 employers, newest first. Updated Dec 25, 2026.**
+**15 open at 2 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [South Dakota on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/south-dakota?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

@@ -5,7 +5,7 @@ description: "12 open new grad nurse jobs and nurse residencies in Kansas, at Pe
 
 # New grad nurse jobs and residencies in Kansas (2027)
 
-**12 open at 8 employers, newest first. Updated Dec 25, 2026.**
+**12 open at 8 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kansas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

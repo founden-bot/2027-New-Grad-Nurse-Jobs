@@ -1,8 +1,68 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "jobs": [
+  {
+   "hospital": "Jackson Hospital and Clinic",
+   "title": "RN New Graduate Residency",
+   "places": [
+    "Montgomery, AL"
+   ],
+   "states": [
+    "AL"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-26",
+   "url": "https://nursingjobs.now/jobs/jackson-hospital-and-clinic/rn-new-graduate-residency?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Trinity Health",
+   "title": "RN - Registered Nurse - New Grads",
+   "places": [
+    "Columbus, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-25",
+   "url": "https://nursingjobs.now/jobs/trinity-health/rn-registered-nurse-new-grads?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Allegheny Health Network",
+   "title": "Graduate Nurse Emergency, Allegheny General - Pittsburgh, PA",
+   "places": [
+    "Pittsburgh, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-25",
+   "url": "https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-emergency-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Allegheny Health Network",
+   "title": "Graduate Nurse 7A Neurovascular Telemetry, Allegheny General - Pittsburgh, PA",
+   "places": [
+    "Pittsburgh, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-25",
+   "url": "https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-7a-neurovascular-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
   {
    "hospital": "University of Maryland Medical System",
    "title": "Clinical Nurse I (New Grad) - Adult Psych, Days",
@@ -916,6 +976,21 @@
    "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-grad-intermediate-care-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "University of Iowa Health Care",
+   "title": "UI Health Care - Nurse Residency Program",
+   "places": [
+    "Iowa City, IA"
+   ],
+   "states": [
+    "IA"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-22",
+   "url": "https://nursingjobs.now/jobs/university-of-iowa-health-care/ui-health-care-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "University of Arkansas for Medical Sciences",
    "title": "RN New Grad Resident Program Fall 2027",
    "places": [
@@ -1192,42 +1267,6 @@
    "url": "https://nursingjobs.now/jobs/lifepoint-health/graduate-nurse-gn?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Intermountain Health",
-   "title": "Registered Nurse New Graduate Medical Oncology",
-   "places": [
-    "Intermountain Health Intermountain Medical Center"
-   ],
-   "states": [
-    "UT"
-   ],
-   "pay_per_hour": {
-    "low": 32.27,
-    "high": 32.27
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-medical-oncology?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Intermountain Health",
-   "title": "Registered Nurse New Graduate Endoscopy",
-   "places": [
-    "Intermountain Health Intermountain Medical Center"
-   ],
-   "states": [
-    "UT"
-   ],
-   "pay_per_hour": {
-    "low": 32.27,
-    "high": 32.27
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-endoscopy?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Duke Health",
    "title": "Registered Nurse New Graduate - 9100 Inpatient Surgical/Oncology Durham, NC",
    "places": [
@@ -1380,25 +1419,6 @@
    "apply_by": null,
    "posted": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/bayada/lpn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Ascension",
-   "title": "Registered Nurse Resident Telemetry",
-   "places": [
-    "Chicago, IL",
-    "Hoffman Estates, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay_per_hour": {
-    "low": 39.75,
-    "high": 56.11
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/ascension/registered-nurse-resident-telemetry?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Ascension",
@@ -1652,24 +1672,6 @@
    "apply_by": null,
    "posted": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/kaiser-permanente/emergency-department-rn-fellowship-full-time?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Intermountain Health",
-   "title": "Registered Nurse New Graduate Labor and Delivery",
-   "places": [
-    "Intermountain Health Riverton Hospital"
-   ],
-   "states": [
-    "UT"
-   ],
-   "pay_per_hour": {
-    "low": 32.27,
-    "high": 32.27
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-labor-and-delivery?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Intermountain Health",
@@ -2547,24 +2549,6 @@
    "apply_by": null,
    "posted": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/lcmc-health/new-grad-rn-med-surg-gastrointestinal-unit-full-time?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Intermountain Health",
-   "title": "New Grad Registered Nurse ICU",
-   "places": [
-    "Intermountain Health Cedar City Hospital"
-   ],
-   "states": [
-    "UT"
-   ],
-   "pay_per_hour": {
-    "low": 32.27,
-    "high": 32.27
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse-icu?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "INTEGRIS Health",
@@ -3717,21 +3701,6 @@
   },
   {
    "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident – Heart & Lung Transplant Critical Care",
-   "places": [
-    "Cleveland, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-heart-lung-transplant-critical-care?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
    "title": "New Grad RN Resident - Pediatric Epilepsy Monitoring, Neuro Expansion",
    "places": [
     "Cleveland, OH"
@@ -4675,6 +4644,24 @@
   },
   {
    "hospital": "Ascension",
+   "title": "Registered Nurse Resident Telemetry",
+   "places": [
+    "Hoffman Estates, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay_per_hour": {
+    "low": 39.75,
+    "high": 56.11
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/ascension/registered-nurse-resident-telemetry?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Ascension",
    "title": "New Grad Registered Nurse Residency Med Surg",
    "places": [
     "Austin, TX"
@@ -4708,6 +4695,21 @@
    "apply_by": null,
    "posted": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/advocate-health/new-grad-registered-nurse-abdominal-transplant?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "WVU Medicine",
+   "title": "UHC-Graduate Nurse-6 North",
+   "places": [
+    "United Hospital Center (UHC)"
+   ],
+   "states": [
+    "WV"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-6-north?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "University Hospitals",
@@ -6125,21 +6127,6 @@
    "apply_by": null,
    "posted": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-new-grad-picu?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "ScionHealth",
-   "title": "(ZZZ) New Graduate Nurse PCU Full-Time Nights",
-   "places": [
-    "Lewiston, ID"
-   ],
-   "states": [
-    "ID"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/scionhealth/zzz-new-graduate-nurse-pcu-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Rochester Regional Health",
@@ -13570,6 +13557,21 @@
    "url": "https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-cardiac-care-pcu-deaconess-february-22nd-cohort?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Mt. Ascutney Hospital and Health Center",
+   "title": "Nurse Residency Program (RN), Medical Surgical Unit - Full Time Nights",
+   "places": [
+    "Windsor, VT"
+   ],
+   "states": [
+    "VT"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-04",
+   "url": "https://nursingjobs.now/jobs/mt-ascutney-hospital-and-health-center/nurse-residency-program-rn-medical-surgical-unit-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Montrose Regional Health",
    "title": "New Grad - Registered Nurse (RN) - Med/Surg - Full Time - Nights",
    "places": [
@@ -14024,6 +14026,21 @@
    "apply_by": null,
    "posted": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-medicine-per-diem?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "CarolinaEast Health System",
+   "title": "RN/LPN New Graduate Nurse Residency - May 2027 Graduates",
+   "places": [
+    "New Bern, NC"
+   ],
+   "states": [
+    "NC"
+   ],
+   "pay_per_hour": null,
+   "start": "May 2027",
+   "apply_by": null,
+   "posted": "2026-11-02",
+   "url": "https://nursingjobs.now/jobs/carolinaeast-health-system/rn-lpn-new-graduate-nurse-residency-may-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Arkansas Children's",
@@ -14800,21 +14817,6 @@
    "apply_by": null,
    "posted": "2026-10-22",
    "url": "https://nursingjobs.now/jobs/hurley-medical-center/graduate-nurse-rehab?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "WVU Medicine",
-   "title": "UHC-Graduate Nurse -6 North",
-   "places": [
-    "United Hospital Center (UHC)"
-   ],
-   "states": [
-    "WV"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-10-21",
-   "url": "https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-6-north?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Vibra Healthcare",
@@ -15706,6 +15708,19 @@
    "url": "https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-med-surg-a3-nights-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Bronson Healthcare",
+   "title": "BMH Bronson Hospital Graduate Nurse",
+   "places": [],
+   "states": [
+    "MI"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-08",
+   "url": "https://nursingjobs.now/jobs/bronson-healthcare/bmh-bronson-hospital-graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Aspirus Health",
    "title": "Registered Nurse - New Grad Apprentice - Float Pool",
    "places": [
@@ -15872,6 +15887,58 @@
    "apply_by": null,
    "posted": "2026-10-07",
    "url": "https://nursingjobs.now/jobs/freeman-health-system/graduate-nurse-freeman-west-icu-step-down-unit-full-time-days-6-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Bronson Healthcare",
+   "title": "Graduate Nurse (GN) Bronson South Haven Hospital Inpatient Opportunities",
+   "places": [],
+   "states": [
+    "MI"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-07",
+   "url": "https://nursingjobs.now/jobs/bronson-healthcare/graduate-nurse-gn-bronson-south-haven-hospital-inpatient-opportunities?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Bronson Healthcare",
+   "title": "Graduate Nurse (GN) Bronson Lakeview Hospital Opportunities",
+   "places": [],
+   "states": [
+    "MI"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-07",
+   "url": "https://nursingjobs.now/jobs/bronson-healthcare/graduate-nurse-gn-bronson-lakeview-hospital-opportunities?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Bronson Healthcare",
+   "title": "Graduate Nurse ( GN ) Bronson Battle Creek Hospital Inpatient Opportunities",
+   "places": [],
+   "states": [
+    "MI"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-07",
+   "url": "https://nursingjobs.now/jobs/bronson-healthcare/graduate-nurse-gn-bronson-battle-creek-hospital-inpatient-opportunities?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Bronson Healthcare",
+   "title": "Bronson Healthcare Group Graduate Nurse/RN Residency",
+   "places": [],
+   "states": [
+    "MI"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-07",
+   "url": "https://nursingjobs.now/jobs/bronson-healthcare/bronson-healthcare-group-graduate-nurse-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Shepherd Center",
@@ -20274,6 +20341,36 @@
    "url": "https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-neuro-trauma-med-surg-7-east?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "McLeod Health",
+   "title": "Graduate Nurse - RN - Nephrology",
+   "places": [
+    "Florence, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-07-31",
+   "url": "https://nursingjobs.now/jobs/mcleod-health/graduate-nurse-rn-nephrology?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "McLeod Health",
+   "title": "Graduate Nurse - RN - Medical",
+   "places": [
+    "Florence, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-07-31",
+   "url": "https://nursingjobs.now/jobs/mcleod-health/graduate-nurse-rn-medical?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Hartford HealthCare",
    "title": "Registered Nurse (RN, GN) - Surgical Cardiology",
    "places": [
@@ -22018,6 +22115,21 @@
    "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-neuro-icu-night?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "McLeod Health",
+   "title": "Registered Nurse - Medical Surgical - New Graduate",
+   "places": [
+    "Little River, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-04-22",
+   "url": "https://nursingjobs.now/jobs/mcleod-health/registered-nurse-medical-surgical-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "BAYADA Home Health Care",
    "title": "Licensed Practical Nurse - New Grad",
    "places": [
@@ -22714,21 +22826,6 @@
    "url": "https://nursingjobs.now/jobs/boston-medical-center/rn-new-grad-residency-program-medical-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Trinity Health",
-   "title": "RN - Registered Nurse - New Grads",
-   "places": [
-    "Columbus, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2025-11-25",
-   "url": "https://nursingjobs.now/jobs/trinity-health/rn-registered-nurse-new-grads?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "WellSpan Health",
    "title": "Graduate Nurse - Behavioral Health Extended Acute Inpatient",
    "places": [
@@ -22902,6 +22999,21 @@
    "apply_by": null,
    "posted": "2025-08-06",
    "url": "https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-lpn?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "McLeod Health",
+   "title": "New Graduate Nurse - RN - Cardiovascular Surgery - PRN",
+   "places": [
+    "Florence, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2025-08-06",
+   "url": "https://nursingjobs.now/jobs/mcleod-health/new-graduate-nurse-rn-cardiovascular-surgery-prn?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Cheshire Medical Center",
@@ -23114,6 +23226,36 @@
    "apply_by": null,
    "posted": "2025-03-18",
    "url": "https://nursingjobs.now/jobs/tennessee-oncology/nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "McLeod Health",
+   "title": "RN New Graduate 2026 Seacoast",
+   "places": [
+    "Little River, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2025-03-04",
+   "url": "https://nursingjobs.now/jobs/mcleod-health/rn-new-graduate-2026-seacoast?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "McLeod Health",
+   "title": "RN New Graduate 2026 Loris",
+   "places": [
+    "Loris, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2025-03-04",
+   "url": "https://nursingjobs.now/jobs/mcleod-health/rn-new-graduate-2026-loris?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "CVRMC",

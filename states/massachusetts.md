@@ -5,7 +5,7 @@ description: "41 open new grad nurse jobs and nurse residencies in Massachusetts
 
 # New grad nurse jobs and residencies in Massachusetts (2027)
 
-**41 open at 17 employers, newest first. Updated Dec 25, 2026.**
+**41 open at 17 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [Massachusetts on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/massachusetts?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

@@ -5,7 +5,7 @@ description: "When Kaiser Permanente, AdventHealth, Providence and others take a
 
 # Nurse Residency Application Dates 2027
 
-**94 application windows at 46 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 25, 2026.**
+**94 application windows at 46 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 26, 2026.**
 
 The shortest is open for a single day. Confirm the day and the hour on the hospital's own page before you count on it.
 

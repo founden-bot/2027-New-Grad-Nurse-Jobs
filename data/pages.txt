@@ -13,6 +13,7 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/bayada.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/beth-israel-lahey-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/bjc-healthcare.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/bon-secours.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/bronson-healthcare.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/care-options-for-kids.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/centra-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/christus-health.html
@@ -43,6 +44,7 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/mainegeneral-he
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/mary-free-bed-rehabilitation-hospital.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/mary-washington-healthcare.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/maxim-healthcare-services.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/mcleod-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/mercy-health-ohio-kentucky.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/mercy.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/moffitt-cancer-center.html
@@ -60,7 +62,6 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/powers-health.h
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/rochester-regional-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/saint-lukes-health-system.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/sanford-health.html
-https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/scionhealth.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/sentara-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/ssm-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/st-lukes-university-health-network.html
@@ -124,7 +125,6 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/south-carolina.htm
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/south-dakota.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/tennessee.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/texas.html
-https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/utah.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/vermont.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/virginia.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/washington.html

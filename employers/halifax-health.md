@@ -5,7 +5,7 @@ description: "13 open new grad nurse jobs and nurse residencies at Halifax Healt
 
 # Halifax Health: new grad nurse jobs and nurse residencies (2027)
 
-**13 open, newest first. Updated Dec 25, 2026.**
+**13 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own job site. [Halifax Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/halifax-health?utm_source=github&utm_medium=new-grad-nurse-list).
 

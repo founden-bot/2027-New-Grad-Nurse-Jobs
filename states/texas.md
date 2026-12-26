@@ -5,7 +5,7 @@ description: "37 open new grad nurse jobs and nurse residencies in Texas, at Ten
 
 # New grad nurse jobs and residencies in Texas (2027)
 
-**37 open at 12 employers, newest first. Updated Dec 25, 2026.**
+**37 open at 12 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/texas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

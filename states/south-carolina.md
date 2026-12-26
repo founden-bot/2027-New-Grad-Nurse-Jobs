@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in South Carolina (2027)"
-description: "41 open new grad nurse jobs and nurse residencies in South Carolina, at MUSC Health, Bon Secours, Fresenius Medical Care and others. Updated every day."
+description: "47 open new grad nurse jobs and nurse residencies in South Carolina, at MUSC Health, McLeod Health, Bon Secours and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in South Carolina (2027)
 
-**41 open at 8 employers, newest first. Updated Dec 25, 2026.**
+**47 open at 9 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/south-carolina?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -52,5 +52,11 @@ Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](http
 | MUSC Health | [New Grad Nurses / YOUR FUTURE STARTS HERE](https://nursingjobs.now/jobs/musc-health/new-grad-nurses-your-future-starts-here?utm_source=github&utm_medium=new-grad-nurse-list) | Lancaster |  | Oct 18 |
 | MUSC Health | [New Graduate RN- Medical Surgical & ED Nurse Residency - Downtown & Northeast](https://nursingjobs.now/jobs/musc-health/new-graduate-rn-medical-surgical-ed-nurse-residency-downtown-northeast?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia; Lexington |  | Oct 16 |
 | Spartanburg Regional Healthcare System | [New Grad Registered Nurse (RN)- Med Surg Tele (Nights)- Cherokee Medical Center](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/new-grad-registered-nurse-rn-med-surg-tele-nights-cherokee-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Gaffney, SC |  | Oct 7 |
+| McLeod Health | [Graduate Nurse - RN - Nephrology](https://nursingjobs.now/jobs/mcleod-health/graduate-nurse-rn-nephrology?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, SC |  | Jul 31 |
+| McLeod Health | [Graduate Nurse - RN - Medical](https://nursingjobs.now/jobs/mcleod-health/graduate-nurse-rn-medical?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, SC |  | Jul 31 |
 | MUSC Health | [New Graduate Registered Nurse (RN)- MUSC Florence Campus](https://nursingjobs.now/jobs/musc-health/new-graduate-registered-nurse-rn-musc-florence-campus?utm_source=github&utm_medium=new-grad-nurse-list) | Florence |  | May 14 |
+| McLeod Health | [Registered Nurse - Medical Surgical - New Graduate](https://nursingjobs.now/jobs/mcleod-health/registered-nurse-medical-surgical-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Little River, SC |  | Apr 22 |
 | Conway Medical Center | [Nurse Residency Program/Vizient](https://nursingjobs.now/jobs/conway-medical-center/nurse-residency-program-vizient?utm_source=github&utm_medium=new-grad-nurse-list) | Conway, SC |  | Feb 13, 2026 |
+| McLeod Health | [New Graduate Nurse - RN - Cardiovascular Surgery - PRN](https://nursingjobs.now/jobs/mcleod-health/new-graduate-nurse-rn-cardiovascular-surgery-prn?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, SC |  | Aug 6, 2025 |
+| McLeod Health | [RN New Graduate 2026 Seacoast](https://nursingjobs.now/jobs/mcleod-health/rn-new-graduate-2026-seacoast?utm_source=github&utm_medium=new-grad-nurse-list) | Little River, SC |  | Mar 4, 2025 |
+| McLeod Health | [RN New Graduate 2026 Loris](https://nursingjobs.now/jobs/mcleod-health/rn-new-graduate-2026-loris?utm_source=github&utm_medium=new-grad-nurse-list) | Loris, SC |  | Mar 4, 2025 |

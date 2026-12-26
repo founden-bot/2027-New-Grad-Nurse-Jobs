@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Pennsylvania (2027)"
-description: "179 open new grad nurse jobs and nurse residencies in Pennsylvania, at UPMC, Allegheny Health Network, Geisinger and others. Updated every day."
+description: "181 open new grad nurse jobs and nurse residencies in Pennsylvania, at UPMC, Allegheny Health Network, Geisinger and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Pennsylvania (2027)
 
-**179 open at 18 employers, newest first. Updated Dec 25, 2026.**
+**181 open at 18 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -15,6 +15,8 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Allegheny Health Network | [Graduate Nurse Emergency, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-emergency-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  | Dec 25 |
+| Allegheny Health Network | [Graduate Nurse 7A Neurovascular Telemetry, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-7a-neurovascular-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  | Dec 25 |
 | BAYADA Home Health Care | [RN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Cloud, MN 56301 and 4 more places | $26/hr | Dec 24 |
 | BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 5 more places | $25 to $29/hr | Dec 24 |
 | Maxim Healthcare Services | [LPN/LVN Novice Nurse- New Nursing Graduates!](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-lvn-novice-nurse-new-nursing-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Philadelphia, PA |  | Dec 22 |

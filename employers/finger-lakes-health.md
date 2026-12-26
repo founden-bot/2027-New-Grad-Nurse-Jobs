@@ -5,7 +5,7 @@ description: "5 open new grad nurse jobs and nurse residencies at Finger Lakes H
 
 # Finger Lakes Health: new grad nurse jobs and nurse residencies (2027)
 
-**5 open, newest first. Updated Dec 25, 2026.**
+**5 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own job site. [Finger Lakes Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/finger-lakes-health?utm_source=github&utm_medium=new-grad-nurse-list).
 

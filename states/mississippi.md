@@ -5,7 +5,7 @@ description: "9 open new grad nurse jobs and nurse residencies in Mississippi, a
 
 # New grad nurse jobs and residencies in Mississippi (2027)
 
-**9 open at 7 employers, newest first. Updated Dec 25, 2026.**
+**9 open at 7 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [Mississippi on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/mississippi?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

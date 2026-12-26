@@ -5,7 +5,7 @@ description: "31 open new grad nurse jobs and nurse residencies in New Jersey, a
 
 # New grad nurse jobs and residencies in New Jersey (2027)
 
-**31 open at 11 employers, newest first. Updated Dec 25, 2026.**
+**31 open at 11 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [New Jersey on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-jersey?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

@@ -5,7 +5,7 @@ description: "6 open new grad nurse jobs and nurse residencies at Guthrie. Updat
 
 # Guthrie: new grad nurse jobs and nurse residencies (2027)
 
-**6 open, newest first. Updated Dec 25, 2026.**
+**6 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own job site. [Guthrie on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/guthrie?utm_source=github&utm_medium=new-grad-nurse-list).
 

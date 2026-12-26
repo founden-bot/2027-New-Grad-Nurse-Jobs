@@ -5,7 +5,7 @@ description: "13 open new grad nurse jobs and nurse residencies in Louisiana, at
 
 # New grad nurse jobs and residencies in Louisiana (2027)
 
-**13 open at 8 employers, newest first. Updated Dec 25, 2026.**
+**13 open at 8 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [Louisiana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/louisiana?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

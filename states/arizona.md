@@ -5,7 +5,7 @@ description: "12 open new grad nurse jobs and nurse residencies in Arizona, at H
 
 # New grad nurse jobs and residencies in Arizona (2027)
 
-**12 open at 9 employers, newest first. Updated Dec 25, 2026.**
+**12 open at 9 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [Arizona on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/arizona?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

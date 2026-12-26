@@ -5,7 +5,7 @@ description: "27 open new grad nurse jobs and nurse residencies in Illinois, at 
 
 # New grad nurse jobs and residencies in Illinois (2027)
 
-**27 open at 14 employers, newest first. Updated Dec 25, 2026.**
+**27 open at 14 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/illinois?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -20,10 +20,10 @@ Before you sign: [what Illinois law lets an employer ask back from a nurse who l
 | Memorial Health (Illinois) | [Registered Nurse (RN) - New Graduate - Jacksonville Memorial Hospital (Jacksonville, Illinois) - Jacksonville, IL](https://nursingjobs.now/jobs/memorial-health-illinois/registered-nurse-rn-new-graduate-jacksonville-memorial-hospital-jacksonville-illinois?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, IL | $30.23 to $48.37/hr | Dec 23 |
 | Ascension | [RN Resident](https://nursingjobs.now/jobs/ascension/rn-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Chicago, IL | $39.75 to $56.11/hr | Dec 23 |
 | Memorial Health (Illinois) | [New Grad Registered Nurse (RN) - Medical Nursing - Decatur, IL](https://nursingjobs.now/jobs/memorial-health-illinois/new-grad-registered-nurse-rn-medical-nursing-decatur-il?utm_source=github&utm_medium=new-grad-nurse-list) | Decatur, IL | $30.23 to $48.37/hr | Dec 22 |
-| Ascension | [Registered Nurse Resident Telemetry](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Chicago, IL and 1 more place | $39.75 to $56.11/hr | Dec 22 |
 | Morris Hospital | [Registered Nurse- New Grads Welcome!](https://nursingjobs.now/jobs/morris-hospital/registered-nurse-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Morris, IL | $35.20 to $52.80/hr | Dec 17 |
 | Endeavor Health | [Registered Nurse - Transition to Practice - Emergency Department](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-transition-to-practice-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | EMH Main Hospital Elmhurst | $37.25 to $57.74/hr | Dec 17 |
 | Ascension | [Registered Nurse Resident Neurology Oncology](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-neurology-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr | Dec 16 |
+| Ascension | [Registered Nurse Resident Telemetry](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Hoffman Estates, IL | $39.75 to $56.11/hr | Dec 15 |
 | OSF HealthCare | [Registered Nurse RN Nurse Resident New Grad 2026 or 2027](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-nurse-resident-new-grad-2026-or-2027?utm_source=github&utm_medium=new-grad-nurse-list) | PERU, IL | $40.80 to $53.70/hr | Dec 9 |
 | AdventHealth | [Nurse Residency Program - Illinois Locations](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-illinois-locations?utm_source=github&utm_medium=new-grad-nurse-list) | La Grange, IL and 3 more places | $33.94 to $57.08/hr | Dec 8 |
 | Endeavor Health | [Registered Nurse - Transition to Practice - Emergency Department - Night](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-transition-to-practice-emergency-department-night?utm_source=github&utm_medium=new-grad-nurse-list) | EDH Main Hospital Naperville and 1 more place | $37.25 to $57.74/hr | Dec 3 |

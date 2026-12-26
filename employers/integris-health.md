@@ -5,7 +5,7 @@ description: "7 open new grad nurse jobs and nurse residencies at INTEGRIS Healt
 
 # INTEGRIS Health: new grad nurse jobs and nurse residencies (2027)
 
-**7 open, newest first. Updated Dec 25, 2026.**
+**7 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own job site. [INTEGRIS Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/integris-health?utm_source=github&utm_medium=new-grad-nurse-list).
 

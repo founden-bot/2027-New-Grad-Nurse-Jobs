@@ -5,7 +5,7 @@ description: "37 open new grad nurse jobs and nurse residencies at Advocate Heal
 
 # Advocate Health: new grad nurse jobs and nurse residencies (2027)
 
-**37 open, newest first. Updated Dec 25, 2026.**
+**37 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own job site. [Advocate Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/advocate-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
