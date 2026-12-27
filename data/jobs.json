@@ -1,7 +1,7 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "jobs": [
   {
    "hospital": "Jackson Hospital and Clinic",
@@ -19,6 +19,21 @@
    "url": "https://nursingjobs.now/jobs/jackson-hospital-and-clinic/rn-new-graduate-residency?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Cleveland Clinic",
+   "title": "New Grad RN Resident - Orthopedics",
+   "places": [
+    "Cleveland, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-26",
+   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Trinity Health",
    "title": "RN - Registered Nurse - New Grads",
    "places": [
@@ -27,7 +42,10 @@
    "states": [
     "OH"
    ],
-   "pay_per_hour": null,
+   "pay_per_hour": {
+    "low": 38.76,
+    "high": 54.02
+   },
    "start": null,
    "apply_by": null,
    "posted": "2026-12-25",
@@ -2209,24 +2227,6 @@
    "url": "https://nursingjobs.now/jobs/allegheny-health-network/rn-icu-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Adventist Health",
-   "title": "RN Resident Med Surg 2 East -Full Time, Night Shift",
-   "places": [
-    "Marysville, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "pay_per_hour": {
-    "low": 70.72,
-    "high": 92.8
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-19",
-   "url": "https://nursingjobs.now/jobs/adventist-health/rn-resident-med-surg-2-east-full-time-night-shift?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "University of Rochester Medical Center",
    "title": "Adult Critical Care Nurse Residency Program RN level 1(Hiring Now For Summer 2027 )",
    "places": [
@@ -3713,21 +3713,6 @@
    "apply_by": null,
    "posted": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-pediatric-epilepsy-monitoring-neuro-expansion?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident - Orthopedics",
-   "places": [
-    "Cleveland, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Cleveland Clinic",
@@ -7590,21 +7575,6 @@
    "url": "https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-short-term-rehab-sign-on-bonus-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Penn State Health",
-   "title": "Graduate Nurse - In Patient Telemetry Care Unit 8 West",
-   "places": [
-    "Camp HIll, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-in-patient-telemetry-care-unit-8-west?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Palomar Health",
    "title": "Nurse Resident- Intensive Care Unit",
    "places": [
@@ -9648,141 +9618,6 @@
    "apply_by": null,
    "posted": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-bone-joint-inpatient?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Fresenius Medical Care",
-   "title": "New Graduate Nurse - Suffolk, VA",
-   "places": [
-    "Suffolk, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-suffolk-va?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Fresenius Medical Care",
-   "title": "New Graduate Nurse - Norfolk, VA",
-   "places": [
-    "Norfolk, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-norfolk-va?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Fresenius Medical Care",
-   "title": "New Graduate Nurse - Marion, SC",
-   "places": [
-    "Marion, SC"
-   ],
-   "states": [
-    "SC"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-marion-sc?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Fresenius Medical Care",
-   "title": "New Graduate Nurse - Madisonville, KY",
-   "places": [
-    "Madisonville, KY"
-   ],
-   "states": [
-    "KY"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-madisonville-ky?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Fresenius Medical Care",
-   "title": "New Graduate Nurse - Louisville, KY",
-   "places": [
-    "Louisville, KY"
-   ],
-   "states": [
-    "KY"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-louisville-ky?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Fresenius Medical Care",
-   "title": "New Graduate Nurse - Lagrange, KY",
-   "places": [
-    "Lagrange, KY"
-   ],
-   "states": [
-    "KY"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-lagrange-ky?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Fresenius Medical Care",
-   "title": "New Graduate Nurse - Georgetown, SC",
-   "places": [
-    "Georgetown, SC"
-   ],
-   "states": [
-    "SC"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-georgetown-sc?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Fresenius Medical Care",
-   "title": "New Graduate Nurse - Franklin, VA",
-   "places": [
-    "Franklin, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-franklin-va?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Fresenius Medical Care",
-   "title": "New Graduate Nurse - Evansville, IN",
-   "places": [
-    "Evansville, IN"
-   ],
-   "states": [
-    "IN"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-evansville-in?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Finger Lakes Health",

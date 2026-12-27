@@ -5,7 +5,7 @@ description: "27 open new grad nurse jobs and nurse residencies in Illinois, at 
 
 # New grad nurse jobs and residencies in Illinois (2027)
 
-**27 open at 14 employers, newest first. Updated Dec 26, 2026.**
+**27 open at 14 employers, newest first. Updated Dec 27, 2026.**
 
 Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/illinois?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

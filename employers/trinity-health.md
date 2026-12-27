@@ -5,7 +5,7 @@ description: "11 open new grad nurse jobs and nurse residencies at Trinity Healt
 
 # Trinity Health: new grad nurse jobs and nurse residencies (2027)
 
-**11 open, newest first. Updated Dec 26, 2026.**
+**11 open, newest first. Updated Dec 27, 2026.**
 
 Read from its own job site. [Trinity Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/trinity-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -13,7 +13,7 @@ Read from its own job site. [Trinity Health on NursingJobs.Now](https://nursingj
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Trinity Health | [RN - Registered Nurse - New Grads](https://nursingjobs.now/jobs/trinity-health/rn-registered-nurse-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, OH |  | Dec 25 |
+| Trinity Health | [RN - Registered Nurse - New Grads](https://nursingjobs.now/jobs/trinity-health/rn-registered-nurse-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, OH | $38.76 to $54.02/hr | Dec 25 |
 | Trinity Health | [Registered Nurse/Graduate Nurse – IMC](https://nursingjobs.now/jobs/trinity-health/registered-nurse-graduate-nurse-imc?utm_source=github&utm_medium=new-grad-nurse-list) | Silver Spring, MD | $40.09 to $57.35/hr | Dec 23 |
 | Trinity Health | [Nurse Residency Program - 2027 Spring/Summer Graduates](https://nursingjobs.now/jobs/trinity-health/nurse-residency-program-2027-spring-summer-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Boise, ID |  | Dec 1 |
 | Trinity Health | [Graduate Nurse - Acute Cardiac Unit](https://nursingjobs.now/jobs/trinity-health/graduate-nurse-acute-cardiac-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Silver Spring, MD | $38.92 to $55.68/hr | Nov 25 |

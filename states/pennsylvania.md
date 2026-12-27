@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Pennsylvania (2027)"
-description: "181 open new grad nurse jobs and nurse residencies in Pennsylvania, at UPMC, Allegheny Health Network, Geisinger and others. Updated every day."
+description: "180 open new grad nurse jobs and nurse residencies in Pennsylvania, at UPMC, Allegheny Health Network, Geisinger and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Pennsylvania (2027)
 
-**181 open at 18 employers, newest first. Updated Dec 26, 2026.**
+**180 open at 18 employers, newest first. Updated Dec 27, 2026.**
 
 Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -39,7 +39,6 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | Penn State Health | [Graduate Nurse - Med/Surg 4th Floor South](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-med-surg-4th-floor-south?utm_source=github&utm_medium=new-grad-nurse-list) | Lancaster, PA |  | Dec 8 |
 | Geisinger | [RN - Graduate Registered Nurse (Geisinger South Wilkes-Barre)](https://nursingjobs.now/jobs/geisinger/rn-graduate-registered-nurse-geisinger-south-wilkes-barre?utm_source=github&utm_medium=new-grad-nurse-list) | Wilkes Barre, PA |  | Dec 7 |
 | Allegheny Health Network | [RN Bone Marrow Transplant/Heme/Onc (New Grad), West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-bone-marrow-transplant-heme-onc-new-grad-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  | Dec 7 |
-| Penn State Health | [Graduate Nurse - In Patient Telemetry Care Unit 8 West](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-in-patient-telemetry-care-unit-8-west?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  | Dec 4 |
 | Geisinger | [RN - Graduate Registered Nurse (Geisinger Wyoming Valley, Wilkes-Barre)](https://nursingjobs.now/jobs/geisinger/rn-graduate-registered-nurse-geisinger-wyoming-valley-wilkes-barre?utm_source=github&utm_medium=new-grad-nurse-list) | Wilkes Barre, PA |  | Dec 4 |
 | Geisinger | [RN - Graduate Registered Nurse (Geisinger Community Medical Center, Scranton)](https://nursingjobs.now/jobs/geisinger/rn-graduate-registered-nurse-geisinger-community-medical-center-scranton?utm_source=github&utm_medium=new-grad-nurse-list) | Scranton, PA |  | Dec 4 |
 | Allegheny Health Network | [Graduate Nurse Neuro ICU, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-neuro-icu-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  | Dec 4 |

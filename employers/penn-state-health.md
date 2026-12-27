@@ -1,11 +1,11 @@
 ---
 title: "Penn State Health: new grad nurse jobs and nurse residencies (2027)"
-description: "11 open new grad nurse jobs and nurse residencies at Penn State Health. Updated every day."
+description: "10 open new grad nurse jobs and nurse residencies at Penn State Health. Updated every day."
 ---
 
 # Penn State Health: new grad nurse jobs and nurse residencies (2027)
 
-**11 open, newest first. Updated Dec 26, 2026.**
+**10 open, newest first. Updated Dec 27, 2026.**
 
 Read from its own job site. [Penn State Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/penn-state-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -15,7 +15,6 @@ Read from its own job site. [Penn State Health on NursingJobs.Now](https://nursi
 |---|---|---|---|---|
 | Penn State Health | [RN Registered Nurse Resident - Med/Surg 1 North](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-resident-med-surg-1-north?utm_source=github&utm_medium=new-grad-nurse-list) | Reading, PA |  | Dec 15 |
 | Penn State Health | [Graduate Nurse - Med/Surg 4th Floor South](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-med-surg-4th-floor-south?utm_source=github&utm_medium=new-grad-nurse-list) | Lancaster, PA |  | Dec 8 |
-| Penn State Health | [Graduate Nurse - In Patient Telemetry Care Unit 8 West](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-in-patient-telemetry-care-unit-8-west?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  | Dec 4 |
 | Penn State Health | [Graduate Nurse Telemetry - 7 Main](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-telemetry-7-main?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  | Dec 1 |
 | Penn State Health | [GN Graduate Nurse Neuro/Trauma - Med Surg 7 East](https://nursingjobs.now/jobs/penn-state-health/gn-graduate-nurse-neuro-trauma-med-surg-7-east?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  | Nov 30 |
 | Penn State Health | [GN Graduate Registered Nurse - Nursing Resources](https://nursingjobs.now/jobs/penn-state-health/gn-graduate-registered-nurse-nursing-resources?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  | Oct 22 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Indiana (2027)"
-description: "19 open new grad nurse jobs and nurse residencies in Indiana, at Powers Health, Ascension, BAYADA Home Health Care and others. Updated every day."
+description: "18 open new grad nurse jobs and nurse residencies in Indiana, at Powers Health, Ascension, BAYADA Home Health Care and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Indiana (2027)
 
-**19 open at 10 employers, newest first. Updated Dec 26, 2026.**
+**18 open at 9 employers, newest first. Updated Dec 27, 2026.**
 
 Read from the hospitals' own job sites. [Indiana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/indiana?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -17,7 +17,6 @@ Read from the hospitals' own job sites. [Indiana on NursingJobs.Now](https://nur
 | Powers Health | [Registered Nurse- Med Surg- New grads welcome on days!](https://nursingjobs.now/jobs/powers-health/registered-nurse-med-surg-new-grads-welcome-on-days?utm_source=github&utm_medium=new-grad-nurse-list) | Munster, IN | $33.50 to $53.63/hr | Dec 15 |
 | Franciscan Health | [New Graduate RN Acute Care Specialty Units](https://nursingjobs.now/jobs/franciscan-health/new-graduate-rn-acute-care-specialty-units?utm_source=github&utm_medium=new-grad-nurse-list) | Indianapolis, IN |  | Dec 1 |
 | CSL Plasma | [New Grads & Experienced Welcome! Medical Staff Associate ( RN , LPN , or Paramedic ) - Evansville, IN](https://nursingjobs.now/jobs/csl-plasma/new-grads-experienced-welcome-medical-staff-associate-rn-lpn-or-paramedic-evansville-in?utm_source=github&utm_medium=new-grad-nurse-list) | Evansville, IN |  | Nov 30 |
-| Fresenius Medical Care | [New Graduate Nurse - Evansville, IN](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-evansville-in?utm_source=github&utm_medium=new-grad-nurse-list) | Evansville, IN |  | Nov 25 |
 | Powers Health | [Med Surg 6 West- Registered Nurse- New Grads Welcome to Apply!](https://nursingjobs.now/jobs/powers-health/med-surg-6-west-registered-nurse-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Munster, IN | $33.50 to $53.63/hr | Nov 20 |
 | Powers Health | [Registered Nurse - 4 South Renal - New Grads Welcome!](https://nursingjobs.now/jobs/powers-health/registered-nurse-4-south-renal-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Munster, IN | $33.50 to $53.63/hr | Nov 19 |
 | Baptist Health (Kentucky) | [RN New Grad](https://nursingjobs.now/jobs/baptist-health-kentucky/rn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | New Albany, IN |  | Nov 3 |

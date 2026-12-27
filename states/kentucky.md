@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Kentucky (2027)"
-description: "19 open new grad nurse jobs and nurse residencies in Kentucky, at Baptist Health (Kentucky), Fresenius Medical Care, Mercy Health (Ohio and Kentucky) and others. Updated every day."
+description: "16 open new grad nurse jobs and nurse residencies in Kentucky, at Baptist Health (Kentucky), Mercy Health (Ohio and Kentucky), St. Elizabeth Healthcare and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Kentucky (2027)
 
-**19 open at 8 employers, newest first. Updated Dec 26, 2026.**
+**16 open at 8 employers, newest first. Updated Dec 27, 2026.**
 
 Read from the hospitals' own job sites. [Kentucky on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kentucky?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -23,9 +23,6 @@ Before you sign: [what Kentucky law lets an employer ask back from a nurse who l
 | Baptist Health (Kentucky) | [Progressive Care New Grad Registered Nurse Sign On Bonus Available](https://nursingjobs.now/jobs/baptist-health-kentucky/progressive-care-new-grad-registered-nurse-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, KY |  | Dec 15 |
 | St. Elizabeth Healthcare | [Endoscopy Nurse Fellowship (ENF)](https://nursingjobs.now/jobs/st-elizabeth-healthcare/endoscopy-nurse-fellowship-enf?utm_source=github&utm_medium=new-grad-nurse-list) | Edgewood, Kentucky |  | Dec 9 |
 | Fresenius Medical Care | [New Graduate Nurse - Morehead, KY](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-morehead-ky?utm_source=github&utm_medium=new-grad-nurse-list) | Morehead, KY |  | Dec 4 |
-| Fresenius Medical Care | [New Graduate Nurse - Madisonville, KY](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-madisonville-ky?utm_source=github&utm_medium=new-grad-nurse-list) | Madisonville, KY |  | Nov 25 |
-| Fresenius Medical Care | [New Graduate Nurse - Louisville, KY](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-louisville-ky?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, KY |  | Nov 25 |
-| Fresenius Medical Care | [New Graduate Nurse - Lagrange, KY](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-lagrange-ky?utm_source=github&utm_medium=new-grad-nurse-list) | Lagrange, KY |  | Nov 25 |
 | Owensboro Health | [Graduate Nurse](https://nursingjobs.now/jobs/owensboro-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Owensboro Health Twin Lakes Medical Center - Leitchfield, KY and 2 more places |  | Nov 23 |
 | UofL Health | [2026/2027 RN New Graduate Opportunities at UofL Health - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/2026-2027-rn-new-graduate-opportunities-at-uofl-health-louisville-ky?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, KY |  | Nov 22 |
 | Baptist Health (Kentucky) | [New-Graduate Registered Nurse Spring 2027](https://nursingjobs.now/jobs/baptist-health-kentucky/new-graduate-registered-nurse-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, KY |  | Nov 19 |

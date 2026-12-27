@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Virginia (2027)"
-description: "52 open new grad nurse jobs and nurse residencies in Virginia, at Centra Health, Sentara Health, Inova and others. Updated every day."
+description: "49 open new grad nurse jobs and nurse residencies in Virginia, at Centra Health, Sentara Health, Inova and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Virginia (2027)
 
-**52 open at 11 employers, newest first. Updated Dec 26, 2026.**
+**49 open at 10 employers, newest first. Updated Dec 27, 2026.**
 
 Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/virginia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -39,9 +39,6 @@ Before you sign: [what Virginia law lets an employer ask back from a nurse who l
 | VCU Health | [New Graduate RN - Acute Neuroscience/Progressive Care - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-rn-acute-neuroscience-progressive-care-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr | Dec 8 |
 | VCU Health | [New Graduate RN – Cardiology - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-rn-cardiology-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr | Dec 1 |
 | Carilion Clinic | [Rise RN Nurse Residency](https://nursingjobs.now/jobs/carilion-clinic/rise-rn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | VA | $33.52 to $50.28/hr | Dec 1 |
-| Fresenius Medical Care | [New Graduate Nurse - Suffolk, VA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-suffolk-va?utm_source=github&utm_medium=new-grad-nurse-list) | Suffolk, VA |  | Nov 25 |
-| Fresenius Medical Care | [New Graduate Nurse - Norfolk, VA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-norfolk-va?utm_source=github&utm_medium=new-grad-nurse-list) | Norfolk, VA |  | Nov 25 |
-| Fresenius Medical Care | [New Graduate Nurse - Franklin, VA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-franklin-va?utm_source=github&utm_medium=new-grad-nurse-list) | Franklin, VA |  | Nov 25 |
 | UVA Health | [RN New Grad Residency- Critical Care Unit](https://nursingjobs.now/jobs/uva-health/rn-new-grad-residency-critical-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Manassas, VA | $33.70 to $56.91/hr | Nov 24 |
 | Centra Health | [2026 DECEMBER RN NEW GRAD ONLY-BMH Emergency Room-FT 3p-3a](https://nursingjobs.now/jobs/centra-health/2026-december-rn-new-grad-only-bmh-emergency-room-ft-3p-3a?utm_source=github&utm_medium=new-grad-nurse-list) | Bedford, VA | $31.05 to $48.13/hr | Nov 24 |
 | Sentara Health | [Registered Nurse (RN) - Intermediate Care Unit (Stepdown) - New Grads](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-intermediate-care-unit-stepdown-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Norfolk, VA | $36 to $61.01/hr | Nov 20 |
