@@ -5,7 +5,7 @@ description: "10 open new grad nurse jobs and nurse residencies whose title name
 
 # New grad nurse jobs and residencies starting March 2027
 
-**10 open at 6 employers, newest first. Updated Dec 27, 2026.**
+**10 open at 6 employers, newest first. Updated Dec 28, 2026.**
 
 Only jobs whose title names this start are here. Many postings leave the date out of the title.
 

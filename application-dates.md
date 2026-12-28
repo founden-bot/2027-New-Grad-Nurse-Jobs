@@ -5,7 +5,7 @@ description: "When Kaiser Permanente, AdventHealth, Providence and others take a
 
 # Nurse Residency Application Dates 2027
 
-**94 application windows at 46 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 27, 2026.**
+**94 application windows at 46 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 28, 2026.**
 
 The shortest is open for a single day. Confirm the day and the hour on the hospital's own page before you count on it.
 
@@ -20,6 +20,7 @@ Dates that hospitals publish later come into your calendar by themselves if you 
 - **[Main Line Health](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-nurse-graduates-all-main-line-health-hospitals-bryn-mawr-pa?utm_source=github&utm_medium=new-grad-nurse-list)**, Bryn Mawr, PA: By Dec 31, 2026. Nurse Residency Program / Nurse Graduates - All Main Line Health Hospitals - Bryn Mawr, PA
 - **[VA Altoona](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Altoona, PA: By Dec 31, 2026. Starts March 1, 2027. For new BSN graduates. A year of paid training, all of it protected learning time.
 - **[VA Southern Nevada](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Las Vegas, NV: By Dec 31, 2026. Starts late July 2027. The whole application must arrive by 5 p.m. For US citizens with a BSN or entry-level MSN and a GPA of 3.0.
+- **[Eisenhower Health](https://nursingjobs.now/nurse-residency-programs/eisenhower-health?utm_source=github&utm_medium=new-grad-nurse-list)**, Rancho Mirage, CA: Open now, until Jan 8, 2027. Starts February 22, 2027. Units are added to its page through the whole window, so look more than once. California RN license needed.
 - **[Trinity Health](https://nursingjobs.now/jobs/trinity-health/new-graduate-nurse-nurse-opportunity?utm_source=github&utm_medium=new-grad-nurse-list)**, Athens, GA: By Jan 8, 2027. New Graduate Nurse Nurse Opportunity
 - **[Emory Healthcare](https://nursingjobs.now/nurse-residency-programs/emory-healthcare?utm_source=github&utm_medium=new-grad-nurse-list)**, Atlanta, GA: By Jan 15, 2027. Starts Summer 2027. 6 open jobs close on this day.
 - **[UMass Memorial Health](https://nursingjobs.now/jobs/umass-memorial-health/umass-memorial-medical-center-rn-new-graduate-residency-program-march-2027?utm_source=github&utm_medium=new-grad-nurse-list)**, Worcester, MA and 1 more: By Jan 15, 2027. Starts March 2027. UMass Memorial Medical Center -RN New Graduate Residency Program- March 2027
@@ -36,10 +37,6 @@ Dates that hospitals publish later come into your calendar by themselves if you 
 - **[AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list)**, Ocala, FL: Open now, until May 14, 2027. Starts April to June 2027. Apply by March 5 to start in April, April 2 for May, May 14 for June.
 - **[VA Montana](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Montana: By May 21, 2027. Starts October 11, 2027. Open now. Packets sent by this day are read first. For BSN graduates of the last 12 months with no paid RN work yet. For US citizens.
 - **[VA Salt Lake City](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates)**, Salt Lake City, UT: By Jun 11, 2027. Starts July 26, 2027. Five places, for BSN graduates. Applications are read as they arrive and can close before this day.
-
-## Opening in December 2026
-
-- **[Eisenhower Health](https://nursingjobs.now/nurse-residency-programs/eisenhower-health?utm_source=github&utm_medium=new-grad-nurse-list)**, Rancho Mirage, CA: Dec 28, 2026 to Jan 8, 2027. Starts February 22, 2027. Units are added to its page through the whole window, so look more than once. California RN license needed.
 
 ## Opening in January 2027
 

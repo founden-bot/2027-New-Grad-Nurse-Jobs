@@ -1,11 +1,11 @@
 ---
 title: "Maxim Healthcare Services: new grad nurse jobs and nurse residencies (2027)"
-description: "7 open new grad nurse jobs and nurse residencies at Maxim Healthcare Services. Updated every day."
+description: "8 open new grad nurse jobs and nurse residencies at Maxim Healthcare Services. Updated every day."
 ---
 
 # Maxim Healthcare Services: new grad nurse jobs and nurse residencies (2027)
 
-**7 open, newest first. Updated Dec 27, 2026.**
+**8 open, newest first. Updated Dec 28, 2026.**
 
 Read from its own job site. [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/maxim-healthcare-services?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -13,6 +13,7 @@ Read from its own job site. [Maxim Healthcare Services on NursingJobs.Now](https
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Maxim Healthcare Services | [LPN New Grad Homecare Humble](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-new-grad-homecare-humble?utm_source=github&utm_medium=new-grad-nurse-list) | Atascocita, TX | $26 to $30/hr | Dec 28 |
 | Maxim Healthcare Services | [LPN/LVN Novice Nurse- New Nursing Graduates!](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-lvn-novice-nurse-new-nursing-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Philadelphia, PA |  | Dec 22 |
 | Maxim Healthcare Services | [RN / LPN New Grad Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-lpn-new-grad-homecare?utm_source=github&utm_medium=new-grad-nurse-list) | Holyoke, MA and 1 more place | $48/hr | Dec 15 |
 | Maxim Healthcare Services | [Homecare RN - Recent Graduate](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-rn-recent-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC | $32/hr | Dec 14 |

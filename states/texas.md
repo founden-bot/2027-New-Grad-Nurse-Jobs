@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Texas (2027)"
-description: "37 open new grad nurse jobs and nurse residencies in Texas, at Tenet Healthcare, Ascension, Ardent Health and others. Updated every day."
+description: "39 open new grad nurse jobs and nurse residencies in Texas, at Tenet Healthcare, Ascension, Ardent Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Texas (2027)
 
-**37 open at 12 employers, newest first. Updated Dec 27, 2026.**
+**39 open at 13 employers, newest first. Updated Dec 28, 2026.**
 
 Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/texas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -13,13 +13,15 @@ Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursi
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Maxim Healthcare Services | [LPN New Grad Homecare Humble](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-new-grad-homecare-humble?utm_source=github&utm_medium=new-grad-nurse-list) | Atascocita, TX | $26 to $30/hr | Dec 28 |
+| Ascension | [New Grad Registered Nurse Residency Pulmonary](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-pulmonary?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr | Dec 27 |
+| Ascension | [New Grad Registered Nurse Residency Neurology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-neurology?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr | Dec 27 |
 | Graham Hospital District | [Graduate Nurse - Acute Care](https://nursingjobs.now/jobs/graham-hospital-district/graduate-nurse-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Graham, TX |  | Dec 23 |
 | Ascension | [New Grad Registered Nurse Residency Renal](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-renal?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr | Dec 22 |
 | UMC Health System | [Graduate Nurse (GN) - Neonatal ICU (NICU)](https://nursingjobs.now/jobs/umc-health-system/graduate-nurse-gn-neonatal-icu-nicu?utm_source=github&utm_medium=new-grad-nurse-list) | UMC Main Campus |  | Dec 21 |
 | UMC Health System | [Graduate Nurse (GN) - Family Care Unit](https://nursingjobs.now/jobs/umc-health-system/graduate-nurse-gn-family-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | UMC Main Campus |  | Dec 21 |
 | Ascension | [New Grad Registered Nurse Residency Orthopedics](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr | Dec 21 |
 | Ascension | [New Grad Registered Nurse Residency Oncology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr | Dec 21 |
-| Ascension | [New Grad Registered Nurse Residency Neurology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-neurology?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr | Dec 21 |
 | Pediatric Home Service | [December New Graduate Peds RN & LVN in Dallas, TX and Surrounding Areas](https://nursingjobs.now/jobs/pediatric-home-service/december-new-graduate-peds-rn-lvn-in-dallas-tx-and-surrounding-areas?utm_source=github&utm_medium=new-grad-nurse-list) | Dallas, TX; Richardson, TX |  | Dec 17 |
 | Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Lubbock, TX and 6 more places |  | Dec 17 |
 | Universal Health Services | [GRADUATE NURSE RESIDENCY -Spring 2027](https://nursingjobs.now/jobs/universal-health-services/graduate-nurse-residency-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | DENISON, TX |  | Dec 15 |

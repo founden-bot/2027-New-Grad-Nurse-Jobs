@@ -1,8 +1,62 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "jobs": [
+  {
+   "hospital": "Maxim Healthcare Services",
+   "title": "LPN New Grad Homecare Humble",
+   "places": [
+    "Atascocita, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay_per_hour": {
+    "low": 26,
+    "high": 30
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-new-grad-homecare-humble?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Ascension",
+   "title": "New Grad Registered Nurse Residency Pulmonary",
+   "places": [
+    "Austin, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay_per_hour": {
+    "low": 34,
+    "high": 49.33
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-27",
+   "url": "https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-pulmonary?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Ascension",
+   "title": "New Grad Registered Nurse Residency Neurology",
+   "places": [
+    "Austin, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay_per_hour": {
+    "low": 34,
+    "high": 49.33
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-27",
+   "url": "https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-neurology?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
   {
    "hospital": "Jackson Hospital and Clinic",
    "title": "RN New Graduate Residency",
@@ -777,21 +831,6 @@
   },
   {
    "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident – Pediatric Stepdown Unit",
-   "places": [
-    "Cleveland, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-pediatric-stepdown-unit?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
    "title": "New Grad RN Resident - Trauma Stepdown",
    "places": [
     "Cleveland, OH"
@@ -804,21 +843,6 @@
    "apply_by": null,
    "posted": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-trauma-stepdown?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident - Pediatric Cardiac Stepdown",
-   "places": [
-    "Cleveland, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-pediatric-cardiac-stepdown?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Cleveland Clinic",
@@ -1126,24 +1150,6 @@
    "apply_by": null,
    "posted": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/north-mississippi-health-services/graduate-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "MultiCare Health System",
-   "title": "RN Resident/Fellow ED MaryBridge February 22nd cohort",
-   "places": [
-    "Tacoma, Washington"
-   ],
-   "states": [
-    "WA"
-   ],
-   "pay_per_hour": {
-    "low": 48.67,
-    "high": 93.91
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-ed-marybridge-february-22nd-cohort?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Memorial Health (Illinois)",
@@ -1969,24 +1975,6 @@
    "apply_by": null,
    "posted": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-oncology?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Ascension",
-   "title": "New Grad Registered Nurse Residency Neurology",
-   "places": [
-    "Austin, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": {
-    "low": 34,
-    "high": 49.33
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-neurology?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Adventist Health",
@@ -8213,25 +8201,6 @@
    "apply_by": null,
    "posted": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-albany-ny?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Endeavor Health",
-   "title": "Registered Nurse - Transition to Practice - Emergency Department - Night",
-   "places": [
-    "EDH Main Hospital Naperville",
-    "EMH Main Hospital Elmhurst"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay_per_hour": {
-    "low": 37.25,
-    "high": 57.74
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/endeavor-health/registered-nurse-transition-to-practice-emergency-department-night?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Cleveland Clinic",
@@ -14835,6 +14804,24 @@
    "apply_by": null,
    "posted": "2026-10-21",
    "url": "https://nursingjobs.now/jobs/great-plains-health/new-grad-nurse-med-surg?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Endeavor Health",
+   "title": "Registered Nurse - Transition to Practice - Emergency Department - Night",
+   "places": [
+    "EMH Main Hospital Elmhurst"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay_per_hour": {
+    "low": 37.25,
+    "high": 57.74
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-21",
+   "url": "https://nursingjobs.now/jobs/endeavor-health/registered-nurse-transition-to-practice-emergency-department-night?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Baystate Health",

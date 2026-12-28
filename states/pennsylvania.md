@@ -5,7 +5,7 @@ description: "180 open new grad nurse jobs and nurse residencies in Pennsylvania
 
 # New grad nurse jobs and residencies in Pennsylvania (2027)
 
-**180 open at 18 employers, newest first. Updated Dec 27, 2026.**
+**180 open at 18 employers, newest first. Updated Dec 28, 2026.**
 
 Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

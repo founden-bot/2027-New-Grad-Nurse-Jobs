@@ -5,7 +5,7 @@ description: "25 open new grad nurse jobs and nurse residencies at Fresenius Med
 
 # Fresenius Medical Care: new grad nurse jobs and nurse residencies (2027)
 
-**25 open, newest first. Updated Dec 27, 2026.**
+**25 open, newest first. Updated Dec 28, 2026.**
 
 Read from its own job site. [Fresenius Medical Care on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/fresenius-medical-care?utm_source=github&utm_medium=new-grad-nurse-list).
 

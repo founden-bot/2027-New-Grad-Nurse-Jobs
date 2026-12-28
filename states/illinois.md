@@ -5,7 +5,7 @@ description: "27 open new grad nurse jobs and nurse residencies in Illinois, at 
 
 # New grad nurse jobs and residencies in Illinois (2027)
 
-**27 open at 14 employers, newest first. Updated Dec 27, 2026.**
+**27 open at 14 employers, newest first. Updated Dec 28, 2026.**
 
 Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/illinois?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -26,7 +26,6 @@ Before you sign: [what Illinois law lets an employer ask back from a nurse who l
 | Ascension | [Registered Nurse Resident Telemetry](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Hoffman Estates, IL | $39.75 to $56.11/hr | Dec 15 |
 | OSF HealthCare | [Registered Nurse RN Nurse Resident New Grad 2026 or 2027](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-nurse-resident-new-grad-2026-or-2027?utm_source=github&utm_medium=new-grad-nurse-list) | PERU, IL | $40.80 to $53.70/hr | Dec 9 |
 | AdventHealth | [Nurse Residency Program - Illinois Locations](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-illinois-locations?utm_source=github&utm_medium=new-grad-nurse-list) | La Grange, IL and 3 more places | $33.94 to $57.08/hr | Dec 8 |
-| Endeavor Health | [Registered Nurse - Transition to Practice - Emergency Department - Night](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-transition-to-practice-emergency-department-night?utm_source=github&utm_medium=new-grad-nurse-list) | EDH Main Hospital Naperville and 1 more place | $37.25 to $57.74/hr | Dec 3 |
 | Universal Health Services | [Registered Nurse (RN) - New Graduate Opportunity](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-new-graduate-opportunity?utm_source=github&utm_medium=new-grad-nurse-list) | STREAMWOOD, IL | $40 to $46/hr | Dec 2 |
 | Ascension | [Registered Nurse Resident Cardiac Tele](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-cardiac-tele?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr | Dec 2 |
 | OSF HealthCare | [Registered Nurse RN May 2027 New Graduates](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-may-2027-new-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | PEORIA, IL | $40.80 to $53.70/hr | Nov 25 |
@@ -35,6 +34,7 @@ Before you sign: [what Illinois law lets an employer ask back from a nurse who l
 | Advocate Health | [Registered Nurse (RN) NEW GRAD M/S Float DEC GRADS](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-grad-m-s-float-dec-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Libertyville, IL | $38.20 to $57.30/hr | Nov 4 |
 | BJC HealthCare | [New Graduate Nurse at Memorial Hospital Belleville - Shiloh](https://nursingjobs.now/jobs/bjc-healthcare/new-graduate-nurse-at-memorial-hospital-belleville-shiloh?utm_source=github&utm_medium=new-grad-nurse-list) | Belleville, IL | $32 to $48.28/hr | Oct 28 |
 | Northwestern Medicine | [Registered Nurse-New Graduate Inpatient Nursing](https://nursingjobs.now/jobs/northwestern-medicine/registered-nurse-new-graduate-inpatient-nursing?utm_source=github&utm_medium=new-grad-nurse-list) | McHenry, IL |  | Oct 21 |
+| Endeavor Health | [Registered Nurse - Transition to Practice - Emergency Department - Night](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-transition-to-practice-emergency-department-night?utm_source=github&utm_medium=new-grad-nurse-list) | EMH Main Hospital Elmhurst | $37.25 to $57.74/hr | Oct 21 |
 | AdventHealth | [Chicago, IL Heritage Nurse Residency FALL](https://nursingjobs.now/jobs/adventhealth/chicago-il-heritage-nurse-residency-fall?utm_source=github&utm_medium=new-grad-nurse-list) | Hinsdale, IL | $33.94 to $57.08/hr | Sep 6 |
 | Sarah Bush Lincoln | [Winter Nurse Residency \*December 2026 grads!](https://nursingjobs.now/jobs/sarah-bush-lincoln/winter-nurse-residency-december-2026-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Sarah Bush Lincoln Health Center | $39.12 to $60.64/hr | Aug 28 |
 | OSF HealthCare | [Registered Nurse RN December 2026 New Graduates](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-december-2026-new-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | PEORIA, IL | $40.80 to $53.70/hr | Aug 27 |

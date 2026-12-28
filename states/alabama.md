@@ -5,7 +5,7 @@ description: "6 open new grad nurse jobs and nurse residencies in Alabama, at Fr
 
 # New grad nurse jobs and residencies in Alabama (2027)
 
-**6 open at 4 employers, newest first. Updated Dec 27, 2026.**
+**6 open at 4 employers, newest first. Updated Dec 28, 2026.**
 
 Read from the hospitals' own job sites. [Alabama on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/alabama?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
