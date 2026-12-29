@@ -9,6 +9,8 @@ description: "30 open new grad nurse jobs and nurse residencies in New Jersey, a
 
 Read from the hospitals' own job sites. [New Jersey on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-jersey?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+**City by city, with the hospitals, units and pay side by side:** [Philadelphia, PA](https://nursingjobs.now/nurse-residency-programs/in/philadelphia-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Allentown, PA](https://nursingjobs.now/nurse-residency-programs/in/allentown-pa?utm_source=github&utm_medium=new-grad-nurse-list), [New York City, NY](https://nursingjobs.now/nurse-residency-programs/in/new-york-city-ny?utm_source=github&utm_medium=new-grad-nurse-list), [Atlantic City, NJ](https://nursingjobs.now/nurse-residency-programs/in/atlantic-city-nj?utm_source=github&utm_medium=new-grad-nurse-list).
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what New Jersey law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/new-jersey.html).

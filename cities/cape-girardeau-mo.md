@@ -7,6 +7,8 @@ description: "30 open new grad nurse jobs and nurse residencies in Cape Girardea
 
 **30 open at 4 employers, newest first. Updated Dec 29, 2026.**
 
+**[New grad RN jobs and nurse residencies in the Cape Girardeau, MO area](https://nursingjobs.now/nurse-residency-programs/in/cape-girardeau-mo?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 4 employers side by side, with their units, start dates and pay.
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Missouri](../states/missouri.md) · [Other cities](../README.md#by-city)

@@ -9,6 +9,8 @@ description: "49 open new grad nurse jobs and nurse residencies in Virginia, at 
 
 Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/virginia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+**City by city, with the hospitals, units and pay side by side:** [Washington, DC](https://nursingjobs.now/nurse-residency-programs/in/washington-dc?utm_source=github&utm_medium=new-grad-nurse-list), [Virginia Beach, VA](https://nursingjobs.now/nurse-residency-programs/in/virginia-beach-va?utm_source=github&utm_medium=new-grad-nurse-list).
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Virginia law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/virginia.html).

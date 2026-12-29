@@ -9,6 +9,8 @@ description: "54 open new grad nurse jobs and nurse residencies in North Carolin
 
 Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+**City by city, with the hospitals, units and pay side by side:** [Hickory, NC](https://nursingjobs.now/nurse-residency-programs/in/hickory-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Charlotte, NC](https://nursingjobs.now/nurse-residency-programs/in/charlotte-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Greensboro, NC](https://nursingjobs.now/nurse-residency-programs/in/greensboro-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Fayetteville, NC](https://nursingjobs.now/nurse-residency-programs/in/fayetteville-nc?utm_source=github&utm_medium=new-grad-nurse-list).
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)

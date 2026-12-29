@@ -9,6 +9,8 @@ description: "10 open new grad nurse jobs and nurse residencies in Nebraska, at 
 
 Read from the hospitals' own job sites. [Nebraska on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/nebraska?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+**City by city, with the hospitals, units and pay side by side:** [Omaha, NE](https://nursingjobs.now/nurse-residency-programs/in/omaha-ne?utm_source=github&utm_medium=new-grad-nurse-list).
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Nebraska law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/nebraska.html).

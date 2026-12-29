@@ -9,6 +9,8 @@ description: "45 open new grad nurse jobs and nurse residencies in South Carolin
 
 Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/south-carolina?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+**City by city, with the hospitals, units and pay side by side:** [Charleston, SC](https://nursingjobs.now/nurse-residency-programs/in/charleston-sc?utm_source=github&utm_medium=new-grad-nurse-list), [Charlotte, NC](https://nursingjobs.now/nurse-residency-programs/in/charlotte-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Myrtle Beach, SC](https://nursingjobs.now/nurse-residency-programs/in/myrtle-beach-sc?utm_source=github&utm_medium=new-grad-nurse-list), [Columbia, SC](https://nursingjobs.now/nurse-residency-programs/in/columbia-sc?utm_source=github&utm_medium=new-grad-nurse-list).
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
