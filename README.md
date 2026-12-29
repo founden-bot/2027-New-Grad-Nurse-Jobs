@@ -13,7 +13,7 @@ Read the job page before you apply: by when you must hold your license, whether 
 [Already licensed? Browse RN, LPN, LVN, nurse practitioner and travel jobs](licensed-nurse-jobs.md)
 
 - Still in nursing school? Externships and student nurse jobs have their own list: [Nurse Externships and Student Nurse Jobs, Summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
-- When hospitals take applications: [Nurse Residency Application Dates 2027](application-dates.md), 94 windows
+- When hospitals take applications: [Nurse Residency Application Dates 2027](application-dates.md), 99 windows
 - Meet the people who hire: [Nurse hiring events and job fairs](https://github.com/founden-bot/Nurse-Hiring-Events), the days hospitals interview nurses, in person and online
 - New jobs by email, once a week: [nursingjobs.now/alerts](https://nursingjobs.now/alerts?utm_source=github&utm_medium=new-grad-nurse-list)
 - Practice questions with answers, as PDF, Word, Canvas, Moodle and Anki files: [dosage calculation, NCLEX-RN and CNA](https://github.com/founden-bot/nursing-practice-questions)
@@ -43,22 +43,22 @@ Only the jobs whose title names a start are counted here.
 
 ## Application dates ahead
 
-The nearest 12 of 94. [Every date, with what each program asks](application-dates.md).
+The nearest 12 of 99. [Every date, with what each program asks](application-dates.md).
 
 | Hospital | Apply | Starts |
 |---|---|---|
 | [Main Line Health](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-nurse-graduates-all-main-line-health-hospitals-bryn-mawr-pa?utm_source=github&utm_medium=new-grad-nurse-list), Bryn Mawr, PA | by Dec 31, 2026 |  |
-| [VA Altoona](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Altoona, PA | by Dec 31, 2026 | March 1, 2027 |
-| [VA Southern Nevada](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Las Vegas, NV | by Dec 31, 2026 | late July 2027 |
+| [VA Altoona](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=new-grad-nurse-list), Altoona, PA | by Dec 31, 2026 | March 1, 2027 |
+| [VA Southern Nevada](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=new-grad-nurse-list), Las Vegas, NV | by Dec 31, 2026 | late July 2027 |
 | [Eisenhower Health](https://nursingjobs.now/nurse-residency-programs/eisenhower-health?utm_source=github&utm_medium=new-grad-nurse-list), Rancho Mirage, CA | open now, until Jan 8, 2027 | February 22, 2027 |
 | [Trinity Health](https://nursingjobs.now/jobs/trinity-health/new-graduate-nurse-nurse-opportunity?utm_source=github&utm_medium=new-grad-nurse-list), Athens, GA | by Jan 8, 2027 |  |
+| [MUSC Health](https://nursingjobs.now/nurse-residency-programs/musc-health?utm_source=github&utm_medium=new-grad-nurse-list), Charleston, SC | by Jan 13, 2027 | Spring 2027 |
 | [Emory Healthcare](https://nursingjobs.now/nurse-residency-programs/emory-healthcare?utm_source=github&utm_medium=new-grad-nurse-list), Atlanta, GA | by Jan 15, 2027 | Summer 2027 |
 | [UMass Memorial Health](https://nursingjobs.now/jobs/umass-memorial-health/umass-memorial-medical-center-rn-new-graduate-residency-program-march-2027?utm_source=github&utm_medium=new-grad-nurse-list), Worcester, MA and 1 more | by Jan 15, 2027 | March 2027 |
 | [Main Line Health](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-operating-room-wynnewood-pa?utm_source=github&utm_medium=new-grad-nurse-list), Wynnewood, PA | by Jan 21, 2027 |  |
-| [VA Salt Lake City](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#application-dates), Salt Lake City, UT | by Jan 29, 2027 | March 22, 2027 |
+| [VA Salt Lake City](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=new-grad-nurse-list), Salt Lake City, UT | by Jan 29, 2027 | March 22, 2027 |
+| [Sentara Health](https://nursingjobs.now/nurse-residency-programs/sentara-health?utm_source=github&utm_medium=new-grad-nurse-list), Virginia and North Carolina | open now, until Jan 31, 2027 | 2027 |
 | [AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list), Daytona Beach area and Tavares, FL | open now, until Feb 5, 2027 | January or March 2027 |
-| [AdventHealth](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list), Ocala, FL | open now, until Feb 5, 2027 | February or March 2027 |
-| [Nebraska Methodist Health System](https://nursingjobs.now/jobs/nebraska-methodist-health-system/summer-nurse-fellowship?utm_source=github&utm_medium=new-grad-nurse-list), Omaha, NE and 2 more | by Feb 10, 2027 |  |
 
 ## Guides
 
