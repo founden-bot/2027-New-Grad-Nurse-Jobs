@@ -278,16 +278,19 @@ def main():
     updated = day(read, year=True)
     states = {s["code"]: s for s in doc["states"]}
     hospitals = {e["slug"]: e for e in doc["employers"]}
-    by_state, by_hospital, by_start = {}, {}, {}
+    by_state, by_hospital, by_start, by_specialty = {}, {}, {}, {}
     for j in jobs:
         by_hospital.setdefault(j["employer_slug"], []).append(j)
         for code in j["states"]:
             if code in states:
                 by_state.setdefault(code, []).append(j)
+        if j.get("specialty"):
+            by_specialty.setdefault((j["specialty"]["slug"], j["specialty"]["name"]), []).append(j)
         if j.get("start"):
             by_start.setdefault((j["start"]["order"], j["start"]["label"]), []).append(j)
     big = [(k, v) for k, v in sorted(by_hospital.items(), key=lambda x: (-len(x[1]), x[1][0]["employer"])) if len(v) >= GROUP_MIN]
     ranked = sorted(by_state.items(), key=lambda x: (-len(x[1]), states[x[0]]["name"]))
+    specialties = [(k, v) for k, v in sorted(by_specialty.items(), key=lambda x: (-len(x[1]), x[0][1])) if len(v) >= GROUP_MIN]
     starts = [(label, v) for (_, label), v in sorted(by_start.items()) if len(v) >= GROUP_MIN]
 
     def rows(some):
@@ -348,6 +351,15 @@ def main():
               f"Read from its own job site. [{text(name)} on NursingJobs.Now]({link(hospitals[key]['url'])}).", "",
               *([f"Its job site is down since the iCIMS outage of December 17, 2026, so these are the jobs it last listed. [How to apply meanwhile]({OUTAGE_LIST}).", ""] if key in down else []),
               f"{back} · [Other employers](../README.md#by-employer)", ""] + rows(some))
+    for (key, name), some in specialties:
+        who = employers_of(some)
+        n, titled = len(some), re.sub(r"(?<![A-Za-z])(?!and |of )[a-z]", lambda m: m.group().upper(), name)
+        page(f"specialties/{key}.md", f"New Grad {titled} Jobs and Residencies (2027)" if kind == "residencies" else f"{me['group']}: {name} (2027)",
+             f"{n} open {me['what']} for a new {name}, at {names(who, 3)}. Updated every day.",
+             [f"**{n} open at {len(who)} employer{'s' if len(who) != 1 else ''} in {len({c for j in some for c in j['states']})} states, newest first. Updated {updated}.**", "",
+              f"Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.", "",
+              f"[{titled} pay, state by state]({link('/salaries/' + key)})", "",
+              f"{back} · [Other specialties](../README.md#by-specialty)", ""] + rows(some))
     for label, some in starts:
         who = employers_of(some)
         page(f"starts/{slug(label)}.md", f"{me['group']} starting {label}",
@@ -407,6 +419,9 @@ def main():
         f"- Trained outside the United States: [recruiters that sponsor you, and nurse jobs that offer a visa](https://github.com/{OWNER}/USA-Nurse-Jobs-Visa-Sponsorship)",
         "- The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)", "",
     ]
+    if specialties:
+        readme += ["## By specialty", "", ", ".join(f"[{name[0].upper() + name[1:]}](specialties/{key}.md) ({len(some)})" for (key, name), some in specialties), "",
+                   "Only the jobs whose title names a unit or a license are counted here.", ""]
     if starts:
         readme += ["## By start date", "", ", ".join(f"[{label}](starts/{slug(label)}.md) ({len(some)})" for label, some in starts), "",
                    "Only the jobs whose title names a start are counted here.", ""]
@@ -430,7 +445,7 @@ def main():
     apply_by = {j["url"]: w["closes"] for w in dates for j in w.get("jobs") or []}
     written["data/jobs.json"] = json.dumps({
         "source": "NursingJobs.Now (https://nursingjobs.now)", "license": "CC BY 4.0", "updated": read,
-        "jobs": [{"hospital": j["employer"], "title": j["title"], "places": j["places"], "states": j["states"], "pay_per_hour": j["pay"],
+        "jobs": [{"hospital": j["employer"], "title": j["title"], "places": j["places"], "states": j["states"], "pay_per_hour": j["pay"], "specialty": (j.get("specialty") or {}).get("name"),
                   "start": j["start"]["label"] if j.get("start") else None, "apply_by": apply_by.get(j["url"]), "posted": j["posted"], "url": link(j["url"])} for j in jobs],
     }, indent=1, ensure_ascii=False) + "\n"
     pages = f"https://{OWNER}.github.io/{me['repo']}/"
@@ -442,12 +457,12 @@ def main():
         with open(full, "w") as f:
             f.write(body)
     # An employer or a start that no longer has enough jobs has no page: an old one would show closed jobs as open.
-    for folder in ("states", "employers", "starts"):
+    for folder in ("states", "employers", "starts", "specialties"):
         full = os.path.join(ROOT, folder)
         for name in os.listdir(full) if os.path.isdir(full) else []:
             if name.endswith(".md") and f"{folder}/{name}" not in written:
                 os.remove(os.path.join(full, name))
-    print(f"{len(jobs)} jobs, {len(by_hospital)} employers, {len(ranked)} state pages, {len(big)} hospital pages, {len(starts)} start pages, "
+    print(f"{len(jobs)} jobs, {len(by_hospital)} employers, {len(ranked)} state pages, {len(big)} hospital pages, {len(starts)} start pages, {len(specialties)} specialty pages, "
           f"README {len(written['README.md']) // 1024} KB")
 
 

@@ -21,6 +21,12 @@ Read the job page before you apply: by when you must hold your license, whether 
 - Trained outside the United States: [recruiters that sponsor you, and nurse jobs that offer a visa](https://github.com/founden-bot/USA-Nurse-Jobs-Visa-Sponsorship)
 - The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)
 
+## By specialty
+
+[Med-surg nurse](specialties/med-surg-nurse.md) (147), [Tele nurse](specialties/telemetry-nurse.md) (127), [LPN](specialties/licensed-practical-nurse.md) (69), [ER nurse](specialties/er-nurse.md) (47), [Oncology nurse](specialties/oncology-nurse.md) (40), [ICU nurse](specialties/icu-nurse.md) (34), [Psych nurse](specialties/psychiatric-nurse.md) (29), [OR nurse](specialties/or-nurse.md) (20), [Peds nurse](specialties/pediatric-nurse.md) (15), [Home health RN](specialties/home-health-nurse.md) (11), [Clinic RN](specialties/ambulatory-care-nurse.md) (7), [L&D nurse](specialties/labor-and-delivery-nurse.md) (7), [Mother-baby nurse](specialties/mother-baby-nurse.md) (5), [NICU nurse](specialties/nicu-nurse.md) (5), [PACU nurse](specialties/pacu-nurse.md) (5)
+
+Only the jobs whose title names a unit or a license are counted here.
+
 ## By start date
 
 [Winter 2026](starts/winter-2026.md) (22), [December 2026](starts/december-2026.md) (29), [February 2027](starts/february-2027.md) (10), [March 2027](starts/march-2027.md) (10), [Spring 2027](starts/spring-2027.md) (60), [May 2027](starts/may-2027.md) (13), [June 2027](starts/june-2027.md) (6), [Summer 2027](starts/summer-2027.md) (50)
