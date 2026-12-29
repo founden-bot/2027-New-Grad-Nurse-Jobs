@@ -11,7 +11,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
-[Home Health RN pay, state by state](https://nursingjobs.now/salaries/home-health-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
+[Home health RN pay, state by state](https://nursingjobs.now/salaries/home-health-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 

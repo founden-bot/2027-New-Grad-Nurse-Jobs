@@ -1,17 +1,19 @@
 ---
-title: "New Grad Psych Nurse Jobs and Residencies (2027)"
-description: "29 open new grad nurse jobs and nurse residencies for a new Psych nurse, at Universal Health Services, UPMC, WellSpan Health and others. Updated every day."
+title: "New Grad Psych and Behavioral Health Nurse Jobs and Residencies (2027)"
+description: "35 open new grad nurse jobs and nurse residencies for a new Psych and Behavioral Health nurse, at Universal Health Services, Avera Health, MUSC Health and others. Updated every day."
 ---
 
-# New Grad Psych Nurse Jobs and Residencies (2027)
+# New Grad Psych and Behavioral Health Nurse Jobs and Residencies (2027)
 
-**29 open at 20 employers in 14 states, newest first. Updated Dec 29, 2026.**
+**35 open at 22 employers in 15 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
+**[New grad Psych and Behavioral Health nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 22 employers side by side, with their pay, start dates and states.
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
-[Psych Nurse pay, state by state](https://nursingjobs.now/salaries/psychiatric-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
+[Psych and Behavioral Health nurse pay, state by state](https://nursingjobs.now/salaries/psychiatric-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -23,11 +25,17 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Memorial Healthcare System (South Florida) | [RN Fellowship Spring Cohort - Behavioral Health - Full Time - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-fellowship-spring-cohort-behavioral-health-full-time-mrh?utm_source=github&utm_medium=new-grad-nurse-list) | Memorial Regional Hospital |  |  | Dec 21 |
 | Oswego Health | [Graduate Nurse - Inpatient Psych](https://nursingjobs.now/jobs/oswego-health/graduate-nurse-inpatient-psych?utm_source=github&utm_medium=new-grad-nurse-list) | Oswego, NY | $34.68/hr |  | Dec 17 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Institute of Psychiatry: Senior Care Unit](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-institute-of-psychiatry-senior-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |
+| MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Institute of Psychiatry: Emergency DPOD](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-institute-of-psychiatry-emergency-dpod?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Institute of Psychiatry: Adult Inpatient](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-institute-of-psychiatry-adult-inpatient?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |
 | Cleveland Clinic | [New Grad RN Resident - Adult Psych](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-adult-psych?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
 | Universal Health Services | [Registered Nurse (New Grads Welcome!) - Behavioral Health (Nights)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-nights?utm_source=github&utm_medium=new-grad-nurse-list) | HIGHLANDS RANCH, CO | $38.87 to $58.31/hr |  | Dec 1 |
 | Universal Health Services | [Registered Nurse (New Grads Welcome!) - Behavioral Health (Days)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-days?utm_source=github&utm_medium=new-grad-nurse-list) | HIGHLANDS RANCH, CO | $38.87 to $58.31/hr |  | Dec 1 |
+| St. Luke's University Health Network | [Graduate Nurse and Registered Nurse Behavioral Health Internship, In-Patient Network](https://nursingjobs.now/jobs/st-lukes-university-health-network/graduate-nurse-and-registered-nurse-behavioral-health-internship-in-patient-network?utm_source=github&utm_medium=new-grad-nurse-list) | Allentown, PA - 421 Chew St; Sellersville, PA - 807 Lawn Avenue; Quakertown, PA - 1021 Park Ave; Lehighton, PA - 211 N. 12th St |  |  | Dec 1 |
 | Universal Health Services | [Registered Nurse (New Grads Welcome!) - Behavioral Health (Part-Time/Nights)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-part-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | HIGHLANDS RANCH, CO | $38.87 to $58.31/hr |  | Nov 24 |
+| Halifax Health | [RN Resident- Halifax Behavioral Services (Child & Adolescents)](https://nursingjobs.now/jobs/halifax-health/rn-resident-halifax-behavioral-services-child-adolescents?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach |  |  | Nov 24 |
+| Avera Health | [Licensed Practical Nurse (LPN) / Behavioral Health Child Unit / New Grad](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-child-unit-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Sioux Falls, SD | $25 to $35/hr |  | Nov 23 |
+| Avera Health | [Licensed Practical Nurse (LPN) / Behavioral Health Adult C Unit / New Grad](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-adult-c-unit-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Sioux Falls, SD | $25 to $35/hr |  | Nov 23 |
+| Avera Health | [Licensed Practical Nurse (LPN) / Behavioral Health Adolescent Unit / New Grad](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-adolescent-unit-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Sioux Falls, SD | $25 to $35/hr |  | Nov 23 |
 | Mercy | [RN/GN (Behavioral Health) - Full time, Nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-behavioral-health-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Nov 19 |
 | WellSpan Health | [Graduate Nurse - Behavioral Health Adult](https://nursingjobs.now/jobs/wellspan-health/graduate-nurse-behavioral-health-adult?utm_source=github&utm_medium=new-grad-nurse-list) | York, PA |  |  | Nov 17 |
 | Universal Health Services | [Registered Nurse - Behavioral Health - New Grads!](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-behavioral-health-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | CONWAY, SC |  |  | Nov 17 |

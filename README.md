@@ -25,7 +25,7 @@ Read the job page before you apply: by when you must hold your license, whether 
 
 ## By specialty
 
-[Med-surg nurse](specialties/med-surg-nurse.md) (147), [Tele nurse](specialties/telemetry-nurse.md) (127), [LPN](specialties/licensed-practical-nurse.md) (69), [ER nurse](specialties/er-nurse.md) (47), [Oncology nurse](specialties/oncology-nurse.md) (40), [ICU nurse](specialties/icu-nurse.md) (34), [Psych nurse](specialties/psychiatric-nurse.md) (29), [OR nurse](specialties/or-nurse.md) (20), [Peds nurse](specialties/pediatric-nurse.md) (15), [Home health RN](specialties/home-health-nurse.md) (11), [Clinic RN](specialties/ambulatory-care-nurse.md) (7), [L&D nurse](specialties/labor-and-delivery-nurse.md) (7), [Mother-baby nurse](specialties/mother-baby-nurse.md) (5), [NICU nurse](specialties/nicu-nurse.md) (5), [PACU nurse](specialties/pacu-nurse.md) (5)
+[Med-Surg nurse](specialties/med-surg.md) (178), [Step-Down and PCU nurse](specialties/step-down.md) (92), [Neuro nurse](specialties/neuro.md) (75), [LPN](specialties/licensed-practical-nurse.md) (69), [Telemetry nurse](specialties/telemetry.md) (66), [Cardiac nurse](specialties/cardiac.md) (56), [ICU nurse](specialties/icu.md) (52), [ER nurse](specialties/emergency.md) (51), [Oncology nurse](specialties/oncology.md) (48), [Ortho nurse](specialties/orthopedics.md) (42), [Float Pool nurse](specialties/float-pool.md) (35), [Psych and Behavioral Health nurse](specialties/behavioral-health.md) (35), [Pediatric nurse](specialties/pediatrics.md) (31), [OR and Perioperative nurse](specialties/operating-room.md) (22), [Observation Unit nurse](specialties/observation.md) (20), [Home Health and Hospice nurse](specialties/home-health-and-hospice.md) (15), [Dialysis nurse](specialties/dialysis.md) (13), [L&D and Mother-Baby nurse](specialties/labor-and-delivery.md) (13), [Rehab nurse](specialties/rehabilitation.md) (12), [Home health RN](specialties/home-health-nurse.md) (11), [Transplant nurse](specialties/transplant.md) (11), [Clinic RN](specialties/ambulatory-care-nurse.md) (7), [NICU nurse](specialties/nicu.md) (6)
 
 Only the jobs whose title names a unit or a license are counted here.
 
@@ -76,7 +76,7 @@ The nearest 12 of 99. [Every date, with what each program asks](application-date
 - [What the NCLEX and a license cost in each state](https://nursingjobs.now/nclex-cost?utm_source=github&utm_medium=new-grad-nurse-list)
 - [Nursing note examples by situation, with blank versions](https://nursingjobs.now/nursing-note-examples?utm_source=github&utm_medium=new-grad-nurse-list)
 
-## The newest 251 jobs
+## The newest 250 jobs
 
 At most 5 of one employer. The state pages above hold all 1,423.
 
@@ -332,7 +332,6 @@ At most 5 of one employer. The state pages above hold all 1,423.
 | Fairview Health Services | [RN Heart Center (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-heart-center-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr |  | Dec 11 |
 | Connecticut Children's | [New Graduate Nurse Spring/Summer 2027](https://nursingjobs.now/jobs/connecticut-childrens/new-graduate-nurse-spring-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Dec 11 |
 | Boston Children's Hospital | [Nurse Residency Program (New Grad Nurses), March 2027 Cohort](https://nursingjobs.now/jobs/boston-childrens-hospital/nurse-residency-program-new-grad-nurses-march-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA |  |  | Dec 11 |
-| Rochester Regional Health | [New Graduate Registered Nurse Perioperative Explore Program - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/new-graduate-registered-nurse-perioperative-explore-program-rochester-ny?utm_source=github&utm_medium=new-grad-nurse-list) | Rochester, NY | $39.82 to $53.47/hr |  | Dec 10 |
 
 ## Missing a hospital, or is a job closed?
 

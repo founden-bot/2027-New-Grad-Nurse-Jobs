@@ -7,6 +7,8 @@ description: "29 open new grad nurse jobs and nurse residencies whose title name
 
 **29 open at 8 employers, newest first. Updated Dec 29, 2026.**
 
+**[December 2026 nurse residency programs, hospital by hospital](https://nursingjobs.now/nurse-residency-programs/cohort/december-2026?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now, with units, pay and states.
+
 Only jobs whose title names this start are here. Many postings leave the date out of the title.
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.

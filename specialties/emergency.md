@@ -1,17 +1,19 @@
 ---
 title: "New Grad ER Nurse Jobs and Residencies (2027)"
-description: "47 open new grad nurse jobs and nurse residencies for a new ER nurse, at Advocate Health, Inova, Adventist Health and others. Updated every day."
+description: "51 open new grad nurse jobs and nurse residencies for a new ER nurse, at Advocate Health, Inova, MUSC Health and others. Updated every day."
 ---
 
 # New Grad ER Nurse Jobs and Residencies (2027)
 
-**47 open at 34 employers in 19 states, newest first. Updated Dec 29, 2026.**
+**51 open at 35 employers in 18 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
+**[New grad ER nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/emergency?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 35 employers side by side, with their pay, start dates and states.
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
-[ER Nurse pay, state by state](https://nursingjobs.now/salaries/er-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
+[ER nurse pay, state by state](https://nursingjobs.now/salaries/er-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -27,6 +29,9 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Mercy | [New Graduate Nurse - Emergency Department (Nights)](https://nursingjobs.now/jobs/mercy/new-graduate-nurse-emergency-department-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Dec 21 |
 | Kaiser Permanente | [Emergency Department RN Fellowship (Full-Time)](https://nursingjobs.now/jobs/kaiser-permanente/emergency-department-rn-fellowship-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Hillsboro, OR | $56.74 to $84.16/hr |  | Dec 21 |
 | Adventist Health | [RN Resident, ED, Full-Time, Night](https://nursingjobs.now/jobs/adventist-health/rn-resident-ed-full-time-night?utm_source=github&utm_medium=new-grad-nurse-list) | Templeton, CA | $52.17 to $83.56/hr |  | Dec 21 |
+| OhioHealth | [Critical Care/ED Nurse Residency - Marion General/Hardin Memorial](https://nursingjobs.now/jobs/ohiohealth/critical-care-ed-nurse-residency-marion-general-hardin-memorial?utm_source=github&utm_medium=new-grad-nurse-list) | MARION GENERAL HOSPITAL | $34.68 to $43.81/hr |  | Dec 18 |
+| OhioHealth | [Critical Care/ED Nurse Residency - Mansfield/Shelby](https://nursingjobs.now/jobs/ohiohealth/critical-care-ed-nurse-residency-mansfield-shelby?utm_source=github&utm_medium=new-grad-nurse-list) | MANSFIELD HOSPITAL | $34.68 to $43.81/hr |  | Dec 18 |
+| OhioHealth | [Critical Care/ED Nurse Residency - Columbus/Central Ohio](https://nursingjobs.now/jobs/ohiohealth/critical-care-ed-nurse-residency-columbus-central-ohio?utm_source=github&utm_medium=new-grad-nurse-list) | RIVERSIDE METHODIST HOSPITAL | $34.68 to $43.81/hr |  | Dec 18 |
 | Bon Secours | [New Graduate - Registered Nurse (RN) - Emergency Department - Maryview Medical Center](https://nursingjobs.now/jobs/bon-secours/new-graduate-registered-nurse-rn-emergency-department-maryview-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Portsmouth, VA | $34.33 to $54.93/hr |  | Dec 18 |
 | North Country Healthcare | [Registered Nurse- New Graduate- UCVH- ED (Full Time- Onsite)](https://nursingjobs.now/jobs/north-country-healthcare/registered-nurse-new-graduate-ucvh-ed-full-time-onsite?utm_source=github&utm_medium=new-grad-nurse-list) | Colebrook, NH | $41.39/hr |  | Dec 17 |
 | Inova | [Registered Nurse Fellow (RN) Pediatric Emergency Department](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-pediatric-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Falls Church, VA | $39 to $64.25/hr |  | Dec 17 |
@@ -38,10 +43,10 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Universal Health Services | [New Graduate & New to Specialty Registered Nurse Program - Emergency Department](https://nursingjobs.now/jobs/universal-health-services/new-graduate-new-to-specialty-registered-nurse-program-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | MURRIETA, CA | $50.50/hr |  | Dec 14 |
 | UMass Memorial Health | [New Grad RN MRMC - Emergency Dept - Transition to Practice Orientation Program for Newly Licensed Nurses (NLN's)](https://nursingjobs.now/jobs/umass-memorial-health/new-grad-rn-mrmc-emergency-dept-transition-to-practice-orientation-program-for-newly?utm_source=github&utm_medium=new-grad-nurse-list) | Milford, MA |  |  | Dec 14 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Main Adult Emergency Room](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-main-adult-emergency-room?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |
-| MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - ART Specialty ER/Chest Pain Center](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-art-specialty-er-chest-pain-center?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |
+| MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Institute of Psychiatry: Emergency DPOD](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-institute-of-psychiatry-emergency-dpod?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |
 | Duke Health | [New Grad RN Welcome - Clinical Nurse I - Emergency Department (February Cohort)](https://nursingjobs.now/jobs/duke-health/new-grad-rn-welcome-clinical-nurse-i-emergency-department-february-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Raleigh, NC |  |  | Dec 14 |
-| INTEGRIS Health | [Nurse Resident - Winter Grad - Woodward ER](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-woodward-er?utm_source=github&utm_medium=new-grad-nurse-list) | Woodward, OK |  |  | Dec 9 |
 | Allegheny Health Network | [RN - Emergency Dept (New Grad) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-emergency-dept-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 9 |
+| St. Luke's University Health Network | [Graduate Nurse and Registered Nurse Emergency Department Internship - Summer 2027 Cohort (Opportunities At Select Campuses)](https://nursingjobs.now/jobs/st-lukes-university-health-network/graduate-nurse-and-registered-nurse-emergency-department-internship-summer-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Easton, PA - 1872 St Lukes Blvd; Coaldale, PA - 360 W Ruddle St; Lehighton, PA - 500 St. Luke's Drive; Stroudsburg, PA - 100 St. Lukes Lane; Quakertown, PA - 3000 John Fries Highway; Allentown, PA - 1736 Hamilton St; Easton, PA - 250 S 21st St; Orwigsburg, PA - 100 Paramount Blvd; Sellersville, PA - 700 Lawn Ave; Bethlehem, PA - 801 Ostrum St; Allentown, PA - 421 Chew St and 1 more place |  |  | Dec 2 |
 | Mount Sinai Health System | [2027 Emergency Department New Grad RN Fellowship](https://nursingjobs.now/jobs/mount-sinai-health-system/2027-emergency-department-new-grad-rn-fellowship?utm_source=github&utm_medium=new-grad-nurse-list) |  |  |  | Dec 1 |
 | Baptist Health South Florida | [Registered Nurse, Transitional Emergency Care RN Residency for Experienced RNs](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-transitional-emergency-care-rn-residency-for-experienced-rns?utm_source=github&utm_medium=new-grad-nurse-list) | South Florida, FL | $39.65 to $51.15/hr |  | Dec 1 |
 | Cleveland Clinic | [New Grad RN Resident - Emergency Deparment](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-deparment?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Nov 30 |
@@ -50,6 +55,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | LMH Health | [New Grad RN - Emergency Department - Nights](https://nursingjobs.now/jobs/lmh-health/new-grad-rn-emergency-department-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Lawrence, KS |  |  | Nov 2 |
 | Tenet Healthcare | [New Graduate Registered Nurse (RN) - Emergency Department](https://nursingjobs.now/jobs/tenet-healthcare/new-graduate-registered-nurse-rn-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Framingham, MA | $33.50 to $73.31/hr |  | Oct 29 |
 | Endeavor Health | [Registered Nurse - Transition to Practice - Emergency Department - Night](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-transition-to-practice-emergency-department-night?utm_source=github&utm_medium=new-grad-nurse-list) | EMH Main Hospital Elmhurst | $37.25 to $57.74/hr |  | Oct 21 |
+| MUSC Health | [New Graduate RN- Medical Surgical & ED Nurse Residency - Downtown & Northeast](https://nursingjobs.now/jobs/musc-health/new-graduate-rn-medical-surgical-ed-nurse-residency-downtown-northeast?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia; Lexington |  |  | Oct 16 |
 | Munson Healthcare | [Registered Nurse/Graduate Nurse - Emergency Department - FT/Night](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-graduate-nurse-emergency-department-ft-night?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Oct 15 |
 | Advocate Health | [New Grad Registered Nurse (RN) - Emergency Department](https://nursingjobs.now/jobs/advocate-health/new-grad-registered-nurse-rn-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr |  | Oct 8 |
 | University of Michigan Health-Sparrow | [Nurse Residency - Emergency Department](https://nursingjobs.now/jobs/university-of-michigan-health-sparrow/nurse-residency-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Lansing, MI |  |  | Sep 30 |
