@@ -1,11 +1,11 @@
 ---
 title: "Advocate Health: new grad nurse jobs and nurse residencies (2027)"
-description: "37 open new grad nurse jobs and nurse residencies at Advocate Health. Updated every day."
+description: "34 open new grad nurse jobs and nurse residencies at Advocate Health. Updated every day."
 ---
 
 # Advocate Health: new grad nurse jobs and nurse residencies (2027)
 
-**37 open, newest first. Updated Dec 28, 2026.**
+**34 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own job site. [Advocate Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/advocate-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -42,11 +42,8 @@ Read from its own job site. [Advocate Health on NursingJobs.Now](https://nursing
 | Advocate Health | [New Graduate Registered Nurse (RN) / 4-Park Tower- Med/surg](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-4-park-tower-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Milledgeville, GA | $38.20 to $57.30/hr | Aug 29 |
 | Advocate Health | [New Graduate Registered Nurse (RN) / 3W- Renal Dialysis](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-3w-renal-dialysis?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr | Aug 29 |
 | Advocate Health | [New Graduate Registered Nurse (RN) / 3E- Academic Med/Surg](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-3e-academic-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr | Aug 29 |
-| Advocate Health | [New Graduate Registered Nurse (RN) Adult Acute Care Float Pool](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-adult-acute-care-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Shelby, NC | $38.20 to $57.30/hr | Aug 27 |
-| Advocate Health | [Registered Nurse (RN) - New Graduate - Emergency Department](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-graduate-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, WI | $38.20 to $57.30/hr | Aug 17 |
 | Advocate Health | [New Graduate Registered Nurse (RN) - Intermediate Care](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-intermediate-care?utm_source=github&utm_medium=new-grad-nurse-list) | Winston Salem, NC | $38.20 to $57.30/hr | Aug 6 |
-| Advocate Health | [New Graduate Registered Nurse (RN) Adult Acute Care](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-adult-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Shelby, NC | $38.20 to $57.30/hr | Aug 4 |
+| Advocate Health | [New Graduate Registered Nurse (RN)– 9P PICU](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-9p-picu?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC | $38.20 to $57.30/hr | Aug 5 |
 | Advocate Health | [Registered Nurse (RN): New Grad RN Ortho Joint Surgical](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-grad-rn-ortho-joint-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr | Aug 3 |
-| Advocate Health | [New Graduate Registered Nurse (RN) Med-Tele](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-med-tele?utm_source=github&utm_medium=new-grad-nurse-list) | Albemarle, NC | $38.20 to $57.30/hr | Jul 29 |
 | Advocate Health | [New Graduate Registered Nurse (RN)- Ortho Trauma](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-ortho-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr | May 12 |
 | Advocate Health | [New Graduate RN (Registered Nurse), Medical Surgical](https://nursingjobs.now/jobs/advocate-health/new-graduate-rn-registered-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr | Jan 11, 2026 |

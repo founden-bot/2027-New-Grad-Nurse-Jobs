@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Maryland (2027)"
-description: "30 open new grad nurse jobs and nurse residencies in Maryland, at University of Maryland Medical System, GBMC HealthCare, Calvert Health System and others. Updated every day."
+description: "29 open new grad nurse jobs and nurse residencies in Maryland, at University of Maryland Medical System, GBMC HealthCare, Calvert Health System and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Maryland (2027)
 
-**30 open at 8 employers, newest first. Updated Dec 28, 2026.**
+**29 open at 8 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/maryland?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -29,7 +29,6 @@ Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nu
 | Fresenius Medical Care | [New Graduate Registered Nurse - Silver Spring, MD](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-silver-spring-md?utm_source=github&utm_medium=new-grad-nurse-list) | Silver Spring, MD |  | Dec 3 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - Salisbury, MD](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-salisbury-md?utm_source=github&utm_medium=new-grad-nurse-list) | Salisbury, MD |  | Dec 3 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - Princess Anne, MD](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-princess-anne-md?utm_source=github&utm_medium=new-grad-nurse-list) | Princess Anne, MD |  | Dec 3 |
-| Trinity Health | [Graduate Nurse - Acute Cardiac Unit](https://nursingjobs.now/jobs/trinity-health/graduate-nurse-acute-cardiac-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Silver Spring, MD | $38.92 to $55.68/hr | Nov 25 |
 | GBMC HealthCare | [Unit 58 Post- Surgery Ortho/Neurosurgery/ENT, New Graduate Registered Nurse 1, 7PM - 7:30AM with $7,500 SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/unit-58-post-surgery-ortho-neurosurgery-ent-new-graduate-registered-nurse-1-7pm-7-30am?utm_source=github&utm_medium=new-grad-nurse-list) | GBMC Hospital | $32.18 to $49.46/hr | Nov 18 |
 | University of Maryland Medical System | [Registered Nurse (RN) New Grad, Acute Neurosciences](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-grad-acute-neurosciences?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  | Nov 5 |
 | GBMC HealthCare | [Unit 42 (Medicine/Telemetry/Oncology), New Graduate Registered Nurse 1 - Nightshift (7pm-7:30am) with $5,000 SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/unit-42-medicine-telemetry-oncology-new-graduate-registered-nurse-1-nightshift-7pm-7-30am?utm_source=github&utm_medium=new-grad-nurse-list) | GBMC Hospital | $32.18 to $49.46/hr | Nov 5 |

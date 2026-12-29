@@ -1,11 +1,11 @@
 ---
 title: "Mercy: new grad nurse jobs and nurse residencies (2027)"
-description: "78 open new grad nurse jobs and nurse residencies at Mercy. Updated every day."
+description: "77 open new grad nurse jobs and nurse residencies at Mercy. Updated every day."
 ---
 
 # Mercy: new grad nurse jobs and nurse residencies (2027)
 
-**78 open, newest first. Updated Dec 28, 2026.**
+**77 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own job site. [Mercy on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/mercy?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -60,7 +60,6 @@ Read from its own job site. [Mercy on NursingJobs.Now](https://nursingjobs.now/n
 | Mercy | [Mercy Peds/PICU June 2027 RN Residency](https://nursingjobs.now/jobs/mercy/mercy-peds-picu-june-2027-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  | Nov 2 |
 | Mercy | [Mercy Labor and Birth June/July 2027 RN Residency](https://nursingjobs.now/jobs/mercy/mercy-labor-and-birth-june-july-2027-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  | Nov 2 |
 | Mercy | [RN or Graduate Nurse Resident (RN/GN) - Neuro (PT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-neuro-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  | Oct 30 |
-| Mercy | [RN/GN (PCU) - part time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-pcu-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  | Oct 23 |
 | Mercy | [RN/GN (Behavioral Health) - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-behavioral-health-prn-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  | Oct 23 |
 | Mercy | [RN Oncology/Neurology Full-time Nights (New Graduate Nurses Welcome to Apply)](https://nursingjobs.now/jobs/mercy/rn-oncology-neurology-full-time-nights-new-graduate-nurses-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  | Oct 23 |
 | Mercy | [Nursing Opportunities - GN/LPN/RN - 6b - Medical Pulmonology](https://nursingjobs.now/jobs/mercy/nursing-opportunities-gn-lpn-rn-6b-medical-pulmonology?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  | Oct 23 |

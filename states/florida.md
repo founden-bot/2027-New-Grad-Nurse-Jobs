@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Florida (2027)"
-description: "88 open new grad nurse jobs and nurse residencies in Florida, at Orlando Health, Halifax Health, AdventHealth and others. Updated every day."
+description: "86 open new grad nurse jobs and nurse residencies in Florida, at Orlando Health, Halifax Health, AdventHealth and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Florida (2027)
 
-**88 open at 16 employers, newest first. Updated Dec 28, 2026.**
+**86 open at 16 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/florida?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -43,8 +43,6 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 | Orlando Health | [Nurse Resident, Multisystem PCU 8C-Days](https://nursingjobs.now/jobs/orlando-health/nurse-resident-multisystem-pcu-8c-days?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  | Dec 8 |
 | Orlando Health | [Nurse Resident (RN, Multisystem PCU 8C](https://nursingjobs.now/jobs/orlando-health/nurse-resident-rn-multisystem-pcu-8c?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  | Dec 8 |
 | Orlando Health | [Nurse Resident Registered Nurse - Bariatric Unit - ORMC - Day Shift](https://nursingjobs.now/jobs/orlando-health/nurse-resident-registered-nurse-bariatric-unit-ormc-day-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  | Dec 7 |
-| United Surgical Partners International | [Registered Nurse New Grad - Temple Terrace, FL](https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-temple-terrace-fl?utm_source=github&utm_medium=new-grad-nurse-list) | Temple Terrace, FL |  | Dec 3 |
-| United Surgical Partners International | [Registered Nurse New Grad - Palm Beach Gardens, FL](https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-palm-beach-gardens-fl?utm_source=github&utm_medium=new-grad-nurse-list) | Palm Beach Gardens, FL |  | Dec 3 |
 | Orlando Health | [Nurse Resident, Acute Care - Nights - Neuro Med Surg - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-nights-neuro-med-surg-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  | Dec 3 |
 | Orlando Health | [Nurse Resident, Acute Care - Medical Oncology](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-medical-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  | Dec 3 |
 | Baptist Health South Florida | [Registered Nurse, Transitional Step Down RN Residency for Experienced RNs](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-transitional-step-down-rn-residency-for-experienced-rns?utm_source=github&utm_medium=new-grad-nurse-list) | South Florida, FL | $36.31 to $50.47/hr | Dec 1 |

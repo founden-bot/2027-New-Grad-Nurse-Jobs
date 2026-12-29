@@ -1,7 +1,7 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "jobs": [
   {
    "hospital": "Maxim Healthcare Services",
@@ -7945,36 +7945,6 @@
    "url": "https://nursingjobs.now/jobs/valley-health-system-nj/labor-delivery-rn-fellowship-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "United Surgical Partners International",
-   "title": "Registered Nurse New Grad - Temple Terrace, FL",
-   "places": [
-    "Temple Terrace, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-temple-terrace-fl?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "United Surgical Partners International",
-   "title": "Registered Nurse New Grad - Palm Beach Gardens, FL",
-   "places": [
-    "Palm Beach Gardens, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-palm-beach-gardens-fl?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "UAB Medicine",
    "title": "RN-OR Registered Nurse - Operating Room - Multiple Shifts (New Grad)",
    "places": [
@@ -8491,24 +8461,6 @@
    "url": "https://nursingjobs.now/jobs/beacon-health-system/graduate-nurse-kal-full-time-days?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Ascension",
-   "title": "Registered Nurse Resident Cardiac Tele",
-   "places": [
-    "Elk Grove Village, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay_per_hour": {
-    "low": 39.75,
-    "high": 56.11
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-02",
-   "url": "https://nursingjobs.now/jobs/ascension/registered-nurse-resident-cardiac-tele?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Advocate Health",
    "title": "New Graduate Registered Nurse (RN) - Med/Surg",
    "places": [
@@ -8579,24 +8531,6 @@
    "apply_by": null,
    "posted": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-days?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "United Surgical Partners International",
-   "title": "New Grad Registered Nurse - Lakewood, NJ",
-   "places": [
-    "Lakewood, NJ"
-   ],
-   "states": [
-    "NJ"
-   ],
-   "pay_per_hour": {
-    "low": 38.03,
-    "high": 38.03
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-01",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/new-grad-registered-nurse-lakewood-nj?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Trinity Health",
@@ -9104,21 +9038,6 @@
    "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-transitional-emergency-care-rn-residency-for-experienced-rns?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "University Hospitals",
-   "title": "New Grad RN (Med/Psych)",
-   "places": [
-    "Cleveland, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-30",
-   "url": "https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-med-psych?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "TriHealth",
    "title": "New Grad Nurse Residency Program RN - Good Samaritan Hospital",
    "places": [
@@ -9461,24 +9380,6 @@
    "apply_by": null,
    "posted": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/rn-hh-graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Trinity Health",
-   "title": "Graduate Nurse - Acute Cardiac Unit",
-   "places": [
-    "Silver Spring, MD"
-   ],
-   "states": [
-    "MD"
-   ],
-   "pay_per_hour": {
-    "low": 38.92,
-    "high": 55.68
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/trinity-health/graduate-nurse-acute-cardiac-unit?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Saint Francis Healthcare System",
@@ -11385,6 +11286,24 @@
   },
   {
    "hospital": "UPMC",
+   "title": "Graduate Nurse - Stepdown Unit",
+   "places": [
+    "Pittsburgh, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "pay_per_hour": {
+    "low": 39.5,
+    "high": 46.39
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-13",
+   "url": "https://nursingjobs.now/jobs/upmc/graduate-nurse-stepdown-unit?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "UPMC",
    "title": "Graduate Nurse - Pulmonary Medicine",
    "places": [
     "Pittsburgh, PA"
@@ -11662,22 +11581,6 @@
    "url": "https://nursingjobs.now/jobs/mercy/lpn-gn-ortho-3c-part-time-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Mary Free Bed Rehabilitation Hospital",
-   "title": "RN or New Grad RN – Inpatient Acute Care Rotating Schedule",
-   "places": [
-    "Mary Free Bed Rehabilitation Hospital"
-   ],
-   "states": [],
-   "pay_per_hour": {
-    "low": 36,
-    "high": 36
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-11",
-   "url": "https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/rn-or-new-grad-rn-inpatient-acute-care-rotating-schedule?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Kaweah Health",
    "title": "Registered Nurse- Acute Psych: Various Shifts, Sign on Bonus up to $10k and Relocation Assistance Available. New Grad Nurses Welcome to Apply!",
    "places": [
@@ -11802,21 +11705,6 @@
    "apply_by": null,
    "posted": "2026-11-11",
    "url": "https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-9a-oncology-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Allegheny Health Network",
-   "title": "Graduate Nurse 8C Surgical Trauma, Allegheny General - Pittsburgh, PA",
-   "places": [
-    "Pittsburgh, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-11",
-   "url": "https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-8c-surgical-trauma-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Allegheny Health Network",
@@ -12001,21 +11889,6 @@
    "apply_by": null,
    "posted": "2026-11-10",
    "url": "https://nursingjobs.now/jobs/kaweah-health/registered-nurse-m-s-ortho-neuro-various-shifts-sign-on-bonus-up-to-10k-and-relocation?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hartford HealthCare",
-   "title": "Registered Nurse Resident Acute (RN, GN) - Critical Care Unit",
-   "places": [
-    "New Britain, CT"
-   ],
-   "states": [
-    "CT"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-10",
-   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-resident-acute-rn-gn-critical-care-unit?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Denver Health",
@@ -12491,24 +12364,6 @@
    "apply_by": null,
    "posted": "2026-11-09",
    "url": "https://nursingjobs.now/jobs/uvm-health/new-graduate-nurse-residency-vermont-new-york-winter-spring-27-cohort?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Tenet Healthcare",
-   "title": "New Grad Registered Nurse (RN) - Med Surg",
-   "places": [
-    "Nogales, AZ",
-    "Brownsville, TX",
-    "Harlingen, TX"
-   ],
-   "states": [
-    "AZ",
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-09",
-   "url": "https://nursingjobs.now/jobs/tenet-healthcare/new-grad-registered-nurse-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Stillwater Medical",
@@ -13475,6 +13330,24 @@
    "url": "https://nursingjobs.now/jobs/concord-hospital/rn-telemetry-nights-7-pm-7-am-new-night-rate-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Blessing Hospital",
+   "title": "Inpatient Licensed Practical Nurse (LPN)/New Grad",
+   "places": [
+    "Quincy, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay_per_hour": {
+    "low": 22.32,
+    "high": 33.48
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-04",
+   "url": "https://nursingjobs.now/jobs/blessing-hospital/inpatient-licensed-practical-nurse-lpn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Advocate Health",
    "title": "Registered Nurse (RN) NEW GRAD M/S Float DEC GRADS",
    "places": [
@@ -13536,21 +13409,6 @@
    "apply_by": null,
    "posted": "2026-11-03",
    "url": "https://nursingjobs.now/jobs/universal-health-services/graduate-nurse-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "United Surgical Partners International",
-   "title": "Registered Nurse New Grad - Tucson, AZ",
-   "places": [
-    "Tucson, AZ"
-   ],
-   "states": [
-    "AZ"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-03",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-tucson-az?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "United Health Services (New York)",
@@ -14184,21 +14042,6 @@
    "url": "https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-long-term-care-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Tenet Healthcare",
-   "title": "Registered Nurse New Graduate (RN) - Telemetry",
-   "places": [
-    "San Antonio, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-10-27",
-   "url": "https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-telemetry?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Cleveland Clinic",
    "title": "New Grad RN Resident – Surgery",
    "places": [
@@ -14455,21 +14298,6 @@
    "apply_by": null,
    "posted": "2026-10-23",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/new-grad-registered-nurse-rn-icu-stepdown-the-jewish-hospital?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Mercy",
-   "title": "RN/GN (PCU) - part time, nights - Mercy Jefferson",
-   "places": [
-    "Mercy Hospital Jefferson"
-   ],
-   "states": [
-    "MO"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-10-23",
-   "url": "https://nursingjobs.now/jobs/mercy/rn-gn-pcu-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Mercy",
@@ -14888,6 +14716,21 @@
   },
   {
    "hospital": "Tenet Healthcare",
+   "title": "Registered Nurse New Graduate (RN) Telemetry",
+   "places": [
+    "San Antonio, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-20",
+   "url": "https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-telemetry?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Tenet Healthcare",
    "title": "Registered Nurse New Graduate (RN) - PCU",
    "places": [
     "San Antonio, TX"
@@ -15148,36 +14991,6 @@
    "url": "https://nursingjobs.now/jobs/advocate-health/new-graduate-nurse-rn-cardiac-medical-telemetry?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "United Surgical Partners International",
-   "title": "Registered Nurse New Grad - Webster, TX",
-   "places": [
-    "Webster, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-10-17",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-webster-tx?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "United Surgical Partners International",
-   "title": "Registered Nurse New Grad - Cincinnati, OH",
-   "places": [
-    "Cincinnati, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-10-17",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-cincinnati-oh?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "WVU Medicine",
    "title": "UHC:Graduate Nurse (RN) Nights North",
    "places": [
@@ -15191,51 +15004,6 @@
    "apply_by": null,
    "posted": "2026-10-16",
    "url": "https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-rn-nights-north?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "United Surgical Partners International",
-   "title": "Registered Nurse- New Grad - Fort Worth, TX",
-   "places": [
-    "Fort Worth, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-10-16",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-fort-worth-tx?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "United Surgical Partners International",
-   "title": "Registered Nurse New Grad - Frisco, TX",
-   "places": [
-    "Frisco, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-10-16",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-frisco-tx?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "United Surgical Partners International",
-   "title": "Registered Nurse New Grad - Arlington, TX",
-   "places": [
-    "Arlington, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-10-16",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-arlington-tx?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "MUSC Health",
@@ -16267,21 +16035,6 @@
    "url": "https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-acute-care-of-the-elderly?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "United Surgical Partners International",
-   "title": "Registered Nurse New Grad - Bozeman, MT",
-   "places": [
-    "Bozeman, MT"
-   ],
-   "states": [
-    "MT"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-10-01",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-bozeman-mt?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "UW Health",
    "title": "Nurse Resident - Inpatient Summer 2027",
    "places": [
@@ -16640,21 +16393,6 @@
    "apply_by": null,
    "posted": "2026-09-30",
    "url": "https://nursingjobs.now/jobs/university-of-michigan-health-sparrow/nurse-residency-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "United Surgical Partners International",
-   "title": "Registered Nurse New Grad - Albuquerque, NM",
-   "places": [
-    "Albuquerque, NM"
-   ],
-   "states": [
-    "NM"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-09-30",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-albuquerque-nm?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Mercy",
@@ -18631,24 +18369,6 @@
    "url": "https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-december-2026-new-graduates?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Advocate Health",
-   "title": "New Graduate Registered Nurse (RN) Adult Acute Care Float Pool",
-   "places": [
-    "Shelby, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "pay_per_hour": {
-    "low": 38.2,
-    "high": 57.3
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-08-27",
-   "url": "https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-adult-acute-care-float-pool?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Tenet Healthcare",
    "title": "New Grad Registered Nurse (RN) - Telemetry",
    "places": [
@@ -19085,24 +18805,6 @@
    "apply_by": null,
    "posted": "2026-08-17",
    "url": "https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-northwest-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Advocate Health",
-   "title": "Registered Nurse (RN) - New Graduate - Emergency Department",
-   "places": [
-    "Hartford, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "pay_per_hour": {
-    "low": 38.2,
-    "high": 57.3
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-08-17",
-   "url": "https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-graduate-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "UPMC",
@@ -19817,6 +19519,24 @@
    "url": "https://nursingjobs.now/jobs/ardent-health/graduate-nurse-gn-bsa-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Advocate Health",
+   "title": "New Graduate Registered Nurse (RN)– 9P PICU",
+   "places": [
+    "Charlotte, NC"
+   ],
+   "states": [
+    "NC"
+   ],
+   "pay_per_hour": {
+    "low": 38.2,
+    "high": 57.3
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-08-05",
+   "url": "https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-9p-picu?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Phoebe Putney Health System",
    "title": "Fall 2026 New Graduate RN Phoebe Sumter - Americus, GA",
    "places": [
@@ -19860,24 +19580,6 @@
    "apply_by": null,
    "posted": "2026-08-04",
    "url": "https://nursingjobs.now/jobs/phoebe-putney-health-system/fall-2026-new-graduate-lpn-albany-campus-albany-ga?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Advocate Health",
-   "title": "New Graduate Registered Nurse (RN) Adult Acute Care",
-   "places": [
-    "Shelby, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "pay_per_hour": {
-    "low": 38.2,
-    "high": 57.3
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-08-04",
-   "url": "https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-adult-acute-care?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "UPMC",
@@ -20236,24 +19938,6 @@
    "apply_by": null,
    "posted": "2026-07-29",
    "url": "https://nursingjobs.now/jobs/wellspan-health/graduate-registered-nurse-med-surg-tele-imcu?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Advocate Health",
-   "title": "New Graduate Registered Nurse (RN) Med-Tele",
-   "places": [
-    "Albemarle, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "pay_per_hour": {
-    "low": 38.2,
-    "high": 57.3
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-07-29",
-   "url": "https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-med-tele?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Ardent Health",
@@ -23037,6 +22721,22 @@
    "apply_by": null,
    "posted": "2025-04-04",
    "url": "https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-baptist-medical-center-hospital?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Tenet Healthcare",
+   "title": "New Grad Registered Nurse (RN) - Med Surg",
+   "places": [
+    "Brownsville, TX",
+    "Harlingen, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2025-03-19",
+   "url": "https://nursingjobs.now/jobs/tenet-healthcare/new-grad-registered-nurse-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Tennessee Oncology",

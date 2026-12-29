@@ -1,11 +1,11 @@
 ---
 title: "UPMC: new grad nurse jobs and nurse residencies (2027)"
-description: "68 open new grad nurse jobs and nurse residencies at UPMC. Updated every day."
+description: "69 open new grad nurse jobs and nurse residencies at UPMC. Updated every day."
 ---
 
 # UPMC: new grad nurse jobs and nurse residencies (2027)
 
-**68 open, newest first. Updated Dec 28, 2026.**
+**69 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own job site. [UPMC on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/upmc?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -16,6 +16,7 @@ Read from its own job site. [UPMC on NursingJobs.Now](https://nursingjobs.now/nu
 | UPMC | [Professional Staff Nurse - GN AG7/Resource Pool - Harrisburg](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-gn-ag7-resource-pool-harrisburg?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisburg, PA | $41 to $53.28/hr | Dec 15 |
 | UPMC | [Graduate Nurse, Winter 2026- UPMC Harrisburg](https://nursingjobs.now/jobs/upmc/graduate-nurse-winter-2026-upmc-harrisburg?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisburg, PA | $41 to $53.28/hr | Dec 11 |
 | UPMC | [Graduate Nurse Spring/Summer 2027 Grads- UPMC Harrisburg](https://nursingjobs.now/jobs/upmc/graduate-nurse-spring-summer-2027-grads-upmc-harrisburg?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisburg, PA | $41 to $53.28/hr | Dec 11 |
+| UPMC | [Graduate Nurse - Stepdown Unit](https://nursingjobs.now/jobs/upmc/graduate-nurse-stepdown-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA | $39.50 to $46.39/hr | Nov 13 |
 | UPMC | [Graduate Nurse - Pulmonary Medicine](https://nursingjobs.now/jobs/upmc/graduate-nurse-pulmonary-medicine?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA | $39.50 to $46.39/hr | Nov 13 |
 | UPMC | [Graduate Nurse - 6A General Surgery](https://nursingjobs.now/jobs/upmc/graduate-nurse-6a-general-surgery?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA | $39.50 to $46.39/hr | Nov 5 |
 | UPMC | [Graduate Nurse Rotational Program: UPMC Presbyterian - Prepare to Travel (December 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-rotational-program-upmc-presbyterian-prepare-to-travel-december-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA | $40 to $49.66/hr | Oct 1 |

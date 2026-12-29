@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in New Jersey (2027)"
-description: "31 open new grad nurse jobs and nurse residencies in New Jersey, at BAYADA Home Health Care, Care Options for Kids, AtlantiCare and others. Updated every day."
+description: "30 open new grad nurse jobs and nurse residencies in New Jersey, at BAYADA Home Health Care, Care Options for Kids, AtlantiCare and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in New Jersey (2027)
 
-**31 open at 11 employers, newest first. Updated Dec 28, 2026.**
+**30 open at 10 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [New Jersey on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-jersey?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -25,7 +25,6 @@ Before you sign: [what New Jersey law lets an employer ask back from a nurse who
 | Valley Health System (New Jersey) | [Labor & Delivery RN Fellowship, Full Time Nights](https://nursingjobs.now/jobs/valley-health-system-nj/labor-delivery-rn-fellowship-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Paramus, NJ | $47.80 to $59.75/hr | Dec 3 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - Morristown, NJ](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-morristown-nj?utm_source=github&utm_medium=new-grad-nurse-list) | Morristown, NJ |  | Dec 3 |
 | St. Luke's University Health Network | [Graduate Nurse & Registered Nurse Internship Opportunities - Warren Campus, NJ (Full Time)](https://nursingjobs.now/jobs/st-lukes-university-health-network/graduate-nurse-registered-nurse-internship-opportunities-warren-campus-nj-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Phillipsburg, NJ - 185 Roseberry St | $41.40 to $60.31/hr | Dec 2 |
-| United Surgical Partners International | [New Grad Registered Nurse - Lakewood, NJ](https://nursingjobs.now/jobs/united-surgical-partners-international/new-grad-registered-nurse-lakewood-nj?utm_source=github&utm_medium=new-grad-nurse-list) | Lakewood, NJ | $38.03/hr | Dec 1 |
 | BAYADA Home Health Care | [New Grad Registered Nurse - Homecare 1:1](https://nursingjobs.now/jobs/bayada/new-grad-registered-nurse-homecare-1-1?utm_source=github&utm_medium=new-grad-nurse-list) | Mays Landing, NJ 08330 | $30 to $32/hr | Nov 23 |
 | BAYADA Home Health Care | [New Grad Licensed Practical Nurse - Homecare 1:1](https://nursingjobs.now/jobs/bayada/new-grad-licensed-practical-nurse-homecare-1-1?utm_source=github&utm_medium=new-grad-nurse-list) | Cape May Court House, NJ 08210 | $27 to $29/hr | Nov 23 |
 | BAYADA Home Health Care | [Homecare LPN - New Grad Residency Program](https://nursingjobs.now/jobs/bayada/homecare-lpn-new-grad-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Egg Harbor Township, NJ 08234 | $27 to $29/hr | Nov 23 |

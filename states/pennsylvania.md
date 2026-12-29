@@ -5,7 +5,7 @@ description: "180 open new grad nurse jobs and nurse residencies in Pennsylvania
 
 # New grad nurse jobs and residencies in Pennsylvania (2027)
 
-**180 open at 18 employers, newest first. Updated Dec 28, 2026.**
+**180 open at 18 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -63,6 +63,7 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | Allegheny Health Network | [RN - Tele/Med Surg (New Grad) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-tele-med-surg-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  | Nov 20 |
 | WellSpan Health | [Graduate Nurse - Behavioral Health Adult](https://nursingjobs.now/jobs/wellspan-health/graduate-nurse-behavioral-health-adult?utm_source=github&utm_medium=new-grad-nurse-list) | York, PA |  | Nov 17 |
 | Allegheny Health Network | [RN - Outpatient Medical Unit (NEW GRAD) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-outpatient-medical-unit-new-grad-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  | Nov 17 |
+| UPMC | [Graduate Nurse - Stepdown Unit](https://nursingjobs.now/jobs/upmc/graduate-nurse-stepdown-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA | $39.50 to $46.39/hr | Nov 13 |
 | UPMC | [Graduate Nurse - Pulmonary Medicine](https://nursingjobs.now/jobs/upmc/graduate-nurse-pulmonary-medicine?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA | $39.50 to $46.39/hr | Nov 13 |
 | Allegheny Health Network | [RN T9 Progressive Care/Telemetry (New Grad), West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-t9-progressive-care-telemetry-new-grad-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  | Nov 13 |
 | Allegheny Health Network | [RN T3 Inpatient Rehab (New Grad), West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-t3-inpatient-rehab-new-grad-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  | Nov 11 |
@@ -70,7 +71,6 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | Allegheny Health Network | [Graduate Nurse Ortho Trauma Spine, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-ortho-trauma-spine-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse 9C Neuro Trauma Telemetry, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-9c-neuro-trauma-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse 9A Oncology, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-9a-oncology-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  | Nov 11 |
-| Allegheny Health Network | [Graduate Nurse 8C Surgical Trauma, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-8c-surgical-trauma-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse 8A Surgical Transplant, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-8a-surgical-transplant-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse 6A Stepdown, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-6a-stepdown-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  | Nov 11 |
 | Allegheny Health Network | [RN Graduate Nurse, Multiple Opportunities, West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-graduate-nurse-multiple-opportunities-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  | Nov 10 |

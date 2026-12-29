@@ -5,7 +5,7 @@ description: "18 open new grad nurse jobs and nurse residencies in Indiana, at P
 
 # New grad nurse jobs and residencies in Indiana (2027)
 
-**18 open at 9 employers, newest first. Updated Dec 28, 2026.**
+**18 open at 9 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Indiana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/indiana?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

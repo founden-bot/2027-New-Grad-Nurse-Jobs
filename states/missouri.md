@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Missouri (2027)"
-description: "136 open new grad nurse jobs and nurse residencies in Missouri, at Mercy, BJC HealthCare, SSM Health and others. Updated every day."
+description: "135 open new grad nurse jobs and nurse residencies in Missouri, at Mercy, BJC HealthCare, SSM Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Missouri (2027)
 
-**136 open at 20 employers, newest first. Updated Dec 28, 2026.**
+**135 open at 20 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Missouri on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/missouri?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -84,7 +84,6 @@ Before you sign: [what Missouri law lets an employer ask back from a nurse who l
 | Mercy | [RN or Graduate Nurse Resident (RN/GN) - Neuro (PT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-neuro-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  | Oct 30 |
 | Saint Luke's Health System | [Registered Nurse Residency Program- Spring 2027 Graduates](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-residency-program-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Luke's North Hospital / 5830 NW Barry Rd / Kansas City / MO |  | Oct 29 |
 | BJC HealthCare | [Graduate Nurse Progressive Care Unit](https://nursingjobs.now/jobs/bjc-healthcare/graduate-nurse-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO | $32 to $48.28/hr | Oct 27 |
-| Mercy | [RN/GN (PCU) - part time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-pcu-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  | Oct 23 |
 | Mercy | [RN/GN (Behavioral Health) - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-behavioral-health-prn-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  | Oct 23 |
 | Mercy | [Nursing Opportunities - GN/LPN/RN - 6b - Medical Pulmonology](https://nursingjobs.now/jobs/mercy/nursing-opportunities-gn-lpn-rn-6b-medical-pulmonology?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  | Oct 23 |
 | SSM Health | [Graduate Nurse - Orthopedics](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  | Oct 15 |

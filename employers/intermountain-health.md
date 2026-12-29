@@ -5,7 +5,7 @@ description: "16 open new grad nurse jobs and nurse residencies at Intermountain
 
 # Intermountain Health: new grad nurse jobs and nurse residencies (2027)
 
-**16 open, newest first. Updated Dec 28, 2026.**
+**16 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own job site. [Intermountain Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/intermountain-health?utm_source=github&utm_medium=new-grad-nurse-list).
 

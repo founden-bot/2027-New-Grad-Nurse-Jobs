@@ -5,7 +5,7 @@ description: "23 open new grad nurse jobs and nurse residencies in California, a
 
 # New grad nurse jobs and residencies in California (2027)
 
-**23 open at 6 employers, newest first. Updated Dec 28, 2026.**
+**23 open at 6 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [California on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/california?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

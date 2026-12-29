@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Texas (2027)"
-description: "39 open new grad nurse jobs and nurse residencies in Texas, at Tenet Healthcare, Ascension, Ardent Health and others. Updated every day."
+description: "35 open new grad nurse jobs and nurse residencies in Texas, at Tenet Healthcare, Ascension, Ardent Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Texas (2027)
 
-**39 open at 13 employers, newest first. Updated Dec 28, 2026.**
+**35 open at 12 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/texas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -26,16 +26,11 @@ Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursi
 | Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Lubbock, TX and 6 more places |  | Dec 17 |
 | Universal Health Services | [GRADUATE NURSE RESIDENCY -Spring 2027](https://nursingjobs.now/jobs/universal-health-services/graduate-nurse-residency-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | DENISON, TX |  | Dec 15 |
 | Ascension | [New Grad Registered Nurse Residency Med Surg](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr | Dec 15 |
-| Tenet Healthcare | [New Grad Registered Nurse (RN) - Med Surg](https://nursingjobs.now/jobs/tenet-healthcare/new-grad-registered-nurse-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Nogales, AZ and 2 more places |  | Nov 9 |
 | Ardent Health | [Graduate Nurse / GN Seton Medical Center Harker Heights Fall 2026](https://nursingjobs.now/jobs/ardent-health/graduate-nurse-gn-seton-medical-center-harker-heights-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Harker Heights, TX |  | Nov 9 |
 | Tenet Healthcare | [Registered Nurse New Graduate (RN) - Med Surg](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Nov 4 |
-| Tenet Healthcare | [Registered Nurse New Graduate (RN) - Telemetry](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Oct 27 |
 | Ascension | [New Grad Registered Nurse Residency Ortho Neuro](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-ortho-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr | Oct 26 |
+| Tenet Healthcare | [Registered Nurse New Graduate (RN) Telemetry](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Oct 20 |
 | Tenet Healthcare | [Registered Nurse New Graduate (RN) - PCU](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Oct 20 |
-| United Surgical Partners International | [Registered Nurse New Grad - Webster, TX](https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-webster-tx?utm_source=github&utm_medium=new-grad-nurse-list) | Webster, TX |  | Oct 17 |
-| United Surgical Partners International | [Registered Nurse- New Grad - Fort Worth, TX](https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-fort-worth-tx?utm_source=github&utm_medium=new-grad-nurse-list) | Fort Worth, TX |  | Oct 16 |
-| United Surgical Partners International | [Registered Nurse New Grad - Frisco, TX](https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-frisco-tx?utm_source=github&utm_medium=new-grad-nurse-list) | Frisco, TX |  | Oct 16 |
-| United Surgical Partners International | [Registered Nurse New Grad - Arlington, TX](https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-arlington-tx?utm_source=github&utm_medium=new-grad-nurse-list) | Arlington, TX |  | Oct 16 |
 | DHR Health | [RN Residency - FT - Varies 3:3 - (Post Acute) Nrs Admin](https://nursingjobs.now/jobs/dhr-health/rn-residency-ft-varies-3-3-post-acute-nrs-admin?utm_source=github&utm_medium=new-grad-nurse-list) | Edinburg, TX |  | Oct 13 |
 | CHRISTUS Health | [RN - Nurse Residency - February 8,2027 - Offering $10K Sign-on Bonus + Relo - Corpus Christi, TX](https://nursingjobs.now/jobs/christus-health/rn-nurse-residency-february-8-2027-offering-10k-sign-on-bonus-relo-corpus-christi-tx?utm_source=github&utm_medium=new-grad-nurse-list) | Corpus Christi, TX |  | Sep 28 |
 | CHRISTUS Health | [RN - Nurse Residency - February 8, 2027 - Offering $10K Sign-on Bonus + Relo - Kingsville, TX](https://nursingjobs.now/jobs/christus-health/rn-nurse-residency-february-8-2027-offering-10k-sign-on-bonus-relo-kingsville-tx?utm_source=github&utm_medium=new-grad-nurse-list) | Kingsville, TX |  | Sep 28 |
@@ -52,3 +47,4 @@ Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursi
 | Tenet Healthcare | [Registered Nurse New Graduate - Northeast Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-northeast-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Apr 4, 2025 |
 | Tenet Healthcare | [Registered Nurse New Graduate - Mission Trail Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-mission-trail-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Apr 4, 2025 |
 | Tenet Healthcare | [Registered Nurse New Graduate - Baptist Medical Center Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-baptist-medical-center-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Apr 4, 2025 |
+| Tenet Healthcare | [New Grad Registered Nurse (RN) - Med Surg](https://nursingjobs.now/jobs/tenet-healthcare/new-grad-registered-nurse-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Brownsville, TX and 1 more place |  | Mar 19, 2025 |

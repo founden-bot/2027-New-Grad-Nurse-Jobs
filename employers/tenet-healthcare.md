@@ -5,7 +5,7 @@ description: "24 open new grad nurse jobs and nurse residencies at Tenet Healthc
 
 # Tenet Healthcare: new grad nurse jobs and nurse residencies (2027)
 
-**24 open, newest first. Updated Dec 28, 2026.**
+**24 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own job site. [Tenet Healthcare on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/tenet-healthcare?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -13,13 +13,12 @@ Read from its own job site. [Tenet Healthcare on NursingJobs.Now](https://nursin
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Tenet Healthcare | [New Grad Registered Nurse (RN) - Med Surg](https://nursingjobs.now/jobs/tenet-healthcare/new-grad-registered-nurse-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Nogales, AZ and 2 more places |  | Nov 9 |
 | Tenet Healthcare | [Registered Nurse New Graduate (RN) - Med Surg](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Nov 4 |
 | Tenet Healthcare | [New Grad RN Residency](https://nursingjobs.now/jobs/tenet-healthcare/new-grad-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Rock Hill, SC; Fort Mill, SC |  | Nov 2 |
 | Tenet Healthcare | [New Graduate Registered Nurse (RN) - Emergency Department](https://nursingjobs.now/jobs/tenet-healthcare/new-graduate-registered-nurse-rn-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Framingham, MA | $33.50 to $73.31/hr | Oct 29 |
 | Tenet Healthcare | [Graduate Nurse Residency Program Memphis](https://nursingjobs.now/jobs/tenet-healthcare/graduate-nurse-residency-program-memphis?utm_source=github&utm_medium=new-grad-nurse-list) | Memphis, TN |  | Oct 29 |
 | Tenet Healthcare | [Graduate Nurse Residency Program Bartlett](https://nursingjobs.now/jobs/tenet-healthcare/graduate-nurse-residency-program-bartlett?utm_source=github&utm_medium=new-grad-nurse-list) | Bartlett, TN |  | Oct 29 |
-| Tenet Healthcare | [Registered Nurse New Graduate (RN) - Telemetry](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Oct 27 |
+| Tenet Healthcare | [Registered Nurse New Graduate (RN) Telemetry](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Oct 20 |
 | Tenet Healthcare | [Registered Nurse New Graduate (RN) - PCU](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Oct 20 |
 | Tenet Healthcare | [New Graduate Registered Nurse (RN)](https://nursingjobs.now/jobs/tenet-healthcare/new-graduate-registered-nurse-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA and 1 more place | $33.50 to $73.31/hr | Oct 20 |
 | Tenet Healthcare | [Registered Nurse New Graduate - North Central Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-north-central-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Sep 2 |
@@ -37,3 +36,4 @@ Read from its own job site. [Tenet Healthcare on NursingJobs.Now](https://nursin
 | Tenet Healthcare | [Registered Nurse New Graduate - Northeast Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-northeast-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Apr 4, 2025 |
 | Tenet Healthcare | [Registered Nurse New Graduate - Mission Trail Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-mission-trail-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Apr 4, 2025 |
 | Tenet Healthcare | [Registered Nurse New Graduate - Baptist Medical Center Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-baptist-medical-center-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  | Apr 4, 2025 |
+| Tenet Healthcare | [New Grad Registered Nurse (RN) - Med Surg](https://nursingjobs.now/jobs/tenet-healthcare/new-grad-registered-nurse-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Brownsville, TX and 1 more place |  | Mar 19, 2025 |

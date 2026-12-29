@@ -1,11 +1,11 @@
 ---
 title: "University Hospitals: new grad nurse jobs and nurse residencies (2027)"
-description: "31 open new grad nurse jobs and nurse residencies at University Hospitals. Updated every day."
+description: "30 open new grad nurse jobs and nurse residencies at University Hospitals. Updated every day."
 ---
 
 # University Hospitals: new grad nurse jobs and nurse residencies (2027)
 
-**31 open, newest first. Updated Dec 28, 2026.**
+**30 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own job site. [University Hospitals on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/university-hospitals?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -21,7 +21,6 @@ Read from its own job site. [University Hospitals on NursingJobs.Now](https://nu
 | University Hospitals | [Registered Nurse RN New Grad - Pediatric IP Hematology/Oncology](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-new-grad-pediatric-ip-hematology-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Dec 10 |
 | University Hospitals | [Registered Nurse RN New Grad - PICU](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-new-grad-picu?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Dec 10 |
 | University Hospitals | [Registered Nurse (RN) Medical Oncology (New Grad)](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-medical-oncology-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Dec 2 |
-| University Hospitals | [New Grad RN (Med/Psych)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-med-psych?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Nov 30 |
 | University Hospitals | [New Grad RN (Adult Acute Care)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-adult-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Ashland, OH and 1 more place |  | Nov 20 |
 | University Hospitals | [New Grad RN (Stepdown)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Beachwood, OH |  | Nov 17 |
 | University Hospitals | [New Grad RN (Observation)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Beachwood, OH |  | Nov 17 |

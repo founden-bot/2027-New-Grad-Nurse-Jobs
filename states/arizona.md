@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Arizona (2027)"
-description: "12 open new grad nurse jobs and nurse residencies in Arizona, at HonorHealth, Onvida Health, Tenet Healthcare and others. Updated every day."
+description: "10 open new grad nurse jobs and nurse residencies in Arizona, at HonorHealth, Onvida Health, BAYADA Home Health Care and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Arizona (2027)
 
-**12 open at 9 employers, newest first. Updated Dec 28, 2026.**
+**10 open at 8 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Arizona on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/arizona?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -21,7 +21,5 @@ Read from the hospitals' own job sites. [Arizona on NursingJobs.Now](https://nur
 | Kingman Regional Medical Center | [Registered Nurse (RN) New Graduate (May 2026-January 2027 Graduates)](https://nursingjobs.now/jobs/kingman-regional-medical-center/registered-nurse-rn-new-graduate-may-2026-january-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Kingman, AZ |  | Dec 11 |
 | Tucson Medical Center | [Registered Nurse (RN) New Graduate Residency Program - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/registered-nurse-rn-new-graduate-residency-program-tucson-az?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  | Dec 8 |
 | BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  | Nov 27 |
-| Tenet Healthcare | [New Grad Registered Nurse (RN) - Med Surg](https://nursingjobs.now/jobs/tenet-healthcare/new-grad-registered-nurse-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Nogales, AZ and 2 more places |  | Nov 9 |
-| United Surgical Partners International | [Registered Nurse New Grad - Tucson, AZ](https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-tucson-az?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  | Nov 3 |
 | Tenet Healthcare | [New Grad Registered Nurse (RN) - Telemetry](https://nursingjobs.now/jobs/tenet-healthcare/new-grad-registered-nurse-rn-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  | Aug 26 |
 | CVRMC | [New grad RN](https://nursingjobs.now/jobs/cvrmc/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Globe, AZ | $35/hr | Feb 25, 2025 |

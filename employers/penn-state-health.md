@@ -5,7 +5,7 @@ description: "10 open new grad nurse jobs and nurse residencies at Penn State He
 
 # Penn State Health: new grad nurse jobs and nurse residencies (2027)
 
-**10 open, newest first. Updated Dec 28, 2026.**
+**10 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own job site. [Penn State Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/penn-state-health?utm_source=github&utm_medium=new-grad-nurse-list).
 

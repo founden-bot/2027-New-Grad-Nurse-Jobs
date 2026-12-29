@@ -1,11 +1,11 @@
 ---
 title: "Ascension: new grad nurse jobs and nurse residencies (2027)"
-description: "17 open new grad nurse jobs and nurse residencies at Ascension. Updated every day."
+description: "16 open new grad nurse jobs and nurse residencies at Ascension. Updated every day."
 ---
 
 # Ascension: new grad nurse jobs and nurse residencies (2027)
 
-**17 open, newest first. Updated Dec 28, 2026.**
+**16 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/ascension?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -24,7 +24,6 @@ Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.n
 | Ascension | [Registered Nurse Resident Neurology Oncology](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-neurology-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr | Dec 16 |
 | Ascension | [Registered Nurse Resident Telemetry](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Hoffman Estates, IL | $39.75 to $56.11/hr | Dec 15 |
 | Ascension | [New Grad Registered Nurse Residency Med Surg](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr | Dec 15 |
-| Ascension | [Registered Nurse Resident Cardiac Tele](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-cardiac-tele?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr | Dec 2 |
 | Ascension | [New Grad Registered Nurse Residency Ortho Neuro](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-ortho-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr | Oct 26 |
 | Ascension | [New Grad Registered Nurse](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tulsa, OK; Owasso, OK; Bartlesville, OK; Sapulpa, OK; Jenks, OK; Broken Arrow, OK | $31.28 to $45/hr | Oct 19 |
 | Ascension | [New Graduate Nurse Residency](https://nursingjobs.now/jobs/ascension/new-graduate-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Nashville, TN | $35.97 to $50.77/hr | Sep 28 |

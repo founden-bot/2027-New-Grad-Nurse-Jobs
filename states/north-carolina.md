@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in North Carolina (2027)"
-description: "56 open new grad nurse jobs and nurse residencies in North Carolina, at BAYADA Home Health Care, LifePoint Health, FirstHealth of the Carolinas and others. Updated every day."
+description: "54 open new grad nurse jobs and nurse residencies in North Carolina, at BAYADA Home Health Care, LifePoint Health, FirstHealth of the Carolinas and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in North Carolina (2027)
 
-**56 open at 19 employers, newest first. Updated Dec 28, 2026.**
+**54 open at 19 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -57,11 +57,9 @@ Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](http
 | AdventHealth | [Hendersonville, NC Heritage Nurse Residency FALL](https://nursingjobs.now/jobs/adventhealth/hendersonville-nc-heritage-nurse-residency-fall?utm_source=github&utm_medium=new-grad-nurse-list) | Hendersonville, NC | $31.96 to $50.62/hr | Sep 6 |
 | FirstHealth of the Carolinas | [New Grad- RN ( December 2026)](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/new-grad-rn-december-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Pinehurst, NC |  | Sep 4 |
 | AdventHealth | [Nurse Residency AdventHealth Hendersonville North Carolina](https://nursingjobs.now/jobs/adventhealth/nurse-residency-adventhealth-hendersonville-north-carolina?utm_source=github&utm_medium=new-grad-nurse-list) | Hendersonville, NC | $31.96 to $50.62/hr | Sep 2 |
-| Advocate Health | [New Graduate Registered Nurse (RN) Adult Acute Care Float Pool](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-adult-acute-care-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Shelby, NC | $38.20 to $57.30/hr | Aug 27 |
 | Randolph Health | [Registered Nurse - New Graduate](https://nursingjobs.now/jobs/randolph-health/registered-nurse-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Asheboro, NC | $24.59 to $41.97/hr | Aug 26 |
 | Advocate Health | [New Graduate Registered Nurse (RN) - Intermediate Care](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-intermediate-care?utm_source=github&utm_medium=new-grad-nurse-list) | Winston Salem, NC | $38.20 to $57.30/hr | Aug 6 |
-| Advocate Health | [New Graduate Registered Nurse (RN) Adult Acute Care](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-adult-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Shelby, NC | $38.20 to $57.30/hr | Aug 4 |
-| Advocate Health | [New Graduate Registered Nurse (RN) Med-Tele](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-med-tele?utm_source=github&utm_medium=new-grad-nurse-list) | Albemarle, NC | $38.20 to $57.30/hr | Jul 29 |
+| Advocate Health | [New Graduate Registered Nurse (RN)– 9P PICU](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-9p-picu?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC | $38.20 to $57.30/hr | Aug 5 |
 | Cape Fear Valley Health | [New Graduate RN / Residency](https://nursingjobs.now/jobs/cape-fear-valley-health/new-graduate-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | CFV |  | May 12 |
 | BAYADA Home Health Care | [Licensed Practical Nurse - New Grad](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC 28212 | $26 to $30/hr | Apr 20 |
 | BAYADA Home Health Care | [LPN - New Grad](https://nursingjobs.now/jobs/bayada/lpn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Gastonia, NC 28054 | $26 to $30/hr | Apr 20 |

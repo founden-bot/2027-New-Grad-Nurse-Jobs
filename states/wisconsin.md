@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Wisconsin (2027)"
-description: "41 open new grad nurse jobs and nurse residencies in Wisconsin, at Advocate Health, SSM Health, Rogers Behavioral Health and others. Updated every day."
+description: "40 open new grad nurse jobs and nurse residencies in Wisconsin, at Advocate Health, SSM Health, Rogers Behavioral Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Wisconsin (2027)
 
-**41 open at 9 employers, newest first. Updated Dec 28, 2026.**
+**40 open at 9 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -49,7 +49,6 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 | SSM Health | [Graduate Nurse - Registered Nurse - Janesville](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-janesville?utm_source=github&utm_medium=new-grad-nurse-list) | Janesville, WI |  | Sep 10 |
 | Aspirus Health | [NEW GRADUATE RN](https://nursingjobs.now/jobs/aspirus/new-graduate-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Wausau, WI |  | Sep 2 |
 | ScionHealth | [RN Med Surg FT/Nights - Accepting New Grads](https://nursingjobs.now/jobs/scionhealth/rn-med-surg-ft-nights-accepting-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Watertown, WI |  | Sep 1 |
-| Advocate Health | [Registered Nurse (RN) - New Graduate - Emergency Department](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-graduate-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, WI | $38.20 to $57.30/hr | Aug 17 |
 | Advocate Health | [Registered Nurse (RN): New Grad RN Ortho Joint Surgical](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-grad-rn-ortho-joint-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr | Aug 3 |
 | ScionHealth | [RN Float Pool (FT Nights) New Grads Welcome - Watertown, WI](https://nursingjobs.now/jobs/scionhealth/rn-float-pool-ft-nights-new-grads-welcome-watertown-wi?utm_source=github&utm_medium=new-grad-nurse-list) | Watertown, WI |  | May 22 |
 | Rogers Behavioral Health | [Registered Nurse (Full-Time) - Inpatient - New Grads Welcome!](https://nursingjobs.now/jobs/rogers-behavioral-health/registered-nurse-full-time-inpatient-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Oconomowoc Main Campus, Oconomowoc, WI |  | Dec 10, 2025 |
