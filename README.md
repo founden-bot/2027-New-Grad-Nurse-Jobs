@@ -10,6 +10,8 @@ Read the job page before you apply: by when you must hold your license, whether 
 
 118 of these jobs are at 13 employers whose own job sites are down since the iCIMS outage of December 17, 2026. They stay here as last read, and [this list](https://github.com/founden-bot/icims-outage-hospitals) says how to apply meanwhile.
 
+[Already licensed? Browse RN, LPN, LVN, nurse practitioner and travel jobs](licensed-nurse-jobs.md)
+
 - Still in nursing school? Externships and student nurse jobs have their own list: [Nurse Externships and Student Nurse Jobs, Summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
 - When hospitals take applications: [Nurse Residency Application Dates 2027](application-dates.md), 94 windows
 - New jobs by email, once a week: [nursingjobs.now/alerts](https://nursingjobs.now/alerts?utm_source=github&utm_medium=new-grad-nurse-list)
