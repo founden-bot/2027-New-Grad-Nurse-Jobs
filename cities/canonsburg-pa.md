@@ -1,0 +1,23 @@
+---
+title: "New grad nurse jobs and residencies in Canonsburg, PA (2027)"
+description: "8 open new grad nurse jobs and nurse residencies in Canonsburg, Pennsylvania, at Allegheny Health Network. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Canonsburg, PA (2027)
+
+**8 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Pennsylvania](../states/pennsylvania.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Allegheny Health Network | [RN - Telemetry/Med Surg (NEW GRAD) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-telemetry-med-surg-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 19 |
+| Allegheny Health Network | [RN - ICU (New Grad) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-icu-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 19 |
+| Allegheny Health Network | [RN - Emergency Dept (New Grad) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-emergency-dept-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 9 |
+| Allegheny Health Network | [RN - Tele/Med Surg (New Grad) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-tele-med-surg-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Nov 20 |
+| Allegheny Health Network | [RN - Operating Room (April/May New Grad) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-operating-room-april-may-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Nov 10 |
+| Allegheny Health Network | [RN - New Grad - Peri-Operative Opportunities, Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-new-grad-peri-operative-opportunities-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Nov 10 |
+| Allegheny Health Network | [RN - Ambulatory Care and GI Lab (April and May New Grads) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-ambulatory-care-and-gi-lab-april-and-may-new-grads-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Nov 10 |
+| Allegheny Health Network | [Graduate Nurse, Multiple Opportunities, Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Nov 10 |

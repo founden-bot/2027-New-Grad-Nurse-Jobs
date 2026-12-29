@@ -1,0 +1,21 @@
+---
+title: "New grad nurse jobs and residencies in St. Petersburg, FL (2027)"
+description: "6 open new grad nurse jobs and nurse residencies in St. Petersburg, Florida, at Orlando Health, Fresenius Medical Care. Updated every day."
+---
+
+# New grad nurse jobs and residencies in St. Petersburg, FL (2027)
+
+**6 open at 2 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Florida](../states/florida.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Orlando Health | [Nurse Resident, Acute Care - Trauma Med/Surg - Nights - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-trauma-med-surg-nights-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Dec 16 |
+| Orlando Health | [Nurse Resident, Acute Care - Nights - Neuro Med Surg - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-nights-neuro-med-surg-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Dec 3 |
+| Orlando Health | [Nurse Resident - Acute Care - Nights - Care Team - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-nights-care-team-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Nov 10 |
+| Fresenius Medical Care | [New Graduate Registered Nurse - RN - St Petersburg, FL](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-st-petersburg-fl?utm_source=github&utm_medium=new-grad-nurse-list) | St Petersburg, FL |  |  | Nov 9 |
+| Orlando Health | [Nurse Resident - Neuro Med Surg - Days - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-neuro-med-surg-days-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Oct 28 |
+| Orlando Health | [Nurse Resident, Acute Care - Med Surg A3 - Nights - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-med-surg-a3-nights-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Oct 8 |

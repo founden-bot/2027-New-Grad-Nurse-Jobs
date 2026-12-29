@@ -1,0 +1,19 @@
+---
+title: "New grad nurse jobs and residencies in Overland Park, KS (2027)"
+description: "4 open new grad nurse jobs and nurse residencies in Overland Park, Kansas, at Saint Luke's Health System, AdventHealth, Pediatric Home Service. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Overland Park, KS (2027)
+
+**4 open at 3 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Kansas](../states/kansas.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Pediatric Home Service | [New Grads / Pediatric RNs & LPNs near Kansas City Kansas & Topeka](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-rns-lpns-near-kansas-city-kansas-topeka?utm_source=github&utm_medium=new-grad-nurse-list) | Atchison, KS; Bern, KS; Blue Rapids, KS; Gardner, KS; Garnett, KS; Kansas City, KS; Lawrence, KS; Leavenworth, KS; Louisburg, KS; Manhattan, KS; Olathe, KS; Overland Park, KS; Ozawkie, KS; Paola, KS; Prairie Village, KS; Shawnee, KS; Tonganoxie, KS |  |  | Dec 23 |
+| AdventHealth | [Nurse Residency Program - Kansas Locations](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-kansas-locations?utm_source=github&utm_medium=new-grad-nurse-list) | Lenexa, KS and 3 more places | $32.83 to $61.05/hr |  | Nov 11 |
+| Saint Luke's Health System | [RN Residency - Saint Luke's South - Spring 2027 Graduates](https://nursingjobs.now/jobs/saint-lukes-health-system/rn-residency-saint-luke-s-south-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Luke's South Hospital / 12300 Metcalf Ave / Overland Park / KS |  |  | Oct 1 |
+| Saint Luke's Health System | [RN-Residency (New Grad) - Saint Luke's South - August-December 2026 Graduates](https://nursingjobs.now/jobs/saint-lukes-health-system/rn-residency-new-grad-saint-luke-s-south-august-december-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Luke's South Hospital / 12300 Metcalf Ave / Overland Park / KS |  |  | Jul 14 |

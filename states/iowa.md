@@ -9,15 +9,17 @@ description: "6 open new grad nurse jobs and nurse residencies in Iowa, at Child
 
 Read from the hospitals' own job sites. [Iowa on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/iowa?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
 Before you sign: [what Iowa law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/iowa.html).
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
-| Employer | Job | Where | Pay in the posting | Posted |
-|---|---|---|---|---|
-| University of Iowa Health Care | [UI Health Care - Nurse Residency Program](https://nursingjobs.now/jobs/university-of-iowa-health-care/ui-health-care-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Iowa City, IA |  | Dec 22 |
-| Fresenius Medical Care | [New Graduate Registered Nurse - RN - Des Moines, IA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-des-moines-ia?utm_source=github&utm_medium=new-grad-nurse-list) | Des Moines, IA |  | Dec 11 |
-| Nebraska Methodist Health System | [Summer Nurse Fellowship](https://nursingjobs.now/jobs/nebraska-methodist-health-system/summer-nurse-fellowship?utm_source=github&utm_medium=new-grad-nurse-list) | Methodist Hospital - Omaha, NE; Methodist Jennie Edmundson Hospital - Council Bluffs, IA; Methodist Fremont Hospital - Fremont, NE; Methodist Women's Hospital - Omaha, NE |  | Dec 9 |
-| Trinity Health | [Jumpstart RN Progressive Care Unit New Grads](https://nursingjobs.now/jobs/trinity-health/jumpstart-rn-progressive-care-unit-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | DES MOINES, IA |  | Nov 5 |
-| ChildServe | [RN Nurse Residency](https://nursingjobs.now/jobs/childserve/rn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Johnston, IA |  | Oct 12 |
-| Great River Health | [Registered Nurse / New Grads Welcome!](https://nursingjobs.now/jobs/great-river-health/registered-nurse-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | West Burlington, Iowa |  | Oct 20, 2025 |
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| University of Iowa Health Care | [UI Health Care - Nurse Residency Program](https://nursingjobs.now/jobs/university-of-iowa-health-care/ui-health-care-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Iowa City, IA |  |  | Dec 22 |
+| Fresenius Medical Care | [New Graduate Registered Nurse - RN - Des Moines, IA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-des-moines-ia?utm_source=github&utm_medium=new-grad-nurse-list) | Des Moines, IA |  |  | Dec 11 |
+| Nebraska Methodist Health System | [Summer Nurse Fellowship](https://nursingjobs.now/jobs/nebraska-methodist-health-system/summer-nurse-fellowship?utm_source=github&utm_medium=new-grad-nurse-list) | Methodist Hospital - Omaha, NE; Methodist Jennie Edmundson Hospital - Council Bluffs, IA; Methodist Fremont Hospital - Fremont, NE; Methodist Women's Hospital - Omaha, NE |  | **Feb 10** | Dec 9 |
+| Trinity Health | [Jumpstart RN Progressive Care Unit New Grads](https://nursingjobs.now/jobs/trinity-health/jumpstart-rn-progressive-care-unit-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | DES MOINES, IA |  |  | Nov 5 |
+| ChildServe | [RN Nurse Residency](https://nursingjobs.now/jobs/childserve/rn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Johnston, IA |  |  | Oct 12 |
+| Great River Health | [Registered Nurse / New Grads Welcome!](https://nursingjobs.now/jobs/great-river-health/registered-nurse-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | West Burlington, Iowa |  |  | Oct 20, 2025 |

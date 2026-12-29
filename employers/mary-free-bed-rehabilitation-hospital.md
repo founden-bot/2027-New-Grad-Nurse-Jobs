@@ -9,12 +9,14 @@ description: "5 open new grad nurse jobs and nurse residencies at Mary Free Bed 
 
 Read from its own job site. [Mary Free Bed Rehabilitation Hospital on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/mary-free-bed-rehabilitation-hospital?utm_source=github&utm_medium=new-grad-nurse-list).
 
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
-| Employer | Job | Where | Pay in the posting | Posted |
-|---|---|---|---|---|
-| Mary Free Bed Rehabilitation Hospital | [New Grad Registered Nurse](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Saginaw, MI | $32.05/hr | Dec 16 |
-| Mary Free Bed Rehabilitation Hospital | [New Grad Registered Nurse (RN) - Inpatient Acute Care](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-registered-nurse-rn-inpatient-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Mary Free Bed Rehabilitation Hospital | $36/hr | Dec 11 |
-| Mary Free Bed Rehabilitation Hospital | [New Grad RN, Sub-Acute Rehab, Full-time, Nights](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-rn-sub-acute-rehab-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mary Free Bed Rehabilitation Hospital |  | Dec 11 |
-| Mary Free Bed Rehabilitation Hospital | [New Grad RN, Pediatric Unit, Full-time, Nights](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-rn-pediatric-unit-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mary Free Bed Rehabilitation Hospital | $36/hr | Dec 11 |
-| Mary Free Bed Rehabilitation Hospital | [New Grad LPN, Sub-Acute Rehab, Full-time/Part-time, Nights](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-lpn-sub-acute-rehab-full-time-part-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mary Free Bed Rehabilitation Hospital |  | Dec 4 |
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Mary Free Bed Rehabilitation Hospital | [New Grad Registered Nurse](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Saginaw, MI | $32.05/hr |  | Dec 16 |
+| Mary Free Bed Rehabilitation Hospital | [New Grad Registered Nurse (RN) - Inpatient Acute Care](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-registered-nurse-rn-inpatient-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Mary Free Bed Rehabilitation Hospital | $36/hr |  | Dec 11 |
+| Mary Free Bed Rehabilitation Hospital | [New Grad RN, Sub-Acute Rehab, Full-time, Nights](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-rn-sub-acute-rehab-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mary Free Bed Rehabilitation Hospital |  |  | Dec 11 |
+| Mary Free Bed Rehabilitation Hospital | [New Grad RN, Pediatric Unit, Full-time, Nights](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-rn-pediatric-unit-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mary Free Bed Rehabilitation Hospital | $36/hr |  | Dec 11 |
+| Mary Free Bed Rehabilitation Hospital | [New Grad LPN, Sub-Acute Rehab, Full-time/Part-time, Nights](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-lpn-sub-acute-rehab-full-time-part-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mary Free Bed Rehabilitation Hospital |  |  | Dec 4 |

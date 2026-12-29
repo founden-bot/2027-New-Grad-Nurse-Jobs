@@ -1,0 +1,19 @@
+---
+title: "New grad nurse jobs and residencies in Metairie, LA (2027)"
+description: "4 open new grad nurse jobs and nurse residencies in Metairie, Louisiana, at LCMC Health. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Metairie, LA (2027)
+
+**4 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Louisiana](../states/louisiana.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| LCMC Health | [New Grad RN - Med Surg Gastrointestinal Unit - Full Time](https://nursingjobs.now/jobs/lcmc-health/new-grad-rn-med-surg-gastrointestinal-unit-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Metairie, LA |  |  | Dec 18 |
+| LCMC Health | [New Grad Nurse RN - East Jefferson - Pathways To Other Specialties](https://nursingjobs.now/jobs/lcmc-health/new-grad-nurse-rn-east-jefferson-pathways-to-other-specialties?utm_source=github&utm_medium=new-grad-nurse-list) | Metairie, LA |  |  | Oct 3 |
+| LCMC Health | [New Grad Registered Nurse RN - New Med Surg Unit - Full-Time](https://nursingjobs.now/jobs/lcmc-health/new-grad-registered-nurse-rn-new-med-surg-unit-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Metairie, LA |  |  | Oct 1 |
+| LCMC Health | [New Grad RN - Adult Internal Medicine Med Surg Unit - FT Nights](https://nursingjobs.now/jobs/lcmc-health/new-grad-rn-adult-internal-medicine-med-surg-unit-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Metairie, LA |  |  | Aug 21 |

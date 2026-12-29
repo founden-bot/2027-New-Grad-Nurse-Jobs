@@ -1,0 +1,18 @@
+---
+title: "New grad nurse jobs and residencies in Falls Church, VA (2027)"
+description: "3 open new grad nurse jobs and nurse residencies in Falls Church, Virginia, at Inova. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Falls Church, VA (2027)
+
+**3 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Virginia](../states/virginia.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Inova | [Registered Nurse Fellow (RN) Pediatric Emergency Department](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-pediatric-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Falls Church, VA | $39 to $64.25/hr |  | Dec 17 |
+| Inova | [Registered Nurse Fellow (RN) Emergency Level 1 Trauma](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-emergency-level-1-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Falls Church, VA | $39 to $64.25/hr |  | Dec 15 |
+| Inova | [Registered Nurse Fellow (RN) Cardiac Telemetry](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Falls Church, VA | $39 to $64.25/hr |  | Nov 9 |

@@ -1,0 +1,21 @@
+---
+title: "New grad nurse jobs and residencies in Altoona, PA (2027)"
+description: "6 open new grad nurse jobs and nurse residencies in Altoona, Pennsylvania, at UPMC, BAYADA Home Health Care. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Altoona, PA (2027)
+
+**6 open at 2 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Pennsylvania](../states/pennsylvania.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  |  | Nov 27 |
+| UPMC | [Graduate Nurse: UPMC Altoona (Summer 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-summer-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |
+| UPMC | [Graduate Nurse: UPMC Altoona (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |
+| UPMC | [Graduate Nurse: UPMC Altoona (Fall/Winter 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-fall-winter-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |
+| UPMC | [Graduate Nurse Rotational Program: UPMC Altoona – Med/Surg/Stepdown Track (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-rotational-program-upmc-altoona-med-surg-stepdown-track-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | May 31 |
+| UPMC | [Graduate Nurse Rotational Program: UPMC Altoona – Med/Surg/Stepdown Track (Fall/Winter 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-rotational-program-upmc-altoona-med-surg-stepdown-track-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | May 30 |

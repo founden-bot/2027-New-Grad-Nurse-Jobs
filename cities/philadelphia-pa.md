@@ -1,0 +1,19 @@
+---
+title: "New grad nurse jobs and residencies in Philadelphia, PA (2027)"
+description: "4 open new grad nurse jobs and nurse residencies in Philadelphia, Pennsylvania, at BAYADA Home Health Care, Care Options for Kids, Maxim Healthcare Services. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Philadelphia, PA (2027)
+
+**4 open at 3 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Pennsylvania](../states/pennsylvania.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Maxim Healthcare Services | [LPN/LVN Novice Nurse- New Nursing Graduates!](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-lvn-novice-nurse-new-nursing-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Philadelphia, PA |  |  | Dec 22 |
+| BAYADA Home Health Care | [Nurse - Nurse Residency Program](https://nursingjobs.now/jobs/bayada/nurse-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Willow Grove, PA 19090 and 3 more places | $27 to $29/hr |  | Nov 30 |
+| BAYADA Home Health Care | [Nurse - New Grad](https://nursingjobs.now/jobs/bayada/nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Philadelphia, PA 19154 and 3 more places | $27 to $31/hr |  | Nov 30 |
+| Care Options for Kids | [New Graduate Licensed Practical Nurse (Pediatric)](https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-licensed-practical-nurse-pediatric?utm_source=github&utm_medium=new-grad-nurse-list) | Philadelphia, PA |  |  | Nov 5 |

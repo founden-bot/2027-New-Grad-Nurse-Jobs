@@ -1,0 +1,20 @@
+---
+title: "New grad nurse jobs and residencies in Harrisburg, PA (2027)"
+description: "5 open new grad nurse jobs and nurse residencies in Harrisburg, Pennsylvania, at UPMC, Care Options for Kids. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Harrisburg, PA (2027)
+
+**5 open at 2 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Pennsylvania](../states/pennsylvania.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| UPMC | [Professional Staff Nurse - GN AG7/Resource Pool - Harrisburg](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-gn-ag7-resource-pool-harrisburg?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisburg, PA | $41 to $53.28/hr |  | Dec 15 |
+| UPMC | [Graduate Nurse, Winter 2026- UPMC Harrisburg](https://nursingjobs.now/jobs/upmc/graduate-nurse-winter-2026-upmc-harrisburg?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisburg, PA | $41 to $53.28/hr |  | Dec 11 |
+| UPMC | [Graduate Nurse Spring/Summer 2027 Grads- UPMC Harrisburg](https://nursingjobs.now/jobs/upmc/graduate-nurse-spring-summer-2027-grads-upmc-harrisburg?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisburg, PA | $41 to $53.28/hr |  | Dec 11 |
+| Care Options for Kids | [New Graduate Licensed Practical Nurse (LPN) / Registered Nurse (RN) – SIGN ON BONUS](https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-licensed-practical-nurse-lpn-registered-nurse-rn-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisburg, PA |  |  | Nov 5 |
+| UPMC | [Graduate Nurse Spring/Summer 2027 Grads: UPMC Community Osteopathic](https://nursingjobs.now/jobs/upmc/graduate-nurse-spring-summer-2027-grads-upmc-community-osteopathic?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisburg, PA | $41 to $53.28/hr |  | Aug 11 |

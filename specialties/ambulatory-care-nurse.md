@@ -9,16 +9,18 @@ description: "7 open new grad nurse jobs and nurse residencies for a new Clinic 
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
 [Clinic RN pay, state by state](https://nursingjobs.now/salaries/ambulatory-care-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
-| Employer | Job | Where | Pay in the posting | Posted |
-|---|---|---|---|---|
-| Fairview Health Services | [RN Outpatient Observation (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-outpatient-observation-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr | Dec 14 |
-| Cleveland Clinic | [New Grad RN Resident - Transplant Specialty Care](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-transplant-specialty-care?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Dec 9 |
-| Cleveland Clinic | [New Grad RN Resident - Advanced Cardiovascular Specialty Care](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-advanced-cardiovascular-specialty-care?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  | Dec 4 |
-| ThedaCare | [RN Clinical Nurse (Ambulatory) - New Grads Welcome](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Neenah, WI |  | Nov 23 |
-| Allegheny Health Network | [RN - Outpatient Medical Unit (NEW GRAD) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-outpatient-medical-unit-new-grad-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  | Nov 17 |
-| Rochester Regional Health | [New Graduate Registered Nurse- Clifton Springs Hospital & Clinic - Clifton Springs, NY](https://nursingjobs.now/jobs/rochester-regional-health/new-graduate-registered-nurse-clifton-springs-hospital-clinic-clifton-springs-ny?utm_source=github&utm_medium=new-grad-nurse-list) | Clifton Springs, NY | $39.82 to $53.47/hr | Aug 11, 2025 |
-| Froedtert South | [Registered Nurse Clinic - New Grads](https://nursingjobs.now/jobs/froedtert-south/registered-nurse-clinic-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Pleasant Prairie, WI |  | Jan 10, 2024 |
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Fairview Health Services | [RN Outpatient Observation (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-outpatient-observation-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr |  | Dec 14 |
+| Cleveland Clinic | [New Grad RN Resident - Transplant Specialty Care](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-transplant-specialty-care?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 9 |
+| Cleveland Clinic | [New Grad RN Resident - Advanced Cardiovascular Specialty Care](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-advanced-cardiovascular-specialty-care?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 4 |
+| ThedaCare | [RN Clinical Nurse (Ambulatory) - New Grads Welcome](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Neenah, WI |  |  | Nov 23 |
+| Allegheny Health Network | [RN - Outpatient Medical Unit (NEW GRAD) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-outpatient-medical-unit-new-grad-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 17 |
+| Rochester Regional Health | [New Graduate Registered Nurse- Clifton Springs Hospital & Clinic - Clifton Springs, NY](https://nursingjobs.now/jobs/rochester-regional-health/new-graduate-registered-nurse-clifton-springs-hospital-clinic-clifton-springs-ny?utm_source=github&utm_medium=new-grad-nurse-list) | Clifton Springs, NY | $39.82 to $53.47/hr |  | Aug 11, 2025 |
+| Froedtert South | [Registered Nurse Clinic - New Grads](https://nursingjobs.now/jobs/froedtert-south/registered-nurse-clinic-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Pleasant Prairie, WI |  |  | Jan 10, 2024 |

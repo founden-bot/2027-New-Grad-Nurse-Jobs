@@ -1,0 +1,23 @@
+---
+title: "New grad nurse jobs and residencies in Festus, MO (2027)"
+description: "8 open new grad nurse jobs and nurse residencies in Festus, Missouri, at Mercy. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Festus, MO (2027)
+
+**8 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Missouri](../states/missouri.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Mercy | [RN/GN (PCU) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-pcu-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Dec 14 |
+| Mercy | [RN/GN (Med A) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-med-a-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Nov 25 |
+| Mercy | [GN/RN - Med/Surg - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/gn-rn-med-surg-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Nov 23 |
+| Mercy | [RN/GN (Behavioral Health) - Full time, Nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-behavioral-health-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Nov 19 |
+| Mercy | [GN/RN (Neuro) - part time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/gn-rn-neuro-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Nov 19 |
+| Mercy | [RN/GN (Behavioral Health) - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-behavioral-health-prn-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Oct 23 |
+| Mercy | [RN/GN (Neuro) - Part time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-neuro-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Oct 7 |
+| Mercy | [RN/GN - Part time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Oct 5 |

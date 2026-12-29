@@ -1,0 +1,19 @@
+---
+title: "New grad nurse jobs and residencies in Geneva, NY (2027)"
+description: "4 open new grad nurse jobs and nurse residencies in Geneva, New York, at Finger Lakes Health. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Geneva, NY (2027)
+
+**4 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of New York](../states/new-york.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Finger Lakes Health | [RN New Grad Residency Program February 2027 Med/Surg III North](https://nursingjobs.now/jobs/finger-lakes-health/rn-new-grad-residency-program-february-2027-med-surg-iii-north?utm_source=github&utm_medium=new-grad-nurse-list) | Geneva, NY | $41.93/hr |  | Nov 25 |
+| Finger Lakes Health | [RN New Grad Residency, Medical Surgical III North, Geneva General August 2027](https://nursingjobs.now/jobs/finger-lakes-health/rn-new-grad-residency-medical-surgical-iii-north-geneva-general-august-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Geneva, NY |  |  | Oct 29 |
+| Finger Lakes Health | [RN New Grad Residency II West, Geneva General, August 2027](https://nursingjobs.now/jobs/finger-lakes-health/rn-new-grad-residency-ii-west-geneva-general-august-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Geneva, NY |  |  | Oct 29 |
+| Finger Lakes Health | [RN New Grad Residency February 2027, Med/Surg II West](https://nursingjobs.now/jobs/finger-lakes-health/rn-new-grad-residency-february-2027-med-surg-ii-west?utm_source=github&utm_medium=new-grad-nurse-list) | Geneva, NY | $41.93/hr |  | Oct 2 |

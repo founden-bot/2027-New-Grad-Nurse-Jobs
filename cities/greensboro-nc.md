@@ -1,0 +1,19 @@
+---
+title: "New grad nurse jobs and residencies in Greensboro, NC (2027)"
+description: "4 open new grad nurse jobs and nurse residencies in Greensboro, North Carolina, at BAYADA Home Health Care, Cone Health, Fresenius Medical Care. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Greensboro, NC (2027)
+
+**4 open at 3 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of North Carolina](../states/north-carolina.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| BAYADA Home Health Care | [RN Residency, New Grad](https://nursingjobs.now/jobs/bayada/rn-residency-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Greensboro, NC 27401 and 1 more place |  |  | Dec 18 |
+| BAYADA Home Health Care | [LPN New Graduate Residency / Home Care](https://nursingjobs.now/jobs/bayada/lpn-new-graduate-residency-home-care?utm_source=github&utm_medium=new-grad-nurse-list) | Greensboro, NC 27402 |  |  | Dec 18 |
+| Fresenius Medical Care | [New Graduate Nurse - Greensboro, NC](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-greensboro-nc?utm_source=github&utm_medium=new-grad-nurse-list) | Greensboro, NC |  |  | Dec 4 |
+| Cone Health | [2027 Summer RN New Grad Residency](https://nursingjobs.now/jobs/cone-health/2027-summer-rn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Greensboro, NC |  |  | Dec 1 |

@@ -9,13 +9,15 @@ description: "4 open new grad nurse jobs and nurse residencies in Wyoming, at Ba
 
 Read from the hospitals' own job sites. [Wyoming on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/wyoming?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
 Before you sign: [what Wyoming law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/wyoming.html).
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
-| Employer | Job | Where | Pay in the posting | Posted |
-|---|---|---|---|---|
-| Banner Health | [RN New Graduate Medical Surgical Unit](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-medical-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Platte County Memorial Hosp (201 14th St) |  | Dec 16 |
-| Banner Health | [RN New Graduate Inpatient Medical Surgical Unit](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-inpatient-medical-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Washakie Medical Center (400 S 15th St) |  | Dec 10 |
-| Banner Health | [RN New Graduate Neurology PCU](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-neurology-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Wyoming Medical Center Central (1233 E Second St) |  | Dec 3 |
-| Banner Health | [RN New Graduate Medical Unit](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Wyoming Medical Center Central (1233 E Second St) |  | Oct 1 |
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Banner Health | [RN New Graduate Medical Surgical Unit](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-medical-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Platte County Memorial Hosp (201 14th St) |  |  | Dec 16 |
+| Banner Health | [RN New Graduate Inpatient Medical Surgical Unit](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-inpatient-medical-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Washakie Medical Center (400 S 15th St) |  |  | Dec 10 |
+| Banner Health | [RN New Graduate Neurology PCU](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-neurology-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Wyoming Medical Center Central (1233 E Second St) |  |  | Dec 3 |
+| Banner Health | [RN New Graduate Medical Unit](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Wyoming Medical Center Central (1233 E Second St) |  |  | Oct 1 |

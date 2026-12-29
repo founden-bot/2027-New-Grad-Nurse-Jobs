@@ -1,0 +1,20 @@
+---
+title: "New grad nurse jobs and residencies in Akron, OH (2027)"
+description: "5 open new grad nurse jobs and nurse residencies in Akron, Ohio, at Cleveland Clinic, Akron Children's. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Akron, OH (2027)
+
+**5 open at 2 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Ohio](../states/ohio.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Cleveland Clinic | [New Grad RN Resident - Med Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 5 more places |  |  | Dec 21 |
+| Cleveland Clinic | [New Grad RN Resident - Acute Cardiology and Nephrology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-acute-cardiology-and-nephrology?utm_source=github&utm_medium=new-grad-nurse-list) | Akron, OH |  |  | Dec 16 |
+| Cleveland Clinic | [New Grad RN – Acute Care Neurology and Cardiac Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-acute-care-neurology-and-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Akron, OH |  |  | Dec 15 |
+| Cleveland Clinic | [New Grad RN – Acute Care Cardiology and Cardiothoracic Surgery 7p-7:30a](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-acute-care-cardiology-and-cardiothoracic-surgery-7p-7-30a?utm_source=github&utm_medium=new-grad-nurse-list) | Akron, OH |  |  | Dec 4 |
+| Akron Children's | [New Grad Staff Nurse - Behavioral Health](https://nursingjobs.now/jobs/akron-childrens/new-grad-staff-nurse-behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list) | Akron, OH |  |  | Sep 1 |

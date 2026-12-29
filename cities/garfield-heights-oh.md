@@ -1,0 +1,22 @@
+---
+title: "New grad nurse jobs and residencies in Garfield Heights, OH (2027)"
+description: "7 open new grad nurse jobs and nurse residencies in Garfield Heights, Ohio, at Cleveland Clinic. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Garfield Heights, OH (2027)
+
+**7 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Ohio](../states/ohio.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Cleveland Clinic | [New Grad RN Resident - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH and 1 more place |  |  | Dec 23 |
+| Cleveland Clinic | [New Grad RN Resident - ICU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 1 more place |  |  | Dec 22 |
+| Cleveland Clinic | [RN New Grad – Complex Medicine Unit](https://nursingjobs.now/jobs/cleveland-clinic/rn-new-grad-complex-medicine-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 21 |
+| Cleveland Clinic | [RN New Grad – Advanced Renal Medical Unit](https://nursingjobs.now/jobs/cleveland-clinic/rn-new-grad-advanced-renal-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 21 |
+| Cleveland Clinic | [New Grad RN Resident – Neuro Med/Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 21 |
+| Cleveland Clinic | [New Grad RN Resident – Med/Surg & Telemetry Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 21 |
+| Cleveland Clinic | [New Grad RN Resident - Med Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 5 more places |  |  | Dec 21 |

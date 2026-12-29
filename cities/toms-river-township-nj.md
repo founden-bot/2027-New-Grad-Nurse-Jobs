@@ -1,0 +1,18 @@
+---
+title: "New grad nurse jobs and residencies in Toms River Township, NJ (2027)"
+description: "3 open new grad nurse jobs and nurse residencies in Toms River Township, New Jersey, at BAYADA Home Health Care, Encompass Health. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Toms River Township, NJ (2027)
+
+**3 open at 2 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of New Jersey](../states/new-jersey.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Lubbock, TX and 6 more places |  |  | Dec 17 |
+| BAYADA Home Health Care | [New Grad- Registered Nurse](https://nursingjobs.now/jobs/bayada/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Toms River, NJ 08754 and 2 more places | $30 to $34/hr |  | Nov 17 |
+| BAYADA Home Health Care | [New Grad LPN](https://nursingjobs.now/jobs/bayada/new-grad-lpn?utm_source=github&utm_medium=new-grad-nurse-list) | Toms River, NJ 08755 and 1 more place | $27 to $29/hr |  | Nov 17 |

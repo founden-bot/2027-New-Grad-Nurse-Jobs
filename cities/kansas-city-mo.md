@@ -1,0 +1,20 @@
+---
+title: "New grad nurse jobs and residencies in Kansas City, MO (2027)"
+description: "5 open new grad nurse jobs and nurse residencies in Kansas City, Missouri, at Saint Luke's Health System, Fresenius Medical Care. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Kansas City, MO (2027)
+
+**5 open at 2 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Missouri](../states/missouri.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Fresenius Medical Care | [New Graduate Registered Nurse - RN - Kansas City, MO](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-kansas-city-mo?utm_source=github&utm_medium=new-grad-nurse-list) | Kansas City, MO |  |  | Dec 18 |
+| Saint Luke's Health System | [Registered Nurse Residency Program- Spring 2027 Graduates](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-residency-program-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Luke's North Hospital / 5830 NW Barry Rd / Kansas City / MO |  |  | Oct 29 |
+| Saint Luke's Health System | [RN Residency - Saint Luke's Plaza - Spring 2027 Graduates](https://nursingjobs.now/jobs/saint-lukes-health-system/rn-residency-saint-luke-s-plaza-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Luke's Hospital / 4401 Wornall Rd / Kansas City / MO |  |  | Oct 1 |
+| Saint Luke's Health System | [Registered Nurse Residency Program - Medical Intermediate](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-residency-program-medical-intermediate?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Luke's Hospital / 4401 Wornall Rd / Kansas City / MO |  |  | Sep 16 |
+| Saint Luke's Health System | [RN - Residency (New Grad) - Saint Luke's Hospital (Plaza) - August-December 2026 Graduates](https://nursingjobs.now/jobs/saint-lukes-health-system/rn-residency-new-grad-saint-luke-s-hospital-plaza-august-december-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Luke's Hospital / 4401 Wornall Rd / Kansas City / MO |  |  | Jun 4 |

@@ -1,0 +1,21 @@
+---
+title: "New grad nurse jobs and residencies in Colchester, VT (2027)"
+description: "6 open new grad nurse jobs and nurse residencies in Colchester, Vermont, at Alice Hyde Medical Center, Central Vermont Medical Center, Champlain Valley Physicians Hospital and others. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Colchester, VT (2027)
+
+**6 open at 6 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Vermont](../states/vermont.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| UVM Health | [New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort](https://nursingjobs.now/jobs/uvm-health/new-graduate-nurse-residency-vermont-new-york-winter-spring-27-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT |  |  | Nov 9 |
+| Porter Medical Center | [New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort](https://nursingjobs.now/jobs/porter-medical-center/new-graduate-nurse-residency-vermont-new-york-winter-spring-27-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT |  |  | Nov 9 |
+| Elizabethtown Community Hospital | [New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort](https://nursingjobs.now/jobs/elizabethtown-community-hospital/new-graduate-nurse-residency-vermont-new-york-winter-spring-27-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT |  |  | Nov 9 |
+| Champlain Valley Physicians Hospital | [New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort](https://nursingjobs.now/jobs/champlain-valley-physicians-hospital/new-graduate-nurse-residency-vermont-new-york-winter-spring-27-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT |  |  | Nov 9 |
+| Central Vermont Medical Center | [New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort](https://nursingjobs.now/jobs/central-vermont-medical-center/new-graduate-nurse-residency-vermont-new-york-winter-spring-27-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT |  |  | Nov 9 |
+| Alice Hyde Medical Center | [New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort](https://nursingjobs.now/jobs/alice-hyde-medical-center/new-graduate-nurse-residency-vermont-new-york-winter-spring-27-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT |  |  | Nov 9 |

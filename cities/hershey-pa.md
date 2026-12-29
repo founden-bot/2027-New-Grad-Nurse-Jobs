@@ -1,0 +1,18 @@
+---
+title: "New grad nurse jobs and residencies in Hershey, PA (2027)"
+description: "3 open new grad nurse jobs and nurse residencies in Hershey, Pennsylvania, at Penn State Health. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Hershey, PA (2027)
+
+**3 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Pennsylvania](../states/pennsylvania.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Penn State Health | [Graduate Nurse - Acute Care 6 Medicine Specialties](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-acute-care-6-medicine-specialties?utm_source=github&utm_medium=new-grad-nurse-list) | Hershey, PA |  |  | Sep 28 |
+| Penn State Health | [Graduate Nurse - Acute Care 5 Inpatient Surgical Specialties](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-acute-care-5-inpatient-surgical-specialties?utm_source=github&utm_medium=new-grad-nurse-list) | Hershey, PA |  |  | Sep 28 |
+| Penn State Health | [Graduate Nurse - 4 Acute Care Orthopedics and Neurosciences](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-4-acute-care-orthopedics-and-neurosciences?utm_source=github&utm_medium=new-grad-nurse-list) | Hershey, PA |  |  | Sep 28 |

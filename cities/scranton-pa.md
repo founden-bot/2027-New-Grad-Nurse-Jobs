@@ -1,0 +1,18 @@
+---
+title: "New grad nurse jobs and residencies in Scranton, PA (2027)"
+description: "3 open new grad nurse jobs and nurse residencies in Scranton, Pennsylvania, at Geisinger, BAYADA Home Health Care. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Scranton, PA (2027)
+
+**3 open at 2 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Pennsylvania](../states/pennsylvania.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Geisinger | [RN - Graduate Registered Nurse (Geisinger Community Medical Center, Scranton)](https://nursingjobs.now/jobs/geisinger/rn-graduate-registered-nurse-geisinger-community-medical-center-scranton?utm_source=github&utm_medium=new-grad-nurse-list) | Scranton, PA |  |  | Dec 4 |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  |  | Nov 27 |
+| Geisinger | [RN - Registered Nurse, Experienced and Graduate Nurses (Geisinger Community Medical Center, Scranton)](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-experienced-and-graduate-nurses-geisinger-community-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Scranton, PA |  |  | Feb 26, 2026 |

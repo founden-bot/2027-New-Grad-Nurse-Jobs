@@ -1,0 +1,18 @@
+---
+title: "New grad nurse jobs and residencies in Edina, MN (2027)"
+description: "3 open new grad nurse jobs and nurse residencies in Edina, Minnesota, at Fairview Health Services. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Edina, MN (2027)
+
+**3 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Minnesota](../states/minnesota.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Fairview Health Services | [RN Outpatient Observation (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-outpatient-observation-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr |  | Dec 14 |
+| Fairview Health Services | [RN Med/Surg Float Pool (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-med-surg-float-pool-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr |  | Dec 14 |
+| Fairview Health Services | [RN Heart Center (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-heart-center-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr |  | Dec 11 |

@@ -1,0 +1,18 @@
+---
+title: "New grad nurse jobs and residencies in New Orleans, LA (2027)"
+description: "3 open new grad nurse jobs and nurse residencies in New Orleans, Louisiana, at LCMC Health, Ochsner Health. Updated every day."
+---
+
+# New grad nurse jobs and residencies in New Orleans, LA (2027)
+
+**3 open at 2 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Louisiana](../states/louisiana.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| LCMC Health | [New Grad RN Acute Care](https://nursingjobs.now/jobs/lcmc-health/new-grad-rn-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | New Orleans, LA |  |  | Dec 9 |
+| Ochsner Health | [RN New Grad - All Locations - Residency for Select Units](https://nursingjobs.now/jobs/ochsner-health/rn-new-grad-all-locations-residency-for-select-units?utm_source=github&utm_medium=new-grad-nurse-list) | New Orleans, LA |  |  | Jul 23 |
+| LCMC Health | [LCMC New Grad RNs - Adult Hospitals](https://nursingjobs.now/jobs/lcmc-health/lcmc-new-grad-rns-adult-hospitals?utm_source=github&utm_medium=new-grad-nurse-list) | New Orleans, LA |  |  | Aug 15, 2025 |

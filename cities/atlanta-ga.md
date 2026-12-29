@@ -1,0 +1,25 @@
+---
+title: "New grad nurse jobs and residencies in Atlanta, GA (2027)"
+description: "10 open new grad nurse jobs and nurse residencies in Atlanta, Georgia, at Emory Healthcare, Piedmont Healthcare, Children's Healthcare of Atlanta and others. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Atlanta, GA (2027)
+
+**10 open at 4 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Georgia](../states/georgia.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Piedmont Healthcare | [RN Residency Summer 2027 - Piedmont Atlanta](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-atlanta?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  |  | Dec 17 |
+| Piedmont Healthcare | [RN Residency Summer 2027 - Med/Surg](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  |  | Dec 17 |
+| Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Women's Services](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-women-s-services?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
+| Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Operating Room](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-operating-room?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
+| Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Oncology](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
+| Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Emergency Services](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-emergency-services?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
+| Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Critical Care](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
+| Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Acute Care](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
+| Children's Healthcare of Atlanta | [Nurse Residency Program, May 2027 New Grad RNs](https://nursingjobs.now/jobs/childrens-healthcare-of-atlanta/nurse-residency-program-may-2027-new-grad-rns?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  |  | Dec 7 |
+| Shepherd Center | [Nurse Residency Program](https://nursingjobs.now/jobs/shepherd-center/nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  |  | Oct 6 |

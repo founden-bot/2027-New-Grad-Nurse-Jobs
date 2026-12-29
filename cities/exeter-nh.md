@@ -1,0 +1,18 @@
+---
+title: "New grad nurse jobs and residencies in Exeter, NH (2027)"
+description: "3 open new grad nurse jobs and nurse residencies in Exeter, New Hampshire, at Beth Israel Lahey Health. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Exeter, NH (2027)
+
+**3 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of New Hampshire](../states/new-hampshire.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Beth Israel Lahey Health | [Nurse Resident, Operating Room- Full-time](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-operating-room-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Exeter, NH | $35 to $63.15/hr |  | Dec 21 |
+| Beth Israel Lahey Health | [Registered Nurse New Grad Resident - Days](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-new-grad-resident-days?utm_source=github&utm_medium=new-grad-nurse-list) | Exeter, NH | $35 to $63.15/hr |  | Oct 28 |
+| Beth Israel Lahey Health | [Registered Nurse - New Grad Resident - Nights - Float Pool](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-new-grad-resident-nights-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Exeter, NH | $35 to $63.15/hr |  | Sep 28 |

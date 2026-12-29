@@ -1,0 +1,19 @@
+---
+title: "New grad nurse jobs and residencies in Louisville, KY (2027)"
+description: "4 open new grad nurse jobs and nurse residencies in Louisville, Kentucky, at Baptist Health (Kentucky), UofL Health. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Louisville, KY (2027)
+
+**4 open at 2 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Kentucky](../states/kentucky.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Baptist Health (Kentucky) | [Progressive Care New Grad Registered Nurse Sign On Bonus Available](https://nursingjobs.now/jobs/baptist-health-kentucky/progressive-care-new-grad-registered-nurse-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, KY |  |  | Dec 15 |
+| UofL Health | [2026/2027 RN New Graduate Opportunities at UofL Health - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/2026-2027-rn-new-graduate-opportunities-at-uofl-health-louisville-ky?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, KY |  |  | Nov 22 |
+| Baptist Health (Kentucky) | [New-Graduate Registered Nurse Spring 2027](https://nursingjobs.now/jobs/baptist-health-kentucky/new-graduate-registered-nurse-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, KY |  |  | Nov 19 |
+| Baptist Health (Kentucky) | [New-Graduate Registered Nurse Fall/Winter 2026](https://nursingjobs.now/jobs/baptist-health-kentucky/new-graduate-registered-nurse-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, KY |  |  | Oct 5 |

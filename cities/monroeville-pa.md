@@ -1,0 +1,21 @@
+---
+title: "New grad nurse jobs and residencies in Monroeville, PA (2027)"
+description: "6 open new grad nurse jobs and nurse residencies in Monroeville, Pennsylvania, at Allegheny Health Network, BAYADA Home Health Care. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Monroeville, PA (2027)
+
+**6 open at 2 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Pennsylvania](../states/pennsylvania.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  |  | Nov 27 |
+| Allegheny Health Network | [RN (New Grads Only) Surgical/Medsurg, Forbes Hospital - Monroeville, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-new-grads-only-surgical-medsurg-forbes-hospital-monroeville-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Monroeville, PA |  |  | Nov 10 |
+| Allegheny Health Network | [RN (New Grads Only) Ortho/Stroke/Trauma, Forbes Hospital - Monroeville, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-new-grads-only-ortho-stroke-trauma-forbes-hospital-monroeville-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Monroeville, PA |  |  | Nov 10 |
+| Allegheny Health Network | [RN (New Grads Only) Intermediate Care Unit, Forbes Hospital - Monroeville, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-new-grads-only-intermediate-care-unit-forbes-hospital-monroeville-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Monroeville, PA |  |  | Nov 10 |
+| Allegheny Health Network | [RN (New Grads Only) CDU/Obs, Forbes Hospital - Monroeville, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-new-grads-only-cdu-obs-forbes-hospital-monroeville-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Monroeville, PA |  |  | Nov 10 |
+| Allegheny Health Network | [Graduate Nurse, Multiple Opportunities, Forbes Hospital - Monroeville, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-forbes-hospital-monroeville-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Monroeville, PA |  |  | Nov 10 |

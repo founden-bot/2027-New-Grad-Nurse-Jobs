@@ -1,0 +1,19 @@
+---
+title: "New grad nurse jobs and residencies in Minneapolis, MN (2027)"
+description: "4 open new grad nurse jobs and nurse residencies in Minneapolis, Minnesota, at BAYADA Home Health Care, Allina Health, Walker Methodist. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Minneapolis, MN (2027)
+
+**4 open at 3 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Minnesota](../states/minnesota.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| BAYADA Home Health Care | [RN Nurse Residency Program / New Grad / Minneapolis](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program-new-grad-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN 55402 | $35 to $37/hr |  | Dec 24 |
+| BAYADA Home Health Care | [New Grad LPN - Nurse Residency in Minneapolis](https://nursingjobs.now/jobs/bayada/new-grad-lpn-nurse-residency-in-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN 55401 | $25 to $27/hr |  | Dec 24 |
+| Allina Health | [RN New Graduate](https://nursingjobs.now/jobs/allina-health/rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN | $44.64/hr |  | Oct 6 |
+| Walker Methodist | [LPN and RN, LTC & TCU, new grads](https://nursingjobs.now/jobs/walker-methodist/lpn-and-rn-ltc-tcu-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, Minnesota |  |  | Jul 17, 2017 |

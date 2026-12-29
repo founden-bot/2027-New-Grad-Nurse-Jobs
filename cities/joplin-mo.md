@@ -1,0 +1,23 @@
+---
+title: "New grad nurse jobs and residencies in Joplin, MO (2027)"
+description: "8 open new grad nurse jobs and nurse residencies in Joplin, Missouri, at Freeman Health System, Mercy. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Joplin, MO (2027)
+
+**8 open at 2 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Missouri](../states/missouri.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Mercy | [Mercy Joplin New Graduate Nurse - ICU/Step Down](https://nursingjobs.now/jobs/mercy/mercy-joplin-new-graduate-nurse-icu-step-down?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Joplin |  |  | Dec 14 |
+| Mercy | [Mercy Joplin New Graduate Nurse - MedSurg Opportunities!](https://nursingjobs.now/jobs/mercy/mercy-joplin-new-graduate-nurse-medsurg-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Joplin |  |  | Nov 24 |
+| Freeman Health System | [Graduate Nurse/Registered Nurse / Pediatrics / Joplin / Full Time Nights](https://nursingjobs.now/jobs/freeman-health-system/graduate-nurse-registered-nurse-pediatrics-joplin-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | 1102 W 32nd Street Freeman Hospital West |  |  | Nov 9 |
+| Freeman Health System | [Graduate Nurse / Freeman West Stroke Unit / Full-Time Nights / $6,000 Sign-On Bonus](https://nursingjobs.now/jobs/freeman-health-system/graduate-nurse-freeman-west-stroke-unit-full-time-nights-6-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | 1102 W 32nd Street Freeman Hospital West |  |  | Oct 7 |
+| Freeman Health System | [Graduate Nurse / Freeman West Stroke Unit / Full-Time Days / $6,000 Sign-On Bonus](https://nursingjobs.now/jobs/freeman-health-system/graduate-nurse-freeman-west-stroke-unit-full-time-days-6-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | 1102 W 32nd Street Freeman Hospital West |  |  | Oct 7 |
+| Freeman Health System | [Graduate Nurse / Freeman West ICU Step-Down Unit / Full-Time Nights - $6,000 Sign-On Bonus](https://nursingjobs.now/jobs/freeman-health-system/graduate-nurse-freeman-west-icu-step-down-unit-full-time-nights-6-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | 1102 W 32nd Street Freeman Hospital West |  |  | Oct 7 |
+| Freeman Health System | [Graduate Nurse / Freeman West ICU Step-Down Unit / Full-Time Days / $6,000 Sign-On Bonus](https://nursingjobs.now/jobs/freeman-health-system/graduate-nurse-freeman-west-icu-step-down-unit-full-time-days-6-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | 1102 W 32nd Street Freeman Hospital West |  |  | Oct 7 |
+| Freeman Health System | [Graduate Nurse / Cardiology / Full Time Nights / $6,000 Sign on Bonus](https://nursingjobs.now/jobs/freeman-health-system/graduate-nurse-cardiology-full-time-nights-6-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | 1102 W 32nd Street Freeman Hospital West |  |  | Sep 30 |

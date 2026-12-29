@@ -1,0 +1,20 @@
+---
+title: "New grad nurse jobs and residencies in Worcester, MA (2027)"
+description: "5 open new grad nurse jobs and nurse residencies in Worcester, Massachusetts, at Maxim Healthcare Services, Encompass Health, Tenet Healthcare and others. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Worcester, MA (2027)
+
+**5 open at 4 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Massachusetts](../states/massachusetts.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Maxim Healthcare Services | [New Graduate Registered Nurse (RN) – Homecare / Worcester, MA / $45-$50/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/new-graduate-registered-nurse-rn-homecare-worcester-ma-45-50-hr?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA | $45 to $50/hr |  | Dec 8 |
+| Maxim Healthcare Services | [New Graduate Licensed Practical Nurse (LPN) – Homecare / $35–$40/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/new-graduate-licensed-practical-nurse-lpn-homecare-35-40-hr?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA | $40 to $43/hr |  | Dec 8 |
+| UMass Memorial Health | [UMass Memorial Medical Center -RN New Graduate Residency Program- March 2027](https://nursingjobs.now/jobs/umass-memorial-health/umass-memorial-medical-center-rn-new-graduate-residency-program-march-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA University Campus; Marlborough, MA; Worcester, MA Memorial Campus |  | **Jan 15** | Dec 7 |
+| Encompass Health | [Registered Nurse Residency](https://nursingjobs.now/jobs/encompass-health/registered-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA and 4 more places |  |  | Nov 4 |
+| Tenet Healthcare | [New Graduate Registered Nurse (RN)](https://nursingjobs.now/jobs/tenet-healthcare/new-graduate-registered-nurse-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA and 1 more place | $33.50 to $73.31/hr |  | Oct 20 |

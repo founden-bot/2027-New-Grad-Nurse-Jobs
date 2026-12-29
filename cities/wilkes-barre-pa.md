@@ -1,0 +1,19 @@
+---
+title: "New grad nurse jobs and residencies in Wilkes-Barre, PA (2027)"
+description: "4 open new grad nurse jobs and nurse residencies in Wilkes-Barre, Pennsylvania, at Geisinger, BAYADA Home Health Care. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Wilkes-Barre, PA (2027)
+
+**4 open at 2 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Pennsylvania](../states/pennsylvania.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Geisinger | [RN - Graduate Registered Nurse (Geisinger South Wilkes-Barre)](https://nursingjobs.now/jobs/geisinger/rn-graduate-registered-nurse-geisinger-south-wilkes-barre?utm_source=github&utm_medium=new-grad-nurse-list) | Wilkes Barre, PA |  |  | Dec 7 |
+| Geisinger | [RN - Graduate Registered Nurse (Geisinger Wyoming Valley, Wilkes-Barre)](https://nursingjobs.now/jobs/geisinger/rn-graduate-registered-nurse-geisinger-wyoming-valley-wilkes-barre?utm_source=github&utm_medium=new-grad-nurse-list) | Wilkes Barre, PA |  |  | Dec 4 |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  |  | Nov 27 |
+| Geisinger | [RN - Registered Nurse, Experienced and Graduate Nurses (Geisinger Wyoming Valley and Geisinger South Wilkes Barre, Wilkes-Barre)](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-experienced-and-graduate-nurses-geisinger-wyoming-valley-and?utm_source=github&utm_medium=new-grad-nurse-list) | Wilkes Barre, PA |  |  | Nov 4 |

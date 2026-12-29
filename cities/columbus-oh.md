@@ -1,0 +1,24 @@
+---
+title: "New grad nurse jobs and residencies in Columbus, OH (2027)"
+description: "9 open new grad nurse jobs and nurse residencies in Columbus, Ohio, at The Ohio State University Wexner Medical Center, OhioHealth, Trinity Health. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Columbus, OH (2027)
+
+**9 open at 3 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Ohio](../states/ohio.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Trinity Health | [RN - Registered Nurse - New Grads](https://nursingjobs.now/jobs/trinity-health/rn-registered-nurse-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, OH | $38.76 to $54.02/hr |  | Dec 25 |
+| OhioHealth | [OR/Surgery RN Residency w/call](https://nursingjobs.now/jobs/ohiohealth/or-surgery-rn-residency-w-call?utm_source=github&utm_medium=new-grad-nurse-list) | RIVERSIDE METHODIST HOSPITAL; DOCTORS HOSPITAL; OPG MED SURG BONE AND JOINT; GRANT MEDICAL CENTER | $34.68 to $43.81/hr |  | Dec 18 |
+| OhioHealth | [Medical-Surgical/Intermediate Care Nurse Residency - Columbus/Central Ohio](https://nursingjobs.now/jobs/ohiohealth/medical-surgical-intermediate-care-nurse-residency-columbus-central-ohio?utm_source=github&utm_medium=new-grad-nurse-list) | RIVERSIDE METHODIST HOSPITAL | $34.68 to $43.81/hr |  | Dec 18 |
+| OhioHealth | [Critical Care/ED Nurse Residency - Columbus/Central Ohio](https://nursingjobs.now/jobs/ohiohealth/critical-care-ed-nurse-residency-columbus-central-ohio?utm_source=github&utm_medium=new-grad-nurse-list) | RIVERSIDE METHODIST HOSPITAL | $34.68 to $43.81/hr |  | Dec 18 |
+| The Ohio State University Wexner Medical Center | [Staff Nurse (RN)- Oncology New Grad Nurse Residency Program- The James - Columbus, OH](https://nursingjobs.now/jobs/ohio-state-wexner-medical-center/staff-nurse-rn-oncology-new-grad-nurse-residency-program-the-james-columbus-oh?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, OH |  |  | Dec 13 |
+| The Ohio State University Wexner Medical Center | [Buckeye Nurse Residency Program - Columbus, OH](https://nursingjobs.now/jobs/ohio-state-wexner-medical-center/buckeye-nurse-residency-program-columbus-oh?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, OH |  |  | Dec 13 |
+| Trinity Health | [Mount Carmel College of Nursing - New Grad RN](https://nursingjobs.now/jobs/trinity-health/mount-carmel-college-of-nursing-new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, OH |  |  | Aug 21 |
+| The Ohio State University Wexner Medical Center | [Staff Nurse (RN) - New Grad OR Nurse Residency - Varying Shifts - Columbus, OH](https://nursingjobs.now/jobs/ohio-state-wexner-medical-center/staff-nurse-rn-new-grad-or-nurse-residency-varying-shifts-columbus-oh?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, OH |  |  | Jul 2 |
+| The Ohio State University Wexner Medical Center | [Buckeye Nurse Residency OSU East Hospital - Columbus, OH](https://nursingjobs.now/jobs/ohio-state-wexner-medical-center/buckeye-nurse-residency-osu-east-hospital-columbus-oh?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, OH |  |  | Jul 1 |

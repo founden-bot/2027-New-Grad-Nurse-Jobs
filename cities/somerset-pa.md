@@ -1,0 +1,19 @@
+---
+title: "New grad nurse jobs and residencies in Somerset, PA (2027)"
+description: "4 open new grad nurse jobs and nurse residencies in Somerset, Pennsylvania, at UPMC, BAYADA Home Health Care. Updated every day."
+---
+
+# New grad nurse jobs and residencies in Somerset, PA (2027)
+
+**4 open at 2 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All new grad nurse jobs and nurse residencies](../README.md) · [All of Pennsylvania](../states/pennsylvania.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  |  | Nov 27 |
+| UPMC | [Graduate Nurse: UPMC Somerset (Union) - Summer 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-somerset-union-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Somerset, PA |  |  | Aug 17 |
+| UPMC | [Graduate Nurse: UPMC Somerset (Union) - Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-somerset-union-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Somerset, PA |  |  | Aug 7 |
+| UPMC | [Graduate Nurse: UPMC Somerset (Union) - December 2026](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-somerset-union-december-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Somerset, PA |  |  | Aug 6 |

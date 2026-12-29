@@ -9,18 +9,20 @@ description: "9 open new grad nurse jobs and nurse residencies in Washington, at
 
 Read from the hospitals' own job sites. [Washington on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/washington?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
 Before you sign: [what Washington law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/washington.html).
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
-| Employer | Job | Where | Pay in the posting | Posted |
-|---|---|---|---|---|
-| Providence | [RN Resident - Cardiac Acute Care](https://nursingjobs.now/jobs/providence/rn-resident-cardiac-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Richland, WA | $42.89 to $84.68/hr | Dec 19 |
-| MultiCare Health System | [RN Resident/Fellow - Medical/Onc Deaconess February 22nd Nights cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-medical-onc-deaconess-february-22nd-nights-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane, Washington | $43.85 to $80.58/hr | Dec 18 |
-| CommonSpirit Health | [Medical - Surgical RN Residency](https://nursingjobs.now/jobs/commonspirit-health/medical-surgical-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tacoma, WA | $49.77 to $94.04/hr | Dec 16 |
-| CommonSpirit Health | [RN Fellowship Cardiac PCU](https://nursingjobs.now/jobs/commonspirit-health/rn-fellowship-cardiac-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Tacoma, WA | $49.77 to $94.04/hr | Dec 9 |
-| Providence | [RN Resident - 9RP Acute Care](https://nursingjobs.now/jobs/providence/rn-resident-9rp-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Richland, WA | $42.89 to $84.68/hr | Nov 6 |
-| MultiCare Health System | [RN Resident/Fellow Med/Oncology Valley February 22rd cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-med-oncology-valley-february-22rd-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane Valley, Washington | $43.85 to $80.58/hr | Nov 4 |
-| MultiCare Health System | [RN Resident/Fellow Deaconess Ortho Neuro Surgical February 22nd cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-deaconess-ortho-neuro-surgical-february-22nd-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane, Washington | $43.85 to $80.58/hr | Nov 4 |
-| MultiCare Health System | [RN Resident/Fellow Cardiac Care PCU Deaconess February 22nd cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-cardiac-care-pcu-deaconess-february-22nd-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane, Washington | $43.85 to $80.58/hr | Nov 4 |
-| Providence | [RN Resident - Acute Care Unit](https://nursingjobs.now/jobs/providence/rn-resident-acute-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Richland, WA | $41.74 to $82.41/hr | Oct 5 |
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Providence | [RN Resident - Cardiac Acute Care](https://nursingjobs.now/jobs/providence/rn-resident-cardiac-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Richland, WA | $42.89 to $84.68/hr |  | Dec 19 |
+| MultiCare Health System | [RN Resident/Fellow - Medical/Onc Deaconess February 22nd Nights cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-medical-onc-deaconess-february-22nd-nights-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane, Washington | $43.85 to $80.58/hr |  | Dec 18 |
+| CommonSpirit Health | [Medical - Surgical RN Residency](https://nursingjobs.now/jobs/commonspirit-health/medical-surgical-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tacoma, WA | $49.77 to $94.04/hr |  | Dec 16 |
+| CommonSpirit Health | [RN Fellowship Cardiac PCU](https://nursingjobs.now/jobs/commonspirit-health/rn-fellowship-cardiac-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Tacoma, WA | $49.77 to $94.04/hr |  | Dec 9 |
+| Providence | [RN Resident - 9RP Acute Care](https://nursingjobs.now/jobs/providence/rn-resident-9rp-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Richland, WA | $42.89 to $84.68/hr |  | Nov 6 |
+| MultiCare Health System | [RN Resident/Fellow Med/Oncology Valley February 22rd cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-med-oncology-valley-february-22rd-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane Valley, Washington | $43.85 to $80.58/hr |  | Nov 4 |
+| MultiCare Health System | [RN Resident/Fellow Deaconess Ortho Neuro Surgical February 22nd cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-deaconess-ortho-neuro-surgical-february-22nd-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane, Washington | $43.85 to $80.58/hr |  | Nov 4 |
+| MultiCare Health System | [RN Resident/Fellow Cardiac Care PCU Deaconess February 22nd cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-cardiac-care-pcu-deaconess-february-22nd-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane, Washington | $43.85 to $80.58/hr |  | Nov 4 |
+| Providence | [RN Resident - Acute Care Unit](https://nursingjobs.now/jobs/providence/rn-resident-acute-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Richland, WA | $41.74 to $82.41/hr |  | Oct 5 |
