@@ -11,6 +11,19 @@ Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nur
 
 **City by city, with the hospitals, units and pay side by side:** [Atlanta, GA](https://nursingjobs.now/nurse-residency-programs/in/atlanta-ga?utm_source=github&utm_medium=new-grad-nurse-list), [Macon, GA](https://nursingjobs.now/nurse-residency-programs/in/macon-ga?utm_source=github&utm_medium=new-grad-nurse-list), [Gainesville, GA](https://nursingjobs.now/nurse-residency-programs/in/gainesville-ga?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in Georgia
+
+[Georgia deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=GA&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Georgia dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=GA&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[Trinity Health](https://nursingjobs.now/nurse-residency-deadlines?state=GA&utm_source=github&utm_medium=new-grad-nurse-list#trinity-health-by-2027-01-08)**, Athens, GA. Apply by Jan 8, 2027.
+- **[Emory Healthcare](https://nursingjobs.now/nurse-residency-deadlines?state=GA&utm_source=github&utm_medium=new-grad-nurse-list#emory-healthcare-by-2027-01-15)**, Atlanta, GA. Apply by Jan 15, 2027. Starts Summer 2027.
+- **[Atrium Health Navicent](https://nursingjobs.now/nurse-residency-deadlines?state=GA&utm_source=github&utm_medium=new-grad-nurse-list#advocate-health-macon-2027-01-04)**, Macon, GA. Apply Jan 4, 2027 to May 1, 2027. Starts June to October 2027.
+- **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=GA&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-georgia-2027-01-11)**, Georgia. Apply Jan 11, 2027 to Jan 20, 2027 at 8:59 pm PT. Starts March 15, 2027.
+- **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=GA&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-georgia-2027-05-24)**, Georgia. Apply May 24, 2027 to Jun 2, 2027 at 8:59 pm PT. Starts August 2, 2027.
+- **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=GA&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-georgia-2027-08-30)**, Georgia. Apply Aug 30, 2027 to Sep 9, 2027 at 8:59 pm PT. Starts November 8, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)

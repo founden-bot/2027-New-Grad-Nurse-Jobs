@@ -11,6 +11,16 @@ Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https:
 
 **City by city, with the hospitals, units and pay side by side:** [Pittsburgh, PA](https://nursingjobs.now/nurse-residency-programs/in/pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Philadelphia, PA](https://nursingjobs.now/nurse-residency-programs/in/philadelphia-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Allentown, PA](https://nursingjobs.now/nurse-residency-programs/in/allentown-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Harrisburg, PA](https://nursingjobs.now/nurse-residency-programs/in/harrisburg-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Scranton, PA](https://nursingjobs.now/nurse-residency-programs/in/scranton-pa?utm_source=github&utm_medium=new-grad-nurse-list), [York, PA](https://nursingjobs.now/nurse-residency-programs/in/york-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Erie, PA](https://nursingjobs.now/nurse-residency-programs/in/erie-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Williamsport, PA](https://nursingjobs.now/nurse-residency-programs/in/williamsport-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Lancaster, PA](https://nursingjobs.now/nurse-residency-programs/in/lancaster-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Altoona, PA](https://nursingjobs.now/nurse-residency-programs/in/altoona-pa?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in Pennsylvania
+
+[Pennsylvania deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=PA&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Pennsylvania dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=PA&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[Main Line Health](https://nursingjobs.now/nurse-residency-deadlines?state=PA&utm_source=github&utm_medium=new-grad-nurse-list#main-line-health-by-2026-12-31)**, Bryn Mawr, PA. Apply by Dec 31, 2026.
+- **[VA Altoona](https://nursingjobs.now/nurse-residency-deadlines?state=PA&utm_source=github&utm_medium=new-grad-nurse-list#va-altoona-2026-12-31)**, Altoona, PA. Apply by Dec 31, 2026. Starts March 1, 2027.
+- **[Main Line Health](https://nursingjobs.now/nurse-residency-deadlines?state=PA&utm_source=github&utm_medium=new-grad-nurse-list#main-line-health-by-2027-01-21)**, Wynnewood, PA. Apply by Jan 21, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Pennsylvania law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/pennsylvania.html).

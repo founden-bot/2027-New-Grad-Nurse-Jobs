@@ -9,6 +9,29 @@ description: "34 open new grad nurse jobs and nurse residencies in Texas, at Ten
 
 Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/texas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+## When to apply in Texas
+
+[Texas deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Texas dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=TX&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[Children's Health](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#childrens-health-dallas-2027-01-18)**, Dallas, TX. Apply Jan 18, 2027 at 8 am CT to Jan 27, 2027 at 5 pm CT. Starts July 2027.
+- **[Cook Children's](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#cook-childrens-2027-01-19)**, Fort Worth, TX. Apply Jan 19, 2027 to Feb 2, 2027 at 5 pm CT. Starts July 12, 2027.
+- **[Houston Methodist](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#houston-methodist-2027-01-25)**, Houston area, TX. Apply Jan 25, 2027 after 8:30 am CT to Jan 29, 2027 at 4:30 pm CT. Starts June or July 2027.
+- **[UT Southwestern Medical Center](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#ut-southwestern-medical-center-2027-01-25)**, Dallas, TX. Apply Jan 25, 2027 to Feb 5, 2027. Starts July 12, 2027.
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-texas-2027-02-01)**, Texas. Applications open Feb 1, 2027, no deadline given. Starts July 19, 2027.
+- **[Memorial Hermann](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#memorial-hermann-2027-02-01)**, Houston area, TX. Apply Feb 1, 2027 to Feb 5, 2027. Starts July 2027.
+- **[United Regional Health Care System](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#united-regional-wichita-falls-2027-02-01)**, Wichita Falls, TX. Apply Feb 1, 2027 to Feb 12, 2027. Starts June 2027.
+- **[Baylor Scott & White Health](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#baylor-scott-and-white-health-2027-02-01)**, Texas. Apply Feb 1, 2027 to Feb 21, 2027. Starts June 28, 2027.
+- **[Driscoll Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#driscoll-childrens-hospital-corpus-christi-2027-02-01)**, Corpus Christi, TX. Apply Feb 1, 2027 to Feb 28, 2027. Starts July 2027.
+- **[Texas Health Resources](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#texas-health-resources-2027-02-11)**, Dallas and Fort Worth area, TX. Applications open Feb 11, 2027, no deadline given. Starts July 12, 2027.
+- **[Driscoll Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#driscoll-childrens-hospital-rio-grande-valley-2027-03-01)**, Rio Grande Valley, TX. Apply Mar 1, 2027 to Mar 31, 2027. Starts July 2027.
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-texas-2027-04-30)**, Texas. Applications open Apr 30, 2027, no deadline given. Starts October 25, 2027.
+- **[Driscoll Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#driscoll-childrens-hospital-corpus-christi-2027-05-01)**, Corpus Christi, TX. Apply May 1, 2027 to May 31, 2027. Starts October 2027.
+- **[Texas Health Resources](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#texas-health-resources-2027-05-20)**, Dallas and Fort Worth area, TX. Applications open May 20, 2027, no deadline given. Starts October 18, 2027.
+- **[Driscoll Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#driscoll-childrens-hospital-corpus-christi-2027-09-01)**, Corpus Christi, TX. Apply Sep 1, 2027 to Sep 30, 2027. Starts February 2028.
+- **[Driscoll Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=TX&utm_source=github&utm_medium=new-grad-nurse-list#driscoll-childrens-hospital-rio-grande-valley-2027-10-01)**, Rio Grande Valley, TX. Apply Oct 1, 2027 to Oct 31, 2027. Starts February 2028.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)

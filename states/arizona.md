@@ -11,6 +11,16 @@ Read from the hospitals' own job sites. [Arizona on NursingJobs.Now](https://nur
 
 **City by city, with the hospitals, units and pay side by side:** [Tucson, AZ](https://nursingjobs.now/nurse-residency-programs/in/tucson-az?utm_source=github&utm_medium=new-grad-nurse-list), [Phoenix, AZ](https://nursingjobs.now/nurse-residency-programs/in/phoenix-az?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in Arizona
+
+[Arizona deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=AZ&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Arizona dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=AZ&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[VA Southern Arizona](https://nursingjobs.now/nurse-residency-deadlines?state=AZ&utm_source=github&utm_medium=new-grad-nurse-list#va-southern-arizona-2027-04-01)**, Tucson, AZ. Apply by Apr 1, 2027. Starts August 2027.
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=AZ&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-arizona-2027-04-26)**, Arizona. Apply Apr 26, 2027 to Apr 29, 2027. Starts summer 2027.
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=AZ&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-arizona-2027-08-09)**, Arizona. Apply Aug 9, 2027 to Aug 12, 2027. Starts fall 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)

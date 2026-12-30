@@ -11,6 +11,15 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 
 **City by city, with the hospitals, units and pay side by side:** [Madison, WI](https://nursingjobs.now/nurse-residency-programs/in/madison-wi?utm_source=github&utm_medium=new-grad-nurse-list), [Milwaukee, WI](https://nursingjobs.now/nurse-residency-programs/in/milwaukee-wi?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in Wisconsin
+
+[Wisconsin deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=WI&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Wisconsin dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=WI&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[VA Madison](https://nursingjobs.now/nurse-residency-deadlines?state=WI&utm_source=github&utm_medium=new-grad-nurse-list#va-madison-2027-02-19)**, Madison, WI. Apply by Feb 19, 2027. Starts August 23, 2027.
+- **[Aurora Health Care](https://nursingjobs.now/nurse-residency-deadlines?state=WI&utm_source=github&utm_medium=new-grad-nurse-list#advocate-health-wisconsin-2027-03-01)**, Wisconsin. Applications open Mar 1, 2027, no deadline given.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)

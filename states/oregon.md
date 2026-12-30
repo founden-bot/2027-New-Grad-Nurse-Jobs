@@ -9,6 +9,16 @@ description: "2 open new grad nurse jobs and nurse residencies in Oregon, at Adv
 
 Read from the hospitals' own job sites. [Oregon on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/oregon?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+## When to apply in Oregon
+
+[Oregon deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=OR&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Oregon dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=OR&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[VA Portland](https://nursingjobs.now/nurse-residency-deadlines?state=OR&utm_source=github&utm_medium=new-grad-nurse-list#va-portland-2027-02-01)**, Portland, OR. Apply Feb 1, 2027 to Apr 1, 2027. Starts mid-September 2027.
+- **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=OR&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-northwest-2027-02-15)**, Portland area, OR. Apply Feb 15, 2027 to Feb 24, 2027. Starts May 10, 2027.
+- **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=OR&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-northwest-2027-06-14)**, Portland area, OR. Apply Jun 14, 2027 to Jun 23, 2027. Starts August 30, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)

@@ -9,6 +9,15 @@ description: "58 open new grad nurse jobs and nurse residencies in Michigan, at 
 
 Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/michigan?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+## When to apply in Michigan
+
+[Michigan deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=MI&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Michigan dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=MI&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[Munson Healthcare](https://nursingjobs.now/nurse-residency-deadlines?state=MI&utm_source=github&utm_medium=new-grad-nurse-list#munson-healthcare-2027-02-01)**, Traverse City, MI. Apply Feb 1, 2027 to Mar 31, 2027. Starts July 2027.
+- **[Munson Healthcare](https://nursingjobs.now/nurse-residency-deadlines?state=MI&utm_source=github&utm_medium=new-grad-nurse-list#munson-healthcare-2027-09-01)**, Traverse City, MI. Apply Sep 1, 2027 to Nov 30, 2027. Starts February 2028.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)

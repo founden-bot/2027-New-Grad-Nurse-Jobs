@@ -11,6 +11,19 @@ Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nu
 
 **City by city, with the hospitals, units and pay side by side:** [Washington, DC](https://nursingjobs.now/nurse-residency-programs/in/washington-dc?utm_source=github&utm_medium=new-grad-nurse-list), [Virginia Beach, VA](https://nursingjobs.now/nurse-residency-programs/in/virginia-beach-va?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in Virginia
+
+[Virginia deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=VA&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Virginia dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=VA&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[Sentara Health](https://nursingjobs.now/nurse-residency-deadlines?state=VA&utm_source=github&utm_medium=new-grad-nurse-list#sentara-health-2026-11-01)**, Virginia and North Carolina. Open now, apply by Jan 31, 2027. Starts 2027.
+- **[Inova](https://nursingjobs.now/nurse-residency-deadlines?state=VA&utm_source=github&utm_medium=new-grad-nurse-list#inova-2026-12-15)**, Northern Virginia. Open now, apply by Apr 30, 2027.
+- **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=VA&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-mid-atlantic-2027-01-25)**, Maryland, DC and Northern Virginia. Apply Jan 25, 2027 to Feb 1, 2027 at 8:59 pm PT. Starts March 22, 2027.
+- **[Inova](https://nursingjobs.now/nurse-residency-deadlines?state=VA&utm_source=github&utm_medium=new-grad-nurse-list#inova-2027-04-01)**, Northern Virginia. Apply Apr 1, 2027 to Jul 31, 2027.
+- **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=VA&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-mid-atlantic-2027-06-14)**, Maryland, DC and Northern Virginia. Apply Jun 14, 2027 to Jun 21, 2027 at 8:59 pm PT. Starts August 9, 2027.
+- **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=VA&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-mid-atlantic-2027-09-20)**, Maryland, DC and Northern Virginia. Apply Sep 20, 2027 to Sep 27, 2027 at 8:59 pm PT. Starts November 15, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Virginia law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/virginia.html).

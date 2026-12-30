@@ -11,6 +11,18 @@ Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nu
 
 **City by city, with the hospitals, units and pay side by side:** [Washington, DC](https://nursingjobs.now/nurse-residency-programs/in/washington-dc?utm_source=github&utm_medium=new-grad-nurse-list), [Baltimore, MD](https://nursingjobs.now/nurse-residency-programs/in/baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in Maryland
+
+[Maryland deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=MD&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Maryland dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=MD&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=MD&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-mid-atlantic-2027-01-25)**, Maryland, DC and Northern Virginia. Apply Jan 25, 2027 to Feb 1, 2027 at 8:59 pm PT. Starts March 22, 2027.
+- **[Adventist HealthCare](https://nursingjobs.now/nurse-residency-deadlines?state=MD&utm_source=github&utm_medium=new-grad-nurse-list#adventist-healthcare-2027-03-05)**, Rockville, MD. Applications open Mar 5, 2027, no deadline given. Starts summer 2027.
+- **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=MD&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-mid-atlantic-2027-06-14)**, Maryland, DC and Northern Virginia. Apply Jun 14, 2027 to Jun 21, 2027 at 8:59 pm PT. Starts August 9, 2027.
+- **[Adventist HealthCare](https://nursingjobs.now/nurse-residency-deadlines?state=MD&utm_source=github&utm_medium=new-grad-nurse-list#adventist-healthcare-2027-07-02)**, Rockville, MD. Applications open Jul 2, 2027, no deadline given. Starts winter 2027.
+- **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=MD&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-mid-atlantic-2027-09-20)**, Maryland, DC and Northern Virginia. Apply Sep 20, 2027 to Sep 27, 2027 at 8:59 pm PT. Starts November 15, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)

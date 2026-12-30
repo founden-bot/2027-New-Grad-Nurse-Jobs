@@ -11,6 +11,16 @@ Read from the hospitals' own job sites. [Colorado on NursingJobs.Now](https://nu
 
 **City by city, with the hospitals, units and pay side by side:** [Denver, CO](https://nursingjobs.now/nurse-residency-programs/in/denver-co?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in Colorado
+
+[Colorado deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=CO&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Colorado dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=CO&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[Children's Hospital Colorado](https://nursingjobs.now/nurse-residency-deadlines?state=CO&utm_source=github&utm_medium=new-grad-nurse-list#childrens-hospital-colorado-2027-02-15)**, Denver area, CO. Apply Feb 15, 2027 to Mar 5, 2027. Starts August 16, 2027.
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=CO&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-mountain-2027-03-01)**, Colorado, Kansas and Utah. Applications open Mar 1, 2027, no deadline given. Starts July 19, 2027.
+- **[Children's Hospital Colorado](https://nursingjobs.now/nurse-residency-deadlines?state=CO&utm_source=github&utm_medium=new-grad-nurse-list#childrens-hospital-colorado-2027-06-28)**, Denver area, CO. Apply Jun 28, 2027 to Jul 16, 2027. Starts November 8, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Colorado law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/colorado.html).

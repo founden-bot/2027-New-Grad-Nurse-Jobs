@@ -9,6 +9,20 @@ description: "9 open new grad nurse jobs and nurse residencies in Washington, at
 
 Read from the hospitals' own job sites. [Washington on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/washington?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+## When to apply in Washington
+
+[Washington deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=WA&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Washington dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=WA&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[Seattle Children's](https://nursingjobs.now/nurse-residency-deadlines?state=WA&utm_source=github&utm_medium=new-grad-nurse-list#seattle-childrens-2027-01-28)**, Seattle, WA. Apply on Jan 28, 2027 only, closes at 11:59 pm PT. Starts April 26, 2027.
+- **[Providence](https://nursingjobs.now/nurse-residency-deadlines?state=WA&utm_source=github&utm_medium=new-grad-nurse-list#providence-western-washington-2027-03-22)**, Western Washington. Applications open Mar 22, 2027, no deadline given. Starts July 26, 2027.
+- **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=WA&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-washington-2027-03-29)**, Washington. Apply Mar 29, 2027 to Apr 9, 2027. Starts June to August 2027.
+- **[Seattle Children's](https://nursingjobs.now/nurse-residency-deadlines?state=WA&utm_source=github&utm_medium=new-grad-nurse-list#seattle-childrens-2027-04-22)**, Seattle, WA. Apply on Apr 22, 2027 only, closes at 11:59 pm PT. Starts August 2, 2027.
+- **[Providence](https://nursingjobs.now/nurse-residency-deadlines?state=WA&utm_source=github&utm_medium=new-grad-nurse-list#providence-western-washington-2027-06-28)**, Western Washington. Applications open Jun 28, 2027, no deadline given. Starts November 1, 2027.
+- **[Seattle Children's](https://nursingjobs.now/nurse-residency-deadlines?state=WA&utm_source=github&utm_medium=new-grad-nurse-list#seattle-childrens-2027-07-22)**, Seattle, WA. Apply on Jul 22, 2027 only, closes at 11:59 pm PT. Starts October 25, 2027.
+- **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=WA&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-washington-2027-08-02)**, Washington. Apply Aug 2, 2027 to Aug 13, 2027. Starts October to December 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Washington law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/washington.html).

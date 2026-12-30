@@ -11,6 +11,14 @@ Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nu
 
 **City by city, with the hospitals, units and pay side by side:** [Oklahoma City, OK](https://nursingjobs.now/nurse-residency-programs/in/oklahoma-city-ok?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in Oklahoma
+
+[Oklahoma deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=OK&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Oklahoma dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=OK&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[VA Oklahoma City](https://nursingjobs.now/nurse-residency-deadlines?state=OK&utm_source=github&utm_medium=new-grad-nurse-list#va-oklahoma-city-2027-03-01)**, Oklahoma City. Apply Mar 1, 2027 to Apr 15, 2027. Starts mid-September 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Oklahoma law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/oklahoma.html).

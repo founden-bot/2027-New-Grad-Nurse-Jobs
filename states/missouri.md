@@ -11,6 +11,14 @@ Read from the hospitals' own job sites. [Missouri on NursingJobs.Now](https://nu
 
 **City by city, with the hospitals, units and pay side by side:** [St. Louis, MO](https://nursingjobs.now/nurse-residency-programs/in/st-louis-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Cape Girardeau, MO](https://nursingjobs.now/nurse-residency-programs/in/cape-girardeau-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Springfield, MO](https://nursingjobs.now/nurse-residency-programs/in/springfield-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Kansas City, MO](https://nursingjobs.now/nurse-residency-programs/in/kansas-city-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Joplin, MO](https://nursingjobs.now/nurse-residency-programs/in/joplin-mo?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in Missouri
+
+[Missouri deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=MO&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Missouri dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=MO&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[St. Louis Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=MO&utm_source=github&utm_medium=new-grad-nurse-list#bjc-healthcare-2027-02-01)**, St. Louis, MO. Applications open Feb 1, 2027, no deadline given.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Missouri law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/missouri.html).

@@ -11,6 +11,16 @@ Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nu
 
 **City by city, with the hospitals, units and pay side by side:** [New York City, NY](https://nursingjobs.now/nurse-residency-programs/in/new-york-city-ny?utm_source=github&utm_medium=new-grad-nurse-list), [Rochester, NY](https://nursingjobs.now/nurse-residency-programs/in/rochester-ny?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in New York
+
+[New York deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=NY&utm_source=github&utm_medium=new-grad-nurse-list) · [Save New York dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=NY&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[Northwell Health](https://nursingjobs.now/nurse-residency-deadlines?state=NY&utm_source=github&utm_medium=new-grad-nurse-list#northwell-health-2027-02-03)**, New York area. Apply Feb 3, 2027 to Feb 5, 2027. Starts April 19, 2027.
+- **[Northwell Health](https://nursingjobs.now/nurse-residency-deadlines?state=NY&utm_source=github&utm_medium=new-grad-nurse-list#northwell-health-2027-05-19)**, New York area. Apply May 19, 2027 to May 21, 2027. Starts August 2, 2027.
+- **[Northwell Health](https://nursingjobs.now/nurse-residency-deadlines?state=NY&utm_source=github&utm_medium=new-grad-nurse-list#northwell-health-2027-08-11)**, New York area. Apply Aug 11, 2027 to Aug 13, 2027. Starts October 25, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what New York law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/new-york.html).

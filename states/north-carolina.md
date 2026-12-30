@@ -11,6 +11,16 @@ Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](http
 
 **City by city, with the hospitals, units and pay side by side:** [Hickory, NC](https://nursingjobs.now/nurse-residency-programs/in/hickory-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Charlotte, NC](https://nursingjobs.now/nurse-residency-programs/in/charlotte-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Greensboro, NC](https://nursingjobs.now/nurse-residency-programs/in/greensboro-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Fayetteville, NC](https://nursingjobs.now/nurse-residency-programs/in/fayetteville-nc?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in North Carolina
+
+[North Carolina deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=NC&utm_source=github&utm_medium=new-grad-nurse-list) · [Save North Carolina dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=NC&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[Sentara Health](https://nursingjobs.now/nurse-residency-deadlines?state=NC&utm_source=github&utm_medium=new-grad-nurse-list#sentara-health-2026-11-01)**, Virginia and North Carolina. Open now, apply by Jan 31, 2027. Starts 2027.
+- **[Atrium Health Wake Forest Baptist](https://nursingjobs.now/nurse-residency-deadlines?state=NC&utm_source=github&utm_medium=new-grad-nurse-list#advocate-health-triad-2026-12-21)**, Winston-Salem area, NC. Open now, apply by May 1, 2027. Starts June to October 2027.
+- **[Atrium Health](https://nursingjobs.now/nurse-residency-deadlines?state=NC&utm_source=github&utm_medium=new-grad-nurse-list#advocate-health-charlotte-2027-01-04)**, Charlotte area, NC. Apply Jan 4, 2027 to May 1, 2027. Starts June to October 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)

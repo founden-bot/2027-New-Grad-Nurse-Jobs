@@ -11,6 +11,15 @@ Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](http
 
 **City by city, with the hospitals, units and pay side by side:** [Charleston, SC](https://nursingjobs.now/nurse-residency-programs/in/charleston-sc?utm_source=github&utm_medium=new-grad-nurse-list), [Charlotte, NC](https://nursingjobs.now/nurse-residency-programs/in/charlotte-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Myrtle Beach, SC](https://nursingjobs.now/nurse-residency-programs/in/myrtle-beach-sc?utm_source=github&utm_medium=new-grad-nurse-list), [Columbia, SC](https://nursingjobs.now/nurse-residency-programs/in/columbia-sc?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in South Carolina
+
+[South Carolina deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=SC&utm_source=github&utm_medium=new-grad-nurse-list) · [Save South Carolina dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=SC&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[MUSC Health](https://nursingjobs.now/nurse-residency-deadlines?state=SC&utm_source=github&utm_medium=new-grad-nurse-list#musc-health-2027-01-13)**, Charleston, SC. Apply by Jan 13, 2027. Starts Spring 2027.
+- **[MUSC Health](https://nursingjobs.now/nurse-residency-deadlines?state=SC&utm_source=github&utm_medium=new-grad-nurse-list#musc-health-2027-02-17)**, Charleston, SC. Apply by Feb 17, 2027. Starts Spring 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)

@@ -11,6 +11,16 @@ Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nu
 
 **City by city, with the hospitals, units and pay side by side:** [St. Louis, MO](https://nursingjobs.now/nurse-residency-programs/in/st-louis-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Chicago, IL](https://nursingjobs.now/nurse-residency-programs/in/chicago-il?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in Illinois
+
+[Illinois deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=IL&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Illinois dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=IL&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[VA Chicago](https://nursingjobs.now/nurse-residency-deadlines?state=IL&utm_source=github&utm_medium=new-grad-nurse-list#va-chicago-2027-01-01)**, Chicago, IL. Apply Jan 1, 2027 to May 14, 2027. Starts September 2027.
+- **[Lurie Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=IL&utm_source=github&utm_medium=new-grad-nurse-list#lurie-childrens-2027-02-15)**, Chicago, IL. Apply Feb 15, 2027 to Feb 22, 2027 at 9 am CT. Starts August 23 or October 18, 2027.
+- **[Advocate Health Care](https://nursingjobs.now/nurse-residency-deadlines?state=IL&utm_source=github&utm_medium=new-grad-nurse-list#advocate-health-illinois-2027-03-01)**, Illinois. Applications open Mar 1, 2027, no deadline given.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Illinois law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/illinois.html).

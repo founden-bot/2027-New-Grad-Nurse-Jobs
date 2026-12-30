@@ -11,6 +11,14 @@ Read from the hospitals' own job sites. [Delaware on NursingJobs.Now](https://nu
 
 **City by city, with the hospitals, units and pay side by side:** [Philadelphia, PA](https://nursingjobs.now/nurse-residency-programs/in/philadelphia-pa?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in Delaware
+
+[Delaware deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=DE&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Delaware dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=DE&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[ChristianaCare](https://nursingjobs.now/nurse-residency-deadlines?state=DE&utm_source=github&utm_medium=new-grad-nurse-list#christianacare-2027-01-05)**, Newark, DE. Apply by Jan 5, 2027. Starts February 1 to August 30, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)

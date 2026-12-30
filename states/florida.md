@@ -11,6 +11,32 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 
 **City by city, with the hospitals, units and pay side by side:** [Orlando, FL](https://nursingjobs.now/nurse-residency-programs/in/orlando-fl?utm_source=github&utm_medium=new-grad-nurse-list), [Tampa-St. Petersburg, FL](https://nursingjobs.now/nurse-residency-programs/in/tampa-st-petersburg-fl?utm_source=github&utm_medium=new-grad-nurse-list), [Deltona, FL](https://nursingjobs.now/nurse-residency-programs/in/deltona-fl?utm_source=github&utm_medium=new-grad-nurse-list), [Miami-Fort Lauderdale, FL](https://nursingjobs.now/nurse-residency-programs/in/miami-fort-lauderdale-fl?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in Florida
+
+[Florida deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Florida dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=FL&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#adventhealth-daytona-2026-10-05)**, Daytona Beach area and Tavares, FL. Open now, apply by Feb 5, 2027. Starts January or March 2027.
+- **[AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#adventhealth-ocala-2026-10-19)**, Ocala, FL. Open now, apply by Feb 5, 2027. Starts February or March 2027.
+- **[AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#adventhealth-west-florida-2026-12-15)**, Tampa Bay area and west Florida. Open now, apply by Mar 15, 2027. Starts April 19, May 17 or June 28, 2027.
+- **[AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#adventhealth-ocala-2026-12-21)**, Ocala, FL. Open now, apply by May 14, 2027. Starts April to June 2027.
+- **[Nicklaus Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#nicklaus-childrens-hospital-2027-01-03)**, Miami, FL. Apply Jan 3, 2027 to Jan 10, 2027. Starts March 8, 2027.
+- **[AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#adventhealth-daytona-2027-01-04)**, Daytona Beach area and Tavares, FL. Apply Jan 4, 2027 to Apr 30, 2027. Starts May or June 2027.
+- **[AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#adventhealth-orlando-2027-02-15)**, Greater Orlando, FL. Apply Feb 15, 2027 to Feb 21, 2027. Starts April to June 2027.
+- **[Johns Hopkins All Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#johns-hopkins-medicine-all-childrens-2027-03-01)**, St. Petersburg, FL. Applications open Mar 1, 2027, no deadline given. Starts July 26, 2027.
+- **[AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#adventhealth-daytona-2027-03-01)**, Daytona Beach area and Tavares, FL. Apply Mar 1, 2027 to Aug 6, 2027. Starts July to September 2027.
+- **[AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#adventhealth-ocala-2027-03-22)**, Ocala, FL. Apply Mar 22, 2027 to Aug 6, 2027. Starts July to September 2027.
+- **[AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#adventhealth-west-florida-2027-04-15)**, Tampa Bay area and west Florida. Apply Apr 15, 2027 to Jul 15, 2027. Starts July 26, August 23 or September 20, 2027.
+- **[Nicklaus Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#nicklaus-childrens-hospital-2027-05-02)**, Miami, FL. Apply May 2, 2027 to May 9, 2027. Starts July 12, 2027.
+- **[AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#adventhealth-orlando-2027-05-10)**, Greater Orlando, FL. Apply May 10, 2027 to May 16, 2027. Starts July to September 2027.
+- **[Johns Hopkins All Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#johns-hopkins-medicine-all-childrens-2027-06-07)**, St. Petersburg, FL. Applications open Jun 7, 2027, no deadline given. Starts November 1, 2027.
+- **[AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#adventhealth-ocala-2027-06-21)**, Ocala, FL. Apply Jun 21, 2027 to Nov 2, 2027. Starts October to December 2027.
+- **[AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#adventhealth-west-florida-2027-07-15)**, Tampa Bay area and west Florida. Apply Jul 15, 2027 to Oct 15, 2027. Starts October 18, November 29 or December 27, 2027.
+- **[AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#adventhealth-daytona-2027-07-26)**, Daytona Beach area and Tavares, FL. Apply Jul 26, 2027 to Oct 15, 2027. Starts November 2027.
+- **[AdventHealth](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#adventhealth-orlando-2027-08-16)**, Greater Orlando, FL. Apply Aug 16, 2027 to Aug 23, 2027. Starts October to December 2027.
+- **[Nicklaus Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=FL&utm_source=github&utm_medium=new-grad-nurse-list#nicklaus-childrens-hospital-2027-08-29)**, Miami, FL. Apply Aug 29, 2027 to Sep 6, 2027. Starts November 8, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)

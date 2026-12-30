@@ -11,6 +11,14 @@ Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nurs
 
 **City by city, with the hospitals, units and pay side by side:** [Kansas City, MO](https://nursingjobs.now/nurse-residency-programs/in/kansas-city-mo?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in Kansas
+
+[Kansas deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=KS&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Kansas dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=KS&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=KS&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-mountain-2027-03-01)**, Colorado, Kansas and Utah. Applications open Mar 1, 2027, no deadline given. Starts July 19, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)

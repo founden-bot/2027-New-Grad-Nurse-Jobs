@@ -11,6 +11,15 @@ Read from the hospitals' own job sites. [Minnesota on NursingJobs.Now](https://n
 
 **City by city, with the hospitals, units and pay side by side:** [Minneapolis-St. Paul, MN](https://nursingjobs.now/nurse-residency-programs/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=new-grad-nurse-list), [Sioux Falls, SD](https://nursingjobs.now/nurse-residency-programs/in/sioux-falls-sd?utm_source=github&utm_medium=new-grad-nurse-list).
 
+## When to apply in Minnesota
+
+[Minnesota deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=MN&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Minnesota dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=MN&utm_source=github&utm_medium=new-grad-nurse-list)
+
+- **[Children's Minnesota](https://nursingjobs.now/nurse-residency-deadlines?state=MN&utm_source=github&utm_medium=new-grad-nurse-list#childrens-minnesota-2027-02-23)**, Minneapolis, MN. Apply Feb 23, 2027 to Mar 9, 2027. Starts July 19, 2027.
+- **[Children's Minnesota](https://nursingjobs.now/nurse-residency-deadlines?state=MN&utm_source=github&utm_medium=new-grad-nurse-list#childrens-minnesota-2027-07-27)**, Minneapolis, MN. Apply Jul 27, 2027 to Aug 10, 2027. Starts October 25, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Minnesota law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/minnesota.html).
