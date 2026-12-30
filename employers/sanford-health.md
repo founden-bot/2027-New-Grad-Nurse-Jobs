@@ -1,22 +1,21 @@
 ---
 title: "Sanford Health: new grad nurse jobs and nurse residencies (2027)"
-description: "10 open new grad nurse jobs and nurse residencies at Sanford Health. Updated every day."
+description: "9 open new grad nurse jobs and nurse residencies at Sanford Health. Updated every day."
 ---
 
 # Sanford Health: new grad nurse jobs and nurse residencies (2027)
 
-**10 open, newest first. Updated Dec 29, 2026.**
+**9 open, newest first. Updated Dec 30, 2026.**
 
 Read from its own job site. [Sanford Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/sanford-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Sanford Health | [Oncology RN Inpatient- May 2027 New Grad](https://nursingjobs.now/jobs/sanford-health/oncology-rn-inpatient-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | ND, Bismarck | $33 to $48/hr |  | Dec 23 |
-| Sanford Health | [RN Inpatient- Oncology May 2027 New Grad](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-oncology-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | ND, Bismarck | $33 to $48/hr |  | Dec 22 |
 | Sanford Health | [New Graduate RN - Registered Nurse - Fargo](https://nursingjobs.now/jobs/sanford-health/new-graduate-rn-registered-nurse-fargo?utm_source=github&utm_medium=new-grad-nurse-list) | ND, Fargo | $34 to $48/hr |  | Dec 1 |
 | Sanford Health | [RN New Grad - Aberdeen Medical Center - Full Time](https://nursingjobs.now/jobs/sanford-health/rn-new-grad-aberdeen-medical-center-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | SD, Aberdeen |  |  | Nov 20 |
 | Sanford Health | [New Graduate RN - Registered Nurse - Black Hills](https://nursingjobs.now/jobs/sanford-health/new-graduate-rn-registered-nurse-black-hills?utm_source=github&utm_medium=new-grad-nurse-list) | SD, Rapid City |  |  | Nov 5 |

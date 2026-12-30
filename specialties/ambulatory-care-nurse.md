@@ -5,11 +5,11 @@ description: "7 open new grad nurse jobs and nurse residencies for a new Clinic 
 
 # New Grad Clinic RN Jobs and Residencies (2027)
 
-**7 open at 6 employers in 5 states, newest first. Updated Dec 29, 2026.**
+**7 open at 6 employers in 5 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [Clinic RN pay, state by state](https://nursingjobs.now/salaries/ambulatory-care-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 

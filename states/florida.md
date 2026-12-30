@@ -1,13 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in Florida (2027)"
-description: "87 open new grad nurse jobs and nurse residencies in Florida, at Orlando Health, Halifax Health, AdventHealth and others. Updated every day."
+description: "89 open new grad nurse jobs and nurse residencies in Florida, at Orlando Health, Halifax Health, AdventHealth and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Florida (2027)
 
-**87 open at 15 employers, newest first. Updated Dec 29, 2026.**
+**89 open at 15 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/florida?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+[When Florida employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=FL&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Orlando, FL](https://nursingjobs.now/nurse-residency-programs/in/orlando-fl?utm_source=github&utm_medium=new-grad-nurse-list), [Tampa-St. Petersburg, FL](https://nursingjobs.now/nurse-residency-programs/in/tampa-st-petersburg-fl?utm_source=github&utm_medium=new-grad-nurse-list), [Deltona, FL](https://nursingjobs.now/nurse-residency-programs/in/deltona-fl?utm_source=github&utm_medium=new-grad-nurse-list), [Miami-Fort Lauderdale, FL](https://nursingjobs.now/nurse-residency-programs/in/miami-fort-lauderdale-fl?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -37,12 +39,14 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Cleveland Clinic | [New Grad RN Resident - Med/Surg and Urology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-and-urology?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 29 |
+| Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL and 3 more places | $34.07 to $56.11/hr |  | Dec 29 |
 | Empath Health | [Nurse Resident](https://nursingjobs.now/jobs/empath-health/nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Sarasota, FL |  |  | Dec 28 |
 | Empath Health | [New Grad Nurse (RN)-Hospice Residency Program](https://nursingjobs.now/jobs/empath-health/new-grad-nurse-rn-hospice-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Bradenton, FL |  |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Oncology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, FL | $35.97 to $50.77/hr |  | Dec 28 |

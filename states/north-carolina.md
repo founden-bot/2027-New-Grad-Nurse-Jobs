@@ -1,13 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in North Carolina (2027)"
-description: "54 open new grad nurse jobs and nurse residencies in North Carolina, at BAYADA Home Health Care, LifePoint Health, FirstHealth of the Carolinas and others. Updated every day."
+description: "53 open new grad nurse jobs and nurse residencies in North Carolina, at BAYADA Home Health Care, LifePoint Health, FirstHealth of the Carolinas and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in North Carolina (2027)
 
-**54 open at 19 employers, newest first. Updated Dec 29, 2026.**
+**53 open at 19 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+[When North Carolina employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=NC&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Hickory, NC](https://nursingjobs.now/nurse-residency-programs/in/hickory-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Charlotte, NC](https://nursingjobs.now/nurse-residency-programs/in/charlotte-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Greensboro, NC](https://nursingjobs.now/nurse-residency-programs/in/greensboro-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Fayetteville, NC](https://nursingjobs.now/nurse-residency-programs/in/fayetteville-nc?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -21,12 +23,13 @@ Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](http
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| LifePoint Health | [Registered Nurse (RN) New Graduate MICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-graduate-micu?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  |  | Dec 29 |
 | Duke Health | [Registered Nurse (New Grad) - Transitional NICU](https://nursingjobs.now/jobs/duke-health/registered-nurse-new-grad-transitional-nicu?utm_source=github&utm_medium=new-grad-nurse-list) | Durham, NC |  |  | Dec 28 |
 | BAYADA Home Health Care | [RN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Cloud, MN 56301 and 4 more places | $26/hr |  | Dec 24 |
 | BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 5 more places | $25 to $29/hr |  | Dec 24 |
@@ -72,8 +75,6 @@ Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](http
 | FirstHealth of the Carolinas | [New Grad- RN ( December 2026)](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/new-grad-rn-december-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Pinehurst, NC |  |  | Sep 4 |
 | AdventHealth | [Nurse Residency AdventHealth Hendersonville North Carolina](https://nursingjobs.now/jobs/adventhealth/nurse-residency-adventhealth-hendersonville-north-carolina?utm_source=github&utm_medium=new-grad-nurse-list) | Hendersonville, NC | $31.96 to $50.62/hr |  | Sep 2 |
 | Randolph Health | [Registered Nurse - New Graduate](https://nursingjobs.now/jobs/randolph-health/registered-nurse-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Asheboro, NC | $24.59 to $41.97/hr |  | Aug 26 |
-| Advocate Health | [New Graduate Registered Nurse (RN) - Intermediate Care](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-intermediate-care?utm_source=github&utm_medium=new-grad-nurse-list) | Winston Salem, NC | $38.20 to $57.30/hr |  | Aug 6 |
-| Advocate Health | [New Graduate Registered Nurse (RN)– 9P PICU](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-9p-picu?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC | $38.20 to $57.30/hr |  | Aug 5 |
 | Cape Fear Valley Health | [New Graduate RN / Residency](https://nursingjobs.now/jobs/cape-fear-valley-health/new-graduate-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | CFV |  |  | May 12 |
 | BAYADA Home Health Care | [Licensed Practical Nurse - New Grad](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC 28212 | $26 to $30/hr |  | Apr 20 |
 | BAYADA Home Health Care | [LPN - New Grad](https://nursingjobs.now/jobs/bayada/lpn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Gastonia, NC 28054 | $26 to $30/hr |  | Apr 20 |

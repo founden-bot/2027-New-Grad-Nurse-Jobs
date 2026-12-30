@@ -5,9 +5,11 @@ description: "26 open new grad nurse jobs and nurse residencies in Colorado, at 
 
 # New grad nurse jobs and residencies in Colorado (2027)
 
-**26 open at 10 employers, newest first. Updated Dec 29, 2026.**
+**26 open at 10 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Colorado on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/colorado?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+[When Colorado employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=CO&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Denver, CO](https://nursingjobs.now/nurse-residency-programs/in/denver-co?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -21,7 +23,7 @@ Read from the hospitals' own job sites. [Colorado on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 Before you sign: [what Colorado law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/colorado.html).
 

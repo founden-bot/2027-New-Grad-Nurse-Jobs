@@ -1,17 +1,17 @@
 ---
 title: "New Grad Observation Unit Nurse Jobs and Residencies (2027)"
-description: "19 open new grad nurse jobs and nurse residencies for a new Observation Unit nurse, at Cleveland Clinic, University Hospitals, Munson Healthcare and others. Updated every day."
+description: "18 open new grad nurse jobs and nurse residencies for a new Observation Unit nurse, at Cleveland Clinic, University Hospitals, Munson Healthcare and others. Updated every day."
 ---
 
 # New Grad Observation Unit Nurse Jobs and Residencies (2027)
 
-**19 open at 13 employers in 10 states, newest first. Updated Dec 29, 2026.**
+**18 open at 12 employers in 9 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Observation Unit nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/observation?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 13 employers side by side, with their pay, start dates and states.
+**[New grad Observation Unit nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/observation?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 12 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -33,6 +33,5 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | University Hospitals | [New Grad RN (Adult Acute Care + Observation)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-adult-acute-care-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Ravenna, OH |  |  | Oct 1 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - C2 Observation/Telemetry - FT Nights](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-c2-observation-telemetry-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Sep 9 |
 | AtlantiCare | [New Graduate Registered Nurse - 4 Michigan Observation](https://nursingjobs.now/jobs/atlanticare/new-graduate-registered-nurse-4-michigan-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Atlantic City, NJ | $42.50 to $62/hr |  | Sep 2 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / 6-Heart Tower- Cardiac Observation](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-6-heart-tower-cardiac-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
 | University Hospitals | [Registered Nurse (New Grad) Observation](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-new-grad-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Westlake, OH |  |  | Jul 8 |
 | Munson Healthcare | [Graduate Nurse - C2 Medical Observation - FT Nights](https://nursingjobs.now/jobs/munson-healthcare/graduate-nurse-c2-medical-observation-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Jan 15, 2026 |

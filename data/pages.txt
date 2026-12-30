@@ -12,7 +12,6 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/baltimore-md.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/beachwood-oh.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/berlin-vt.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/bethlehem-pa.html
-https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/bismarck-nd.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/boston-ma.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/braselton-ga.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/bridgeport-wv.html
@@ -67,7 +66,6 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/hershey-pa.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/hickory-nc.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/highlands-ranch-co.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/indianapolis-in.html
-https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/jackson-ms.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/jefferson-hills-pa.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/johnson-city-tn.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/joplin-mo.html
@@ -134,7 +132,6 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/sellersville-pa.ht
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/seneca-pa.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/sioux-falls-sd.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/somerset-pa.html
-https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/spokane-wa.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/springfield-mo.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/st-cloud-mn.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/st-louis-mo.html
@@ -160,7 +157,6 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/williamsport-pa.ht
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/wilmington-de.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/wilson-nc.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/winder-ga.html
-https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/winston-salem-nc.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/woodward-ok.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/worcester-ma.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/york-pa.html
@@ -222,7 +218,9 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/pediatric-home-
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/penn-state-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/piedmont-healthcare.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/powers-health.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/providence.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/rochester-regional-health.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/saint-francis-healthcare-system.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/saint-lukes-health-system.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/sanford-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/sentara-health.html
@@ -239,6 +237,12 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/vibra-healthcar
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/wellspan-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/wvu-medicine.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/licensed-nurse-jobs.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/licensure/deadline.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/licensure/exam.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/licensure/pending.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/licensure/permit.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/licensure/required.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/licensure/school.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/specialties/ambulatory-care-nurse.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/specialties/behavioral-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/specialties/cardiac.html

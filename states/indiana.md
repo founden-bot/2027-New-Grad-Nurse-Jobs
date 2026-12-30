@@ -5,19 +5,21 @@ description: "18 open new grad nurse jobs and nurse residencies in Indiana, at P
 
 # New grad nurse jobs and residencies in Indiana (2027)
 
-**18 open at 9 employers, newest first. Updated Dec 29, 2026.**
+**18 open at 9 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Indiana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/indiana?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[When Indiana employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=IN&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
+
 **City by city, with the hospitals, units and pay side by side:** [Chicago, IL](https://nursingjobs.now/nurse-residency-programs/in/chicago-il?utm_source=github&utm_medium=new-grad-nurse-list), [Louisville, KY](https://nursingjobs.now/nurse-residency-programs/in/louisville-ky?utm_source=github&utm_medium=new-grad-nurse-list), [Indianapolis, IN](https://nursingjobs.now/nurse-residency-programs/in/indianapolis-in?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Hoffman Estates, IL and 2 more places | $35.97 to $56.11/hr |  | Dec 24 |
+| Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL and 3 more places | $34.07 to $56.11/hr |  | Dec 29 |
 | Powers Health | [Registered Nurse- Med Surg- New grads welcome on days!](https://nursingjobs.now/jobs/powers-health/registered-nurse-med-surg-new-grads-welcome-on-days?utm_source=github&utm_medium=new-grad-nurse-list) | Munster, IN | $33.50 to $53.63/hr |  | Dec 15 |
 | Franciscan Health | [New Graduate RN Acute Care Specialty Units](https://nursingjobs.now/jobs/franciscan-health/new-graduate-rn-acute-care-specialty-units?utm_source=github&utm_medium=new-grad-nurse-list) | Indianapolis, IN |  |  | Dec 1 |
 | CSL Plasma | [New Grads & Experienced Welcome! Medical Staff Associate ( RN , LPN , or Paramedic ) - Evansville, IN](https://nursingjobs.now/jobs/csl-plasma/new-grads-experienced-welcome-medical-staff-associate-rn-lpn-or-paramedic-evansville-in?utm_source=github&utm_medium=new-grad-nurse-list) | Evansville, IN |  |  | Nov 30 |

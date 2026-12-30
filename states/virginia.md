@@ -5,9 +5,11 @@ description: "53 open new grad nurse jobs and nurse residencies in Virginia, at 
 
 # New grad nurse jobs and residencies in Virginia (2027)
 
-**53 open at 10 employers, newest first. Updated Dec 29, 2026.**
+**53 open at 10 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/virginia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+[When Virginia employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=VA&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Washington, DC](https://nursingjobs.now/nurse-residency-programs/in/washington-dc?utm_source=github&utm_medium=new-grad-nurse-list), [Virginia Beach, VA](https://nursingjobs.now/nurse-residency-programs/in/virginia-beach-va?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -24,7 +26,7 @@ Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 Before you sign: [what Virginia law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/virginia.html).
 
@@ -32,6 +34,7 @@ Before you sign: [what Virginia law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ and 7 more places |  |  | Dec 29 |
 | Mary Washington Healthcare | [2027 New Grad-RN-SICU-1st Cohort-Through March 2027 grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-sicu-1st-cohort-through-march-2027-grads-able-to-start-by-june-30th?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $41.37 to $53.73/hr |  | Dec 28 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Critical Care and Step Downs- MW and Stafford-1st Cohort-through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-critical-care-and-step-downs-mw-and-stafford-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg; Stafford | $39.40 to $51.17/hr |  | Dec 28 |
 | Centra Health | [DECEMBER 2026 RN NEW GRAD-Specialty A-LGH (C24 Surgical Trauma ICU-PT/7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-specialty-a-lgh-c24-surgical-trauma-icu-pt-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 28 |
@@ -50,7 +53,6 @@ Before you sign: [what Virginia law lets an employer ask back from a nurse who l
 | Bon Secours | [New Graduate - Registered Nurse (RN) - Emergency Department - Maryview Medical Center](https://nursingjobs.now/jobs/bon-secours/new-graduate-registered-nurse-rn-emergency-department-maryview-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Portsmouth, VA | $34.33 to $54.93/hr |  | Dec 18 |
 | Inova | [Registered Nurse Fellow (RN) Pediatric Emergency Department](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-pediatric-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Falls Church, VA | $39 to $64.25/hr |  | Dec 17 |
 | Inova | [Registered Nurse Fellow (RN) Emergency Department](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Alexandria, VA | $39 to $64.25/hr |  | Dec 17 |
-| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Lubbock, TX and 6 more places |  |  | Dec 17 |
 | VCU Health | [New Graduate RN – Cardiothoracic Surgery Progressive Care - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-rn-cardiothoracic-surgery-progressive-care-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr |  | Dec 16 |
 | Centra Health | [December 2026 RN New Grad Only-SCH ED-FT/11a-11p](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-sch-ed-ft-11a-11p?utm_source=github&utm_medium=new-grad-nurse-list) | Farmville, VA | $31.05 to $48.13/hr |  | Dec 16 |
 | Centra Health | [2026 DECEMBER RN NEW GRAD ONLY-LGH B41 Oncology-FT/7p-7a](https://nursingjobs.now/jobs/centra-health/2026-december-rn-new-grad-only-lgh-b41-oncology-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 16 |

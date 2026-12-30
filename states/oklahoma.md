@@ -1,13 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in Oklahoma (2027)"
-description: "21 open new grad nurse jobs and nurse residencies in Oklahoma, at INTEGRIS Health, Mercy, Ardent Health and others. Updated every day."
+description: "19 open new grad nurse jobs and nurse residencies in Oklahoma, at INTEGRIS Health, Mercy, Ardent Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Oklahoma (2027)
 
-**21 open at 8 employers, newest first. Updated Dec 29, 2026.**
+**19 open at 8 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+[When Oklahoma employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=OK&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Oklahoma City, OK](https://nursingjobs.now/nurse-residency-programs/in/oklahoma-city-ok?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -19,7 +21,7 @@ Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 Before you sign: [what Oklahoma law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/oklahoma.html).
 
@@ -35,9 +37,7 @@ Before you sign: [what Oklahoma law lets an employer ask back from a nurse who l
 | INTEGRIS Health | [Nurse Resident -Southwest Only](https://nursingjobs.now/jobs/integris-health/nurse-resident-southwest-only?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  |  | Dec 9 |
 | INTEGRIS Health | [Nurse Resident - Winter Grad - Woodward ER](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-woodward-er?utm_source=github&utm_medium=new-grad-nurse-list) | Woodward, OK |  |  | Dec 9 |
 | INTEGRIS Health | [Nurse Resident - Baptist & Portland Only](https://nursingjobs.now/jobs/integris-health/nurse-resident-baptist-portland-only?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  |  | Dec 9 |
-| Mercy | [Mercy OKC Summer Externship Program - Open to December 2027 & May 2028 RN Graduates](https://nursingjobs.now/jobs/mercy/mercy-okc-summer-externship-program-open-to-december-2027-may-2028-rn-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City | $18/hr |  | Dec 8 |
 | Mercy | [Registered Nurse- Medical Surgical Unit- Full Time (New Grads Welcome to Apply) $10,000-15,000 Sign-On Bonus](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-surgical-unit-full-time-new-grads-welcome-to-apply-10-000-15-000?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Dec 4 |
-| Mercy | [Nurse Resident - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-labor-birth-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Dec 2 |
 | INTEGRIS Health | [Nurse Resident - Winter Grad -Southwest Med Surg - Nights](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-southwest-med-surg-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  |  | Nov 23 |
 | Mercy | [New Grad RN – Med Surg / Nights](https://nursingjobs.now/jobs/mercy/new-grad-rn-med-surg-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Ada |  |  | Nov 12 |
 | Stillwater Medical | [RN New Grads Apply Here](https://nursingjobs.now/jobs/stillwater-medical/rn-new-grads-apply-here?utm_source=github&utm_medium=new-grad-nurse-list) | Stillwater, OK |  |  | Nov 9 |

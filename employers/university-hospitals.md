@@ -5,18 +5,18 @@ description: "30 open new grad nurse jobs and nurse residencies at University Ho
 
 # University Hospitals: new grad nurse jobs and nurse residencies (2027)
 
-**30 open, newest first. Updated Dec 29, 2026.**
+**30 open, newest first. Updated Dec 30, 2026.**
 
 Read from its own job site. [University Hospitals on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/university-hospitals?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | University Hospitals | [Registered Nurse RN New Grad - Med/Surg](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-new-grad-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Willoughby, OH and 1 more place |  |  | Dec 23 |
-| University Hospitals | [Registered Nurse (RN) ED (New Grad)](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-ed-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Beachwood, OH and 3 more places |  |  | Dec 23 |
+| University Hospitals | [Registered Nurse (RN) ED (New Grad)](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-ed-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Beachwood, OH and 2 more places |  |  | Dec 23 |
 | University Hospitals | [Registered Nurse RN New Grad - Home Care - North Olmsted](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-new-grad-home-care-north-olmsted?utm_source=github&utm_medium=new-grad-nurse-list) | Warrensville\_Heights, OH |  |  | Dec 22 |
 | University Hospitals | [Registered Nurse (New Grad) Step Down](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-new-grad-step-down?utm_source=github&utm_medium=new-grad-nurse-list) | Westlake, OH |  |  | Dec 17 |
 | University Hospitals | [Registered Nurse (New Grad) Medical Surgical](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-new-grad-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Elyria, OH and 1 more place |  |  | Dec 14 |

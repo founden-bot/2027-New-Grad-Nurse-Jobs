@@ -1,20 +1,21 @@
 ---
 title: "Fresenius Medical Care: new grad nurse jobs and nurse residencies (2027)"
-description: "25 open new grad nurse jobs and nurse residencies at Fresenius Medical Care. Updated every day."
+description: "26 open new grad nurse jobs and nurse residencies at Fresenius Medical Care. Updated every day."
 ---
 
 # Fresenius Medical Care: new grad nurse jobs and nurse residencies (2027)
 
-**25 open, newest first. Updated Dec 29, 2026.**
+**26 open, newest first. Updated Dec 30, 2026.**
 
 Read from its own job site. [Fresenius Medical Care on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/fresenius-medical-care?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Fresenius Medical Care | [New Graduate Nurse - RN - Fayetteville, GA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-fayetteville-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, GA |  |  | Dec 29 |
 | Fresenius Medical Care | [New Graduate Nurse- RN - Lansing, MI](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-lansing-mi?utm_source=github&utm_medium=new-grad-nurse-list) | Lansing, MI |  |  | Dec 28 |
 | Fresenius Medical Care | [New Graduate Nurse - RN - Meridianville, AL](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-meridianville-al?utm_source=github&utm_medium=new-grad-nurse-list) | Meridianville, AL |  |  | Dec 24 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Kansas City, MO](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-kansas-city-mo?utm_source=github&utm_medium=new-grad-nurse-list) | Kansas City, MO |  |  | Dec 18 |

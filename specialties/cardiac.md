@@ -1,22 +1,23 @@
 ---
 title: "New Grad Cardiac Nurse Jobs and Residencies (2027)"
-description: "58 open new grad nurse jobs and nurse residencies for a new Cardiac nurse, at Cleveland Clinic, Mercy, Advocate Health and others. Updated every day."
+description: "57 open new grad nurse jobs and nurse residencies for a new Cardiac nurse, at Cleveland Clinic, Mercy, Hartford HealthCare and others. Updated every day."
 ---
 
 # New Grad Cardiac Nurse Jobs and Residencies (2027)
 
-**58 open at 26 employers in 16 states, newest first. Updated Dec 29, 2026.**
+**57 open at 25 employers in 15 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 26 employers side by side, with their pay, start dates and states.
+**[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 25 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Beth Israel Lahey Health | [New Graduate Nurse Residency- Cardiology, Klarman 9](https://nursingjobs.now/jobs/beth-israel-lahey-health/new-graduate-nurse-residency-cardiology-klarman-9?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $38 to $98.19/hr |  | Dec 29 |
 | Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY-LGH C32 Cardiac Intermediate Unit-FT/7p-7a](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-c32-cardiac-intermediate-unit-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 28 |
 | Banner Health | [Registered Nurse New Grad RN Cardiothoracic PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-new-grad-rn-cardiothoracic-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) |  |  | Dec 28 |
 | Beth Israel Lahey Health | [Nurse Resident, 5W Cardiology, 24 Hours Rotating](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-5w-cardiology-24-hours-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Dec 21 |
@@ -56,7 +57,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - A4 Cardiac Telemetry - FT Night shift](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-a4-cardiac-telemetry-ft-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Nov 10 |
 | Inova | [Registered Nurse Fellow (RN) Cardiac Telemetry](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Falls Church, VA | $39 to $64.25/hr |  | Nov 9 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiovascular Progressive Care ICU Pathway](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiovascular-progressive-care-icu-pathway?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Nov 6 |
-| MultiCare Health System | [RN Resident/Fellow Cardiac Care PCU Deaconess February 22nd cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-cardiac-care-pcu-deaconess-february-22nd-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane, Washington | $43.85 to $80.58/hr |  | Nov 4 |
 | Mercy | [Registered Nurse (RN/GN) - Cardiac Pavilion (PT, Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-gn-cardiac-pavilion-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Nov 2 |
 | Advocate Health | [New Graduate Nurse (RN) - Cardiac Medical Telemetry](https://nursingjobs.now/jobs/advocate-health/new-graduate-nurse-rn-cardiac-medical-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr |  | Oct 18 |
 | Mercy | [Registered Nurse or Graduate Nurse Cardiac Medical Intermediate 4A](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-cardiac-medical-intermediate-4a?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Oct 6 |
@@ -69,7 +69,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | AtlantiCare | [New Graduate Registered Nurse - 2 Pines Acute Care/Cardiac/Tele/Stroke](https://nursingjobs.now/jobs/atlanticare/new-graduate-registered-nurse-2-pines-acute-care-cardiac-tele-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Galloway, NJ | $42.50 to $62/hr |  | Sep 25 |
 | Mercy | [RN/GN-Cardiac Intermediate 4D](https://nursingjobs.now/jobs/mercy/rn-gn-cardiac-intermediate-4d?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Sep 22 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - Cardiac Care - FT/Night](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-cardiac-care-ft-night?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Sep 9 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / 6-Heart Tower- Cardiac Observation](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-6-heart-tower-cardiac-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
 | Halifax Health | [RN Resident- Cardiac Telemetry](https://nursingjobs.now/jobs/halifax-health/rn-resident-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach |  |  | Aug 20 |
 | Ardent Health | [New Graduate / RN Heart Hospital](https://nursingjobs.now/jobs/ardent-health/new-graduate-rn-heart-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Albuquerque, NM |  |  | Aug 12 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Surgical Cardiology](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-surgical-cardiology?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Jul 30 |

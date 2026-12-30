@@ -1,13 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in Missouri (2027)"
-description: "135 open new grad nurse jobs and nurse residencies in Missouri, at Mercy, BJC HealthCare, SSM Health and others. Updated every day."
+description: "136 open new grad nurse jobs and nurse residencies in Missouri, at Mercy, BJC HealthCare, SSM Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Missouri (2027)
 
-**135 open at 20 employers, newest first. Updated Dec 29, 2026.**
+**136 open at 20 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Missouri on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/missouri?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+[When Missouri employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=MO&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [St. Louis, MO](https://nursingjobs.now/nurse-residency-programs/in/st-louis-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Cape Girardeau, MO](https://nursingjobs.now/nurse-residency-programs/in/cape-girardeau-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Springfield, MO](https://nursingjobs.now/nurse-residency-programs/in/springfield-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Kansas City, MO](https://nursingjobs.now/nurse-residency-programs/in/kansas-city-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Joplin, MO](https://nursingjobs.now/nurse-residency-programs/in/joplin-mo?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -19,7 +21,7 @@ Read from the hospitals' own job sites. [Missouri on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 Before you sign: [what Missouri law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/missouri.html).
 
@@ -27,6 +29,10 @@ Before you sign: [what Missouri law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Progressive Care Unit](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 29 |
+| Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Ortho/surgical](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-ortho-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 29 |
+| Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Inpatient Rehab](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-inpatient-rehab?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 29 |
+| Mercy | [RN or Graduate Nurse Resident - Emergency Dept (FT)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-emergency-dept-ft?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 29 |
 | SSM Health | [Graduate Nurse Opportunities](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO and 4 more places | $34.41 to $55.06/hr |  | Dec 24 |
 | SSM Health | [Graduate Nurse - Stepdown](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO and 1 more place |  |  | Dec 23 |
 | SSM Health | [Graduate Nurse - Neurology](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-neurology?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO |  |  | Dec 23 |
@@ -37,7 +43,6 @@ Before you sign: [what Missouri law lets an employer ask back from a nurse who l
 | Mercy | [RN or Graduate Nurse Resident - ICU (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-icu-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 21 |
 | Mercy | [New Graduate Nurse - Emergency Department (Nights)](https://nursingjobs.now/jobs/mercy/new-graduate-nurse-emergency-department-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Dec 21 |
 | The University of Kansas Health System | [New Graduate Nurse - Liberty Campus](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/new-graduate-nurse-liberty-campus?utm_source=github&utm_medium=new-grad-nurse-list) | Liberty, MO |  |  | Dec 20 |
-| Mercy | [Graduate Nurse Resident (Non-Exempt)](https://nursingjobs.now/jobs/mercy/graduate-nurse-resident-non-exempt?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Dec 18 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Kansas City, MO](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-kansas-city-mo?utm_source=github&utm_medium=new-grad-nurse-list) | Kansas City, MO |  |  | Dec 18 |
 | Pediatric Home Service | [New Graduate Pediatric RN/LPN Opportunities / Missouri](https://nursingjobs.now/jobs/pediatric-home-service/new-graduate-pediatric-rn-lpn-opportunities-missouri?utm_source=github&utm_medium=new-grad-nurse-list) | Adrian, MO; Arnold, MO; Ashland, MO; Belle, MO; Blue Springs, MO; Cadet, MO; Cape Girardeau, MO; Catawissa, MO; Chesterfield, MO; Florissant, MO; Granby, MO; Green Ridge, MO; Jonesburg, MO; O Fallon, MO; Piedmont, MO; Saint Louis, MO; Weatherby, MO |  |  | Dec 17 |
 | Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Neurosciences](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-neurosciences?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 15 |
@@ -57,8 +62,6 @@ Before you sign: [what Missouri law lets an employer ask back from a nurse who l
 | Mercy | [Registered Nurse or Graduate Nurse Med Surg 7B](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-med-surg-7b?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Dec 3 |
 | Universal Health Services | [Registered Nurse (RN) - New Graduate](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | SOUTH ATTLEBORO, MA and 1 more place | $42 to $60/hr |  | Dec 2 |
 | Mercy | [RN or Graduate Nurse Resident - OR (FT, Days)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-or-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 2 |
-| Saint Francis Healthcare System | [Graduate Nurse (GN)/Registered Nurse (RN) - Inpatient Rehab](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-inpatient-rehab?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Nov 25 |
-| Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Progressive Care Unit](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Nov 25 |
 | Mercy | [RN/GN (Med A) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-med-a-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Nov 25 |
 | SSM Health | [Graduate Nurse - Vascular, Ear, Nose, and Throat](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-vascular-ear-nose-and-throat?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  |  | Nov 24 |
 | SSM Health | [Graduate Nurse - Telemetry and Stroke](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-telemetry-and-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  |  | Nov 24 |

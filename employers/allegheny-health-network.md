@@ -1,15 +1,15 @@
 ---
 title: "Allegheny Health Network: new grad nurse jobs and nurse residencies (2027)"
-description: "49 open new grad nurse jobs and nurse residencies at Allegheny Health Network. Updated every day."
+description: "48 open new grad nurse jobs and nurse residencies at Allegheny Health Network. Updated every day."
 ---
 
 # Allegheny Health Network: new grad nurse jobs and nurse residencies (2027)
 
-**49 open, newest first. Updated Dec 29, 2026.**
+**48 open, newest first. Updated Dec 30, 2026.**
 
 Read from its own job site. [Allegheny Health Network on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/allegheny-health-network?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
@@ -46,7 +46,6 @@ Read from its own job site. [Allegheny Health Network on NursingJobs.Now](https:
 | Allegheny Health Network | [RN - General Medical Surgical (New Grad) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-general-medical-surgical-new-grad-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
 | Allegheny Health Network | [RN - General Medical Surgical (NEW GRADS) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-general-medical-surgical-new-grads-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
 | Allegheny Health Network | [RN - Clinical Decision Unit 2 (CDU 2, NEW UNIT) (NEW GRADS) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-clinical-decision-unit-2-cdu-2-new-unit-new-grads-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
-| Allegheny Health Network | [RN - Ambulatory Care and GI Lab (April and May New Grads) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-ambulatory-care-and-gi-lab-april-and-may-new-grads-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Nov 10 |
 | Allegheny Health Network | [RN - Advanced Medical & Neuro (NEW GRADS) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-advanced-medical-neuro-new-grads-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
 | Allegheny Health Network | [RN - Advanced Medical & Neuro (NEW GRAD) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-advanced-medical-neuro-new-grad-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
 | Allegheny Health Network | [RN - Acute Inpatient Rehab (NEW GRADS) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-acute-inpatient-rehab-new-grads-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |

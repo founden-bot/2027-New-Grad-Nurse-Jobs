@@ -1,17 +1,17 @@
 ---
 title: "New Grad Oncology Nurse Jobs and Residencies (2027)"
-description: "53 open new grad nurse jobs and nurse residencies for a new Oncology nurse, at University Hospitals, Allegheny Health Network, Cleveland Clinic and others. Updated every day."
+description: "50 open new grad nurse jobs and nurse residencies for a new Oncology nurse, at University Hospitals, Allegheny Health Network, Cleveland Clinic and others. Updated every day."
 ---
 
 # New Grad Oncology Nurse Jobs and Residencies (2027)
 
-**53 open at 29 employers in 21 states, newest first. Updated Dec 29, 2026.**
+**50 open at 29 employers in 21 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad Oncology nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/oncology?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 29 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [Oncology nurse pay, state by state](https://nursingjobs.now/salaries/oncology-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -20,14 +20,11 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Mercy | [Registered Nurse- Oncology Neuro- Nights- Full-Time (New Grads Welcome To Apply)](https://nursingjobs.now/jobs/mercy/registered-nurse-oncology-neuro-nights-full-time-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Dec 28 |
-| HonorHealth | [RN Telemetry Oncology Nights - New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-telemetry-oncology-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | John C Lincoln - 250 E Dunlap Ave Phoenix, AZ 85020 |  |  | Dec 28 |
-| HonorHealth | [RN Med Surg Oncology Days - New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-oncology-days-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Shea Medical Center - 9003 E Shea Blvd Scottsdale, AZ 85260 |  |  | Dec 28 |
 | Banner Health | [Registered Nurse RN New Grad Oncology PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-oncology-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) |  |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Oncology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, FL | $35.97 to $50.77/hr |  | Dec 28 |
 | University of Maryland Medical System | [Registered Nurse (RN), New Graduate, MS Oncology](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-ms-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Glen Burnie, MD |  |  | Dec 23 |
 | Sanford Health | [Oncology RN Inpatient- May 2027 New Grad](https://nursingjobs.now/jobs/sanford-health/oncology-rn-inpatient-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | ND, Bismarck | $33 to $48/hr |  | Dec 23 |
 | HonorHealth | [RN Med/Surg BMT IP- New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-bmt-ip-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Shea Medical Center - 9003 E Shea Blvd Scottsdale, AZ 85260 |  |  | Dec 23 |
-| Sanford Health | [RN Inpatient- Oncology May 2027 New Grad](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-oncology-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | ND, Bismarck | $33 to $48/hr |  | Dec 22 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Medical Care/Comprehensive Medical/Oncology-1st Cohort-Through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-medical-care-comprehensive-medical-oncology-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $39.40 to $51.17/hr |  | Dec 22 |
 | Mercy | [RN or Graduate Nurse Resident - Oncology (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-oncology-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 21 |
 | Hurley Medical Center | [Graduate Nurse-Oncology-PT100](https://nursingjobs.now/jobs/hurley-medical-center/graduate-nurse-oncology-pt100?utm_source=github&utm_medium=new-grad-nurse-list) | Flint, MI |  |  | Dec 21 |

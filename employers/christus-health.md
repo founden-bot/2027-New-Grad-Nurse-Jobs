@@ -1,15 +1,15 @@
 ---
 title: "CHRISTUS Health: new grad nurse jobs and nurse residencies (2027)"
-description: "5 open new grad nurse jobs and nurse residencies at CHRISTUS Health. Updated every day."
+description: "6 open new grad nurse jobs and nurse residencies at CHRISTUS Health. Updated every day."
 ---
 
 # CHRISTUS Health: new grad nurse jobs and nurse residencies (2027)
 
-**5 open, newest first. Updated Dec 29, 2026.**
+**6 open, newest first. Updated Dec 30, 2026.**
 
 Read from its own job site. [CHRISTUS Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/christus-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
@@ -19,4 +19,5 @@ Read from its own job site. [CHRISTUS Health on NursingJobs.Now](https://nursing
 | CHRISTUS Health | [RN - Nurse Residency - February 8, 2027 - Offering $10K Sign-on Bonus + Relo - Kingsville, TX](https://nursingjobs.now/jobs/christus-health/rn-nurse-residency-february-8-2027-offering-10k-sign-on-bonus-relo-kingsville-tx?utm_source=github&utm_medium=new-grad-nurse-list) | Kingsville, TX |  |  | Sep 28 |
 | CHRISTUS Health | [RN - Nurse Residency - February 8, 2027 - Offering $10K Sign-on Bonus + Relo - Beeville, TX](https://nursingjobs.now/jobs/christus-health/rn-nurse-residency-february-8-2027-offering-10k-sign-on-bonus-relo-beeville-tx?utm_source=github&utm_medium=new-grad-nurse-list) | Beeville, TX |  |  | Sep 28 |
 | CHRISTUS Health | [RN - Nurse Residency - February 8, 2027 - Offering $10K Sign-on Bonus + Relo - Alice, TX](https://nursingjobs.now/jobs/christus-health/rn-nurse-residency-february-8-2027-offering-10k-sign-on-bonus-relo-alice-tx?utm_source=github&utm_medium=new-grad-nurse-list) | Alice, TX |  |  | Sep 28 |
+| CHRISTUS Health | [Registered Nurse I - Nursing Internship - Alexandria, LA](https://nursingjobs.now/jobs/christus-health/registered-nurse-i-nursing-internship-alexandria-la?utm_source=github&utm_medium=new-grad-nurse-list) | Alexandria, LA |  |  | Aug 4 |
 | CHRISTUS Health | [Registered Nurse Residency - Nursing Internship - St. Frances Cabrini - Alexandria, LA](https://nursingjobs.now/jobs/christus-health/registered-nurse-residency-nursing-internship-st-frances-cabrini-alexandria-la?utm_source=github&utm_medium=new-grad-nurse-list) | Alexandria, LA |  |  | Mar 5 |

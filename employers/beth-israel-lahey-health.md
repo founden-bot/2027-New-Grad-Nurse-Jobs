@@ -1,20 +1,21 @@
 ---
 title: "Beth Israel Lahey Health: new grad nurse jobs and nurse residencies (2027)"
-description: "13 open new grad nurse jobs and nurse residencies at Beth Israel Lahey Health. Updated every day."
+description: "14 open new grad nurse jobs and nurse residencies at Beth Israel Lahey Health. Updated every day."
 ---
 
 # Beth Israel Lahey Health: new grad nurse jobs and nurse residencies (2027)
 
-**13 open, newest first. Updated Dec 29, 2026.**
+**14 open, newest first. Updated Dec 30, 2026.**
 
 Read from its own job site. [Beth Israel Lahey Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/beth-israel-lahey-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Beth Israel Lahey Health | [New Graduate Nurse Residency- Cardiology, Klarman 9](https://nursingjobs.now/jobs/beth-israel-lahey-health/new-graduate-nurse-residency-cardiology-klarman-9?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $38 to $98.19/hr |  | Dec 29 |
 | Beth Israel Lahey Health | [Emergency Department - New Graduate Registered Nurse - Full-Time (Nights)](https://nursingjobs.now/jobs/beth-israel-lahey-health/emergency-department-new-graduate-registered-nurse-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Beverly, MA | $37 to $84.71/hr |  | Dec 22 |
 | Beth Israel Lahey Health | [Nurse Resident, Operating Room- Full-time](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-operating-room-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Exeter, NH | $35 to $63.15/hr |  | Dec 21 |
 | Beth Israel Lahey Health | [Nurse Resident, 6 Central, Medical Surgical Organ Transplant, 36 hours, Day/Night Rotation](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-6-central-medical-surgical-organ-transplant-36-hours-day-night-rotation?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Dec 21 |

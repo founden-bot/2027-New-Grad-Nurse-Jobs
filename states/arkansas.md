@@ -5,13 +5,13 @@ description: "5 open new grad nurse jobs and nurse residencies in Arkansas, at U
 
 # New grad nurse jobs and residencies in Arkansas (2027)
 
-**5 open at 4 employers, newest first. Updated Dec 29, 2026.**
+**5 open at 4 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Arkansas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/arkansas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
 **City by city, with the hospitals, units and pay side by side:** [Little Rock, AR](https://nursingjobs.now/nurse-residency-programs/in/little-rock-ar?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 

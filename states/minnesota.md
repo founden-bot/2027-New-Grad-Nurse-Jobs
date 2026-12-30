@@ -5,9 +5,11 @@ description: "20 open new grad nurse jobs and nurse residencies in Minnesota, at
 
 # New grad nurse jobs and residencies in Minnesota (2027)
 
-**20 open at 8 employers, newest first. Updated Dec 29, 2026.**
+**20 open at 8 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Minnesota on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/minnesota?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+[When Minnesota employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=MN&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Minneapolis-St. Paul, MN](https://nursingjobs.now/nurse-residency-programs/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=new-grad-nurse-list), [Sioux Falls, SD](https://nursingjobs.now/nurse-residency-programs/in/sioux-falls-sd?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -20,7 +22,7 @@ Read from the hospitals' own job sites. [Minnesota on NursingJobs.Now](https://n
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 Before you sign: [what Minnesota law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/minnesota.html).
 

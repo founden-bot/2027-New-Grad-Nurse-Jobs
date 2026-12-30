@@ -1,17 +1,17 @@
 ---
 title: "New grad nurse jobs and residencies starting Winter 2026"
-description: "22 open new grad nurse jobs and nurse residencies whose title names Winter 2026, at UPMC, Baptist Health (Kentucky), Ardent Health and others. Updated every day."
+description: "21 open new grad nurse jobs and nurse residencies whose title names Winter 2026, at UPMC, Baptist Health (Kentucky), Ardent Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies starting Winter 2026
 
-**22 open at 6 employers, newest first. Updated Dec 29, 2026.**
+**21 open at 6 employers, newest first. Updated Dec 30, 2026.**
 
 **[Winter 2026 nurse residency programs, hospital by hospital](https://nursingjobs.now/nurse-residency-programs/cohort/winter-2026?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now, with units, pay and states.
 
 Only jobs whose title names this start are here. Many postings leave the date out of the title.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other start dates](../README.md#by-start-date)
 
@@ -32,7 +32,6 @@ Only jobs whose title names this start are here. Many postings leave the date ou
 | Ardent Health | [Graduate Nurse / GN BSA Fall/Winter 2026](https://nursingjobs.now/jobs/ardent-health/graduate-nurse-gn-bsa-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Amarillo, TX |  |  | Aug 5 |
 | UPMC | [Graduate Nurse: UPMC Williamsport Fall/Winter 2026](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-williamsport-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Williamsport, PA | $41 to $53.28/hr |  | Aug 2 |
 | UPMC | [Graduate Nurse: UPMC Wellsboro Fall/Winter 2026](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-wellsboro-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Wellsboro, PA | $41 to $53.28/hr |  | Aug 2 |
-| UPMC | [Graduate Nurse: UPMC Cole Fall/Winter 2026](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-cole-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Coudersport, PA |  |  | Aug 2 |
 | North Kansas City Hospital | [Graduate Nurse Residency Program Winter 2026](https://nursingjobs.now/jobs/north-kansas-city-hospital/graduate-nurse-residency-program-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | North Kansas City, MO | $34.50/hr |  | Jun 15 |
 | UPMC | [Graduate Nurse Rotational Program: UPMC Altoona – Med/Surg/Stepdown Track (Fall/Winter 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-rotational-program-upmc-altoona-med-surg-stepdown-track-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | May 30 |
 | UPMC | [Graduate Nurse: UPMC Northwest (Fall/Winter 2026)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-northwest-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Seneca, PA | $39.50 to $46.39/hr |  | May 27 |

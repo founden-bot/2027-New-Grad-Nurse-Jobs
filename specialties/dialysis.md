@@ -1,17 +1,17 @@
 ---
 title: "New Grad Dialysis Nurse Jobs and Residencies (2027)"
-description: "13 open new grad nurse jobs and nurse residencies for a new Dialysis nurse, at Cleveland Clinic, Advocate Health, Ascension and others. Updated every day."
+description: "12 open new grad nurse jobs and nurse residencies for a new Dialysis nurse, at Cleveland Clinic, Ascension, Centra Health and others. Updated every day."
 ---
 
 # New Grad Dialysis Nurse Jobs and Residencies (2027)
 
-**13 open at 10 employers in 11 states, newest first. Updated Dec 29, 2026.**
+**12 open at 9 employers in 10 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Dialysis nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/dialysis?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 10 employers side by side, with their pay, start dates and states.
+**[New grad Dialysis nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/dialysis?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 9 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -27,6 +27,5 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY- (LGH D35 Diabetic Renal, FT, 7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-d35-diabetic-renal-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Nov 5 |
 | LifePoint Health | [Registered Nurse (RN) New Grad Nephrology Oncology](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-grad-nephrology-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  |  | Sep 19 |
 | DaVita | [New Grad RN - Acute Dialysis](https://nursingjobs.now/jobs/davita/new-grad-rn-acute-dialysis?utm_source=github&utm_medium=new-grad-nurse-list) | Battle Creek, MI |  |  | Sep 3 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / 3W- Renal Dialysis](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-3w-renal-dialysis?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
 | McLeod Health | [Graduate Nurse - RN - Nephrology](https://nursingjobs.now/jobs/mcleod-health/graduate-nurse-rn-nephrology?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, SC |  |  | Jul 31 |
 | Rochester Regional Health | [New Graduate Licensed Practical Nurse (LPN)- Dialysis - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/new-graduate-licensed-practical-nurse-lpn-dialysis-rochester-ny?utm_source=github&utm_medium=new-grad-nurse-list) | Rochester, NY | $26.52 to $32.64/hr |  | Jul 19 |

@@ -1,15 +1,17 @@
 ---
 title: "New grad nurse jobs and residencies in Georgia (2027)"
-description: "60 open new grad nurse jobs and nurse residencies in Georgia, at Piedmont Healthcare, Advocate Health, Emory Healthcare and others. Updated every day."
+description: "50 open new grad nurse jobs and nurse residencies in Georgia, at Piedmont Healthcare, Emory Healthcare, Advocate Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Georgia (2027)
 
-**60 open at 16 employers, newest first. Updated Dec 29, 2026.**
+**50 open at 16 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/georgia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-**City by city, with the hospitals, units and pay side by side:** [Atlanta, GA](https://nursingjobs.now/nurse-residency-programs/in/atlanta-ga?utm_source=github&utm_medium=new-grad-nurse-list), [Macon, GA](https://nursingjobs.now/nurse-residency-programs/in/macon-ga?utm_source=github&utm_medium=new-grad-nurse-list), [Gainesville, GA](https://nursingjobs.now/nurse-residency-programs/in/gainesville-ga?utm_source=github&utm_medium=new-grad-nurse-list).
+[When Georgia employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=GA&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
+
+**City by city, with the hospitals, units and pay side by side:** [Atlanta, GA](https://nursingjobs.now/nurse-residency-programs/in/atlanta-ga?utm_source=github&utm_medium=new-grad-nurse-list), [Gainesville, GA](https://nursingjobs.now/nurse-residency-programs/in/gainesville-ga?utm_source=github&utm_medium=new-grad-nurse-list), [Macon, GA](https://nursingjobs.now/nurse-residency-programs/in/macon-ga?utm_source=github&utm_medium=new-grad-nurse-list).
 
 ## When to apply in Georgia
 
@@ -24,12 +26,13 @@ Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nur
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Fresenius Medical Care | [New Graduate Nurse - RN - Fayetteville, GA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-fayetteville-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, GA |  |  | Dec 29 |
 | Piedmont Healthcare | [RN Residency Summer 2027- Piedmont Henry](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-henry?utm_source=github&utm_medium=new-grad-nurse-list) | Stockbridge, GA |  |  | Dec 17 |
 | Piedmont Healthcare | [RN Residency Summer 2027 – Piedmont Fayette](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-fayette?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, GA |  |  | Dec 17 |
 | Piedmont Healthcare | [RN Residency Summer 2027 – Piedmont Cartersville](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-cartersville?utm_source=github&utm_medium=new-grad-nurse-list) | Cartersville, GA |  |  | Dec 17 |
@@ -65,19 +68,8 @@ Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nur
 | AdventHealth | [Calhoun, GA Heritage Nurse Residency FALL](https://nursingjobs.now/jobs/adventhealth/calhoun-ga-heritage-nurse-residency-fall?utm_source=github&utm_medium=new-grad-nurse-list) | Calhoun, GA | $30.70 to $50.42/hr |  | Sep 6 |
 | AdventHealth | [Nurse Residency AdventHealth Redmond Rome, GA](https://nursingjobs.now/jobs/adventhealth/nurse-residency-adventhealth-redmond-rome-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Rome, GA | $35/hr |  | Sep 3 |
 | AdventHealth | [Nurse Residency AdventHealth Gordon Calhoun, GA](https://nursingjobs.now/jobs/adventhealth/nurse-residency-adventhealth-gordon-calhoun-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Calhoun, GA | $35/hr |  | Sep 2 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / Rehab Hospital Unit 1 & 2](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-rehab-hospital-unit-1-2?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / Level 1 Trauma Emergency Department (ER)](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-level-1-trauma-emergency-department-er?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / Critical Care Unit (CCU)](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-critical-care-unit-ccu?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
 | Advocate Health | [New Graduate Registered Nurse (RN) / ADMU- Admission Discharge Unit](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-admu-admission-discharge-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / 8M- Med/Surg](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-8m-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
 | Advocate Health | [New Graduate Registered Nurse (RN) / 7M- Joint Care Facility](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-7m-joint-care-facility?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / 6-Heart Tower- Cardiac Observation](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-6-heart-tower-cardiac-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / 5M- Ortho Trauma](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-5m-ortho-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / 5E- Neuro Stroke](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-5e-neuro-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / 4E- Neuro Trauma](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-4e-neuro-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / 4-Park Tower- Med/surg](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-4-park-tower-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Milledgeville, GA | $38.20 to $57.30/hr |  | Aug 29 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / 3W- Renal Dialysis](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-3w-renal-dialysis?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / 3E- Academic Med/Surg](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-3e-academic-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
 | Phoebe Putney Health System | [Fall 2026 New Graduate RN Phoebe Sumter - Americus, GA](https://nursingjobs.now/jobs/phoebe-putney-health-system/fall-2026-new-graduate-rn-phoebe-sumter-americus-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Americus, GA |  |  | Aug 4 |
 | Phoebe Putney Health System | [Fall 2026 New Graduate RN Albany - Albany, GA](https://nursingjobs.now/jobs/phoebe-putney-health-system/fall-2026-new-graduate-rn-albany-albany-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Albany, GA |  |  | Aug 4 |
 | Phoebe Putney Health System | [Fall 2026 New Graduate LPN Albany Campus - Albany, GA](https://nursingjobs.now/jobs/phoebe-putney-health-system/fall-2026-new-graduate-lpn-albany-campus-albany-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Albany, GA |  |  | Aug 4 |

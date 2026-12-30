@@ -1,17 +1,17 @@
 ---
 title: "New Grad Pediatric Nurse Jobs and Residencies (2027)"
-description: "30 open new grad nurse jobs and nurse residencies for a new Pediatric nurse, at Pediatric Home Service, Care Options for Kids, MUSC Health and others. Updated every day."
+description: "29 open new grad nurse jobs and nurse residencies for a new Pediatric nurse, at Pediatric Home Service, Care Options for Kids, MUSC Health and others. Updated every day."
 ---
 
 # New Grad Pediatric Nurse Jobs and Residencies (2027)
 
-**30 open at 15 employers in 13 states, newest first. Updated Dec 29, 2026.**
+**29 open at 14 employers in 12 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Pediatric nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/pediatrics?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 15 employers side by side, with their pay, start dates and states.
+**[New grad Pediatric nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/pediatrics?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 14 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -44,6 +44,5 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Care Options for Kids | [New Grad Pediatric Nurse (RN) - Evening Shifts](https://nursingjobs.now/jobs/care-options-for-kids/new-grad-pediatric-nurse-rn-evening-shifts?utm_source=github&utm_medium=new-grad-nurse-list) | Neptune, NJ |  |  | Nov 5 |
 | Mercy | [Mercy Peds/PICU June 2027 RN Residency](https://nursingjobs.now/jobs/mercy/mercy-peds-picu-june-2027-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Nov 2 |
 | BJC HealthCare | [New Graduate Nurse at St. Louis Children's Hospital -January - May Graduates - 2027](https://nursingjobs.now/jobs/bjc-healthcare/new-graduate-nurse-at-st-louis-children-s-hospital-january-may-graduates-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO | $32 to $48.28/hr |  | Oct 1 |
-| Advocate Health | [New Graduate Registered Nurse (RN)– 9P PICU](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-9p-picu?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC | $38.20 to $57.30/hr |  | Aug 5 |
 | Calvert Health System | [Graduate Nurse - Med Surg & Peds](https://nursingjobs.now/jobs/calvert-health-system/graduate-nurse-med-surg-peds?utm_source=github&utm_medium=new-grad-nurse-list) | Prince Frederick, MD | $35.54 to $36.25/hr |  | Jul 22 |
 | Dayton Children's Hospital | [RN Residency - Specialty Peds](https://nursingjobs.now/jobs/dayton-childrens-hospital/rn-residency-specialty-peds?utm_source=github&utm_medium=new-grad-nurse-list) | Dayton Children's - Main Campus |  |  | Jun 8 |

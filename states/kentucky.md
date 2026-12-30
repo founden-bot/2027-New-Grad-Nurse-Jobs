@@ -5,13 +5,15 @@ description: "16 open new grad nurse jobs and nurse residencies in Kentucky, at 
 
 # New grad nurse jobs and residencies in Kentucky (2027)
 
-**16 open at 8 employers, newest first. Updated Dec 29, 2026.**
+**16 open at 8 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Kentucky on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kentucky?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[When Kentucky employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=KY&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
+
 **City by city, with the hospitals, units and pay side by side:** [Cincinnati, OH](https://nursingjobs.now/nurse-residency-programs/in/cincinnati-oh?utm_source=github&utm_medium=new-grad-nurse-list), [Louisville, KY](https://nursingjobs.now/nurse-residency-programs/in/louisville-ky?utm_source=github&utm_medium=new-grad-nurse-list), [Paducah, KY](https://nursingjobs.now/nurse-residency-programs/in/paducah-ky?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 Before you sign: [what Kentucky law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/kentucky.html).
 
@@ -33,5 +35,5 @@ Before you sign: [what Kentucky law lets an employer ask back from a nurse who l
 | St. Elizabeth Healthcare | [2026 New Graduate RNs - Apply Now!](https://nursingjobs.now/jobs/st-elizabeth-healthcare/2026-new-graduate-rns-apply-now?utm_source=github&utm_medium=new-grad-nurse-list) | Edgewood, Kentucky |  |  | Nov 2 |
 | Baptist Health (Kentucky) | [New-Graduate Registered Nurse Fall/Winter 2026](https://nursingjobs.now/jobs/baptist-health-kentucky/new-graduate-registered-nurse-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, KY |  |  | Oct 5 |
 | Baptist Health (Kentucky) | [Fall/Winter 2026 New Grad Registered Nurse (ADN/BSN)](https://nursingjobs.now/jobs/baptist-health-kentucky/fall-winter-2026-new-grad-registered-nurse-adn-bsn?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, KY |  |  | Sep 14 |
-| Baptist Health (Kentucky) | [New Graduate Registered Nurse 2026](https://nursingjobs.now/jobs/baptist-health-kentucky/new-graduate-registered-nurse-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Paducah, KY |  |  | Sep 3 |
+| Baptist Health (Kentucky) | [New Graduate Registered Nurse](https://nursingjobs.now/jobs/baptist-health-kentucky/new-graduate-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Paducah, KY |  |  | Sep 3 |
 | Med Center Health | [Graduate Nurse Residency Program (Multiple Locations)](https://nursingjobs.now/jobs/med-center-health/graduate-nurse-residency-program-multiple-locations?utm_source=github&utm_medium=new-grad-nurse-list) | Multiple Locations, KY | $22.84 to $34.26/hr |  | Mar 8, 2023 |

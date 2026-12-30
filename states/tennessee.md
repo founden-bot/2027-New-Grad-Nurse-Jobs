@@ -5,9 +5,11 @@ description: "16 open new grad nurse jobs and nurse residencies in Tennessee, at
 
 # New grad nurse jobs and residencies in Tennessee (2027)
 
-**16 open at 8 employers, newest first. Updated Dec 29, 2026.**
+**16 open at 8 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Tennessee on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/tennessee?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+[When Tennessee employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=TN&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Knoxville, TN](https://nursingjobs.now/nurse-residency-programs/in/knoxville-tn?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -24,7 +26,7 @@ Read from the hospitals' own job sites. [Tennessee on NursingJobs.Now](https://n
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 Before you sign: [what Tennessee law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/tennessee.html).
 
@@ -32,7 +34,7 @@ Before you sign: [what Tennessee law lets an employer ask back from a nurse who 
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Lubbock, TX and 6 more places |  |  | Dec 17 |
+| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ and 7 more places |  |  | Dec 29 |
 | East Tennessee Children's Hospital | [June 2027 Nurse Residency, Pediatric Intensive Care Unit (PICU)](https://nursingjobs.now/jobs/east-tennessee-childrens-hospital/june-2027-nurse-residency-pediatric-intensive-care-unit-picu?utm_source=github&utm_medium=new-grad-nurse-list) | Knoxville, TN |  |  | Dec 8 |
 | East Tennessee Children's Hospital | [June 2027 Nurse Residency, Neonatal Intensive Care Unit (NICU)](https://nursingjobs.now/jobs/east-tennessee-childrens-hospital/june-2027-nurse-residency-neonatal-intensive-care-unit-nicu?utm_source=github&utm_medium=new-grad-nurse-list) | Knoxville, TN |  |  | Dec 8 |
 | East Tennessee Children's Hospital | [June 2027 Nurse Residency, 3rd/ Medical & Surgical](https://nursingjobs.now/jobs/east-tennessee-childrens-hospital/june-2027-nurse-residency-3rd-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Knoxville, TN |  |  | Dec 8 |

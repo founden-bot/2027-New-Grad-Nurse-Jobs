@@ -1,20 +1,22 @@
 ---
 title: "New grad nurse jobs and residencies in Boston, MA (2027)"
-description: "4 open new grad nurse jobs and nurse residencies in Boston, Massachusetts, at Beth Israel Lahey Health, Boston Children's Hospital, Boston Medical Center and others. Updated every day."
+description: "6 open new grad nurse jobs and nurse residencies in Boston, Massachusetts, at Beth Israel Lahey Health, Boston Children's Hospital, Boston Medical Center and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Boston, MA (2027)
 
-**4 open at 4 employers, newest first. Updated Dec 29, 2026.**
+**6 open at 5 employers, newest first. Updated Dec 30, 2026.**
 
 **[New grad RN jobs and nurse residencies in the Boston, MA area](https://nursingjobs.now/nurse-residency-programs/in/boston-ma?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 10 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Massachusetts](../states/massachusetts.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mass General Brigham | [Graduate Nurse TPP - Neurology Unit - MGH](https://nursingjobs.now/jobs/mass-general-brigham/graduate-nurse-tpp-neurology-unit-mgh?utm_source=github&utm_medium=new-grad-nurse-list) | 45 Fruit Street Boston (Lunder Building) | $41.72 to $108.29/hr |  | Dec 29 |
+| Beth Israel Lahey Health | [New Graduate Nurse Residency- Cardiology, Klarman 9](https://nursingjobs.now/jobs/beth-israel-lahey-health/new-graduate-nurse-residency-cardiology-klarman-9?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $38 to $98.19/hr |  | Dec 29 |
 | Beth Israel Lahey Health | [Nurse Resident- Rosenberg 6- Surgical Ortho Trauma- 36hr Rotating](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-rosenberg-6-surgical-ortho-trauma-36hr-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $38 to $98.19/hr |  | Dec 17 |
 | Boston Children's Hospital | [Nurse Residency Program (New Grad Nurses), March 2027 Cohort](https://nursingjobs.now/jobs/boston-childrens-hospital/nurse-residency-program-new-grad-nurses-march-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA |  |  | Dec 11 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - Boston, MA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-boston-ma?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA |  |  | Dec 3 |

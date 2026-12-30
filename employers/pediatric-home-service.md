@@ -5,11 +5,11 @@ description: "8 open new grad nurse jobs and nurse residencies at Pediatric Home
 
 # Pediatric Home Service: new grad nurse jobs and nurse residencies (2027)
 
-**8 open, newest first. Updated Dec 29, 2026.**
+**8 open, newest first. Updated Dec 30, 2026.**
 
 Read from its own job site. [Pediatric Home Service on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/pediatric-home-service?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 

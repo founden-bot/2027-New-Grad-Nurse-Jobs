@@ -1,13 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in Pennsylvania (2027)"
-description: "182 open new grad nurse jobs and nurse residencies in Pennsylvania, at UPMC, Allegheny Health Network, Geisinger and others. Updated every day."
+description: "180 open new grad nurse jobs and nurse residencies in Pennsylvania, at UPMC, Allegheny Health Network, Penn State Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Pennsylvania (2027)
 
-**182 open at 18 employers, newest first. Updated Dec 29, 2026.**
+**180 open at 18 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+[When Pennsylvania employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=PA&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Pittsburgh, PA](https://nursingjobs.now/nurse-residency-programs/in/pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Philadelphia, PA](https://nursingjobs.now/nurse-residency-programs/in/philadelphia-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Allentown, PA](https://nursingjobs.now/nurse-residency-programs/in/allentown-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Harrisburg, PA](https://nursingjobs.now/nurse-residency-programs/in/harrisburg-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Scranton, PA](https://nursingjobs.now/nurse-residency-programs/in/scranton-pa?utm_source=github&utm_medium=new-grad-nurse-list), [York, PA](https://nursingjobs.now/nurse-residency-programs/in/york-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Erie, PA](https://nursingjobs.now/nurse-residency-programs/in/erie-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Williamsport, PA](https://nursingjobs.now/nurse-residency-programs/in/williamsport-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Lancaster, PA](https://nursingjobs.now/nurse-residency-programs/in/lancaster-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Altoona, PA](https://nursingjobs.now/nurse-residency-programs/in/altoona-pa?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -21,7 +23,7 @@ Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https:
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 Before you sign: [what Pennsylvania law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/pennsylvania.html).
 
@@ -29,9 +31,10 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ and 7 more places |  |  | Dec 29 |
 | Penn State Health | [Graduate Nurse - Womens Services](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-womens-services?utm_source=github&utm_medium=new-grad-nurse-list) | Enola, PA |  |  | Dec 28 |
 | Penn State Health | [Graduate Nurse - IP Telemetry Care Unit 8 West](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-ip-telemetry-care-unit-8-west?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Dec 28 |
-| Jefferson Health | [Graduate Nurse](https://nursingjobs.now/jobs/jefferson-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Allentown, PA and 1 more place |  |  | Dec 28 |
+| Jefferson Health | [Graduate Nurse](https://nursingjobs.now/jobs/jefferson-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Allentown, PA; Bethlehem, PA; East Stroudsburg, PA; Pottsville, PA; Lehighton, PA; Dickson City, PA; Hazleton, PA; Easton, PA |  |  | Dec 28 |
 | Allegheny Health Network | [Graduate Nurse 7A Neurovascular Telemetry, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-7a-neurovascular-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 25 |
 | BAYADA Home Health Care | [RN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Cloud, MN 56301 and 4 more places | $26/hr |  | Dec 24 |
 | BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 5 more places | $25 to $29/hr |  | Dec 24 |
@@ -40,10 +43,8 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | Allegheny Health Network | [RN - Telemetry/Med Surg (NEW GRAD) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-telemetry-med-surg-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 19 |
 | Allegheny Health Network | [RN - ICU (New Grad) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-icu-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 19 |
 | Main Line Health | [Nurse Residency Program / Operating Room - Wynnewood, PA](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-operating-room-wynnewood-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Wynnewood, PA | $45/hr | **Jan 21** | Dec 18 |
-| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Lubbock, TX and 6 more places |  |  | Dec 17 |
 | Allegheny Health Network | [RN E8 Medical Telemetry (New Grad), West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-e8-medical-telemetry-new-grad-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 16 |
 | WellSpan Health | [Graduate Nurse - IMCU - Full-Time](https://nursingjobs.now/jobs/wellspan-health/graduate-nurse-imcu-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | York, PA |  |  | Dec 15 |
-| UPMC | [Professional Staff Nurse - GN AG7/Resource Pool - Harrisburg](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-gn-ag7-resource-pool-harrisburg?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisburg, PA | $41 to $53.28/hr |  | Dec 15 |
 | Penn State Health | [RN Registered Nurse Resident - Med/Surg 1 North](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-resident-med-surg-1-north?utm_source=github&utm_medium=new-grad-nurse-list) | Reading, PA |  |  | Dec 15 |
 | Jefferson Health | [RN - New Grad RN Resource Team - Full Time Nights - Jefferson Lansdale](https://nursingjobs.now/jobs/jefferson-health/rn-new-grad-rn-resource-team-full-time-nights-jefferson-lansdale?utm_source=github&utm_medium=new-grad-nurse-list) | Montgomery County, PA |  |  | Dec 14 |
 | UPMC | [Graduate Nurse, Winter 2026- UPMC Harrisburg](https://nursingjobs.now/jobs/upmc/graduate-nurse-winter-2026-upmc-harrisburg?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisburg, PA | $41 to $53.28/hr |  | Dec 11 |
@@ -98,7 +99,6 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | Allegheny Health Network | [RN - General Medical Surgical (New Grad) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-general-medical-surgical-new-grad-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
 | Allegheny Health Network | [RN - General Medical Surgical (NEW GRADS) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-general-medical-surgical-new-grads-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
 | Allegheny Health Network | [RN - Clinical Decision Unit 2 (CDU 2, NEW UNIT) (NEW GRADS) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-clinical-decision-unit-2-cdu-2-new-unit-new-grads-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
-| Allegheny Health Network | [RN - Ambulatory Care and GI Lab (April and May New Grads) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-ambulatory-care-and-gi-lab-april-and-may-new-grads-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Nov 10 |
 | Allegheny Health Network | [RN - Advanced Medical & Neuro (NEW GRADS) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-advanced-medical-neuro-new-grads-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
 | Allegheny Health Network | [RN - Advanced Medical & Neuro (NEW GRAD) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-advanced-medical-neuro-new-grad-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
 | Allegheny Health Network | [RN - Acute Inpatient Rehab (NEW GRADS) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-acute-inpatient-rehab-new-grads-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
@@ -141,6 +141,7 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | UPMC | [Graduate Nurse Rotational Program: UPMC Hamot – Med/Surg Track Summer 2027 Grads](https://nursingjobs.now/jobs/upmc/graduate-nurse-rotational-program-upmc-hamot-med-surg-track-summer-2027-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Erie, PA | $39.50 to $46.39/hr |  | Sep 7 |
 | WellSpan Health | [Graduate Nurse - Medical Surgical Telemetry](https://nursingjobs.now/jobs/wellspan-health/graduate-nurse-medical-surgical-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Lebanon, PA |  |  | Sep 2 |
 | Penn State Health | [Graduate Nurse - Medical/Surgical](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Enola, PA |  |  | Aug 27 |
+| Penn State Health | [Graduate Nurse - Inpatient Nursing Critical Care 2](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-inpatient-nursing-critical-care-2?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Aug 20 |
 | UPMC | [Graduate Nurse: UPMC Kane Summer 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-kane-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Kane, PA | $39.50 to $46.39/hr |  | Aug 18 |
 | UPMC | [Graduate Nurse: UPMC Kane Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-kane-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Kane, PA | $39.50 to $46.39/hr |  | Aug 18 |
 | UPMC | [Graduate Nurse: UPMC Kane Fall/Winter 2026](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-kane-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Kane, PA | $39.50 to $46.39/hr |  | Aug 18 |
@@ -178,7 +179,6 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | UPMC | [Graduate Nurse: UPMC Wellsboro Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-wellsboro-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Wellsboro, PA | $41 to $53.28/hr |  | Aug 2 |
 | UPMC | [Graduate Nurse: UPMC Wellsboro Fall/Winter 2026](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-wellsboro-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Wellsboro, PA | $41 to $53.28/hr |  | Aug 2 |
 | UPMC | [Graduate Nurse: UPMC Cole Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-cole-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Coudersport, PA |  |  | Aug 2 |
-| UPMC | [Graduate Nurse: UPMC Cole Fall/Winter 2026](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-cole-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Coudersport, PA |  |  | Aug 2 |
 | Penn State Health | [Graduate Nurse Neuro/Trauma - Med Surg 7 East](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-neuro-trauma-med-surg-7-east?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Jul 31 |
 | WellSpan Health | [Graduate Registered Nurse - Med Surg, Tele, IMCU](https://nursingjobs.now/jobs/wellspan-health/graduate-registered-nurse-med-surg-tele-imcu?utm_source=github&utm_medium=new-grad-nurse-list) | Chambersburg, PA |  |  | Jul 29 |
 | Geisinger | [RN - Graduate Registered Nurse (Geisinger Medical Center, Danville)](https://nursingjobs.now/jobs/geisinger/rn-graduate-registered-nurse-geisinger-medical-center-danville?utm_source=github&utm_medium=new-grad-nurse-list) | Danville, PA |  |  | Jul 27 |

@@ -1,17 +1,17 @@
 ---
 title: "New Grad Float Pool Nurse Jobs and Residencies (2027)"
-description: "34 open new grad nurse jobs and nurse residencies for a new Float Pool nurse, at UPMC, Corewell Health, Denver Health and others. Updated every day."
+description: "32 open new grad nurse jobs and nurse residencies for a new Float Pool nurse, at UPMC, Corewell Health, Denver Health and others. Updated every day."
 ---
 
 # New Grad Float Pool Nurse Jobs and Residencies (2027)
 
-**34 open at 16 employers in 12 states, newest first. Updated Dec 29, 2026.**
+**32 open at 15 employers in 11 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Float Pool nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/float-pool?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 16 employers side by side, with their pay, start dates and states.
+**[New grad Float Pool nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/float-pool?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 15 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -20,7 +20,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Mercy Health (Ohio and Kentucky) | [Registered Nurse (RN) New Grad Critical Care Float Pool - Lourdes Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/registered-nurse-rn-new-grad-critical-care-float-pool-lourdes-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Paducah, KY |  |  | Dec 18 |
 | Intermountain Health | [Resource Pool New Grad RNs](https://nursingjobs.now/jobs/intermountain-health/resource-pool-new-grad-rns?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr |  | Dec 17 |
 | Banner Health | [New Grad Registered Nurse RN MedSurg Float Pool](https://nursingjobs.now/jobs/banner-health/new-grad-registered-nurse-rn-medsurg-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Banner North Colorado Medical Center (1801 16th St) | $32.65 to $54.41/hr |  | Dec 17 |
-| UPMC | [Professional Staff Nurse - GN AG7/Resource Pool - Harrisburg](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-gn-ag7-resource-pool-harrisburg?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisburg, PA | $41 to $53.28/hr |  | Dec 15 |
 | Jefferson Health | [RN - New Grad RN Resource Team - Full Time Nights - Jefferson Lansdale](https://nursingjobs.now/jobs/jefferson-health/rn-new-grad-rn-resource-team-full-time-nights-jefferson-lansdale?utm_source=github&utm_medium=new-grad-nurse-list) | Montgomery County, PA |  |  | Dec 14 |
 | Fairview Health Services | [RN Med/Surg Float Pool (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-med-surg-float-pool-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr |  | Dec 14 |
 | Denver Health | [New Graduate Registered Nurse (RN) - Acute Care Float Pool](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-acute-care-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion C - 790 Delaware Street, Denver, CO 80204 | $36 to $57.77/hr |  | Dec 7 |
@@ -31,7 +30,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Corewell Health | [RN New Grad Float Pool](https://nursingjobs.now/jobs/corewell-health/rn-new-grad-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Rapids, MI |  |  | Nov 5 |
 | Corewell Health | [New Grad Float RN](https://nursingjobs.now/jobs/corewell-health/new-grad-float-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Greenville, MI |  |  | Nov 5 |
 | Saint Francis Health System | [New Grad Registered Nurse, RN - Float Pool](https://nursingjobs.now/jobs/saint-francis-health-system/new-grad-registered-nurse-rn-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Muskogee Campus - Hospital |  |  | Nov 4 |
-| Advocate Health | [Registered Nurse (RN) NEW GRAD M/S Float DEC GRADS](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-grad-m-s-float-dec-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Libertyville, IL | $38.20 to $57.30/hr |  | Nov 4 |
 | Aspirus Health | [Registered Nurse - New Grad Apprentice - Float Pool](https://nursingjobs.now/jobs/aspirus/registered-nurse-new-grad-apprentice-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Wausau, WI |  |  | Oct 8 |
 | UPMC | [Graduate Nurse Rotational Program: UPMC Presbyterian - Prepare to Travel (December 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-rotational-program-upmc-presbyterian-prepare-to-travel-december-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA | $40 to $49.66/hr |  | Oct 1 |
 | Beth Israel Lahey Health | [Registered Nurse - New Grad Resident - Nights - Float Pool](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-new-grad-resident-nights-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Exeter, NH | $35 to $63.15/hr |  | Sep 28 |

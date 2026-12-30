@@ -1,20 +1,22 @@
 ---
 title: "New grad nurse jobs and residencies in Cleveland, OH (2027)"
-description: "62 open new grad nurse jobs and nurse residencies in Cleveland, Ohio, at Cleveland Clinic, University Hospitals. Updated every day."
+description: "61 open new grad nurse jobs and nurse residencies in Cleveland, Ohio, at Cleveland Clinic, University Hospitals. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Cleveland, OH (2027)
 
-**62 open at 2 employers, newest first. Updated Dec 29, 2026.**
+**61 open at 2 employers, newest first. Updated Dec 30, 2026.**
 
 **[New grad RN jobs and nurse residencies in the Cleveland, OH area](https://nursingjobs.now/nurse-residency-programs/in/cleveland-oh?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Ohio](../states/ohio.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Cleveland Clinic | [New Grad RN Resident - Med/Surg & Post-Op Surgery](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-post-op-surgery?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 29 |
+| Cleveland Clinic | [New Grad RN Resident - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH and 2 more places |  |  | Dec 29 |
 | Cleveland Clinic | [New Grad RN Resident - Med Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 5 more places |  |  | Dec 28 |
 | Cleveland Clinic | [New Grad RN Resident - ICU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 1 more place |  |  | Dec 28 |
 | Cleveland Clinic | [New Grad RN Resident - Orthopedics](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 26 |
@@ -23,7 +25,6 @@ description: "62 open new grad nurse jobs and nurse residencies in Cleveland, Oh
 | Cleveland Clinic | [New Grad RN Resident – Progressive Pulmonary Care Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-progressive-pulmonary-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 23 |
 | Cleveland Clinic | [New Grad RN Resident - Trauma Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-trauma-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 23 |
 | Cleveland Clinic | [New Grad RN Resident - Neuro](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Mayfield Hts, OH and 1 more place |  |  | Dec 23 |
-| Cleveland Clinic | [New Grad RN Resident - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 23 |
 | Cleveland Clinic | [RN Resident - Colorectal Surgery](https://nursingjobs.now/jobs/cleveland-clinic/rn-resident-colorectal-surgery?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 22 |
 | Cleveland Clinic | [New Grad RN Resident – ENT/Plastics & Internal Medicine](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-ent-plastics-internal-medicine?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 18 |
 | Cleveland Clinic | [New Grad RN Resident – Acute Care Lymphoma/Myeloma](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-acute-care-lymphoma-myeloma?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 18 |
@@ -37,7 +38,6 @@ description: "62 open new grad nurse jobs and nurse residencies in Cleveland, Oh
 | Cleveland Clinic | [New Grad RN Resident - Epilepsy Monitoring Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-epilepsy-monitoring-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 16 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiac Short Stay/PACU/CARU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiac-short-stay-pacu-caru?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 16 |
 | Cleveland Clinic | [RN Resident - Orthopaedic and Spine](https://nursingjobs.now/jobs/cleveland-clinic/rn-resident-orthopaedic-and-spine?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
-| Cleveland Clinic | [New Grad RN Resident – Med/Surg & Post-Op Surgery](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-post-op-surgery?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
 | Cleveland Clinic | [New Grad RN Resident – High-Acuity Cardiothoracic Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-high-acuity-cardiothoracic-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiovascular Surgery Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiovascular-surgery-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiovascular Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiovascular-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
@@ -65,7 +65,6 @@ description: "62 open new grad nurse jobs and nurse residencies in Cleveland, Oh
 | University Hospitals | [New Grad RN (Multi-Specialty Unit + Telemetry)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-multi-specialty-unit-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Nov 17 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiovascular Progressive Care ICU Pathway](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiovascular-progressive-care-icu-pathway?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Nov 6 |
 | University Hospitals | [Registered Nurse (RN) Surgical Oncology / MICU Stepdown (New Grad)](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-surgical-oncology-micu-stepdown-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Nov 3 |
-| Cleveland Clinic | [New Grad RN Resident– Fairview Hospital Med Surg units](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-fairview-hospital-med-surg-units?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Nov 3 |
 | University Hospitals | [Registered Nurse (RN) Bone Marrow Transplant (New Grad)](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-bone-marrow-transplant-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Oct 22 |
 | Cleveland Clinic | [New Grad RN Resident – Neuro Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Oct 19 |
 | University Hospitals | [Registered Nurse (RN) Surgical Oncology Stepdown (New Grad)](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-surgical-oncology-stepdown-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Oct 5 |

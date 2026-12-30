@@ -1,15 +1,15 @@
 ---
 title: "Penn State Health: new grad nurse jobs and nurse residencies (2027)"
-description: "12 open new grad nurse jobs and nurse residencies at Penn State Health. Updated every day."
+description: "13 open new grad nurse jobs and nurse residencies at Penn State Health. Updated every day."
 ---
 
 # Penn State Health: new grad nurse jobs and nurse residencies (2027)
 
-**12 open, newest first. Updated Dec 29, 2026.**
+**13 open, newest first. Updated Dec 30, 2026.**
 
 Read from its own job site. [Penn State Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/penn-state-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
@@ -26,4 +26,5 @@ Read from its own job site. [Penn State Health on NursingJobs.Now](https://nursi
 | Penn State Health | [Graduate Nurse - Acute Care 5 Inpatient Surgical Specialties](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-acute-care-5-inpatient-surgical-specialties?utm_source=github&utm_medium=new-grad-nurse-list) | Hershey, PA |  |  | Sep 28 |
 | Penn State Health | [Graduate Nurse - 4 Acute Care Orthopedics and Neurosciences](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-4-acute-care-orthopedics-and-neurosciences?utm_source=github&utm_medium=new-grad-nurse-list) | Hershey, PA |  |  | Sep 28 |
 | Penn State Health | [Graduate Nurse - Medical/Surgical](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Enola, PA |  |  | Aug 27 |
+| Penn State Health | [Graduate Nurse - Inpatient Nursing Critical Care 2](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-inpatient-nursing-critical-care-2?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Aug 20 |
 | Penn State Health | [Graduate Nurse Neuro/Trauma - Med Surg 7 East](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-neuro-trauma-med-surg-7-east?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Jul 31 |

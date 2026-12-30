@@ -1,17 +1,17 @@
 ---
 title: "New Grad ICU Nurse Jobs and Residencies (2027)"
-description: "54 open new grad nurse jobs and nurse residencies for a new ICU nurse, at Mercy, Mercy Health (Ohio and Kentucky), Advocate Health and others. Updated every day."
+description: "55 open new grad nurse jobs and nurse residencies for a new ICU nurse, at Mercy, Mercy Health (Ohio and Kentucky), Cleveland Clinic and others. Updated every day."
 ---
 
 # New Grad ICU Nurse Jobs and Residencies (2027)
 
-**54 open at 30 employers in 17 states, newest first. Updated Dec 29, 2026.**
+**55 open at 32 employers in 18 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad ICU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/icu?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 30 employers side by side, with their pay, start dates and states.
+**[New grad ICU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/icu?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 32 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [ICU nurse pay, state by state](https://nursingjobs.now/salaries/icu-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -19,6 +19,8 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Providence | [RN Resident - ICU](https://nursingjobs.now/jobs/providence/rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Newberg, OR | $56.76 to $80.39/hr |  | Dec 30 |
+| LifePoint Health | [Registered Nurse (RN) New Graduate MICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-graduate-micu?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  |  | Dec 29 |
 | Mary Washington Healthcare | [2027 New Grad-RN-SICU-1st Cohort-Through March 2027 grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-sicu-1st-cohort-through-march-2027-grads-able-to-start-by-june-30th?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $41.37 to $53.73/hr |  | Dec 28 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Critical Care and Step Downs- MW and Stafford-1st Cohort-through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-critical-care-and-step-downs-mw-and-stafford-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg; Stafford | $39.40 to $51.17/hr |  | Dec 28 |
 | Cleveland Clinic | [New Grad RN Resident - ICU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 1 more place |  |  | Dec 28 |
@@ -65,8 +67,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Mercy | [New Grad RN Residency - Telemetry 2 (Critical Care)](https://nursingjobs.now/jobs/mercy/new-grad-rn-residency-telemetry-2-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Sep 24 |
 | Mercy | [RN/GN - Neuro Trauma ICU 4E](https://nursingjobs.now/jobs/mercy/rn-gn-neuro-trauma-icu-4e?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Sep 22 |
 | Mercy | [GN/RN Stepdown (4D) to ICU Pathway](https://nursingjobs.now/jobs/mercy/gn-rn-stepdown-4d-to-icu-pathway?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Sep 22 |
-| Advocate Health | [New Graduate Registered Nurse (RN), Intensive Care Unit (ICU)](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-intensive-care-unit-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Green Bay, WI | $38.20 to $57.30/hr |  | Sep 21 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / Critical Care Unit (CCU)](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-critical-care-unit-ccu?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
+| Penn State Health | [Graduate Nurse - Inpatient Nursing Critical Care 2](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-inpatient-nursing-critical-care-2?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Aug 20 |
 | University of Maryland Medical System | [Registered Nurse (RN) New Graduate, Neuro ICU, Day](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-neuro-icu-day?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Aug 17 |
 | UPMC | [Graduate Nurse: Journey to ICU- Acute Care Track (UPMC Williamsport)](https://nursingjobs.now/jobs/upmc/graduate-nurse-journey-to-icu-acute-care-track-upmc-williamsport?utm_source=github&utm_medium=new-grad-nurse-list) | Williamsport, PA | $41 to $53.28/hr |  | Aug 3 |
 | Calvert Health System | [Graduate Nurse - ICU](https://nursingjobs.now/jobs/calvert-health-system/graduate-nurse-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Prince Frederick, MD | $35.54 to $36.25/hr |  | Jul 22 |

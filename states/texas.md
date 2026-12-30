@@ -5,9 +5,11 @@ description: "34 open new grad nurse jobs and nurse residencies in Texas, at Ten
 
 # New grad nurse jobs and residencies in Texas (2027)
 
-**34 open at 11 employers, newest first. Updated Dec 29, 2026.**
+**34 open at 11 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/texas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+[When Texas employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=TX&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 ## When to apply in Texas
 
@@ -32,12 +34,13 @@ Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursi
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ and 7 more places |  |  | Dec 29 |
 | Maxim Healthcare Services | [LPN New Grad Homecare Humble](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-new-grad-homecare-humble?utm_source=github&utm_medium=new-grad-nurse-list) | Atascocita, TX | $26 to $30/hr |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Residency Urology Stroke](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-urology-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Residency Med Surg](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 28 |
@@ -48,7 +51,6 @@ Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursi
 | Ascension | [New Grad Registered Nurse Residency Orthopedics](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 21 |
 | Ascension | [New Grad Registered Nurse Residency Oncology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Dec 21 |
 | Pediatric Home Service | [December New Graduate Peds RN & LVN in Dallas, TX and Surrounding Areas](https://nursingjobs.now/jobs/pediatric-home-service/december-new-graduate-peds-rn-lvn-in-dallas-tx-and-surrounding-areas?utm_source=github&utm_medium=new-grad-nurse-list) | Dallas, TX; Richardson, TX |  |  | Dec 17 |
-| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Lubbock, TX and 6 more places |  |  | Dec 17 |
 | Universal Health Services | [GRADUATE NURSE RESIDENCY -Spring 2027](https://nursingjobs.now/jobs/universal-health-services/graduate-nurse-residency-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | DENISON, TX |  |  | Dec 15 |
 | Ardent Health | [Graduate Nurse / GN Seton Medical Center Harker Heights Fall 2026](https://nursingjobs.now/jobs/ardent-health/graduate-nurse-gn-seton-medical-center-harker-heights-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Harker Heights, TX |  |  | Nov 9 |
 | Tenet Healthcare | [Registered Nurse New Graduate (RN) - Med Surg](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Nov 4 |

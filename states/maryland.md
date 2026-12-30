@@ -1,13 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in Maryland (2027)"
-description: "29 open new grad nurse jobs and nurse residencies in Maryland, at University of Maryland Medical System, GBMC HealthCare, Calvert Health System and others. Updated every day."
+description: "28 open new grad nurse jobs and nurse residencies in Maryland, at University of Maryland Medical System, GBMC HealthCare, Calvert Health System and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Maryland (2027)
 
-**29 open at 8 employers, newest first. Updated Dec 29, 2026.**
+**28 open at 8 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/maryland?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+[When Maryland employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=MD&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Washington, DC](https://nursingjobs.now/nurse-residency-programs/in/washington-dc?utm_source=github&utm_medium=new-grad-nurse-list), [Baltimore, MD](https://nursingjobs.now/nurse-residency-programs/in/baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -23,14 +25,15 @@ Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Johns Hopkins Medicine | [New Grad RN - Telemetry/Progressive Care - Columbia, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-telemetry-progressive-care-columbia-md?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia, MD |  |  | Dec 29 |
+| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ and 7 more places |  |  | Dec 29 |
 | Trinity Health | [Graduate Nurse - L&D](https://nursingjobs.now/jobs/trinity-health/graduate-nurse-l-d?utm_source=github&utm_medium=new-grad-nurse-list) | Germantown, MD | $40.09 to $57.35/hr |  | Dec 28 |
-| Johns Hopkins Medicine | [New Grad RN - Ortho-Neuro - Bethesda, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-ortho-neuro-bethesda-md?utm_source=github&utm_medium=new-grad-nurse-list) | Bethesda, MD |  |  | Dec 28 |
 | University of Maryland Medical System | [Registered Nurse (RN), New Graduate, MS Oncology](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-ms-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Glen Burnie, MD |  |  | Dec 23 |
 | Trinity Health | [Registered Nurse/Graduate Nurse – IMC](https://nursingjobs.now/jobs/trinity-health/registered-nurse-graduate-nurse-imc?utm_source=github&utm_medium=new-grad-nurse-list) | Silver Spring, MD | $40.09 to $57.35/hr |  | Dec 23 |
 | Johns Hopkins Medicine | [New Grad - Registered Nurse I - Ortho Trauma General Surgery Unit - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-registered-nurse-i-ortho-trauma-general-surgery-unit-baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Dec 23 |
@@ -39,8 +42,6 @@ Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nu
 | University of Maryland Medical System | [Registered Nurse (RN), New Graduate, Tele Stepdown Unit](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-tele-stepdown-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Glen Burnie, MD |  |  | Dec 22 |
 | Johns Hopkins Medicine | [New Grad RN - Med Tele Hospitalist Unit - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-med-tele-hospitalist-unit-baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Dec 19 |
 | University of Maryland Medical System | [New Graduate Nurse Vascular Transplant nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/new-graduate-nurse-vascular-transplant-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Dec 18 |
-| University of Maryland Medical System | [New Graduate Nurse Surgical Acute Care nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/new-graduate-nurse-surgical-acute-care-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Dec 17 |
-| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Lubbock, TX and 6 more places |  |  | Dec 17 |
 | University of Maryland Medical System | [Registered Nurse (RN), New Graduate, Ortho](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-ortho?utm_source=github&utm_medium=new-grad-nurse-list) | Glen Burnie, MD |  |  | Dec 15 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - Silver Spring, MD](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-silver-spring-md?utm_source=github&utm_medium=new-grad-nurse-list) | Silver Spring, MD |  |  | Dec 3 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - Salisbury, MD](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-salisbury-md?utm_source=github&utm_medium=new-grad-nurse-list) | Salisbury, MD |  |  | Dec 3 |

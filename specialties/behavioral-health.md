@@ -1,17 +1,17 @@
 ---
 title: "New Grad Psych and Behavioral Health Nurse Jobs and Residencies (2027)"
-description: "35 open new grad nurse jobs and nurse residencies for a new Psych and Behavioral Health nurse, at Universal Health Services, Avera Health, MUSC Health and others. Updated every day."
+description: "34 open new grad nurse jobs and nurse residencies for a new Psych and Behavioral Health nurse, at Universal Health Services, MUSC Health, UPMC and others. Updated every day."
 ---
 
 # New Grad Psych and Behavioral Health Nurse Jobs and Residencies (2027)
 
-**35 open at 22 employers in 14 states, newest first. Updated Dec 29, 2026.**
+**34 open at 22 employers in 14 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad Psych and Behavioral Health nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 22 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [Psych and Behavioral Health nurse pay, state by state](https://nursingjobs.now/salaries/psychiatric-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -33,7 +33,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | St. Luke's University Health Network | [Graduate Nurse and Registered Nurse Behavioral Health Internship, In-Patient Network](https://nursingjobs.now/jobs/st-lukes-university-health-network/graduate-nurse-and-registered-nurse-behavioral-health-internship-in-patient-network?utm_source=github&utm_medium=new-grad-nurse-list) | Allentown, PA - 421 Chew St; Sellersville, PA - 807 Lawn Avenue; Quakertown, PA - 1021 Park Ave; Lehighton, PA - 211 N. 12th St |  |  | Dec 1 |
 | Universal Health Services | [Registered Nurse (New Grads Welcome!) - Behavioral Health (Part-Time/Nights)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-part-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | HIGHLANDS RANCH, CO | $38.87 to $58.31/hr |  | Nov 24 |
 | Halifax Health | [RN Resident- Halifax Behavioral Services (Child & Adolescents)](https://nursingjobs.now/jobs/halifax-health/rn-resident-halifax-behavioral-services-child-adolescents?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach |  |  | Nov 24 |
-| Avera Health | [Licensed Practical Nurse (LPN) / Behavioral Health Child Unit / New Grad](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-child-unit-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Sioux Falls, SD | $25 to $35/hr |  | Nov 23 |
 | Avera Health | [Licensed Practical Nurse (LPN) / Behavioral Health Adult C Unit / New Grad](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-adult-c-unit-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Sioux Falls, SD | $25 to $35/hr |  | Nov 23 |
 | Avera Health | [Licensed Practical Nurse (LPN) / Behavioral Health Adolescent Unit / New Grad](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-adolescent-unit-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Sioux Falls, SD | $25 to $35/hr |  | Nov 23 |
 | Mercy | [RN/GN (Behavioral Health) - Full time, Nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-behavioral-health-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Nov 19 |

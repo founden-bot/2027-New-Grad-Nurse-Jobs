@@ -1,13 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in Wisconsin (2027)"
-description: "40 open new grad nurse jobs and nurse residencies in Wisconsin, at Advocate Health, SSM Health, Rogers Behavioral Health and others. Updated every day."
+description: "39 open new grad nurse jobs and nurse residencies in Wisconsin, at Advocate Health, SSM Health, Rogers Behavioral Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Wisconsin (2027)
 
-**40 open at 9 employers, newest first. Updated Dec 29, 2026.**
+**39 open at 9 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+[When Wisconsin employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=WI&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Madison, WI](https://nursingjobs.now/nurse-residency-programs/in/madison-wi?utm_source=github&utm_medium=new-grad-nurse-list), [Milwaukee, WI](https://nursingjobs.now/nurse-residency-programs/in/milwaukee-wi?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -20,7 +22,7 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
@@ -36,7 +38,6 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 | ThedaCare | [RN Clinical Nurse (Ambulatory) - New Grads Welcome](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Neenah, WI |  |  | Nov 23 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure - Intensive Care Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure-intensive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI |  |  | Nov 17 |
 | Advocate Health | [New Graduate Registered Nurse (RN) - Progressive Care Unit](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Grafton, WI | $38.20 to $57.30/hr |  | Nov 13 |
-| SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure - Medical Surgical](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Janesville, WI and 1 more place |  |  | Nov 12 |
 | AdventHealth | [Nurse Residency Program - Durand](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-durand?utm_source=github&utm_medium=new-grad-nurse-list) | Durand, WI | $34.96 to $53.01/hr |  | Nov 11 |
 | Advocate Health | [New Graduate Registered Nurse (RN) - MS1 General Surgical Unit](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-ms1-general-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Grafton, WI | $38.20 to $57.30/hr |  | Oct 31 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure - Stepdown / Critical Care](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure-stepdown-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI |  |  | Oct 30 |
@@ -50,10 +51,10 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 | Advocate Health | [New Graduate Nurse Medical Surgical Cardiac](https://nursingjobs.now/jobs/advocate-health/new-graduate-nurse-medical-surgical-cardiac?utm_source=github&utm_medium=new-grad-nurse-list) | Cudahy, WI | $38.20 to $57.30/hr |  | Oct 6 |
 | UW Health | [Nurse Resident - Inpatient Summer 2027](https://nursingjobs.now/jobs/uw-health/nurse-resident-inpatient-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI | $41.19 to $61.78/hr |  | Oct 1 |
 | Advocate Health | [New Graduate Nurse (RN) - Cardiac Surgical](https://nursingjobs.now/jobs/advocate-health/new-graduate-nurse-rn-cardiac-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr |  | Sep 28 |
+| SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure - Medical Surgical](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI |  |  | Sep 23 |
 | Rogers Behavioral Health | [Registered Nurse - Residential - New Grads Welcome!](https://nursingjobs.now/jobs/rogers-behavioral-health/registered-nurse-residential-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Oconomowoc Main Campus, Oconomowoc, WI |  |  | Sep 23 |
 | Rogers Behavioral Health | [Registered Nurse (Part-Time or Pool) - New Grads Welcome!](https://nursingjobs.now/jobs/rogers-behavioral-health/registered-nurse-part-time-or-pool-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Oconomowoc Main Campus, Oconomowoc, WI |  |  | Sep 23 |
 | Aspirus Health | [Registered Nurse - New Grads](https://nursingjobs.now/jobs/aspirus/registered-nurse-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Wausau, WI |  |  | Sep 22 |
-| Advocate Health | [New Graduate Registered Nurse (RN), Intensive Care Unit (ICU)](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-intensive-care-unit-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Green Bay, WI | $38.20 to $57.30/hr |  | Sep 21 |
 | Advocate Health | [New Graduate Registered Nurse (RN), Emergency Department (ED)](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-emergency-department-ed?utm_source=github&utm_medium=new-grad-nurse-list) | Two Rivers, WI | $38.20 to $57.30/hr |  | Sep 21 |
 | Advocate Health | [New Grad Registered Nurse (RN) - Med Surg Tele](https://nursingjobs.now/jobs/advocate-health/new-grad-registered-nurse-rn-med-surg-tele?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr |  | Sep 18 |
 | Rogers Behavioral Health | [Registered Nurse - 2026 New Grads!](https://nursingjobs.now/jobs/rogers-behavioral-health/registered-nurse-2026-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Brown Deer Main Campus, Brown Deer, WI |  |  | Sep 16 |

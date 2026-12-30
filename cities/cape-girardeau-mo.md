@@ -1,20 +1,24 @@
 ---
 title: "New grad nurse jobs and residencies in Cape Girardeau, MO (2027)"
-description: "30 open new grad nurse jobs and nurse residencies in Cape Girardeau, Missouri, at Mercy, Saint Francis Healthcare System, Pediatric Home Service and others. Updated every day."
+description: "32 open new grad nurse jobs and nurse residencies in Cape Girardeau, Missouri, at Mercy, Saint Francis Healthcare System, Pediatric Home Service and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Cape Girardeau, MO (2027)
 
-**30 open at 4 employers, newest first. Updated Dec 29, 2026.**
+**32 open at 4 employers, newest first. Updated Dec 30, 2026.**
 
 **[New grad RN jobs and nurse residencies in the Cape Girardeau, MO area](https://nursingjobs.now/nurse-residency-programs/in/cape-girardeau-mo?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 4 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Missouri](../states/missouri.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Progressive Care Unit](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 29 |
+| Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Ortho/surgical](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-ortho-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 29 |
+| Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Inpatient Rehab](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-inpatient-rehab?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 29 |
+| Mercy | [RN or Graduate Nurse Resident - Emergency Dept (FT)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-emergency-dept-ft?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 29 |
 | Mercy | [RN or Graduate Nurse Resident - Surgical (PT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-surgical-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 23 |
 | Mercy | [RN or Graduate Nurse Resident - Oncology (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-oncology-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 21 |
 | Mercy | [RN or Graduate Nurse Resident - ICU (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-icu-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 21 |
@@ -24,8 +28,6 @@ description: "30 open new grad nurse jobs and nurse residencies in Cape Girardea
 | Mercy | [Registered Nurse (GN/RN) - ARU (FT, Days)](https://nursingjobs.now/jobs/mercy/registered-nurse-gn-rn-aru-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 11 |
 | Universal Health Services | [Registered Nurse (RN) - New Graduate](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | SOUTH ATTLEBORO, MA and 1 more place | $42 to $60/hr |  | Dec 2 |
 | Mercy | [RN or Graduate Nurse Resident - OR (FT, Days)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-or-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 2 |
-| Saint Francis Healthcare System | [Graduate Nurse (GN)/Registered Nurse (RN) - Inpatient Rehab](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-inpatient-rehab?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Nov 25 |
-| Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Progressive Care Unit](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Nov 25 |
 | Mercy | [RN or Graduate Nurse Resident (RN/GN) - Cardiac Pavilion (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-cardiac-pavilion-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Nov 24 |
 | Mercy | [RN or Graduate Nurse Resident - Neuro (PT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-neuro-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Nov 23 |
 | Mercy | [RN or Graduate Nurse Resident - Neuro (FT, Days)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-neuro-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Nov 23 |

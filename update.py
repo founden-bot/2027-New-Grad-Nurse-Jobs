@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Rebuilds a public list of nurse jobs from the file NursingJobs.Now publishes: README.md, one page per state, per
-start and per employer, and the same rows as data. Standard library only.
+start, employer and license requirement, and the same rows as data. Standard library only.
 
     LIST=externships python3 update.py     jobs for nursing students (externs, interns, student nurses)
     LIST=residencies python3 update.py     jobs for new graduates (new grad RN and GN jobs, nurse residencies)
@@ -258,6 +258,38 @@ def main():
         related = [f"[Already licensed? Browse RN, LPN, LVN, nurse practitioner and travel jobs]({OPENINGS})", ""]
 
     back = f"[All {me['what']}](../README.md)"
+    # The board reads and checks each posting. A license at hire does not establish
+    # whether the hospital will take an application before graduation.
+    guide = doc.get("licensure") if kind == "residencies" else None
+    reviewed = [j for j in jobs if j.get("licensure")] if guide else []
+    by_license = []
+    if guide:
+        for key, label in guide["labels"].items():
+            some = [j for j in reviewed if j["licensure"]["kind"] == key]
+            if not some:
+                continue
+            filename = f"licensure/{slug(key)}.md"
+            by_license.append(f"- [{text(label)}]({filename}) ({len(some)})")
+            base, _, anchor = guide["url"].partition("#")
+            browse = link(f"{base}?licensure={key}#{anchor}")
+            count = len(employers_of(some))
+            lines = [f"**{len(some)} {'opening' if len(some) == 1 else 'openings'} at {count} {'employer' if count == 1 else 'employers'}. Updated {updated}.**", "",
+                     f"[Filter by state on NursingJobs.Now]({browse}) · {back}", "",
+                     "Each note describes the linked posting. A deadline to get licensed does not tell you how early you can apply.", ""]
+            last = None
+            for j in sorted(some, key=lambda row: (row["states"], row["employer"], row["title"])):
+                place = ", ".join(states.get(code, {}).get("name", code) for code in j["states"]) or "State unspecified"
+                if place != last:
+                    lines += ["", f"## {text(place)}", ""]
+                    last = place
+                site = f" · {where(j)}" if where(j) else ""
+                lines += [f"- **[{text(j['title'])}]({link(j['url'])})** · {text(j['employer'])}{site}. {text(j['licensure']['note'])}"]
+            page(filename, f"New grad nursing jobs: {text(label)}",
+                 f"{len(some)} nursing openings with the hiring requirements from each posting, organized by state.", lines)
+    if by_license:
+        related = ["## Applying before graduation or the NCLEX", "",
+                   f"[Compare the requirements by state]({link(guide['url'])}). Each opening appears under one requirement. Check the note for other conditions.", "",
+                   *by_license, "", "## More ways to find a job", "", *related]
     down = [key for key in by_hospital if hospitals[key]["job_site_down"]]
     at_down = sum(len(by_hospital[key]) for key in down)
     outage = [f"{at_down} of these jobs are at {len(down)} employers whose own job sites are down since the iCIMS outage of December 17, 2026. "
@@ -307,10 +339,15 @@ def main():
         more = f" [{s['name']} on NursingJobs.Now]({link(s['url'])}) has the same jobs with pay and filters." if s["url"] else ""
         near = [a for a in areas if any(town.startswith(code + "/") for town in a["towns"])]
         near = ["**City by city, with the hospitals, units and pay side by side:** " + ", ".join(f"[{a['name']}]({link(a['url'])})" for a in near) + ".", ""] if near else []
+        local_licenses = []
+        if guide and any(j.get("licensure") for j in some):
+            base, _, anchor = guide["url"].partition("#")
+            compare = link(f"{base}?gradState={code}#{anchor}")
+            local_licenses = [f"[When {s['name']} employers require a license and who can apply before the NCLEX]({compare})", ""]
         page(f"states/{s['slug']}.md", f"{me['group']} in {s['name']} (2027)",
              f"{n} open {me['what']} in {s['name']}, at {names(who, 3)}. Updated every day.",
              [f"**{n} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
-              f"Read from the hospitals' own job sites.{more}", "", *near, *local_dates(code, s["name"]), note, "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
+              f"Read from the hospitals' own job sites.{more}", "", *local_licenses, *near, *local_dates(code, s["name"]), note, "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
     for key, some in big:
         name = some[0]["employer"]
         n = len(some)
@@ -469,6 +506,7 @@ def main():
         "source": "NursingJobs.Now (https://nursingjobs.now)", "license": "CC BY 4.0", "updated": read, "note": note,
         "jobs": [{"hospital": j["employer"], "title": j["title"], "places": j["places"], "states": j["states"], "pay_per_hour": j["pay"], "specialty": (j.get("specialty") or {}).get("name"), "units": [units[u]["name"] for u in j.get("units") or [] if u in units],
                   "start": j["start"]["label"] if j.get("start") else None, "apply_by": apply_by.get(j["url"]),
+                  **({"licensure": j["licensure"]} if j.get("licensure") else {}),
                   **({k: j["student"][k] for k in ("who_can_apply", "class_years", "runs")} if j.get("student") else {}), "posted_on": j["posted"], "url": link(j["url"])} for j in jobs],
     }, indent=1, ensure_ascii=False) + "\n"
     pages = f"https://{OWNER}.github.io/{me['repo']}/"
@@ -480,7 +518,7 @@ def main():
         with open(full, "w") as f:
             f.write(body)
     # An employer or a start that no longer has enough jobs has no page: an old one would show closed jobs as open.
-    for folder in ("states", "employers", "starts", "specialties", "cities", "class-year"):
+    for folder in ("states", "employers", "starts", "specialties", "cities", "class-year", "licensure"):
         full = os.path.join(ROOT, folder)
         for name in os.listdir(full) if os.path.isdir(full) else []:
             if name.endswith(".md") and f"{folder}/{name}" not in written:

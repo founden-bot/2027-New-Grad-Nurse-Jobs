@@ -1,23 +1,23 @@
 ---
 title: "New Grad Ortho Nurse Jobs and Residencies (2027)"
-description: "43 open new grad nurse jobs and nurse residencies for a new Ortho nurse, at Advocate Health, Cleveland Clinic, Beth Israel Lahey Health and others. Updated every day."
+description: "42 open new grad nurse jobs and nurse residencies for a new Ortho nurse, at Cleveland Clinic, Advocate Health, Beth Israel Lahey Health and others. Updated every day."
 ---
 
 # New Grad Ortho Nurse Jobs and Residencies (2027)
 
-**43 open at 26 employers in 18 states, newest first. Updated Dec 29, 2026.**
+**42 open at 27 employers in 18 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Ortho nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/orthopedics?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 26 employers side by side, with their pay, start dates and states.
+**[New grad Ortho nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/orthopedics?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 27 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Johns Hopkins Medicine | [New Grad RN - Ortho-Neuro - Bethesda, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-ortho-neuro-bethesda-md?utm_source=github&utm_medium=new-grad-nurse-list) | Bethesda, MD |  |  | Dec 28 |
+| Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Ortho/surgical](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-ortho-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 29 |
 | Cleveland Clinic | [New Grad RN Resident - Orthopedics](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 26 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - D4 Orthopedics - FT Nights](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-d4-orthopedics-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Dec 23 |
 | Johns Hopkins Medicine | [New Grad - Registered Nurse I - Ortho Trauma General Surgery Unit - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-registered-nurse-i-ortho-trauma-general-surgery-unit-baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Dec 23 |
@@ -54,7 +54,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Advocate Health | [New Graduate Nurse Medical Surgical Orthopedics](https://nursingjobs.now/jobs/advocate-health/new-graduate-nurse-medical-surgical-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | Cudahy, WI | $38.20 to $57.30/hr |  | Oct 6 |
 | Penn State Health | [Graduate Nurse - 4 Acute Care Orthopedics and Neurosciences](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-4-acute-care-orthopedics-and-neurosciences?utm_source=github&utm_medium=new-grad-nurse-list) | Hershey, PA |  |  | Sep 28 |
 | GBMC HealthCare | [Unit 58 Post-Surgery Ortho/Neurosurgery & ENT New Graduate Registered Nurse 1, 7AM-7:30PM](https://nursingjobs.now/jobs/gbmc-healthcare/unit-58-post-surgery-ortho-neurosurgery-ent-new-graduate-registered-nurse-1-7am-7-30pm?utm_source=github&utm_medium=new-grad-nurse-list) | GBMC Hospital | $32.18 to $49.46/hr |  | Sep 18 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / 5M- Ortho Trauma](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-5m-ortho-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
 | Advocate Health | [Registered Nurse (RN): New Grad RN Ortho Joint Surgical](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-new-grad-rn-ortho-joint-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr |  | Aug 3 |
 | Halifax Health | [RN Resident- Orthopedics](https://nursingjobs.now/jobs/halifax-health/rn-resident-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | France Tower |  |  | Jul 27 |
 | Advocate Health | [New Graduate Registered Nurse (RN)- Ortho Trauma](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-ortho-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | May 12 |

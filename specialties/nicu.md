@@ -1,17 +1,17 @@
 ---
 title: "New Grad NICU Nurse Jobs and Residencies (2027)"
-description: "6 open new grad nurse jobs and nurse residencies for a new NICU nurse, at Adventist Health, Duke Health, East Tennessee Children's Hospital and others. Updated every day."
+description: "5 open new grad nurse jobs and nurse residencies for a new NICU nurse, at Duke Health, East Tennessee Children's Hospital, Hartford HealthCare and others. Updated every day."
 ---
 
 # New Grad NICU Nurse Jobs and Residencies (2027)
 
-**6 open at 6 employers in 6 states, newest first. Updated Dec 29, 2026.**
+**5 open at 5 employers in 5 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad NICU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/nicu?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 6 employers side by side, with their pay, start dates and states.
+**[New grad NICU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/nicu?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 5 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [NICU nurse pay, state by state](https://nursingjobs.now/salaries/nicu-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -20,7 +20,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Duke Health | [Registered Nurse (New Grad) - Transitional NICU](https://nursingjobs.now/jobs/duke-health/registered-nurse-new-grad-transitional-nicu?utm_source=github&utm_medium=new-grad-nurse-list) | Durham, NC |  |  | Dec 28 |
-| Adventist Health | [RN Resident, NICU, Full Time, Night](https://nursingjobs.now/jobs/adventist-health/rn-resident-nicu-full-time-night?utm_source=github&utm_medium=new-grad-nurse-list) | San Luis Obispo, CA | $52.17 to $83.56/hr |  | Dec 22 |
 | Hartford HealthCare | [Registered Nurse Resident Acute (RN, GN) - Neonatal Intensive Care Unit](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-resident-acute-rn-gn-neonatal-intensive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | New Britain, CT |  |  | Dec 8 |
 | East Tennessee Children's Hospital | [June 2027 Nurse Residency, Neonatal Intensive Care Unit (NICU)](https://nursingjobs.now/jobs/east-tennessee-childrens-hospital/june-2027-nurse-residency-neonatal-intensive-care-unit-nicu?utm_source=github&utm_medium=new-grad-nurse-list) | Knoxville, TN |  |  | Dec 8 |
 | St. Luke's University Health Network | [Graduate Nurse and Registered Nurse NICU Internship - Full Time Nights - Summer 2027 Cohort](https://nursingjobs.now/jobs/st-lukes-university-health-network/graduate-nurse-and-registered-nurse-nicu-internship-full-time-nights-summer-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Allentown, PA - 1736 Hamilton St; Sellersville, PA - 700 Lawn Ave; Quakertown, PA - 3000 John Fries Highway; Easton, PA - 1872 St Lukes Blvd |  |  | Dec 1 |

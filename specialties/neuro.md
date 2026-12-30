@@ -1,24 +1,25 @@
 ---
 title: "New Grad Neuro Nurse Jobs and Residencies (2027)"
-description: "80 open new grad nurse jobs and nurse residencies for a new Neuro nurse, at Mercy, Cleveland Clinic, Allegheny Health Network and others. Updated every day."
+description: "78 open new grad nurse jobs and nurse residencies for a new Neuro nurse, at Mercy, Cleveland Clinic, Allegheny Health Network and others. Updated every day."
 ---
 
 # New Grad Neuro Nurse Jobs and Residencies (2027)
 
-**80 open at 32 employers in 23 states, newest first. Updated Dec 29, 2026.**
+**78 open at 31 employers in 22 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Neuro nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/neuro?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 32 employers side by side, with their pay, start dates and states.
+**[New grad Neuro nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/neuro?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 31 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mass General Brigham | [Graduate Nurse TPP - Neurology Unit - MGH](https://nursingjobs.now/jobs/mass-general-brigham/graduate-nurse-tpp-neurology-unit-mgh?utm_source=github&utm_medium=new-grad-nurse-list) | 45 Fruit Street Boston (Lunder Building) | $41.72 to $108.29/hr |  | Dec 29 |
+| Hartford HealthCare | [Registered Nurse (RN, GN) - Neuro Surgical](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-neuro-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Dec 29 |
 | Mercy | [Registered Nurse- Oncology Neuro- Nights- Full-Time (New Grads Welcome To Apply)](https://nursingjobs.now/jobs/mercy/registered-nurse-oncology-neuro-nights-full-time-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Dec 28 |
-| Johns Hopkins Medicine | [New Grad RN - Ortho-Neuro - Bethesda, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-ortho-neuro-bethesda-md?utm_source=github&utm_medium=new-grad-nurse-list) | Bethesda, MD |  |  | Dec 28 |
 | Cleveland Clinic | [New Grad RN Resident – Stroke/Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-stroke-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Warrensville Hts, OH |  |  | Dec 28 |
 | Cleveland Clinic | [New Grad RN Resident – Neuro Med/Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 28 |
 | Banner Health | [Registered Nurse RN New Grad Neuro Progressive Care PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-neuro-progressive-care-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) |  |  | Dec 28 |
@@ -61,7 +62,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Beth Israel Lahey Health | [Nurse Resident, 6 West, Medical Surgical Neurology, 36 hours, Day/Night Rotation](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-6-west-medical-surgical-neurology-36-hours-day-night-rotation?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Nov 18 |
 | Orlando Health | [Nurse Resident, Neuro Step Down-Orlando Regional Medical Center](https://nursingjobs.now/jobs/orlando-health/nurse-resident-neuro-step-down-orlando-regional-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 17 |
 | Hartford HealthCare | [Graduate Nurse (GN) - Telemetry/Stroke](https://nursingjobs.now/jobs/hartford-healthcare/graduate-nurse-gn-telemetry-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Meriden, CT |  |  | Nov 13 |
-| Hartford HealthCare | [Registered Nurse (RN, GN) - Neuro Surgical](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-neuro-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Nov 12 |
 | Allegheny Health Network | [Graduate Nurse 9C Neuro Trauma Telemetry, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-9c-neuro-trauma-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Kaweah Health | [Registered Nurse- M/S Ortho Neuro: Various Shifts, Sign on Bonus up to $10K and Relocation Assistance Available. New Grads Welcome to Apply!](https://nursingjobs.now/jobs/kaweah-health/registered-nurse-m-s-ortho-neuro-various-shifts-sign-on-bonus-up-to-10k-and-relocation?utm_source=github&utm_medium=new-grad-nurse-list) | Visalia, California | $48.30 to $72.45/hr |  | Nov 10 |
 | Allegheny Health Network | [RN - Advanced Medical & Neuro (NEW GRADS) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-advanced-medical-neuro-new-grads-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
@@ -88,8 +88,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Mercy | [Nursing Opportunities - GN/LPN/RN 6C - Medical Neurology](https://nursingjobs.now/jobs/mercy/nursing-opportunities-gn-lpn-rn-6c-medical-neurology?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Sep 22 |
 | Mercy | [RN or Graduate Nurse Resident - Neuro (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-neuro-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Sep 18 |
 | GBMC HealthCare | [Unit 58 Post-Surgery Ortho/Neurosurgery & ENT New Graduate Registered Nurse 1, 7AM-7:30PM](https://nursingjobs.now/jobs/gbmc-healthcare/unit-58-post-surgery-ortho-neurosurgery-ent-new-graduate-registered-nurse-1-7am-7-30pm?utm_source=github&utm_medium=new-grad-nurse-list) | GBMC Hospital | $32.18 to $49.46/hr |  | Sep 18 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / 5E- Neuro Stroke](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-5e-neuro-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
-| Advocate Health | [New Graduate Registered Nurse (RN) / 4E- Neuro Trauma](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-4e-neuro-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA | $38.20 to $57.30/hr |  | Aug 29 |
 | Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY-LGH B51 Neuro Intermediate Unit-FT/7p-7a](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-b51-neuro-intermediate-unit-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Aug 26 |
 | University of Maryland Medical System | [Registered Nurse (RN) New Graduate, Neuro ICU, Day](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-neuro-icu-day?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Aug 17 |
 | Penn State Health | [Graduate Nurse Neuro/Trauma - Med Surg 7 East](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-neuro-trauma-med-surg-7-east?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Jul 31 |

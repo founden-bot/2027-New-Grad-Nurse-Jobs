@@ -1,21 +1,20 @@
 ---
 title: "UPMC: new grad nurse jobs and nurse residencies (2027)"
-description: "69 open new grad nurse jobs and nurse residencies at UPMC. Updated every day."
+description: "67 open new grad nurse jobs and nurse residencies at UPMC. Updated every day."
 ---
 
 # UPMC: new grad nurse jobs and nurse residencies (2027)
 
-**69 open, newest first. Updated Dec 29, 2026.**
+**67 open, newest first. Updated Dec 30, 2026.**
 
 Read from its own job site. [UPMC on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/upmc?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| UPMC | [Professional Staff Nurse - GN AG7/Resource Pool - Harrisburg](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-gn-ag7-resource-pool-harrisburg?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisburg, PA | $41 to $53.28/hr |  | Dec 15 |
 | UPMC | [Graduate Nurse, Winter 2026- UPMC Harrisburg](https://nursingjobs.now/jobs/upmc/graduate-nurse-winter-2026-upmc-harrisburg?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisburg, PA | $41 to $53.28/hr |  | Dec 11 |
 | UPMC | [Graduate Nurse Spring/Summer 2027 Grads- UPMC Harrisburg](https://nursingjobs.now/jobs/upmc/graduate-nurse-spring-summer-2027-grads-upmc-harrisburg?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisburg, PA | $41 to $53.28/hr |  | Dec 11 |
 | UPMC | [Graduate Nurse - Stepdown Unit](https://nursingjobs.now/jobs/upmc/graduate-nurse-stepdown-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA | $39.50 to $46.39/hr |  | Nov 13 |
@@ -64,7 +63,6 @@ Read from its own job site. [UPMC on NursingJobs.Now](https://nursingjobs.now/nu
 | UPMC | [Graduate Nurse: UPMC Wellsboro Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-wellsboro-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Wellsboro, PA | $41 to $53.28/hr |  | Aug 2 |
 | UPMC | [Graduate Nurse: UPMC Wellsboro Fall/Winter 2026](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-wellsboro-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Wellsboro, PA | $41 to $53.28/hr |  | Aug 2 |
 | UPMC | [Graduate Nurse: UPMC Cole Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-cole-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Coudersport, PA |  |  | Aug 2 |
-| UPMC | [Graduate Nurse: UPMC Cole Fall/Winter 2026](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-cole-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Coudersport, PA |  |  | Aug 2 |
 | UPMC | [Graduate Nurse UPMC Passavant](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-passavant?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA | $39.50 to $46.39/hr |  | Jun 1 |
 | UPMC | [Graduate Nurse Rotational Program: UPMC Hamot – Med/Surg Track Spring 2027 Grads](https://nursingjobs.now/jobs/upmc/graduate-nurse-rotational-program-upmc-hamot-med-surg-track-spring-2027-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Erie, PA | $39.50 to $46.39/hr |  | May 31 |
 | UPMC | [Graduate Nurse Rotational Program: UPMC Altoona – Med/Surg/Stepdown Track (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-rotational-program-upmc-altoona-med-surg-stepdown-track-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | May 31 |

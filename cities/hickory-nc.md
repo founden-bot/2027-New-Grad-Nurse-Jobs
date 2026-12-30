@@ -1,20 +1,21 @@
 ---
 title: "New grad nurse jobs and residencies in Hickory, NC (2027)"
-description: "8 open new grad nurse jobs and nurse residencies in Hickory, North Carolina, at LifePoint Health, BAYADA Home Health Care, Catawba Valley Health System. Updated every day."
+description: "9 open new grad nurse jobs and nurse residencies in Hickory, North Carolina, at LifePoint Health, BAYADA Home Health Care, Catawba Valley Health System. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Hickory, NC (2027)
 
-**8 open at 3 employers, newest first. Updated Dec 29, 2026.**
+**9 open at 3 employers, newest first. Updated Dec 30, 2026.**
 
 **[New grad RN jobs and nurse residencies in the Hickory, NC area](https://nursingjobs.now/nurse-residency-programs/in/hickory-nc?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 4 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of North Carolina](../states/north-carolina.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| LifePoint Health | [Registered Nurse (RN) New Graduate MICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-graduate-micu?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  |  | Dec 29 |
 | LifePoint Health | [Registered Nurse (RN) New Grad Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-grad-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  |  | Dec 21 |
 | LifePoint Health | [Registered Nurse (RN) New Graduate Neuro Science](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-graduate-neuro-science?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  |  | Dec 9 |
 | LifePoint Health | [Registered Nurse (RN) New Grad Medical Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-grad-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  |  | Dec 7 |
