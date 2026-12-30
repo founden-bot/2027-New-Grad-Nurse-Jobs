@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Florida (2027)"
-description: "86 open new grad nurse jobs and nurse residencies in Florida, at Orlando Health, Halifax Health, AdventHealth and others. Updated every day."
+description: "87 open new grad nurse jobs and nurse residencies in Florida, at Orlando Health, Halifax Health, AdventHealth and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Florida (2027)
 
-**86 open at 16 employers, newest first. Updated Dec 29, 2026.**
+**87 open at 15 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/florida?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -17,6 +17,9 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Empath Health | [Nurse Resident](https://nursingjobs.now/jobs/empath-health/nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Sarasota, FL |  |  | Dec 28 |
+| Empath Health | [New Grad Nurse (RN)-Hospice Residency Program](https://nursingjobs.now/jobs/empath-health/new-grad-nurse-rn-hospice-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Bradenton, FL |  |  | Dec 28 |
+| Ascension | [New Grad Registered Nurse Oncology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, FL | $35.97 to $50.77/hr |  | Dec 28 |
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg &Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH and 1 more place |  |  | Dec 24 |
 | Ascension | [New Grad Registered Nurse Bariatrics](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-bariatrics?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, FL | $35.97 to $50.77/hr |  | Dec 24 |
 | Cleveland Clinic | [New Grad RN Resident - Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 22 |
@@ -29,7 +32,6 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 | Baptist Health South Florida | [New Graduate RNs Residency](https://nursingjobs.now/jobs/baptist-health-south-florida/new-graduate-rns-residency?utm_source=github&utm_medium=new-grad-nurse-list) | South Florida, FL | $34.37 to $43.49/hr |  | Dec 20 |
 | Moffitt Cancer Center | [NURSE RESIDENT RN I SPECIALTY- 2N ICU Night Shift](https://nursingjobs.now/jobs/moffitt-cancer-center/nurse-resident-rn-i-specialty-2n-icu-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Magnolia Hospital | $40.27 to $60.40/hr |  | Dec 18 |
 | Orlando Health | [Nurse Resident, Acute Care](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | OCOEE, FL |  |  | Dec 17 |
-| Empath Health | [Nurse Resident](https://nursingjobs.now/jobs/empath-health/nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Sarasota, FL |  |  | Dec 17 |
 | Baptist Health South Florida | [Registered Nurse, Transitional Critical Care RN Residency for Experienced RNs](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-transitional-critical-care-rn-residency-for-experienced-rns?utm_source=github&utm_medium=new-grad-nurse-list) | South Florida, FL | $39.65 to $51.15/hr |  | Dec 17 |
 | Orlando Health | [Nurse Resident, Trauma Step Down (Nights)](https://nursingjobs.now/jobs/orlando-health/nurse-resident-trauma-step-down-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 16 |
 | Orlando Health | [Nurse Resident, Acute Care - Trauma Med/Surg - Nights - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-trauma-med-surg-nights-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Dec 16 |
@@ -40,7 +42,6 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 | Orlando Health | [Nurse Resident, Full-Time/Nightshift (Vascular Step-Down)](https://nursingjobs.now/jobs/orlando-health/nurse-resident-full-time-nightshift-vascular-step-down?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 14 |
 | Orlando Health | [Nurse Resident, Full-Time/Nightshift (Cardiac PCU)](https://nursingjobs.now/jobs/orlando-health/nurse-resident-full-time-nightshift-cardiac-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 14 |
 | Orlando Health | [Nurse Resident - Surgical PCU - ORMC - Night Shift](https://nursingjobs.now/jobs/orlando-health/nurse-resident-surgical-pcu-ormc-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 14 |
-| United Surgical Partners International | [Registered Nurse New Grad - Tampa, FL](https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-tampa-fl?utm_source=github&utm_medium=new-grad-nurse-list) | Tampa, FL |  |  | Dec 11 |
 | Orlando Health | [RN Nurse Resident - Progressive Care Unit / PCU (Nights)](https://nursingjobs.now/jobs/orlando-health/rn-nurse-resident-progressive-care-unit-pcu-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 11 |
 | Orlando Health | [RN Nurse Resident - Progressive Care Unit / PCU](https://nursingjobs.now/jobs/orlando-health/rn-nurse-resident-progressive-care-unit-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 11 |
 | Orlando Health | [Nurse Resident, Neuro Trauma](https://nursingjobs.now/jobs/orlando-health/nurse-resident-neuro-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 8 |

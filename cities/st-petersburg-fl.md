@@ -7,7 +7,7 @@ description: "6 open new grad nurse jobs and nurse residencies in St. Petersburg
 
 **6 open at 2 employers, newest first. Updated Dec 29, 2026.**
 
-**[New grad RN jobs and nurse residencies in the Tampa-St. Petersburg, FL area](https://nursingjobs.now/nurse-residency-programs/in/tampa-st-petersburg-fl?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 6 employers side by side, with their units, start dates and pay.
+**[New grad RN jobs and nurse residencies in the Tampa-St. Petersburg, FL area](https://nursingjobs.now/nurse-residency-programs/in/tampa-st-petersburg-fl?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 5 employers side by side, with their units, start dates and pay.
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 

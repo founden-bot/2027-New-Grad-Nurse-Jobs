@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Lynchburg, VA (2027)"
-description: "10 open new grad nurse jobs and nurse residencies in Lynchburg, Virginia, at Centra Health. Updated every day."
+description: "12 open new grad nurse jobs and nurse residencies in Lynchburg, Virginia, at Centra Health. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Lynchburg, VA (2027)
 
-**10 open at 1 employer, newest first. Updated Dec 29, 2026.**
+**12 open at 1 employer, newest first. Updated Dec 29, 2026.**
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
@@ -13,6 +13,8 @@ description: "10 open new grad nurse jobs and nurse residencies in Lynchburg, Vi
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Centra Health | [DECEMBER 2026 RN NEW GRAD-Specialty A-LGH (C24 Surgical Trauma ICU-PT/7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-specialty-a-lgh-c24-surgical-trauma-icu-pt-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 28 |
+| Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY-LGH C32 Cardiac Intermediate Unit-FT/7p-7a](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-c32-cardiac-intermediate-unit-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 28 |
 | Centra Health | [2026 DECEMBER RN NEW GRAD ONLY-LGH B41 Oncology-FT/7p-7a](https://nursingjobs.now/jobs/centra-health/2026-december-rn-new-grad-only-lgh-b41-oncology-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 16 |
 | Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY- (LGH D35 Diabetic Renal, FT, 7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-d35-diabetic-renal-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Nov 5 |
 | Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY (LGH B21 Orthopedics, FT, 7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-b21-orthopedics-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Nov 5 |

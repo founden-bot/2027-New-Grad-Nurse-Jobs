@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies starting March 2027"
-description: "10 open new grad nurse jobs and nurse residencies whose title names March 2027, at Mary Washington Healthcare, Boston Children's Hospital, Kootenai Health and others. Updated every day."
+description: "12 open new grad nurse jobs and nurse residencies whose title names March 2027, at Mary Washington Healthcare, Boston Children's Hospital, Kootenai Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies starting March 2027
 
-**10 open at 6 employers, newest first. Updated Dec 29, 2026.**
+**12 open at 6 employers, newest first. Updated Dec 29, 2026.**
 
 **[March 2027 nurse residency programs, hospital by hospital](https://nursingjobs.now/nurse-residency-programs/cohort/march-2027?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now, with units, pay and states.
 
@@ -17,6 +17,8 @@ Only jobs whose title names this start are here. Many postings leave the date ou
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mary Washington Healthcare | [2027 New Grad-RN-SICU-1st Cohort-Through March 2027 grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-sicu-1st-cohort-through-march-2027-grads-able-to-start-by-june-30th?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $41.37 to $53.73/hr |  | Dec 28 |
+| Mary Washington Healthcare | [2027 New Grad-RN-Critical Care and Step Downs- MW and Stafford-1st Cohort-through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-critical-care-and-step-downs-mw-and-stafford-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg; Stafford | $39.40 to $51.17/hr |  | Dec 28 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Snowden/Behavioral Health-1st Cohort-Through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-snowden-behavioral-health-1st-cohort-through-march-2027-grads-able-to?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $39.40 to $51.17/hr |  | Dec 22 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Orthopedics-5W-1st Cohort-through March 2027 grads able to start by June 30th)](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-orthopedics-5w-1st-cohort-through-march-2027-grads-able-to-start-by-june?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $39.40 to $51.17/hr |  | Dec 22 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Observation-1st Cohort-Through March 2027 Grads-Able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-observation-1st-cohort-through-march-2027-grads-able-to-start-by-june?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $39.40 to $51.17/hr |  | Dec 22 |

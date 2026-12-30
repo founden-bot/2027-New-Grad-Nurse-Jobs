@@ -17,9 +17,9 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Cleveland Clinic | [RN New Grad – Advanced Renal Medical Unit](https://nursingjobs.now/jobs/cleveland-clinic/rn-new-grad-advanced-renal-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 28 |
 | Cleveland Clinic | [New Grad RN Resident - Medical Renal and Urology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-medical-renal-and-urology?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 22 |
 | Ascension | [New Grad Registered Nurse Residency Renal](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-renal?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Dec 22 |
-| Cleveland Clinic | [RN New Grad – Advanced Renal Medical Unit](https://nursingjobs.now/jobs/cleveland-clinic/rn-new-grad-advanced-renal-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 21 |
 | Cleveland Clinic | [New Grad RN Resident - Dialysis](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-dialysis?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 18 |
 | Cleveland Clinic | [New Grad RN Resident - Acute Cardiology and Nephrology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-acute-cardiology-and-nephrology?utm_source=github&utm_medium=new-grad-nurse-list) | Akron, OH |  |  | Dec 16 |
 | Kaweah Health | [Registered Nurse- M/S Renal 4N: Full Time Night and Day Shifts, Sign on Bonus up to $10k and Relocation Assistance Available. New Grad Nurses Welcome to Apply!](https://nursingjobs.now/jobs/kaweah-health/registered-nurse-m-s-renal-4n-full-time-night-and-day-shifts-sign-on-bonus-up-to-10k-and?utm_source=github&utm_medium=new-grad-nurse-list) | Visalia, California | $48.30 to $72.45/hr |  | Dec 10 |

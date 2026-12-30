@@ -1,11 +1,11 @@
 ---
 title: "New Grad ER Nurse Jobs and Residencies (2027)"
-description: "51 open new grad nurse jobs and nurse residencies for a new ER nurse, at Advocate Health, Inova, MUSC Health and others. Updated every day."
+description: "49 open new grad nurse jobs and nurse residencies for a new ER nurse, at Advocate Health, Inova, MUSC Health and others. Updated every day."
 ---
 
 # New Grad ER Nurse Jobs and Residencies (2027)
 
-**51 open at 35 employers in 18 states, newest first. Updated Dec 29, 2026.**
+**49 open at 35 employers in 18 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
@@ -19,16 +19,14 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Allegheny Health Network | [Graduate Nurse Emergency, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-emergency-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 25 |
 | University Hospitals | [Registered Nurse (RN) ED (New Grad)](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-ed-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Beachwood, OH and 3 more places |  |  | Dec 23 |
-| Cleveland Clinic | [New Grad RN Resident - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH and 1 more place |  |  | Dec 23 |
+| Cleveland Clinic | [New Grad RN Resident - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 23 |
 | Mary Washington Healthcare | [2027 New Grad-RN-MW Emergency Dept-1st Cohort-Through March 2027 Grads-Able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-mw-emergency-dept-1st-cohort-through-march-2027-grads-able-to-start-by?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $41.37 to $53.73/hr |  | Dec 22 |
 | Beth Israel Lahey Health | [Emergency Department - New Graduate Registered Nurse - Full-Time (Nights)](https://nursingjobs.now/jobs/beth-israel-lahey-health/emergency-department-new-graduate-registered-nurse-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Beverly, MA | $37 to $84.71/hr |  | Dec 22 |
 | UVA Health | [Registered Nurse Residency Emergency Services](https://nursingjobs.now/jobs/uva-health/registered-nurse-residency-emergency-services?utm_source=github&utm_medium=new-grad-nurse-list) | Manassas, VA |  |  | Dec 21 |
 | Rochester Regional Health | [New Graduate Nurse: RGH Adult ED Fellowship - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/new-graduate-nurse-rgh-adult-ed-fellowship-rochester-ny?utm_source=github&utm_medium=new-grad-nurse-list) | Rochester, NY |  |  | Dec 21 |
 | Mercy | [New Graduate Nurse - Emergency Department (Nights)](https://nursingjobs.now/jobs/mercy/new-graduate-nurse-emergency-department-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Dec 21 |
 | Kaiser Permanente | [Emergency Department RN Fellowship (Full-Time)](https://nursingjobs.now/jobs/kaiser-permanente/emergency-department-rn-fellowship-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Hillsboro, OR | $56.74 to $84.16/hr |  | Dec 21 |
-| Adventist Health | [RN Resident, ED, Full-Time, Night](https://nursingjobs.now/jobs/adventist-health/rn-resident-ed-full-time-night?utm_source=github&utm_medium=new-grad-nurse-list) | Templeton, CA | $52.17 to $83.56/hr |  | Dec 21 |
 | OhioHealth | [Critical Care/ED Nurse Residency - Marion General/Hardin Memorial](https://nursingjobs.now/jobs/ohiohealth/critical-care-ed-nurse-residency-marion-general-hardin-memorial?utm_source=github&utm_medium=new-grad-nurse-list) | MARION GENERAL HOSPITAL | $34.68 to $43.81/hr |  | Dec 18 |
 | OhioHealth | [Critical Care/ED Nurse Residency - Mansfield/Shelby](https://nursingjobs.now/jobs/ohiohealth/critical-care-ed-nurse-residency-mansfield-shelby?utm_source=github&utm_medium=new-grad-nurse-list) | MANSFIELD HOSPITAL | $34.68 to $43.81/hr |  | Dec 18 |
 | OhioHealth | [Critical Care/ED Nurse Residency - Columbus/Central Ohio](https://nursingjobs.now/jobs/ohiohealth/critical-care-ed-nurse-residency-columbus-central-ohio?utm_source=github&utm_medium=new-grad-nurse-list) | RIVERSIDE METHODIST HOSPITAL | $34.68 to $43.81/hr |  | Dec 18 |

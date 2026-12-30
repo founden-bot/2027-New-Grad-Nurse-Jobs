@@ -15,7 +15,7 @@ description: "5 open new grad nurse jobs and nurse residencies in Akron, Ohio, a
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Cleveland Clinic | [New Grad RN Resident - Med Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 5 more places |  |  | Dec 21 |
+| Cleveland Clinic | [New Grad RN Resident - Med Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 5 more places |  |  | Dec 28 |
 | Cleveland Clinic | [New Grad RN Resident - Acute Cardiology and Nephrology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-acute-cardiology-and-nephrology?utm_source=github&utm_medium=new-grad-nurse-list) | Akron, OH |  |  | Dec 16 |
 | Cleveland Clinic | [New Grad RN – Acute Care Neurology and Cardiac Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-acute-care-neurology-and-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Akron, OH |  |  | Dec 15 |
 | Cleveland Clinic | [New Grad RN – Acute Care Cardiology and Cardiothoracic Surgery 7p-7:30a](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-acute-care-cardiology-and-cardiothoracic-surgery-7p-7-30a?utm_source=github&utm_medium=new-grad-nurse-list) | Akron, OH |  |  | Dec 4 |

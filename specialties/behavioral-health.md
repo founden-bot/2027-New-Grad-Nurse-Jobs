@@ -5,7 +5,7 @@ description: "35 open new grad nurse jobs and nurse residencies for a new Psych 
 
 # New Grad Psych and Behavioral Health Nurse Jobs and Residencies (2027)
 
-**35 open at 22 employers in 15 states, newest first. Updated Dec 29, 2026.**
+**35 open at 22 employers in 14 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
@@ -19,7 +19,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| University of Maryland Medical System | [Clinical Nurse I (New Grad) - Adult Psych, Days](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-i-new-grad-adult-psych-days?utm_source=github&utm_medium=new-grad-nurse-list) | Towson, MD | $37.75 to $52/hr |  | Dec 24 |
+| Cincinnati Children's Hospital Medical Center | [Registered Nurse (RN), Adolescent Psychiatry - NEW GRADS WELCOME!](https://nursingjobs.now/jobs/cincinnati-childrens/registered-nurse-rn-adolescent-psychiatry-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Cincinnati, OH | $37 to $42.60/hr |  | Dec 28 |
 | SSM Health | [Graduate Nurse - Behavioral Health](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO |  |  | Dec 23 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Snowden/Behavioral Health-1st Cohort-Through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-snowden-behavioral-health-1st-cohort-through-march-2027-grads-able-to?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $39.40 to $51.17/hr |  | Dec 22 |
 | Memorial Healthcare System (South Florida) | [RN Fellowship Spring Cohort - Behavioral Health - Full Time - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-fellowship-spring-cohort-behavioral-health-full-time-mrh?utm_source=github&utm_medium=new-grad-nurse-list) | Memorial Regional Hospital |  |  | Dec 21 |

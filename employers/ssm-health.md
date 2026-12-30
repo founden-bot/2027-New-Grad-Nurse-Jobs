@@ -15,13 +15,13 @@ Read from its own job site. [SSM Health on NursingJobs.Now](https://nursingjobs.
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| SSM Health | [Graduate Nurse - Registered Nurse - Post-Licensure](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI and 1 more place |  |  | Dec 28 |
 | SSM Health | [Graduate Nurse Opportunities](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO and 4 more places | $34.41 to $55.06/hr |  | Dec 24 |
 | SSM Health | [Graduate Nurse - Stepdown](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO and 1 more place |  |  | Dec 23 |
 | SSM Health | [Graduate Nurse - Neurology](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-neurology?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO |  |  | Dec 23 |
 | SSM Health | [Graduate Nurse - Medical Surgical](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO and 2 more places |  |  | Dec 23 |
 | SSM Health | [Graduate Nurse - Behavioral Health](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO |  |  | Dec 23 |
 | SSM Health | [Graduate Nurse - Registered Nurse (RN)](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Midwest City, OK and 1 more place |  |  | Dec 21 |
-| SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI and 1 more place |  |  | Dec 18 |
 | SSM Health | [Graduate Nurse - Registered Nurse](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Baraboo, WI and 2 more places |  |  | Dec 13 |
 | SSM Health | [Graduate Nurse - Telemetry](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  |  | Dec 11 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Cardiovascular Care Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-cardiovascular-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI |  |  | Dec 7 |

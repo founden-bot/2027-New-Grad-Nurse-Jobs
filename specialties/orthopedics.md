@@ -1,11 +1,11 @@
 ---
 title: "New Grad Ortho Nurse Jobs and Residencies (2027)"
-description: "42 open new grad nurse jobs and nurse residencies for a new Ortho nurse, at Advocate Health, Cleveland Clinic, Beth Israel Lahey Health and others. Updated every day."
+description: "43 open new grad nurse jobs and nurse residencies for a new Ortho nurse, at Advocate Health, Cleveland Clinic, Beth Israel Lahey Health and others. Updated every day."
 ---
 
 # New Grad Ortho Nurse Jobs and Residencies (2027)
 
-**42 open at 26 employers in 18 states, newest first. Updated Dec 29, 2026.**
+**43 open at 26 employers in 18 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
@@ -17,6 +17,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Johns Hopkins Medicine | [New Grad RN - Ortho-Neuro - Bethesda, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-ortho-neuro-bethesda-md?utm_source=github&utm_medium=new-grad-nurse-list) | Bethesda, MD |  |  | Dec 28 |
 | Cleveland Clinic | [New Grad RN Resident - Orthopedics](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 26 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - D4 Orthopedics - FT Nights](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-d4-orthopedics-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Dec 23 |
 | Johns Hopkins Medicine | [New Grad - Registered Nurse I - Ortho Trauma General Surgery Unit - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-registered-nurse-i-ortho-trauma-general-surgery-unit-baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Dec 23 |

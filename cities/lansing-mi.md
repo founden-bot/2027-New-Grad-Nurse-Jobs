@@ -13,6 +13,6 @@ description: "3 open new grad nurse jobs and nurse residencies in Lansing, Michi
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Fresenius Medical Care | [New Graduate Nurse- RN - Lansing, MI](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-lansing-mi?utm_source=github&utm_medium=new-grad-nurse-list) | Lansing, MI |  |  | Dec 16 |
+| Fresenius Medical Care | [New Graduate Nurse- RN - Lansing, MI](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-lansing-mi?utm_source=github&utm_medium=new-grad-nurse-list) | Lansing, MI |  |  | Dec 28 |
 | University of Michigan Health-Sparrow | [Nurse Residency - Emergency Department](https://nursingjobs.now/jobs/university-of-michigan-health-sparrow/nurse-residency-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Lansing, MI |  |  | Sep 30 |
 | University of Michigan Health-Sparrow | [New Graduate RN for Med Surg and Stepdown](https://nursingjobs.now/jobs/university-of-michigan-health-sparrow/new-graduate-rn-for-med-surg-and-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Lansing, MI |  |  | Feb 25, 2026 |

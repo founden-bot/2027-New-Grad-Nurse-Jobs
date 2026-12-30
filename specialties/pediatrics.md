@@ -1,15 +1,15 @@
 ---
 title: "New Grad Pediatric Nurse Jobs and Residencies (2027)"
-description: "31 open new grad nurse jobs and nurse residencies for a new Pediatric nurse, at Pediatric Home Service, Care Options for Kids, MUSC Health and others. Updated every day."
+description: "30 open new grad nurse jobs and nurse residencies for a new Pediatric nurse, at Pediatric Home Service, Care Options for Kids, MUSC Health and others. Updated every day."
 ---
 
 # New Grad Pediatric Nurse Jobs and Residencies (2027)
 
-**31 open at 16 employers in 14 states, newest first. Updated Dec 29, 2026.**
+**30 open at 15 employers in 13 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Pediatric nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/pediatrics?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 16 employers side by side, with their pay, start dates and states.
+**[New grad Pediatric nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/pediatrics?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 15 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
@@ -21,7 +21,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Pediatric Home Service | [New Grads / Pediatric Home Health RNs & LPNs near Wichita, KS](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-home-health-rns-lpns-near-wichita-ks?utm_source=github&utm_medium=new-grad-nurse-list) | Arkansas City, KS; Augusta, KS; Cheney, KS; Clay Center, KS; Derby, KS; Emporia, KS; Goddard, KS; Hutchinson, KS; Salina, KS; Wellington, KS; Wichita, KS |  |  | Dec 23 |
 | Pediatric Home Service | [New Grads / Pediatric Home Health RNs & LPNs near Western Kansas](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-home-health-rns-lpns-near-western-kansas?utm_source=github&utm_medium=new-grad-nurse-list) | Dodge City, KS; Garden City, KS; Kinsley, KS; Liberal, KS; Long Island, KS; Mcpherson, KS; Ulysses, KS |  |  | Dec 23 |
 | Star Pediatrics by Abound Health | [Pediatric Homecare Nurses – New Grads Welcome](https://nursingjobs.now/jobs/star-pediatrics-by-abound-health/pediatric-homecare-nurses-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | East Orange, NJ; Edison, NJ; Paramus, NJ; Union City, NJ; Wayne, NJ; Westfield, NJ | $33 to $45/hr |  | Dec 22 |
-| Adventist Health | [RN Resident, Pediatrics, Full Time, Night](https://nursingjobs.now/jobs/adventist-health/rn-resident-pediatrics-full-time-night?utm_source=github&utm_medium=new-grad-nurse-list) | San Luis Obispo, CA | $52.17 to $83.56/hr |  | Dec 22 |
 | Star Pediatrics by Abound Health | [New Grad - RN/LPN Pediatric Homecare](https://nursingjobs.now/jobs/star-pediatrics-by-abound-health/new-grad-rn-lpn-pediatric-homecare?utm_source=github&utm_medium=new-grad-nurse-list) | Howell, NJ; Lakewood, NJ | $33 to $45/hr |  | Dec 17 |
 | Pediatric Home Service | [New Graduate Pediatric RN/LPN / 1:1 Home Health / Western Nebraska](https://nursingjobs.now/jobs/pediatric-home-service/new-graduate-pediatric-rn-lpn-1-1-home-health-western-nebraska?utm_source=github&utm_medium=new-grad-nurse-list) | Omaha, NE |  |  | Dec 17 |
 | Pediatric Home Service | [New Graduate Pediatric RN/LPN / 1:1 Home Health / Minneapolis & Twin Cities](https://nursingjobs.now/jobs/pediatric-home-service/new-graduate-pediatric-rn-lpn-1-1-home-health-minneapolis-twin-cities?utm_source=github&utm_medium=new-grad-nurse-list) | Roseville, MN | $25 to $31/hr |  | Dec 17 |

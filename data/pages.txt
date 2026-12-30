@@ -115,6 +115,7 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/overland-park-ks.h
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/paducah-ky.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/paramus-nj.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/philadelphia-pa.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/phoenix-az.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/pinehurst-nc.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/pittsburgh-pa.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/plattsburgh-ny.html
@@ -127,6 +128,7 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/richland-wa.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/richmond-va.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/rochester-ny.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/san-antonio-tx.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/scottsdale-az.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/scranton-pa.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/sellersville-pa.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/seneca-pa.html
@@ -162,8 +164,8 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/winston-salem-nc.h
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/woodward-ok.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/worcester-ma.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/york-pa.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/cities/yuma-az.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/adventhealth.html
-https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/adventist-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/advocate-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/allegheny-health-network.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/ardent-health.html
@@ -182,7 +184,6 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/christus-health
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/cleveland-clinic.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/commonspirit-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/concord-hospital.html
-https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/corewell-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/coxhealth.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/dayton-childrens-hospital.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/denver-health.html
@@ -197,6 +198,7 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/geisinger.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/guthrie.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/halifax-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/hartford-healthcare.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/honorhealth.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/inova.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/integris-health.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/employers/intermountain-health.html
@@ -309,6 +311,7 @@ https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/south-carolina.htm
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/south-dakota.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/tennessee.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/texas.html
+https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/utah.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/vermont.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/virginia.html
 https://founden-bot.github.io/2027-New-Grad-Nurse-Jobs/states/washington.html

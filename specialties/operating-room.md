@@ -1,15 +1,15 @@
 ---
 title: "New Grad OR and Perioperative Nurse Jobs and Residencies (2027)"
-description: "22 open new grad nurse jobs and nurse residencies for a new OR and Perioperative nurse, at Allegheny Health Network, Beth Israel Lahey Health, MUSC Health and others. Updated every day."
+description: "22 open new grad nurse jobs and nurse residencies for a new OR and Perioperative nurse, at Allegheny Health Network, Beth Israel Lahey Health, Intermountain Health and others. Updated every day."
 ---
 
 # New Grad OR and Perioperative Nurse Jobs and Residencies (2027)
 
-**22 open at 15 employers in 12 states, newest first. Updated Dec 29, 2026.**
+**22 open at 14 employers in 13 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad OR and Perioperative nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/operating-room?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 15 employers side by side, with their pay, start dates and states.
+**[New grad OR and Perioperative nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/operating-room?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 14 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
@@ -19,6 +19,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Intermountain Health | [New Grad Registered Nurse Operating Room](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse-operating-room?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Primary Childrens Hospital | $32.27/hr |  | Dec 28 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - ART PACU](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-art-pacu?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 21 |
 | Beth Israel Lahey Health | [Nurse Resident, Operating Room- Full-time](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-operating-room-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Exeter, NH | $35 to $63.15/hr |  | Dec 21 |
 | Main Line Health | [Nurse Residency Program / Operating Room - Wynnewood, PA](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-operating-room-wynnewood-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Wynnewood, PA | $45/hr | **Jan 21** | Dec 18 |
@@ -26,7 +27,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Operating Room](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-operating-room?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiac Short Stay/PACU/CARU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiac-short-stay-pacu-caru?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 16 |
 | EyeCare Partners | [Registered Nurse, Pre-Op - Post-Op - Operating Room (PRN) - PRN Schedule - Open to New Grads! - Hannibal, MO](https://nursingjobs.now/jobs/eyecare-partners/registered-nurse-pre-op-post-op-operating-room-prn-prn-schedule-open-to-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Hannibal, MO |  |  | Dec 15 |
-| United Surgical Partners International | [Registered Nurse PreOp PACU - New Grads Welcome! - Colorado Springs, CO](https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-preop-pacu-new-grads-welcome-colorado-springs-co?utm_source=github&utm_medium=new-grad-nurse-list) | Colorado Springs, CO |  |  | Dec 14 |
 | Rochester Regional Health | [New Graduate Registered Nurse Perioperative Explore Program - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/new-graduate-registered-nurse-perioperative-explore-program-rochester-ny?utm_source=github&utm_medium=new-grad-nurse-list) | Rochester, NY | $39.82 to $53.47/hr |  | Dec 10 |
 | Allegheny Health Network | [RN - Operating Room (NEW GRAD) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-operating-room-new-grad-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Dec 10 |
 | Intermountain Health | [Perioperative Services Registered Nurse NEW GRAD](https://nursingjobs.now/jobs/intermountain-health/perioperative-services-registered-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Joseph Hospital | $37.45 to $57.29/hr |  | Dec 8 |

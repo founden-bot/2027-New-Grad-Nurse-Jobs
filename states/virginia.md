@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Virginia (2027)"
-description: "49 open new grad nurse jobs and nurse residencies in Virginia, at Centra Health, Sentara Health, Inova and others. Updated every day."
+description: "53 open new grad nurse jobs and nurse residencies in Virginia, at Centra Health, Sentara Health, Inova and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Virginia (2027)
 
-**49 open at 10 employers, newest first. Updated Dec 29, 2026.**
+**53 open at 10 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/virginia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -19,6 +19,10 @@ Before you sign: [what Virginia law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mary Washington Healthcare | [2027 New Grad-RN-SICU-1st Cohort-Through March 2027 grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-sicu-1st-cohort-through-march-2027-grads-able-to-start-by-june-30th?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $41.37 to $53.73/hr |  | Dec 28 |
+| Mary Washington Healthcare | [2027 New Grad-RN-Critical Care and Step Downs- MW and Stafford-1st Cohort-through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-critical-care-and-step-downs-mw-and-stafford-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg; Stafford | $39.40 to $51.17/hr |  | Dec 28 |
+| Centra Health | [DECEMBER 2026 RN NEW GRAD-Specialty A-LGH (C24 Surgical Trauma ICU-PT/7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-specialty-a-lgh-c24-surgical-trauma-icu-pt-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 28 |
+| Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY-LGH C32 Cardiac Intermediate Unit-FT/7p-7a](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-c32-cardiac-intermediate-unit-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 28 |
 | VCU Health | [New Graduate RN - Trauma Surgery/Progressive Care - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-rn-trauma-surgery-progressive-care-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr |  | Dec 22 |
 | UVA Health | [Registered Nurse Residency- Med/Surg](https://nursingjobs.now/jobs/uva-health/registered-nurse-residency-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Haymarket, VA |  |  | Dec 22 |
 | UVA Health | [Registered Nurse Residency- Clinical Decision Unit](https://nursingjobs.now/jobs/uva-health/registered-nurse-residency-clinical-decision-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Manassas, VA |  |  | Dec 22 |

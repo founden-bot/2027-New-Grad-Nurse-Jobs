@@ -1,15 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in Massachusetts (2027)"
-description: "41 open new grad nurse jobs and nurse residencies in Massachusetts, at Beth Israel Lahey Health, Vibra Healthcare, UMass Memorial Health and others. Updated every day."
+description: "39 open new grad nurse jobs and nurse residencies in Massachusetts, at Beth Israel Lahey Health, Vibra Healthcare, Baystate Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Massachusetts (2027)
 
-**41 open at 17 employers, newest first. Updated Dec 29, 2026.**
+**39 open at 17 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Massachusetts on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/massachusetts?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-**City by city, with the hospitals, units and pay side by side:** [Boston, MA](https://nursingjobs.now/nurse-residency-programs/in/boston-ma?utm_source=github&utm_medium=new-grad-nurse-list), [Worcester, MA](https://nursingjobs.now/nurse-residency-programs/in/worcester-ma?utm_source=github&utm_medium=new-grad-nurse-list), [Providence, RI](https://nursingjobs.now/nurse-residency-programs/in/providence-ri?utm_source=github&utm_medium=new-grad-nurse-list).
+**City by city, with the hospitals, units and pay side by side:** [Boston, MA](https://nursingjobs.now/nurse-residency-programs/in/boston-ma?utm_source=github&utm_medium=new-grad-nurse-list), [Providence, RI](https://nursingjobs.now/nurse-residency-programs/in/providence-ri?utm_source=github&utm_medium=new-grad-nurse-list), [Worcester, MA](https://nursingjobs.now/nurse-residency-programs/in/worcester-ma?utm_source=github&utm_medium=new-grad-nurse-list).
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
@@ -21,11 +21,9 @@ Read from the hospitals' own job sites. [Massachusetts on NursingJobs.Now](https
 | Beth Israel Lahey Health | [Nurse Resident, 6 Central, Medical Surgical Organ Transplant, 36 hours, Day/Night Rotation](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-6-central-medical-surgical-organ-transplant-36-hours-day-night-rotation?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Dec 21 |
 | Beth Israel Lahey Health | [Nurse Resident, 5W Cardiology, 24 Hours Rotating](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-5w-cardiology-24-hours-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Dec 21 |
 | Beth Israel Lahey Health | [Nurse Resident 7E Acute Surgical Specialties 36/hr rotating](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-7e-acute-surgical-specialties-36-hr-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Dec 21 |
-| UMass Memorial Health | [Graduate Nurse, Med Surg Unit, 36hr, Days](https://nursingjobs.now/jobs/umass-memorial-health/graduate-nurse-med-surg-unit-36hr-days?utm_source=github&utm_medium=new-grad-nurse-list) | Southbridge, MA | $37.10 to $66.80/hr |  | Dec 18 |
 | Beth Israel Lahey Health | [Nurse Resident- Rosenberg 6- Surgical Ortho Trauma- 36hr Rotating](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-rosenberg-6-surgical-ortho-trauma-36hr-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $38 to $98.19/hr |  | Dec 17 |
 | Maxim Healthcare Services | [RN / LPN New Grad Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-lpn-new-grad-homecare?utm_source=github&utm_medium=new-grad-nurse-list) | Holyoke, MA and 1 more place | $48/hr |  | Dec 15 |
 | UMass Memorial Health | [New Grad RN MRMC - Emergency Dept - Transition to Practice Orientation Program for Newly Licensed Nurses (NLN's)](https://nursingjobs.now/jobs/umass-memorial-health/new-grad-rn-mrmc-emergency-dept-transition-to-practice-orientation-program-for-newly?utm_source=github&utm_medium=new-grad-nurse-list) | Milford, MA |  |  | Dec 14 |
-| Tufts Medicine | [MelroseWakefield Hospital- New Grad Registered Nurse, Nurse Residency, March Cohort](https://nursingjobs.now/jobs/tufts-medicine/melrosewakefield-hospital-new-grad-registered-nurse-nurse-residency-march-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Melrose, MA | $37.50 to $43.49/hr |  | Dec 13 |
 | Tufts Medicine | [Lowell General Hospital- New Grad Registered Nurse, Nurse Residency, March Cohort](https://nursingjobs.now/jobs/tufts-medicine/lowell-general-hospital-new-grad-registered-nurse-nurse-residency-march-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Lowell, MA | $37.50 to $43.49/hr |  | Dec 13 |
 | Boston Children's Hospital | [Nurse Residency Program (New Grad Nurses), March 2027 Cohort](https://nursingjobs.now/jobs/boston-childrens-hospital/nurse-residency-program-new-grad-nurses-march-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA |  |  | Dec 11 |
 | Maxim Healthcare Services | [New Graduate Registered Nurse (RN) – Homecare / Worcester, MA / $45-$50/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/new-graduate-registered-nurse-rn-homecare-worcester-ma-45-50-hr?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA | $45 to $50/hr |  | Dec 8 |

@@ -1,11 +1,11 @@
 ---
 title: "Intermountain Health: new grad nurse jobs and nurse residencies (2027)"
-description: "16 open new grad nurse jobs and nurse residencies at Intermountain Health. Updated every day."
+description: "17 open new grad nurse jobs and nurse residencies at Intermountain Health. Updated every day."
 ---
 
 # Intermountain Health: new grad nurse jobs and nurse residencies (2027)
 
-**16 open, newest first. Updated Dec 29, 2026.**
+**17 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own job site. [Intermountain Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/intermountain-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -15,6 +15,7 @@ Read from its own job site. [Intermountain Health on NursingJobs.Now](https://nu
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Intermountain Health | [New Grad Registered Nurse Operating Room](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse-operating-room?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Primary Childrens Hospital | $32.27/hr |  | Dec 28 |
 | Intermountain Health | [New Graduate RN Surgical](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr |  | Dec 21 |
 | Intermountain Health | [Resource Pool New Grad RNs](https://nursingjobs.now/jobs/intermountain-health/resource-pool-new-grad-rns?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr |  | Dec 17 |
 | Intermountain Health | [New Grad RN Acuity Adaptable](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-acuity-adaptable?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Lutheran Hospital | $37.45 to $57.29/hr |  | Dec 15 |

@@ -1,15 +1,15 @@
 ---
 title: "New Grad ICU Nurse Jobs and Residencies (2027)"
-description: "52 open new grad nurse jobs and nurse residencies for a new ICU nurse, at Mercy, Mercy Health (Ohio and Kentucky), Advocate Health and others. Updated every day."
+description: "54 open new grad nurse jobs and nurse residencies for a new ICU nurse, at Mercy, Mercy Health (Ohio and Kentucky), Advocate Health and others. Updated every day."
 ---
 
 # New Grad ICU Nurse Jobs and Residencies (2027)
 
-**52 open at 29 employers in 18 states, newest first. Updated Dec 29, 2026.**
+**54 open at 30 employers in 17 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad ICU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/icu?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 29 employers side by side, with their pay, start dates and states.
+**[New grad ICU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/icu?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 30 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
@@ -19,8 +19,10 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Cleveland Clinic | [New Grad RN Resident - ICU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 1 more place |  |  | Dec 22 |
-| UMC Health System | [Graduate Nurse (GN) - Neonatal ICU (NICU)](https://nursingjobs.now/jobs/umc-health-system/graduate-nurse-gn-neonatal-icu-nicu?utm_source=github&utm_medium=new-grad-nurse-list) | UMC Main Campus |  |  | Dec 21 |
+| Mary Washington Healthcare | [2027 New Grad-RN-SICU-1st Cohort-Through March 2027 grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-sicu-1st-cohort-through-march-2027-grads-able-to-start-by-june-30th?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $41.37 to $53.73/hr |  | Dec 28 |
+| Mary Washington Healthcare | [2027 New Grad-RN-Critical Care and Step Downs- MW and Stafford-1st Cohort-through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-critical-care-and-step-downs-mw-and-stafford-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg; Stafford | $39.40 to $51.17/hr |  | Dec 28 |
+| Cleveland Clinic | [New Grad RN Resident - ICU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 1 more place |  |  | Dec 28 |
+| Centra Health | [DECEMBER 2026 RN NEW GRAD-Specialty A-LGH (C24 Surgical Trauma ICU-PT/7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-specialty-a-lgh-c24-surgical-trauma-icu-pt-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 28 |
 | Mercy | [RN or Graduate Nurse Resident - ICU (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-icu-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 21 |
 | Allegheny Health Network | [RN - ICU (New Grad) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-icu-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 19 |
 | University of Rochester Medical Center | [Adult Critical Care Nurse Residency Program RN level 1(Hiring Now For Summer 2027 )](https://nursingjobs.now/jobs/university-of-rochester-medical-center/adult-critical-care-nurse-residency-program-rn-level-1-hiring-now-for-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Strong Memorial Hospital | $39.25 to $52.99/hr |  | Dec 18 |

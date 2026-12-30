@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Oklahoma City, OK (2027)"
-description: "7 open new grad nurse jobs and nurse residencies in Oklahoma City, Oklahoma, at Mercy, INTEGRIS Health. Updated every day."
+description: "8 open new grad nurse jobs and nurse residencies in Oklahoma City, Oklahoma, at Mercy, INTEGRIS Health. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Oklahoma City, OK (2027)
 
-**7 open at 2 employers, newest first. Updated Dec 29, 2026.**
+**8 open at 2 employers, newest first. Updated Dec 29, 2026.**
 
 **[New grad RN jobs and nurse residencies in the Oklahoma City, OK area](https://nursingjobs.now/nurse-residency-programs/in/oklahoma-city-ok?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 
@@ -15,6 +15,7 @@ description: "7 open new grad nurse jobs and nurse residencies in Oklahoma City,
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mercy | [Registered Nurse- Oncology Neuro- Nights- Full-Time (New Grads Welcome To Apply)](https://nursingjobs.now/jobs/mercy/registered-nurse-oncology-neuro-nights-full-time-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Dec 28 |
 | INTEGRIS Health | [Nurse Resident -Southwest Only](https://nursingjobs.now/jobs/integris-health/nurse-resident-southwest-only?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  |  | Dec 9 |
 | INTEGRIS Health | [Nurse Resident - Baptist & Portland Only](https://nursingjobs.now/jobs/integris-health/nurse-resident-baptist-portland-only?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  |  | Dec 9 |
 | Mercy | [Mercy OKC Summer Externship Program - Open to December 2027 & May 2028 RN Graduates](https://nursingjobs.now/jobs/mercy/mercy-okc-summer-externship-program-open-to-december-2027-may-2028-rn-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City | $18/hr |  | Dec 8 |

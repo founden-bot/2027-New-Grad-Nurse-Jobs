@@ -15,7 +15,7 @@ description: "6 open new grad nurse jobs and nurse residencies in Madison, Wisco
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI and 1 more place |  |  | Dec 18 |
+| SSM Health | [Graduate Nurse - Registered Nurse - Post-Licensure](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI and 1 more place |  |  | Dec 28 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Cardiovascular Care Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-cardiovascular-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI |  |  | Dec 7 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure - Medical Surgical](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Janesville, WI and 1 more place |  |  | Nov 12 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Medical Surgical](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI |  |  | Oct 8 |

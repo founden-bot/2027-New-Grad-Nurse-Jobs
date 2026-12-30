@@ -1,11 +1,11 @@
 ---
 title: "Centra Health: new grad nurse jobs and nurse residencies (2027)"
-description: "14 open new grad nurse jobs and nurse residencies at Centra Health. Updated every day."
+description: "16 open new grad nurse jobs and nurse residencies at Centra Health. Updated every day."
 ---
 
 # Centra Health: new grad nurse jobs and nurse residencies (2027)
 
-**14 open, newest first. Updated Dec 29, 2026.**
+**16 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own job site. [Centra Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/centra-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -15,6 +15,8 @@ Read from its own job site. [Centra Health on NursingJobs.Now](https://nursingjo
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Centra Health | [DECEMBER 2026 RN NEW GRAD-Specialty A-LGH (C24 Surgical Trauma ICU-PT/7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-specialty-a-lgh-c24-surgical-trauma-icu-pt-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 28 |
+| Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY-LGH C32 Cardiac Intermediate Unit-FT/7p-7a](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-c32-cardiac-intermediate-unit-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 28 |
 | Centra Health | [December 2026 RN New Grad Only-SCH ED-FT/11a-11p](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-sch-ed-ft-11a-11p?utm_source=github&utm_medium=new-grad-nurse-list) | Farmville, VA | $31.05 to $48.13/hr |  | Dec 16 |
 | Centra Health | [2026 DECEMBER RN NEW GRAD ONLY-LGH B41 Oncology-FT/7p-7a](https://nursingjobs.now/jobs/centra-health/2026-december-rn-new-grad-only-lgh-b41-oncology-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 16 |
 | Centra Health | [2026 DECEMBER RN NEW GRAD ONLY-BMH Emergency Room-FT 3p-3a](https://nursingjobs.now/jobs/centra-health/2026-december-rn-new-grad-only-bmh-emergency-room-ft-3p-3a?utm_source=github&utm_medium=new-grad-nurse-list) | Bedford, VA | $31.05 to $48.13/hr |  | Nov 24 |

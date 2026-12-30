@@ -1,15 +1,15 @@
 ---
 title: "New Grad Telemetry Nurse Jobs and Residencies (2027)"
-description: "66 open new grad nurse jobs and nurse residencies for a new Telemetry nurse, at Allegheny Health Network, Cleveland Clinic, Mercy and others. Updated every day."
+description: "71 open new grad nurse jobs and nurse residencies for a new Telemetry nurse, at Allegheny Health Network, Cleveland Clinic, Mercy and others. Updated every day."
 ---
 
 # New Grad Telemetry Nurse Jobs and Residencies (2027)
 
-**66 open at 29 employers in 22 states, newest first. Updated Dec 29, 2026.**
+**71 open at 31 employers in 22 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Telemetry nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/telemetry?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 29 employers side by side, with their pay, start dates and states.
+**[New grad Telemetry nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/telemetry?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 31 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
@@ -19,6 +19,13 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Penn State Health | [Graduate Nurse - IP Telemetry Care Unit 8 West](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-ip-telemetry-care-unit-8-west?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Dec 28 |
+| HonorHealth | [RN Telemetry Oncology Nights - New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-telemetry-oncology-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | John C Lincoln - 250 E Dunlap Ave Phoenix, AZ 85020 |  |  | Dec 28 |
+| HonorHealth | [RN Med Surg Tele Nights - New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-tele-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | John C Lincoln - 250 E Dunlap Ave Phoenix, AZ 85020 |  |  | Dec 28 |
+| Cleveland Clinic | [New Grad RN Resident – Telemetry Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-telemetry-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Euclid, OH |  |  | Dec 28 |
+| Cleveland Clinic | [New Grad RN Resident – Stroke/Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-stroke-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Warrensville Hts, OH |  |  | Dec 28 |
+| Cleveland Clinic | [New Grad RN Resident – Med/Surg & Telemetry Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 28 |
+| CHS (Community Health Systems) | [New Grad RN - Tele Days](https://nursingjobs.now/jobs/chs-community-health-systems/new-grad-rn-tele-days?utm_source=github&utm_medium=new-grad-nurse-list) | Oro Valley, AZ |  |  | Dec 28 |
 | Allegheny Health Network | [Graduate Nurse 7A Neurovascular Telemetry, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-7a-neurovascular-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 25 |
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg &Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH and 1 more place |  |  | Dec 24 |
 | Saratoga Hospital | [Registered Nurse/Graduate Nurse (RN/GN) - Medical/Surgical/Telemetry D1](https://nursingjobs.now/jobs/saratoga-hospital/registered-nurse-graduate-nurse-rn-gn-medical-surgical-telemetry-d1?utm_source=github&utm_medium=new-grad-nurse-list) | Saratoga Springs, NY | $38 to $60/hr |  | Dec 23 |
@@ -28,8 +35,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Cleveland Clinic | [New Grad RN Resident - Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 22 |
 | Cleveland Clinic | [New Grad RN Resident - Medical/Surgical and Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-medical-surgical-and-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 22 |
 | LifePoint Health | [Registered Nurse (RN) New Grad Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-grad-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  |  | Dec 21 |
-| Cleveland Clinic | [New Grad RN Resident – Telemetry Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-telemetry-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Euclid, OH |  |  | Dec 21 |
-| Cleveland Clinic | [New Grad RN Resident – Med/Surg & Telemetry Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 21 |
 | Johns Hopkins Medicine | [New Grad RN - Med Tele Hospitalist Unit - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-med-tele-hospitalist-unit-baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Dec 19 |
 | Allegheny Health Network | [RN - Telemetry/Med Surg (NEW GRAD) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-telemetry-med-surg-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 19 |
 | Bon Secours | [Registered Nurse (RN) - New Grad - Neurology Telemetry Unit - Maryview Medical Center](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-new-grad-neurology-telemetry-unit-maryview-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Portsmouth, VA | $34.33 to $54.93/hr |  | Dec 18 |

@@ -19,10 +19,10 @@ Before you sign: [what Illinois law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Ascension | [Registered Nurse Resident Stepdown](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr |  | Dec 28 |
 | SSM Health | [Graduate Nurse Opportunities](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO and 4 more places | $34.41 to $55.06/hr |  | Dec 24 |
 | Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Hoffman Estates, IL and 2 more places | $35.97 to $56.11/hr |  | Dec 24 |
 | Memorial Health (Illinois) | [Registered Nurse (RN) - New Graduate - Jacksonville Memorial Hospital (Jacksonville, Illinois) - Jacksonville, IL](https://nursingjobs.now/jobs/memorial-health-illinois/registered-nurse-rn-new-graduate-jacksonville-memorial-hospital-jacksonville-illinois?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, IL | $30.23 to $48.37/hr |  | Dec 23 |
-| Ascension | [RN Resident](https://nursingjobs.now/jobs/ascension/rn-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Chicago, IL | $39.75 to $56.11/hr |  | Dec 23 |
 | Memorial Health (Illinois) | [New Grad Registered Nurse (RN) - Medical Nursing - Decatur, IL](https://nursingjobs.now/jobs/memorial-health-illinois/new-grad-registered-nurse-rn-medical-nursing-decatur-il?utm_source=github&utm_medium=new-grad-nurse-list) | Decatur, IL | $30.23 to $48.37/hr |  | Dec 22 |
 | Morris Hospital | [Registered Nurse- New Grads Welcome!](https://nursingjobs.now/jobs/morris-hospital/registered-nurse-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Morris, IL | $35.20 to $52.80/hr |  | Dec 17 |
 | Endeavor Health | [Registered Nurse - Transition to Practice - Emergency Department](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-transition-to-practice-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | EMH Main Hospital Elmhurst | $37.25 to $57.74/hr |  | Dec 17 |

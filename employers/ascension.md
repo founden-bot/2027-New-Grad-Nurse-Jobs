@@ -1,11 +1,11 @@
 ---
 title: "Ascension: new grad nurse jobs and nurse residencies (2027)"
-description: "16 open new grad nurse jobs and nurse residencies at Ascension. Updated every day."
+description: "18 open new grad nurse jobs and nurse residencies at Ascension. Updated every day."
 ---
 
 # Ascension: new grad nurse jobs and nurse residencies (2027)
 
-**16 open, newest first. Updated Dec 29, 2026.**
+**18 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/ascension?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -15,17 +15,19 @@ Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.n
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Ascension | [Registered Nurse Resident Stepdown](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr |  | Dec 28 |
+| Ascension | [New Grad Registered Nurse Residency Urology Stroke](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-urology-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Dec 28 |
+| Ascension | [New Grad Registered Nurse Residency Med Surg](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 28 |
+| Ascension | [New Grad Registered Nurse Oncology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, FL | $35.97 to $50.77/hr |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Residency Pulmonary](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-pulmonary?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 27 |
 | Ascension | [New Grad Registered Nurse Residency Neurology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-neurology?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 27 |
 | Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Hoffman Estates, IL and 2 more places | $35.97 to $56.11/hr |  | Dec 24 |
 | Ascension | [New Grad Registered Nurse Bariatrics](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-bariatrics?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, FL | $35.97 to $50.77/hr |  | Dec 24 |
-| Ascension | [RN Resident](https://nursingjobs.now/jobs/ascension/rn-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Chicago, IL | $39.75 to $56.11/hr |  | Dec 23 |
 | Ascension | [New Grad Registered Nurse Residency Renal](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-renal?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Dec 22 |
 | Ascension | [New Grad Registered Nurse Residency Orthopedics](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 21 |
 | Ascension | [New Grad Registered Nurse Residency Oncology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Dec 21 |
 | Ascension | [Registered Nurse Resident Neurology Oncology](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-neurology-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr |  | Dec 16 |
 | Ascension | [Registered Nurse Resident Telemetry](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Hoffman Estates, IL | $39.75 to $56.11/hr |  | Dec 15 |
-| Ascension | [New Grad Registered Nurse Residency Med Surg](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 15 |
 | Ascension | [New Grad Registered Nurse Residency Ortho Neuro](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-ortho-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Oct 26 |
 | Ascension | [New Grad Registered Nurse](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tulsa, OK; Owasso, OK; Bartlesville, OK; Sapulpa, OK; Jenks, OK; Broken Arrow, OK | $31.28 to $45/hr |  | Oct 19 |
 | Ascension | [New Graduate Nurse Residency](https://nursingjobs.now/jobs/ascension/new-graduate-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Nashville, TN | $35.97 to $50.77/hr |  | Sep 28 |

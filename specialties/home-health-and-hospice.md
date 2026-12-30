@@ -1,15 +1,15 @@
 ---
 title: "New Grad Home Health and Hospice Nurse Jobs and Residencies (2027)"
-description: "15 open new grad nurse jobs and nurse residencies for a new Home Health and Hospice nurse, at Pediatric Home Service, BAYADA Home Health Care, Sanzie HealthCare Services and others. Updated every day."
+description: "16 open new grad nurse jobs and nurse residencies for a new Home Health and Hospice nurse, at Pediatric Home Service, BAYADA Home Health Care, Sanzie HealthCare Services and others. Updated every day."
 ---
 
 # New Grad Home Health and Hospice Nurse Jobs and Residencies (2027)
 
-**15 open at 7 employers in 8 states, newest first. Updated Dec 29, 2026.**
+**16 open at 8 employers in 9 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Home Health and Hospice nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/home-health-and-hospice?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 7 employers side by side, with their pay, start dates and states.
+**[New grad Home Health and Hospice nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/home-health-and-hospice?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 8 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
@@ -17,6 +17,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Empath Health | [New Grad Nurse (RN)-Hospice Residency Program](https://nursingjobs.now/jobs/empath-health/new-grad-nurse-rn-hospice-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Bradenton, FL |  |  | Dec 28 |
 | Pediatric Home Service | [New Grads / Pediatric Home Health RNs & LPNs near Wichita, KS](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-home-health-rns-lpns-near-wichita-ks?utm_source=github&utm_medium=new-grad-nurse-list) | Arkansas City, KS; Augusta, KS; Cheney, KS; Clay Center, KS; Derby, KS; Emporia, KS; Goddard, KS; Hutchinson, KS; Salina, KS; Wellington, KS; Wichita, KS |  |  | Dec 23 |
 | Pediatric Home Service | [New Grads / Pediatric Home Health RNs & LPNs near Western Kansas](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-home-health-rns-lpns-near-western-kansas?utm_source=github&utm_medium=new-grad-nurse-list) | Dodge City, KS; Garden City, KS; Kinsley, KS; Liberal, KS; Long Island, KS; Mcpherson, KS; Ulysses, KS |  |  | Dec 23 |
 | University Hospitals | [Registered Nurse RN New Grad - Home Care - North Olmsted](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-new-grad-home-care-north-olmsted?utm_source=github&utm_medium=new-grad-nurse-list) | Warrensville\_Heights, OH |  |  | Dec 22 |

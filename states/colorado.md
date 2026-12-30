@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Colorado (2027)"
-description: "27 open new grad nurse jobs and nurse residencies in Colorado, at Intermountain Health, Denver Health, AdventHealth and others. Updated every day."
+description: "26 open new grad nurse jobs and nurse residencies in Colorado, at Intermountain Health, Denver Health, AdventHealth and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Colorado (2027)
 
-**27 open at 11 employers, newest first. Updated Dec 29, 2026.**
+**26 open at 10 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Colorado on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/colorado?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -21,7 +21,6 @@ Before you sign: [what Colorado law lets an employer ask back from a nurse who l
 |---|---|---|---|---|---|
 | Banner Health | [New Grad Registered Nurse RN MedSurg Float Pool](https://nursingjobs.now/jobs/banner-health/new-grad-registered-nurse-rn-medsurg-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Banner North Colorado Medical Center (1801 16th St) | $32.65 to $54.41/hr |  | Dec 17 |
 | Intermountain Health | [New Grad RN Acuity Adaptable](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-acuity-adaptable?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Lutheran Hospital | $37.45 to $57.29/hr |  | Dec 15 |
-| United Surgical Partners International | [Registered Nurse PreOp PACU - New Grads Welcome! - Colorado Springs, CO](https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-preop-pacu-new-grads-welcome-colorado-springs-co?utm_source=github&utm_medium=new-grad-nurse-list) | Colorado Springs, CO |  |  | Dec 14 |
 | Fresenius Medical Care | [New Graduate RN - Walsenburg, CO](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-rn-walsenburg-co?utm_source=github&utm_medium=new-grad-nurse-list) | Walsenburg, CO | $32.95 to $49.78/hr |  | Dec 14 |
 | AdventHealth | [RMR Nurse Resident Hiring Event- Denver College of Nursing](https://nursingjobs.now/jobs/adventhealth/rmr-nurse-resident-hiring-event-denver-college-of-nursing?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $34.60 to $59.83/hr |  | Dec 9 |
 | AdventHealth | [New Grad RN](https://nursingjobs.now/jobs/adventhealth/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, CO and 4 more places | $34.60 to $59.83/hr |  | Dec 9 |

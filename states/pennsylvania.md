@@ -1,15 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in Pennsylvania (2027)"
-description: "180 open new grad nurse jobs and nurse residencies in Pennsylvania, at UPMC, Allegheny Health Network, Geisinger and others. Updated every day."
+description: "182 open new grad nurse jobs and nurse residencies in Pennsylvania, at UPMC, Allegheny Health Network, Geisinger and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Pennsylvania (2027)
 
-**180 open at 18 employers, newest first. Updated Dec 29, 2026.**
+**182 open at 18 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-**City by city, with the hospitals, units and pay side by side:** [Pittsburgh, PA](https://nursingjobs.now/nurse-residency-programs/in/pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Philadelphia, PA](https://nursingjobs.now/nurse-residency-programs/in/philadelphia-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Allentown, PA](https://nursingjobs.now/nurse-residency-programs/in/allentown-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Harrisburg, PA](https://nursingjobs.now/nurse-residency-programs/in/harrisburg-pa?utm_source=github&utm_medium=new-grad-nurse-list), [York, PA](https://nursingjobs.now/nurse-residency-programs/in/york-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Erie, PA](https://nursingjobs.now/nurse-residency-programs/in/erie-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Scranton, PA](https://nursingjobs.now/nurse-residency-programs/in/scranton-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Williamsport, PA](https://nursingjobs.now/nurse-residency-programs/in/williamsport-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Lancaster, PA](https://nursingjobs.now/nurse-residency-programs/in/lancaster-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Altoona, PA](https://nursingjobs.now/nurse-residency-programs/in/altoona-pa?utm_source=github&utm_medium=new-grad-nurse-list).
+**City by city, with the hospitals, units and pay side by side:** [Pittsburgh, PA](https://nursingjobs.now/nurse-residency-programs/in/pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Philadelphia, PA](https://nursingjobs.now/nurse-residency-programs/in/philadelphia-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Allentown, PA](https://nursingjobs.now/nurse-residency-programs/in/allentown-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Harrisburg, PA](https://nursingjobs.now/nurse-residency-programs/in/harrisburg-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Scranton, PA](https://nursingjobs.now/nurse-residency-programs/in/scranton-pa?utm_source=github&utm_medium=new-grad-nurse-list), [York, PA](https://nursingjobs.now/nurse-residency-programs/in/york-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Erie, PA](https://nursingjobs.now/nurse-residency-programs/in/erie-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Williamsport, PA](https://nursingjobs.now/nurse-residency-programs/in/williamsport-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Lancaster, PA](https://nursingjobs.now/nurse-residency-programs/in/lancaster-pa?utm_source=github&utm_medium=new-grad-nurse-list), [Altoona, PA](https://nursingjobs.now/nurse-residency-programs/in/altoona-pa?utm_source=github&utm_medium=new-grad-nurse-list).
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
@@ -19,7 +19,9 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Allegheny Health Network | [Graduate Nurse Emergency, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-emergency-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 25 |
+| Penn State Health | [Graduate Nurse - Womens Services](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-womens-services?utm_source=github&utm_medium=new-grad-nurse-list) | Enola, PA |  |  | Dec 28 |
+| Penn State Health | [Graduate Nurse - IP Telemetry Care Unit 8 West](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-ip-telemetry-care-unit-8-west?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Dec 28 |
+| Jefferson Health | [Graduate Nurse](https://nursingjobs.now/jobs/jefferson-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Allentown, PA and 1 more place |  |  | Dec 28 |
 | Allegheny Health Network | [Graduate Nurse 7A Neurovascular Telemetry, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-7a-neurovascular-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 25 |
 | BAYADA Home Health Care | [RN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Cloud, MN 56301 and 4 more places | $26/hr |  | Dec 24 |
 | BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 5 more places | $25 to $29/hr |  | Dec 24 |

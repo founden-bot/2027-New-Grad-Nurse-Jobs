@@ -15,8 +15,8 @@ description: "10 open new grad nurse jobs and nurse residencies in Mayfield Heig
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Cleveland Clinic | [New Grad RN Resident - Med Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 5 more places |  |  | Dec 28 |
 | Cleveland Clinic | [New Grad RN Resident - Neuro](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Mayfield Hts, OH and 1 more place |  |  | Dec 23 |
-| Cleveland Clinic | [New Grad RN Resident - Med Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 5 more places |  |  | Dec 21 |
 | Cleveland Clinic | [New Grad RN Resident – Coronary Care Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-coronary-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Mayfield Hts, OH |  |  | Dec 18 |
 | Cleveland Clinic | [New Grad RN Resident - Complex Medical Care Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-complex-medical-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Mayfield Hts, OH |  |  | Dec 18 |
 | Cleveland Clinic | [New Grad RN Resident – Ortho/Neuro/Trauma](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-ortho-neuro-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Mayfield Hts, OH |  |  | Dec 8 |

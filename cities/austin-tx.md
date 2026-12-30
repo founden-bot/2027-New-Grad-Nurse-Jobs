@@ -13,7 +13,7 @@ description: "4 open new grad nurse jobs and nurse residencies in Austin, Texas,
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Ascension | [New Grad Registered Nurse Residency Med Surg](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Residency Pulmonary](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-pulmonary?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 27 |
 | Ascension | [New Grad Registered Nurse Residency Neurology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-neurology?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 27 |
 | Ascension | [New Grad Registered Nurse Residency Orthopedics](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 21 |
-| Ascension | [New Grad Registered Nurse Residency Med Surg](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 15 |

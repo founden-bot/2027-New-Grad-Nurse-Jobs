@@ -1,11 +1,11 @@
 ---
 title: "New Grad Observation Unit Nurse Jobs and Residencies (2027)"
-description: "20 open new grad nurse jobs and nurse residencies for a new Observation Unit nurse, at Cleveland Clinic, University Hospitals, Munson Healthcare and others. Updated every day."
+description: "19 open new grad nurse jobs and nurse residencies for a new Observation Unit nurse, at Cleveland Clinic, University Hospitals, Munson Healthcare and others. Updated every day."
 ---
 
 # New Grad Observation Unit Nurse Jobs and Residencies (2027)
 
-**20 open at 13 employers in 10 states, newest first. Updated Dec 29, 2026.**
+**19 open at 13 employers in 10 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
@@ -18,7 +18,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Mary Washington Healthcare | [2027 New Grad-RN-Observation-1st Cohort-Through March 2027 Grads-Able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-observation-1st-cohort-through-march-2027-grads-able-to-start-by-june?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $39.40 to $51.17/hr |  | Dec 22 |
-| Cleveland Clinic | [New Grad RN Resident – Medical/Surgical and Observation](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-medical-surgical-and-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Canton, OH |  |  | Dec 22 |
 | Cleveland Clinic | [New Grad RN Resident – Med/Surg & Observation Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-observation-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Warrensville Hts, OH |  |  | Dec 21 |
 | Inova | [Registered Nurse Fellow (RN) Observation Unit](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-observation-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Leesburg, VA | $39 to $68.51/hr |  | Dec 19 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiac Short Stay/PACU/CARU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiac-short-stay-pacu-caru?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 16 |

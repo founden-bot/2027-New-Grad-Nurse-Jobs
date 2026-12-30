@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI and 1 more place |  |  | Dec 18 |
+| SSM Health | [Graduate Nurse - Registered Nurse - Post-Licensure](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI and 1 more place |  |  | Dec 28 |
 | Advocate Health | [New Grad Registered Nurse- Abdominal Transplant](https://nursingjobs.now/jobs/advocate-health/new-grad-registered-nurse-abdominal-transplant?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr |  | Dec 15 |
 | SSM Health | [Graduate Nurse - Registered Nurse](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Baraboo, WI and 2 more places |  |  | Dec 13 |
 | Advocate Health | [New Grad Registered Nurse (RN - Post Surgical](https://nursingjobs.now/jobs/advocate-health/new-grad-registered-nurse-rn-post-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr |  | Dec 9 |

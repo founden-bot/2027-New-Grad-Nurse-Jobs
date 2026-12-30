@@ -17,9 +17,9 @@ Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](http
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Duke Health | [Registered Nurse (New Grad) - Transitional NICU](https://nursingjobs.now/jobs/duke-health/registered-nurse-new-grad-transitional-nicu?utm_source=github&utm_medium=new-grad-nurse-list) | Durham, NC |  |  | Dec 28 |
 | BAYADA Home Health Care | [RN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Cloud, MN 56301 and 4 more places | $26/hr |  | Dec 24 |
 | BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 5 more places | $25 to $29/hr |  | Dec 24 |
-| Duke Health | [Registered Nurse New Graduate - 9100 Inpatient Surgical/Oncology Durham, NC](https://nursingjobs.now/jobs/duke-health/registered-nurse-new-graduate-9100-inpatient-surgical-oncology-durham-nc?utm_source=github&utm_medium=new-grad-nurse-list) | Durham, NC |  |  | Dec 22 |
 | LifePoint Health | [Registered Nurse (RN) New Grad Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-grad-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  |  | Dec 21 |
 | BAYADA Home Health Care | [RN Residency, New Grad](https://nursingjobs.now/jobs/bayada/rn-residency-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Greensboro, NC 27401 and 1 more place |  |  | Dec 18 |
 | BAYADA Home Health Care | [New Graduate, RN / Home Care](https://nursingjobs.now/jobs/bayada/new-graduate-rn-home-care?utm_source=github&utm_medium=new-grad-nurse-list) | Winston Salem, NC 27103 |  |  | Dec 18 |

@@ -15,9 +15,9 @@ Read from its own job site. [Fresenius Medical Care on NursingJobs.Now](https://
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Fresenius Medical Care | [New Graduate Nurse- RN - Lansing, MI](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-lansing-mi?utm_source=github&utm_medium=new-grad-nurse-list) | Lansing, MI |  |  | Dec 28 |
 | Fresenius Medical Care | [New Graduate Nurse - RN - Meridianville, AL](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-meridianville-al?utm_source=github&utm_medium=new-grad-nurse-list) | Meridianville, AL |  |  | Dec 24 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Kansas City, MO](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-kansas-city-mo?utm_source=github&utm_medium=new-grad-nurse-list) | Kansas City, MO |  |  | Dec 18 |
-| Fresenius Medical Care | [New Graduate Nurse- RN - Lansing, MI](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-lansing-mi?utm_source=github&utm_medium=new-grad-nurse-list) | Lansing, MI |  |  | Dec 16 |
 | Fresenius Medical Care | [New Graduate RN - Walsenburg, CO](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-rn-walsenburg-co?utm_source=github&utm_medium=new-grad-nurse-list) | Walsenburg, CO | $32.95 to $49.78/hr |  | Dec 14 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Sapulpa, OK](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-sapulpa-ok?utm_source=github&utm_medium=new-grad-nurse-list) | Sapulpa, OK |  |  | Dec 11 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Omaha, NE](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-omaha-ne?utm_source=github&utm_medium=new-grad-nurse-list) | Omaha, NE |  |  | Dec 11 |

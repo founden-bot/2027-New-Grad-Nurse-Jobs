@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies starting December 2026"
-description: "29 open new grad nurse jobs and nurse residencies whose title names December 2026, at Centra Health, UPMC, Avera Health and others. Updated every day."
+description: "31 open new grad nurse jobs and nurse residencies whose title names December 2026, at Centra Health, UPMC, Avera Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies starting December 2026
 
-**29 open at 8 employers, newest first. Updated Dec 29, 2026.**
+**31 open at 8 employers, newest first. Updated Dec 29, 2026.**
 
 **[December 2026 nurse residency programs, hospital by hospital](https://nursingjobs.now/nurse-residency-programs/cohort/december-2026?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now, with units, pay and states.
 
@@ -17,6 +17,8 @@ Only jobs whose title names this start are here. Many postings leave the date ou
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Centra Health | [DECEMBER 2026 RN NEW GRAD-Specialty A-LGH (C24 Surgical Trauma ICU-PT/7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-specialty-a-lgh-c24-surgical-trauma-icu-pt-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 28 |
+| Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY-LGH C32 Cardiac Intermediate Unit-FT/7p-7a](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-c32-cardiac-intermediate-unit-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 28 |
 | Centra Health | [December 2026 RN New Grad Only-SCH ED-FT/11a-11p](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-sch-ed-ft-11a-11p?utm_source=github&utm_medium=new-grad-nurse-list) | Farmville, VA | $31.05 to $48.13/hr |  | Dec 16 |
 | FirstHealth of the Carolinas | [Med/Surg New Grad RN - December 2026](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/med-surg-new-grad-rn-december-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Rockingham, NC |  |  | Dec 10 |
 | Avera Health | [Registered Nurse (RN) / Med Surg / December 2026 and May 2027 New Grad](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-med-surg-december-2026-and-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Parkston, SD | $33 to $49.50/hr |  | Nov 24 |

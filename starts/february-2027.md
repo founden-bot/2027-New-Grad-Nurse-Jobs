@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies starting February 2027"
-description: "10 open new grad nurse jobs and nurse residencies whose title names February 2027, at FMOL Health, Finger Lakes Health, Bay Area Hospital and others. Updated every day."
+description: "9 open new grad nurse jobs and nurse residencies whose title names February 2027, at FMOL Health, Finger Lakes Health, Inova and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies starting February 2027
 
-**10 open at 7 employers, newest first. Updated Dec 29, 2026.**
+**9 open at 6 employers, newest first. Updated Dec 29, 2026.**
 
 **[February 2027 nurse residency programs, hospital by hospital](https://nursingjobs.now/nurse-residency-programs/cohort/february-2027?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now, with units, pay and states.
 
@@ -17,7 +17,6 @@ Only jobs whose title names this start are here. Many postings leave the date ou
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Bay Area Hospital | [RN Bridge Program: February 2027 Nurse Residency 9-month Program](https://nursingjobs.now/jobs/bay-area-hospital/rn-bridge-program-february-2027-nurse-residency-9-month-program?utm_source=github&utm_medium=new-grad-nurse-list) | OR | $47.82 to $71.26/hr |  | Dec 20 |
 | Inova | [Registered Nurse (RN) New Graduate (February 2027 - May 2027 Graduate)](https://nursingjobs.now/jobs/inova/registered-nurse-rn-new-graduate-february-2027-may-2027-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | VA | $37 to $44.25/hr |  | Dec 15 |
 | Finger Lakes Health | [RN New Grad Residency Program February 2027 Med/Surg III North](https://nursingjobs.now/jobs/finger-lakes-health/rn-new-grad-residency-program-february-2027-med-surg-iii-north?utm_source=github&utm_medium=new-grad-nurse-list) | Geneva, NY | $41.93/hr |  | Nov 25 |
 | Mercy | [Labor and Delivery Nurse Residency / Jan/Feb 2027](https://nursingjobs.now/jobs/mercy/labor-and-delivery-nurse-residency-jan-feb-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Oct 13 |

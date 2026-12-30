@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in California (2027)"
-description: "23 open new grad nurse jobs and nurse residencies in California, at Palomar Health, Adventist Health, Kaweah Health and others. Updated every day."
+description: "20 open new grad nurse jobs and nurse residencies in California, at Palomar Health, Kaweah Health, Adventist Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in California (2027)
 
-**23 open at 6 employers, newest first. Updated Dec 29, 2026.**
+**20 open at 6 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [California on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/california?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -17,11 +17,8 @@ Before you sign: [what California law lets an employer ask back from a nurse who
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Adventist Health | [RN Resident, Pediatrics, Full Time, Night](https://nursingjobs.now/jobs/adventist-health/rn-resident-pediatrics-full-time-night?utm_source=github&utm_medium=new-grad-nurse-list) | San Luis Obispo, CA | $52.17 to $83.56/hr |  | Dec 22 |
+| PIH Health | [New Grad Registered Nurse (RN), PIH Health Good Samaritan Hospital, March 22, 2027 Cohort](https://nursingjobs.now/jobs/pih-health/new-grad-registered-nurse-rn-pih-health-good-samaritan-hospital-march-22-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Los Angeles, CA |  |  | Dec 29 |
 | Adventist Health | [RN Resident, NICU, Full Time, Night](https://nursingjobs.now/jobs/adventist-health/rn-resident-nicu-full-time-night?utm_source=github&utm_medium=new-grad-nurse-list) | San Luis Obispo, CA | $52.17 to $83.56/hr |  | Dec 22 |
-| Adventist Health | [RN Resident, L&D, Full-Time, Night](https://nursingjobs.now/jobs/adventist-health/rn-resident-l-d-full-time-night?utm_source=github&utm_medium=new-grad-nurse-list) | Templeton, CA | $52.17 to $83.56/hr |  | Dec 21 |
-| Adventist Health | [RN Resident, ED, Full-Time, Night](https://nursingjobs.now/jobs/adventist-health/rn-resident-ed-full-time-night?utm_source=github&utm_medium=new-grad-nurse-list) | Templeton, CA | $52.17 to $83.56/hr |  | Dec 21 |
-| United Surgical Partners International | [Registered Nurse New Grad - Westlake Village, CA](https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-westlake-village-ca?utm_source=github&utm_medium=new-grad-nurse-list) | Westlake Village, CA | $46.23 to $69.34/hr |  | Dec 17 |
 | Universal Health Services | [New Graduate & New to Specialty Registered Nurse Program - Emergency Department](https://nursingjobs.now/jobs/universal-health-services/new-graduate-new-to-specialty-registered-nurse-program-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | MURRIETA, CA | $50.50/hr |  | Dec 14 |
 | Palomar Health | [Nurse Resident- IMC](https://nursingjobs.now/jobs/palomar-health/nurse-resident-imc?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 14 |
 | Maxim Healthcare Services | [Registered Nurse - Homecare - New Grads](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-homecare-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | San Francisco, CA and 1 more place | $40 to $50/hr |  | Dec 10 |

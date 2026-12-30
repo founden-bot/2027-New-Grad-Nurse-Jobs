@@ -1,15 +1,15 @@
 ---
 title: "New Grad Step-Down and PCU Nurse Jobs and Residencies (2027)"
-description: "92 open new grad nurse jobs and nurse residencies for a new Step-Down and PCU nurse, at Cleveland Clinic, Orlando Health, University Hospitals and others. Updated every day."
+description: "99 open new grad nurse jobs and nurse residencies for a new Step-Down and PCU nurse, at Cleveland Clinic, Orlando Health, Banner Health and others. Updated every day."
 ---
 
 # New Grad Step-Down and PCU Nurse Jobs and Residencies (2027)
 
-**92 open at 33 employers in 21 states, newest first. Updated Dec 29, 2026.**
+**99 open at 35 employers in 22 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Step-Down and PCU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/step-down?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 33 employers side by side, with their pay, start dates and states.
+**[New grad Step-Down and PCU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/step-down?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 35 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
@@ -19,12 +19,19 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mary Washington Healthcare | [2027 New Grad-RN-Critical Care and Step Downs- MW and Stafford-1st Cohort-through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-critical-care-and-step-downs-mw-and-stafford-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg; Stafford | $39.40 to $51.17/hr |  | Dec 28 |
+| Banner Health | [Registered Nurse RN New Grad Surgical PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) |  |  | Dec 28 |
+| Banner Health | [Registered Nurse RN New Grad Oncology PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-oncology-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) |  |  | Dec 28 |
+| Banner Health | [Registered Nurse RN New Grad Neuro Progressive Care PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-neuro-progressive-care-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) |  |  | Dec 28 |
+| Banner Health | [Registered Nurse RN New Grad Medical Surgical PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-medical-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) and 1 more place |  |  | Dec 28 |
+| Banner Health | [Registered Nurse New Grad RN Medical Surgical PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-new-grad-rn-medical-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) |  |  | Dec 28 |
+| Banner Health | [Registered Nurse New Grad RN Cardiothoracic PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-new-grad-rn-cardiothoracic-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) |  |  | Dec 28 |
+| Ascension | [Registered Nurse Resident Stepdown](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr |  | Dec 28 |
 | Trinity Health | [Registered Nurse/Graduate Nurse – IMC](https://nursingjobs.now/jobs/trinity-health/registered-nurse-graduate-nurse-imc?utm_source=github&utm_medium=new-grad-nurse-list) | Silver Spring, MD | $40.09 to $57.35/hr |  | Dec 23 |
 | SSM Health | [Graduate Nurse - Stepdown](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO and 1 more place |  |  | Dec 23 |
 | Cleveland Clinic | [New Grad RN Resident - Trauma Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-trauma-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 23 |
 | VCU Health | [New Graduate RN - Trauma Surgery/Progressive Care - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-rn-trauma-surgery-progressive-care-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr |  | Dec 22 |
 | University of Maryland Medical System | [Registered Nurse (RN), New Graduate, Tele Stepdown Unit](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-tele-stepdown-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Glen Burnie, MD |  |  | Dec 22 |
-| University of Maryland Medical System | [Registered Nurse (RN), New Grad, Intermediate Care, Nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-grad-intermediate-care-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Glen Burnie, MD |  |  | Dec 22 |
 | OhioHealth | [Medical-Surgical/Intermediate Care Nurse Residency - Marion](https://nursingjobs.now/jobs/ohiohealth/medical-surgical-intermediate-care-nurse-residency-marion?utm_source=github&utm_medium=new-grad-nurse-list) | MARION GENERAL HOSPITAL | $34.68 to $43.81/hr |  | Dec 18 |
 | OhioHealth | [Medical-Surgical/Intermediate Care Nurse Residency - Mansfield/Shelby](https://nursingjobs.now/jobs/ohiohealth/medical-surgical-intermediate-care-nurse-residency-mansfield-shelby?utm_source=github&utm_medium=new-grad-nurse-list) | MANSFIELD HOSPITAL; SHELBY HOSPITAL | $34.68 to $43.81/hr |  | Dec 18 |
 | OhioHealth | [Medical-Surgical/Intermediate Care Nurse Residency - Columbus/Central Ohio](https://nursingjobs.now/jobs/ohiohealth/medical-surgical-intermediate-care-nurse-residency-columbus-central-ohio?utm_source=github&utm_medium=new-grad-nurse-list) | RIVERSIDE METHODIST HOSPITAL | $34.68 to $43.81/hr |  | Dec 18 |

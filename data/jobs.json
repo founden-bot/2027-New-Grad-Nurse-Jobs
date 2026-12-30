@@ -5,6 +5,138 @@
  "note": "\"Posted on\" is the day a job went up, not a last day to apply. \"Apply by\" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.",
  "jobs": [
   {
+   "hospital": "PIH Health",
+   "title": "New Grad Registered Nurse (RN), PIH Health Good Samaritan Hospital, March 22, 2027 Cohort",
+   "places": [
+    "Los Angeles, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/pih-health/new-grad-registered-nurse-rn-pih-health-good-samaritan-hospital-march-22-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Onvida Health",
+   "title": "Registered Nurse New Grad | Tower 3 | Night Shift | - Yuma, AZ",
+   "places": [
+    "Yuma, AZ"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/onvida-health/registered-nurse-new-grad-tower-3-night-shift-yuma-az?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Trinity Health",
+   "title": "Graduate Nurse - L&D",
+   "places": [
+    "Germantown, MD"
+   ],
+   "states": [
+    "MD"
+   ],
+   "pay_per_hour": {
+    "low": 40.09,
+    "high": 57.35
+   },
+   "specialty": "L&D nurse",
+   "units": [
+    "L&D and Mother-Baby"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/trinity-health/graduate-nurse-l-d?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "SSM Health",
+   "title": "Graduate Nurse - Registered Nurse - Post-Licensure",
+   "places": [
+    "Madison, WI",
+    "Fond du Lac, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Penn State Health",
+   "title": "Graduate Nurse - Womens Services",
+   "places": [
+    "Enola, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "L&D and Mother-Baby"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-womens-services?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Penn State Health",
+   "title": "Graduate Nurse - IP Telemetry Care Unit 8 West",
+   "places": [
+    "Camp HIll, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Tele nurse",
+   "units": [
+    "Telemetry"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-ip-telemetry-care-unit-8-west?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mercy",
+   "title": "Registered Nurse- Oncology Neuro- Nights- Full-Time (New Grads Welcome To Apply)",
+   "places": [
+    "Mercy Hospital Oklahoma City"
+   ],
+   "states": [
+    "OK"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Oncology nurse",
+   "units": [
+    "Oncology",
+    "Neuro"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-oncology-neuro-nights-full-time-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Maxim Healthcare Services",
    "title": "LPN New Grad Homecare Humble",
    "places": [
@@ -23,6 +155,862 @@
    "apply_by": null,
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-new-grad-homecare-humble?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mary Washington Healthcare",
+   "title": "2027 New Grad-RN-SICU-1st Cohort-Through March 2027 grads-able to start by June 30th",
+   "places": [
+    "Fredericksburg"
+   ],
+   "states": [
+    "VA"
+   ],
+   "pay_per_hour": {
+    "low": 41.37,
+    "high": 53.73
+   },
+   "specialty": "ICU nurse",
+   "units": [
+    "ICU"
+   ],
+   "start": "March 2027",
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-sicu-1st-cohort-through-march-2027-grads-able-to-start-by-june-30th?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mary Washington Healthcare",
+   "title": "2027 New Grad-RN-Critical Care and Step Downs- MW and Stafford-1st Cohort-through March 2027 Grads-able to start by June 30th",
+   "places": [
+    "Fredericksburg; Stafford"
+   ],
+   "states": [
+    "VA"
+   ],
+   "pay_per_hour": {
+    "low": 39.4,
+    "high": 51.17
+   },
+   "specialty": "ICU nurse",
+   "units": [
+    "ICU",
+    "Step-Down and PCU"
+   ],
+   "start": "March 2027",
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-critical-care-and-step-downs-mw-and-stafford-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mary Free Bed Rehabilitation Hospital",
+   "title": "RN or New Grad RN – Inpatient Acute Care, Rotating Shift",
+   "places": [
+    "Mary Free Bed Rehabilitation Hospital"
+   ],
+   "states": [],
+   "pay_per_hour": {
+    "low": 36,
+    "high": 36
+   },
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/rn-or-new-grad-rn-inpatient-acute-care-rotating-shift?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Mary Free Bed Rehabilitation Hospital",
+   "title": "New Grad RN, Inpatient Acute Care, Full-time",
+   "places": [
+    "Mary Free Bed Rehabilitation Hospital"
+   ],
+   "states": [],
+   "pay_per_hour": {
+    "low": 36,
+    "high": 36
+   },
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-rn-inpatient-acute-care-full-time?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Johns Hopkins Medicine",
+   "title": "New Grad RN - Ortho-Neuro - Bethesda, MD",
+   "places": [
+    "Bethesda, MD"
+   ],
+   "states": [
+    "MD"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Neuro",
+    "Ortho"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-ortho-neuro-bethesda-md?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Jefferson Health",
+   "title": "Graduate Nurse",
+   "places": [
+    "Allentown, PA",
+    "Allentown, PA; Bethlehem, PA; East Stroudsburg, PA; Pottsville, PA; Lehighton, PA; Dickson City, PA; Hazleton, PA; Easton, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/jefferson-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Intermountain Health",
+   "title": "New Grad Registered Nurse Operating Room",
+   "places": [
+    "Intermountain Health Primary Childrens Hospital"
+   ],
+   "states": [
+    "UT"
+   ],
+   "pay_per_hour": {
+    "low": 32.27,
+    "high": 32.27
+   },
+   "specialty": "OR nurse",
+   "units": [
+    "OR and Perioperative"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse-operating-room?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "HonorHealth",
+   "title": "RN Telemetry Oncology Nights - New Grads May Apply",
+   "places": [
+    "John C Lincoln - 250 E Dunlap Ave Phoenix, AZ 85020"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Tele nurse",
+   "units": [
+    "Telemetry",
+    "Oncology"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/honorhealth/rn-telemetry-oncology-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "HonorHealth",
+   "title": "RN Med Surgical Care Nights - New Grads May Apply",
+   "places": [
+    "Shea Medical Center - 9003 E Shea Blvd Scottsdale, AZ 85260"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Med-surg nurse",
+   "units": [
+    "Med-Surg"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/honorhealth/rn-med-surgical-care-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "HonorHealth",
+   "title": "RN Med Surg Tele Nights - New Grads May Apply",
+   "places": [
+    "John C Lincoln - 250 E Dunlap Ave Phoenix, AZ 85020"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Med-Surg",
+    "Telemetry"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/honorhealth/rn-med-surg-tele-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "HonorHealth",
+   "title": "RN Med Surg Oncology Days - New Grads May Apply",
+   "places": [
+    "Shea Medical Center - 9003 E Shea Blvd Scottsdale, AZ 85260"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Med-surg nurse",
+   "units": [
+    "Med-Surg",
+    "Oncology"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/honorhealth/rn-med-surg-oncology-days-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse - Graduate Nurse (RN, GN) - Med Surg A3",
+   "places": [
+    "Norwich, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Med-surg nurse",
+   "units": [
+    "Med-Surg"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-graduate-nurse-rn-gn-med-surg-a3?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Fresenius Medical Care",
+   "title": "New Graduate Nurse- RN - Lansing, MI",
+   "places": [
+    "Lansing, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-lansing-mi?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Empath Health",
+   "title": "Nurse Resident",
+   "places": [
+    "Sarasota, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/empath-health/nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Empath Health",
+   "title": "New Grad Nurse (RN)-Hospice Residency Program",
+   "places": [
+    "Bradenton, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Hospice nurse",
+   "units": [
+    "Home Health and Hospice"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/empath-health/new-grad-nurse-rn-hospice-residency-program?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Duke Health",
+   "title": "Registered Nurse (New Grad) - Transitional NICU",
+   "places": [
+    "Durham, NC"
+   ],
+   "states": [
+    "NC"
+   ],
+   "pay_per_hour": null,
+   "specialty": "NICU nurse",
+   "units": [
+    "NICU"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/duke-health/registered-nurse-new-grad-transitional-nicu?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Cleveland Clinic",
+   "title": "RN New Grad – Complex Medicine Unit",
+   "places": [
+    "Garfield Heights, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/cleveland-clinic/rn-new-grad-complex-medicine-unit?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Cleveland Clinic",
+   "title": "RN New Grad – Advanced Renal Medical Unit",
+   "places": [
+    "Garfield Heights, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Dialysis"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/cleveland-clinic/rn-new-grad-advanced-renal-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Cleveland Clinic",
+   "title": "New Grad RN Resident – Telemetry Unit",
+   "places": [
+    "Euclid, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Tele nurse",
+   "units": [
+    "Telemetry"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-telemetry-unit?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Cleveland Clinic",
+   "title": "New Grad RN Resident – Surgical Medical Unit",
+   "places": [
+    "Warrensville Hts, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-surgical-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Cleveland Clinic",
+   "title": "New Grad RN Resident – Stroke/Telemetry",
+   "places": [
+    "Warrensville Hts, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Tele nurse",
+   "units": [
+    "Telemetry",
+    "Neuro"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-stroke-telemetry?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Cleveland Clinic",
+   "title": "New Grad RN Resident – Neuro Med/Surg",
+   "places": [
+    "Garfield Heights, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Med-surg nurse",
+   "units": [
+    "Med-Surg",
+    "Neuro"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-med-surg?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Cleveland Clinic",
+   "title": "New Grad RN Resident – Med/Surg Post-Operative Unit",
+   "places": [
+    "Warrensville Hts, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Med-surg nurse",
+   "units": [
+    "Med-Surg"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-post-operative-unit?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Cleveland Clinic",
+   "title": "New Grad RN Resident – Med/Surg & Telemetry Unit",
+   "places": [
+    "Garfield Heights, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Med-Surg",
+    "Telemetry"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry-unit?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Cleveland Clinic",
+   "title": "New Grad RN Resident - Med Surg",
+   "places": [
+    "Garfield Heights, OH",
+    "Medina, OH",
+    "Mayfield Hts, OH",
+    "Akron, OH",
+    "Mentor, OH",
+    "Cleveland, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Med-surg nurse",
+   "units": [
+    "Med-Surg"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Cleveland Clinic",
+   "title": "New Grad RN Resident - ICU",
+   "places": [
+    "Garfield Heights, OH",
+    "Cleveland, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": "ICU nurse",
+   "units": [
+    "ICU"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Cincinnati Children's Hospital Medical Center",
+   "title": "Registered Nurse (RN), Adolescent Psychiatry - NEW GRADS WELCOME!",
+   "places": [
+    "Cincinnati, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": {
+    "low": 37,
+    "high": 42.6
+   },
+   "specialty": "Psych nurse",
+   "units": [
+    "Psych and Behavioral Health"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/cincinnati-childrens/registered-nurse-rn-adolescent-psychiatry-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Centra Health",
+   "title": "DECEMBER 2026 RN NEW GRAD-Specialty A-LGH (C24 Surgical Trauma ICU-PT/7p-7a)",
+   "places": [
+    "Lynchburg, VA"
+   ],
+   "states": [
+    "VA"
+   ],
+   "pay_per_hour": {
+    "low": 31.05,
+    "high": 48.13
+   },
+   "specialty": "ICU nurse",
+   "units": [
+    "ICU"
+   ],
+   "start": "December 2026",
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-specialty-a-lgh-c24-surgical-trauma-icu-pt-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Centra Health",
+   "title": "DECEMBER 2026 RN NEW GRAD ONLY-LGH C32 Cardiac Intermediate Unit-FT/7p-7a",
+   "places": [
+    "Lynchburg, VA"
+   ],
+   "states": [
+    "VA"
+   ],
+   "pay_per_hour": {
+    "low": 31.05,
+    "high": 48.13
+   },
+   "specialty": "Tele nurse",
+   "units": [
+    "Cardiac"
+   ],
+   "start": "December 2026",
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-c32-cardiac-intermediate-unit-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "CHS (Community Health Systems)",
+   "title": "New Grad RN - Tele Days",
+   "places": [
+    "Oro Valley, AZ"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Tele nurse",
+   "units": [
+    "Telemetry"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/chs-community-health-systems/new-grad-rn-tele-days?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Banner Health",
+   "title": "Registered Nurse RN New Graduate Medical Surgical",
+   "places": [
+    "BUMC South Tucson (2800 E Ajo Way)"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Med-surg nurse",
+   "units": [
+    "Med-Surg"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-graduate-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Banner Health",
+   "title": "Registered Nurse RN New Grad Surgical PCU",
+   "places": [
+    "BUMC Tucson (1625 N Campbell Ave)"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Tele nurse",
+   "units": [
+    "Step-Down and PCU"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Banner Health",
+   "title": "Registered Nurse RN New Grad Oncology PCU",
+   "places": [
+    "BUMC Tucson (1625 N Campbell Ave)"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Tele nurse",
+   "units": [
+    "Step-Down and PCU",
+    "Oncology"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-oncology-pcu?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Banner Health",
+   "title": "Registered Nurse RN New Grad Neuro Progressive Care PCU",
+   "places": [
+    "BUMC Tucson (1625 N Campbell Ave)"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Tele nurse",
+   "units": [
+    "Step-Down and PCU",
+    "Neuro"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-neuro-progressive-care-pcu?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Banner Health",
+   "title": "Registered Nurse RN New Grad Medical Surgical PCU",
+   "places": [
+    "BUMC Tucson (1625 N Campbell Ave)",
+    "BUMC South Tucson (2800 E Ajo Way)"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Med-Surg",
+    "Step-Down and PCU"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-medical-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Banner Health",
+   "title": "Registered Nurse RN New Grad Medical Surgical Bariatric",
+   "places": [
+    "BUMC Phoenix (1111 E McDowell Rd)"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Med-surg nurse",
+   "units": [
+    "Med-Surg"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-medical-surgical-bariatric?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Banner Health",
+   "title": "Registered Nurse RN New Grad Medical Surgical",
+   "places": [
+    "BUMC Tucson (1625 N Campbell Ave)"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Med-surg nurse",
+   "units": [
+    "Med-Surg"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Banner Health",
+   "title": "Registered Nurse New Grad RN Medical Surgical PCU",
+   "places": [
+    "BUMC Tucson (1625 N Campbell Ave)"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Med-Surg",
+    "Step-Down and PCU"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/banner-health/registered-nurse-new-grad-rn-medical-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Banner Health",
+   "title": "Registered Nurse New Grad RN Cardiothoracic PCU",
+   "places": [
+    "BUMC Tucson (1625 N Campbell Ave)"
+   ],
+   "states": [
+    "AZ"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Tele nurse",
+   "units": [
+    "Step-Down and PCU",
+    "Cardiac"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/banner-health/registered-nurse-new-grad-rn-cardiothoracic-pcu?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Ascension",
+   "title": "Registered Nurse Resident Stepdown",
+   "places": [
+    "Elk Grove Village, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay_per_hour": {
+    "low": 39.75,
+    "high": 56.11
+   },
+   "specialty": "Tele nurse",
+   "units": [
+    "Step-Down and PCU"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/ascension/registered-nurse-resident-stepdown?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Ascension",
+   "title": "New Grad Registered Nurse Residency Urology Stroke",
+   "places": [
+    "Waco, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay_per_hour": {
+    "low": 37.86,
+    "high": 53.44
+   },
+   "specialty": null,
+   "units": [
+    "Neuro"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-urology-stroke?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Ascension",
+   "title": "New Grad Registered Nurse Residency Med Surg",
+   "places": [
+    "Austin, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay_per_hour": {
+    "low": 34,
+    "high": 49.33
+   },
+   "specialty": "Med-surg nurse",
+   "units": [
+    "Med-Surg"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-med-surg?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Ascension",
+   "title": "New Grad Registered Nurse Oncology",
+   "places": [
+    "Jacksonville, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay_per_hour": {
+    "low": 35.97,
+    "high": 50.77
+   },
+   "specialty": "Oncology nurse",
+   "units": [
+    "Oncology"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-oncology?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Ascension",
@@ -124,25 +1112,6 @@
   },
   {
    "hospital": "Allegheny Health Network",
-   "title": "Graduate Nurse Emergency, Allegheny General - Pittsburgh, PA",
-   "places": [
-    "Pittsburgh, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "pay_per_hour": null,
-   "specialty": "ER nurse",
-   "units": [
-    "ER"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-25",
-   "url": "https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-emergency-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Allegheny Health Network",
    "title": "Graduate Nurse 7A Neurovascular Telemetry, Allegheny General - Pittsburgh, PA",
    "places": [
     "Pittsburgh, PA"
@@ -160,28 +1129,6 @@
    "apply_by": null,
    "posted_on": "2026-12-25",
    "url": "https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-7a-neurovascular-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "University of Maryland Medical System",
-   "title": "Clinical Nurse I (New Grad) - Adult Psych, Days",
-   "places": [
-    "Towson, MD"
-   ],
-   "states": [
-    "MD"
-   ],
-   "pay_per_hour": {
-    "low": 37.75,
-    "high": 52
-   },
-   "specialty": "Psych nurse",
-   "units": [
-    "Psych and Behavioral Health"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-i-new-grad-adult-psych-days?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "SSM Health",
@@ -570,40 +1517,6 @@
    "url": "https://nursingjobs.now/jobs/sanford-health/oncology-rn-inpatient-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Salem Health",
-   "title": "New Grad RN Residency - General Surgery",
-   "places": [
-    "Salem, OR"
-   ],
-   "states": [
-    "OR"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/salem-health/new-grad-rn-residency-general-surgery?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Salem Health",
-   "title": "New Grad RN Residency - CVCU",
-   "places": [
-    "Salem, OR"
-   ],
-   "states": [
-    "OR"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/salem-health/new-grad-rn-residency-cvcu?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "SSM Health",
    "title": "Graduate Nurse - Stepdown",
    "places": [
@@ -776,40 +1689,6 @@
    "apply_by": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-surgical-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Mercy",
-   "title": "Graduate Nurse Resident (Non-Exempt)",
-   "places": [
-    "Mercy Hospital St Louis"
-   ],
-   "states": [
-    "MO"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/mercy/graduate-nurse-resident-non-exempt?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Memorial Health System (Gulfport)",
-   "title": "Nurse Resident - RN Interns/Externs - Variable - MFT",
-   "places": [
-    "Gulfport, MS"
-   ],
-   "states": [
-    "MS"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/memorial-health-system-gulfport/nurse-resident-rn-interns-externs-variable-mft?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Memorial Health (Illinois)",
@@ -1048,8 +1927,7 @@
    "hospital": "Cleveland Clinic",
    "title": "New Grad RN Resident - Emergency Department",
    "places": [
-    "Cleveland, OH",
-    "Garfield Heights, OH"
+    "Cleveland, OH"
    ],
    "states": [
     "OH"
@@ -1063,26 +1941,6 @@
    "apply_by": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Ascension",
-   "title": "RN Resident",
-   "places": [
-    "Chicago, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay_per_hour": {
-    "low": 39.75,
-    "high": 56.11
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/ascension/rn-resident?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "WVU Medicine",
@@ -1198,25 +2056,6 @@
    "apply_by": null,
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-tele-stepdown-unit?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "University of Maryland Medical System",
-   "title": "Registered Nurse (RN), New Grad, Intermediate Care, Nights",
-   "places": [
-    "Glen Burnie, MD"
-   ],
-   "states": [
-    "MD"
-   ],
-   "pay_per_hour": null,
-   "specialty": "Tele nurse",
-   "units": [
-    "Step-Down and PCU"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-grad-intermediate-care-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "University of Iowa Health Care",
@@ -1542,25 +2381,6 @@
    "url": "https://nursingjobs.now/jobs/lifepoint-health/graduate-nurse-gn?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Duke Health",
-   "title": "Registered Nurse New Graduate - 9100 Inpatient Surgical/Oncology Durham, NC",
-   "places": [
-    "Durham, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "pay_per_hour": null,
-   "specialty": "Oncology nurse",
-   "units": [
-    "Oncology"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/duke-health/registered-nurse-new-graduate-9100-inpatient-surgical-oncology-durham-nc?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Cleveland Clinic",
    "title": "RN Resident - Colorectal Surgery",
    "places": [
@@ -1576,26 +2396,6 @@
    "apply_by": null,
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/rn-resident-colorectal-surgery?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident – Medical/Surgical and Observation",
-   "places": [
-    "Canton, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "specialty": "Med-surg nurse",
-   "units": [
-    "Med-Surg",
-    "Observation Unit"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-medical-surgical-and-observation?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Cleveland Clinic",
@@ -1654,26 +2454,6 @@
    "apply_by": null,
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-medical-renal-and-urology?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident - ICU",
-   "places": [
-    "Garfield Heights, OH",
-    "Cleveland, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "specialty": "ICU nurse",
-   "units": [
-    "ICU"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Beth Israel Lahey Health",
@@ -1755,28 +2535,6 @@
   },
   {
    "hospital": "Adventist Health",
-   "title": "RN Resident, Pediatrics, Full Time, Night",
-   "places": [
-    "San Luis Obispo, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "pay_per_hour": {
-    "low": 52.17,
-    "high": 83.56
-   },
-   "specialty": "Peds nurse",
-   "units": [
-    "Pediatric"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/adventist-health/rn-resident-pediatrics-full-time-night?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Adventist Health",
    "title": "RN Resident, NICU, Full Time, Night",
    "places": [
     "San Luis Obispo, CA"
@@ -1815,43 +2573,6 @@
    "apply_by": null,
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/uva-health/registered-nurse-residency-emergency-services?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "UMC Health System",
-   "title": "Graduate Nurse (GN) - Neonatal ICU (NICU)",
-   "places": [
-    "UMC Main Campus"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "specialty": "NICU nurse",
-   "units": [
-    "ICU",
-    "NICU"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/umc-health-system/graduate-nurse-gn-neonatal-icu-nicu?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "UMC Health System",
-   "title": "Graduate Nurse (GN) - Family Care Unit",
-   "places": [
-    "UMC Main Campus"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/umc-health-system/graduate-nurse-gn-family-care-unit?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "SSM Health",
@@ -2082,137 +2803,6 @@
   },
   {
    "hospital": "Cleveland Clinic",
-   "title": "RN New Grad – Complex Medicine Unit",
-   "places": [
-    "Garfield Heights, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/rn-new-grad-complex-medicine-unit?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
-   "title": "RN New Grad – Advanced Renal Medical Unit",
-   "places": [
-    "Garfield Heights, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "Dialysis"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/rn-new-grad-advanced-renal-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident – Telemetry Unit",
-   "places": [
-    "Euclid, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "specialty": "Tele nurse",
-   "units": [
-    "Telemetry"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-telemetry-unit?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident – Surgical Medical Unit",
-   "places": [
-    "Warrensville Hts, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-surgical-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident – Neuro Med/Surg",
-   "places": [
-    "Garfield Heights, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "specialty": "Med-surg nurse",
-   "units": [
-    "Med-Surg",
-    "Neuro"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-med-surg?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident – Med/Surg Post-Operative Unit",
-   "places": [
-    "Warrensville Hts, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "specialty": "Med-surg nurse",
-   "units": [
-    "Med-Surg"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-post-operative-unit?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident – Med/Surg & Telemetry Unit",
-   "places": [
-    "Garfield Heights, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "Med-Surg",
-    "Telemetry"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry-unit?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
    "title": "New Grad RN Resident – Med/Surg & Observation Unit",
    "places": [
     "Warrensville Hts, OH"
@@ -2230,30 +2820,6 @@
    "apply_by": null,
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-observation-unit?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Cleveland Clinic",
-   "title": "New Grad RN Resident - Med Surg",
-   "places": [
-    "Garfield Heights, OH",
-    "Medina, OH",
-    "Mayfield Hts, OH",
-    "Akron, OH",
-    "Mentor, OH",
-    "Cleveland, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "specialty": "Med-surg nurse",
-   "units": [
-    "Med-Surg"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Beth Israel Lahey Health",
@@ -2387,50 +2953,6 @@
    "url": "https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-oncology?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Adventist Health",
-   "title": "RN Resident, L&D, Full-Time, Night",
-   "places": [
-    "Templeton, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "pay_per_hour": {
-    "low": 52.17,
-    "high": 83.56
-   },
-   "specialty": "L&D nurse",
-   "units": [
-    "L&D and Mother-Baby"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/adventist-health/rn-resident-l-d-full-time-night?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Adventist Health",
-   "title": "RN Resident, ED, Full-Time, Night",
-   "places": [
-    "Templeton, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "pay_per_hour": {
-    "low": 52.17,
-    "high": 83.56
-   },
-   "specialty": "ER nurse",
-   "units": [
-    "ER"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/adventist-health/rn-resident-ed-full-time-night?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "AdventHealth",
    "title": "Nurse Residency Program Winter Cohort",
    "places": [
@@ -2528,22 +3050,23 @@
    "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/new-graduate-nurse-kansas-city-campus?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Bay Area Hospital",
-   "title": "RN Bridge Program: February 2027 Nurse Residency 9-month Program",
-   "places": [],
-   "states": [
-    "OR"
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse - Graduate Nurse (RN, GN) - Oncology A2",
+   "places": [
+    "Norwich, CT"
    ],
-   "pay_per_hour": {
-    "low": 47.82,
-    "high": 71.26
-   },
-   "specialty": null,
-   "units": [],
-   "start": "February 2027",
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Oncology nurse",
+   "units": [
+    "Oncology"
+   ],
+   "start": null,
    "apply_by": null,
    "posted_on": "2026-12-20",
-   "url": "https://nursingjobs.now/jobs/bay-area-hospital/rn-bridge-program-february-2027-nurse-residency-9-month-program?utm_source=github&utm_medium=new-grad-nurse-list"
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-graduate-nurse-rn-gn-oncology-a2?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Baptist Health South Florida",
@@ -2707,46 +3230,6 @@
    "apply_by": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/new-graduate-nurse-vascular-transplant-nights?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "UMass Memorial Health",
-   "title": "Graduate Nurse, Med Surg Unit, 36hr, Days",
-   "places": [
-    "Southbridge, MA"
-   ],
-   "states": [
-    "MA"
-   ],
-   "pay_per_hour": {
-    "low": 37.1,
-    "high": 66.8
-   },
-   "specialty": "Med-surg nurse",
-   "units": [
-    "Med-Surg"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/umass-memorial-health/graduate-nurse-med-surg-unit-36hr-days?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "SSM Health",
-   "title": "Graduate Nurse - Registered Nurse - Post Licensure",
-   "places": [
-    "Fond du Lac, WI",
-    "Madison, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "OhioHealth",
@@ -3005,6 +3488,23 @@
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/new-grad-registered-nurse-rn-med-surg-st-charles-hospital?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Mercy",
+   "title": "Graduate Nurse Resident (Non-Exempt)",
+   "places": [
+    "Mercy Hospital St Louis"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/mercy/graduate-nurse-resident-non-exempt?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "Main Line Health",
    "title": "Nurse Residency Program | Operating Room - Wynnewood, PA",
    "places": [
@@ -3206,6 +3706,25 @@
   },
   {
    "hospital": "Children's Nebraska",
+   "title": "Staff RN - Bedside - 5 Med-Surg Nurse Resident or Experienced - Weekend/Days",
+   "places": [
+    "Omaha, NE"
+   ],
+   "states": [
+    "NE"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Med-surg nurse",
+   "units": [
+    "Med-Surg"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/childrens-nebraska/staff-rn-bedside-5-med-surg-nurse-resident-or-experienced-weekend-days?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Children's Nebraska",
    "title": "Staff RN - Bedside - 5 Med-Surg Nurse Resident or Experienced - Nights",
    "places": [
     "Omaha, NE"
@@ -3222,25 +3741,6 @@
    "apply_by": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/childrens-nebraska/staff-rn-bedside-5-med-surg-nurse-resident-or-experienced-nights?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Children's Nebraska",
-   "title": "Staff RN - Bedside - 5 Med-Surg Nurse Resident or Experienced - Days",
-   "places": [
-    "Omaha, NE"
-   ],
-   "states": [
-    "NE"
-   ],
-   "pay_per_hour": null,
-   "specialty": "Med-surg nurse",
-   "units": [
-    "Med-Surg"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/childrens-nebraska/staff-rn-bedside-5-med-surg-nurse-resident-or-experienced-days?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Bon Secours",
@@ -3456,43 +3956,6 @@
    "apply_by": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/university-hospitals/registered-nurse-new-grad-step-down?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "United Surgical Partners International",
-   "title": "Registered Nurse New Grad - Westlake Village, CA",
-   "places": [
-    "Westlake Village, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "pay_per_hour": {
-    "low": 46.23,
-    "high": 69.34
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-westlake-village-ca?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "United Surgical Partners International",
-   "title": "Registered Nurse New Grad - Rio Rancho, NM",
-   "places": [
-    "Rio Rancho, NM"
-   ],
-   "states": [
-    "NM"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-rio-rancho-nm?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Star Pediatrics by Abound Health",
@@ -4240,6 +4703,25 @@
    "url": "https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - Oncology",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "specialty": "Oncology nurse",
+   "units": [
+    "Oncology"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-oncology?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
    "hospital": "FirstHealth of the Carolinas",
    "title": "RN New Grad - May 2027",
    "places": [
@@ -4305,23 +4787,6 @@
    "apply_by": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Empath Health",
-   "title": "Nurse Resident",
-   "places": [
-    "Sarasota, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/empath-health/nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Emory Healthcare",
@@ -4793,23 +5258,6 @@
    "apply_by": null,
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Fresenius Medical Care",
-   "title": "New Graduate Nurse- RN - Lansing, MI",
-   "places": [
-    "Lansing, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-lansing-mi?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "CommonSpirit Health",
@@ -5440,25 +5888,6 @@
   },
   {
    "hospital": "Hartford HealthCare",
-   "title": "Registered Nurse - Graduate Nurse (RN, GN) - Med Surg A3",
-   "places": [
-    "Norwich, CT"
-   ],
-   "states": [
-    "CT"
-   ],
-   "pay_per_hour": null,
-   "specialty": "Med-surg nurse",
-   "units": [
-    "Med-Surg"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-graduate-nurse-rn-gn-med-surg-a3?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hartford HealthCare",
    "title": "Registered Nurse (RN, GN) - Neurosurgery. Graduate Nurses Welcome to Apply!!!",
    "places": [
     "Hartford, CT"
@@ -5475,6 +5904,23 @@
    "apply_by": null,
    "posted_on": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-neurosurgery-graduate-nurses-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Hartford HealthCare",
+   "title": "Registered Nurse (RN, GN) - Bone & Joint Inpatient",
+   "places": [
+    "Hartford, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-bone-joint-inpatient?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "EyeCare Partners",
@@ -5599,28 +6045,6 @@
    "url": "https://nursingjobs.now/jobs/ascension/registered-nurse-resident-telemetry?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Ascension",
-   "title": "New Grad Registered Nurse Residency Med Surg",
-   "places": [
-    "Austin, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": {
-    "low": 34,
-    "high": 49.33
-   },
-   "specialty": "Med-surg nurse",
-   "units": [
-    "Med-Surg"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-med-surg?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Advocate Health",
    "title": "New Grad Registered Nurse- Abdominal Transplant",
    "places": [
@@ -5700,25 +6124,6 @@
    "apply_by": null,
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/universal-health-services/new-graduate-new-to-specialty-registered-nurse-program-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "United Surgical Partners International",
-   "title": "Registered Nurse PreOp PACU - New Grads Welcome! - Colorado Springs, CO",
-   "places": [
-    "Colorado Springs, CO"
-   ],
-   "states": [
-    "CO"
-   ],
-   "pay_per_hour": null,
-   "specialty": "PACU nurse",
-   "units": [
-    "OR and Perioperative"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-preop-pacu-new-grads-welcome-colorado-springs-co?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "United Health Services (New York)",
@@ -6679,26 +7084,6 @@
   },
   {
    "hospital": "Tufts Medicine",
-   "title": "MelroseWakefield Hospital- New Grad Registered Nurse, Nurse Residency, March Cohort",
-   "places": [
-    "Melrose, MA"
-   ],
-   "states": [
-    "MA"
-   ],
-   "pay_per_hour": {
-    "low": 37.5,
-    "high": 43.49
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-13",
-   "url": "https://nursingjobs.now/jobs/tufts-medicine/melrosewakefield-hospital-new-grad-registered-nurse-nurse-residency-march-cohort?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Tufts Medicine",
    "title": "Lowell General Hospital- New Grad Registered Nurse, Nurse Residency, March Cohort",
    "places": [
     "Lowell, MA"
@@ -6771,23 +7156,6 @@
    "apply_by": null,
    "posted_on": "2026-12-13",
    "url": "https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "United Surgical Partners International",
-   "title": "Registered Nurse New Grad - Tampa, FL",
-   "places": [
-    "Tampa, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/united-surgical-partners-international/registered-nurse-new-grad-tampa-fl?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "UPMC",
@@ -6942,24 +7310,6 @@
    "apply_by": null,
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-gn-rn-aru-ft-days?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Mary Free Bed Rehabilitation Hospital",
-   "title": "New Grad Registered Nurse (RN) - Inpatient Acute Care",
-   "places": [
-    "Mary Free Bed Rehabilitation Hospital"
-   ],
-   "states": [],
-   "pay_per_hour": {
-    "low": 36,
-    "high": 36
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-registered-nurse-rn-inpatient-acute-care?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Mary Free Bed Rehabilitation Hospital",
@@ -7548,25 +7898,6 @@
    "apply_by": null,
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/med-surg-new-grad-rn-december-2026?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Corewell Health",
-   "title": "RN Helen DeVos Acute Care New Grad Float Pool",
-   "places": [
-    "Grand Rapids, MI"
-   ],
-   "states": [
-    "MI"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "Float Pool"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/corewell-health/rn-helen-devos-acute-care-new-grad-float-pool?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Cleveland Clinic",
@@ -11408,23 +11739,6 @@
    "apply_by": null,
    "posted_on": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/innovive-health/new-graduate-licensed-practical-nurse-massachusetts?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hartford HealthCare",
-   "title": "Registered Nurse (RN, GN) - Bone & Joint Inpatient",
-   "places": [
-    "Hartford, CT"
-   ],
-   "states": [
-    "CT"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-bone-joint-inpatient?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Finger Lakes Health",
@@ -17766,25 +18080,6 @@
    "apply_by": null,
    "posted_on": "2026-10-20",
    "url": "https://nursingjobs.now/jobs/mainegeneral-health/terrace-west-med-surg-registered-nurse-rn-36-hours-week-7p-7a-new-graduates-welcome?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Hartford HealthCare",
-   "title": "Registered Nurse (RN, GN) - Oncology",
-   "places": [
-    "Hartford, CT"
-   ],
-   "states": [
-    "CT"
-   ],
-   "pay_per_hour": null,
-   "specialty": "Oncology nurse",
-   "units": [
-    "Oncology"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-10-20",
-   "url": "https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-oncology?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Halifax Health",

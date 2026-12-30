@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Pittsburgh, PA (2027)"
-description: "34 open new grad nurse jobs and nurse residencies in Pittsburgh, Pennsylvania, at Allegheny Health Network, UPMC, Care Options for Kids and others. Updated every day."
+description: "33 open new grad nurse jobs and nurse residencies in Pittsburgh, Pennsylvania, at Allegheny Health Network, UPMC, Care Options for Kids and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Pittsburgh, PA (2027)
 
-**34 open at 4 employers, newest first. Updated Dec 29, 2026.**
+**33 open at 4 employers, newest first. Updated Dec 29, 2026.**
 
 **[New grad RN jobs and nurse residencies in the Pittsburgh, PA area](https://nursingjobs.now/nurse-residency-programs/in/pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 4 employers side by side, with their units, start dates and pay.
 
@@ -15,7 +15,6 @@ description: "34 open new grad nurse jobs and nurse residencies in Pittsburgh, P
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Allegheny Health Network | [Graduate Nurse Emergency, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-emergency-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 25 |
 | Allegheny Health Network | [Graduate Nurse 7A Neurovascular Telemetry, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-7a-neurovascular-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 25 |
 | Allegheny Health Network | [RN E8 Medical Telemetry (New Grad), West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-e8-medical-telemetry-new-grad-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 16 |
 | Allegheny Health Network | [RN E9 Inpatient Post-Surgery (New Grad), West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-e9-inpatient-post-surgery-new-grad-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 9 |
