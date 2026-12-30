@@ -11,8 +11,6 @@ Read from the hospitals' own job sites. [Iowa on NursingJobs.Now](https://nursin
 
 [When Iowa employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=IA&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
-**City by city, with the hospitals, units and pay side by side:** [Omaha, NE](https://nursingjobs.now/nurse-residency-programs/in/omaha-ne?utm_source=github&utm_medium=new-grad-nurse-list).
-
 ## When to apply in Iowa
 
 [Iowa deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=IA&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Iowa dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=IA&utm_source=github&utm_medium=new-grad-nurse-list)

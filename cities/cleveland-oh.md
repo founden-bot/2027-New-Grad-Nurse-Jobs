@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Cleveland, OH (2027)"
-description: "61 open new grad nurse jobs and nurse residencies in Cleveland, Ohio, at Cleveland Clinic, University Hospitals. Updated every day."
+description: "60 open new grad nurse jobs and nurse residencies in Cleveland, Ohio, at Cleveland Clinic, University Hospitals. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Cleveland, OH (2027)
 
-**61 open at 2 employers, newest first. Updated Dec 30, 2026.**
+**60 open at 2 employers, newest first. Updated Dec 30, 2026.**
 
 **[New grad RN jobs and nurse residencies in the Cleveland, OH area](https://nursingjobs.now/nurse-residency-programs/in/cleveland-oh?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 
@@ -37,7 +37,6 @@ description: "61 open new grad nurse jobs and nurse residencies in Cleveland, Oh
 | Cleveland Clinic | [New Grad RN Resident - High-Acuity Cardiac Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-high-acuity-cardiac-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 16 |
 | Cleveland Clinic | [New Grad RN Resident - Epilepsy Monitoring Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-epilepsy-monitoring-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 16 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiac Short Stay/PACU/CARU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiac-short-stay-pacu-caru?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 16 |
-| Cleveland Clinic | [RN Resident - Orthopaedic and Spine](https://nursingjobs.now/jobs/cleveland-clinic/rn-resident-orthopaedic-and-spine?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
 | Cleveland Clinic | [New Grad RN Resident – High-Acuity Cardiothoracic Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-high-acuity-cardiothoracic-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiovascular Surgery Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiovascular-surgery-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiovascular Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiovascular-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
