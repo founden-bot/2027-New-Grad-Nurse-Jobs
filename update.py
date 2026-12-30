@@ -29,6 +29,7 @@ README_CHARS = 90_000   # an AI assistant reads a page's first 100,000 character
 README_PER_EMPLOYER = 5  # and the front page's newest jobs are not one hospital's
 GROUP_MIN = 5       # an employer or a start has its own page from this many jobs
 CITY_MIN = 3        # and a city, which people ask for by name
+YEAR_MIN = 3        # and a class year, which a student asks for first
 
 LISTS = {
     "externships": {
@@ -87,18 +88,6 @@ LISTS = {
         "other": ("externships", "Still in nursing school? Externships and student nurse jobs have their own list"),
     },
 }
-
-
-def apply_words(window, today):
-    """When to apply, from a window whose first or last day may be missing."""
-    opens, closes = window.get("opens"), window.get("closes")
-    if not closes:
-        return f"from {day(opens, year=True)}"
-    if not opens:
-        return f"by {day(closes, year=True)}"
-    if opens == closes:
-        return f"on {day(closes, year=True)}, that day only"
-    return f"open now, until {day(closes, year=True)}" if opens <= today else f"{day(opens, year=True)} to {day(closes, year=True)}"
 
 
 def text(value):
@@ -167,23 +156,11 @@ LICENSED = [
 ]
 
 
-def served(path):
-    try:
-        with urllib.request.urlopen(urllib.request.Request(SITE + path, headers={"User-Agent": "nursingjobsnow-public-list/1.0"}), timeout=30) as r:
-            return r.status == 200
-    except OSError:
-        return False
-
-
 def main():
     kind = os.environ.get("LIST")
     if kind not in LISTS:
         sys.exit(f"LIST must be one of {', '.join(LISTS)}")
     me = dict(LISTS[kind])
-    # The deadline pages are new (29 Dec 2026). A link goes to one only once the site serves it.
-    if not served(me["dates"]):
-        me["dates"] = {"externships": "/nurse-externship-programs", "residencies": "/nurse-residency-programs"}[kind] + "#application-dates"
-
     def link(url):
         base, _, section = (url if url.startswith("http") else SITE + url).partition("#")
         return f"{base}{'&' if '?' in base else '?'}{me['tag']}{'#' + section if section else ''}"
@@ -243,7 +220,12 @@ def main():
 
     # A posting's last day to apply, where it gives one. It stands apart from the day the job went up, which an assistant took
     # for a deadline when it was the only date in the row.
-    apply_by = {j["url"]: w["closes"] for w in doc["application_dates"]["windows"] if w.get("closes") for j in w.get("jobs") or []}
+    apply_by = {j["url"]: j["student"]["apply_by"] for j in jobs if (j.get("student") or {}).get("apply_by")}
+    apply_by.update({j["url"]: w["closes"] for w in doc["application_dates"]["windows"] if w.get("closes") for j in w.get("jobs") or []})
+    # The class years a student job is open to this season, as we read its posting (the site's lib/student-openings.ts).
+    by_year = [(one, many, [j for j in jobs if one in ((j.get("student") or {}).get("class_years") or [])])
+               for one, many in (("freshman", "Freshmen"), ("sophomore", "Sophomores"), ("junior", "Juniors"), ("senior", "Seniors"))]
+    by_year = [(one, many, some) for one, many, some in by_year if len(some) >= YEAR_MIN]
     note = f"\"Posted on\" is the day a job went up, not a last day to apply. \"Apply by\" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on {updated}."
 
     def rows(some):
@@ -286,6 +268,37 @@ def main():
     areas = (doc.get("areas") or {}).get(me["rows"]) or []
     area_of = {town: a for a in areas for town in a["towns"]}
 
+    # Every window still ahead for these readers: from the hospitals' program pages, and the last day their postings state.
+    dates = [w for w in doc["application_dates"]["windows"] if w["for"] == me["rows"]]
+    # The site accounts for local time, posted cutoffs and multi-state programs. The job scrape day can be older.
+    if any(not {"apply", "open", "states", "id"} <= w.keys() for w in dates):
+        sys.exit("Calendar feed missing state or time details. Keeping the last list.")
+    url_of = {e["name"]: e["url"] for e in doc["employers"]}
+
+    def page_of(w):
+        some = w.get("jobs") or []
+        return some[0]["url"] if len(some) == 1 else w.get("url") or url_of.get(w["hospital"]) or f"{me['dates']}#{w['id']}"
+
+    def place_of(w):
+        return f", {text(w['place'])}" if w.get("place") else ""
+
+    def dates_in(code):
+        return f"{me['dates']}?state={code}"
+
+    def local_dates(code, name):
+        selected = [w for w in dates if code in w["states"]]
+        if not selected:
+            return []
+        page_url = dates_in(code)
+        calendar = me["calendar"] + ("&" if "?" in me["calendar"] else "?") + f"state={code}"
+        lines = [f"## When to apply in {name}", "",
+                 f"[{name} deadlines and email alerts]({link(page_url)}) · [Save {name} dates to your calendar]({link(calendar)})", ""]
+        for w in selected:
+            start = f" Starts {text(w['start'])}." if w.get("start") else ""
+            url = link(page_url + "#" + w["id"])
+            lines.append(f"- **[{text(w['hospital'])}]({url})**{place_of(w)}. {text(w['apply'])}.{start}")
+        return lines + ["", "## Jobs", ""]
+
     for code, some in ranked:
         s = states[code]
         who = employers_of(some)
@@ -297,7 +310,7 @@ def main():
         page(f"states/{s['slug']}.md", f"{me['group']} in {s['name']} (2027)",
              f"{n} open {me['what']} in {s['name']}, at {names(who, 3)}. Updated every day.",
              [f"**{n} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
-              f"Read from the hospitals' own job sites.{more}", "", *near, note, "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
+              f"Read from the hospitals' own job sites.{more}", "", *near, *local_dates(code, s["name"]), note, "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
     for key, some in big:
         name = some[0]["employer"]
         n = len(some)
@@ -339,39 +352,61 @@ def main():
              [f"**{len(some)} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
               *whole, "Only jobs whose title names this start are here. Many postings leave the date out of the title.", "", note, "", f"{back} · [Other start dates](../README.md#by-start-date)", ""] + rows(some))
 
-    # Every window still ahead for these readers: from the hospitals' program pages, and the last day their postings state.
-    dates = [w for w in doc["application_dates"]["windows"] if w.get("for", "new_graduates") == me["rows"]]
-    url_of = {e["name"]: e["url"] for e in doc["employers"]}
+    def said(j):
+        """One job for a student deciding whether to open it: who it takes, when it runs, by when, as its posting says."""
+        s, last = j["student"], apply_by.get(j["url"])
+        facts = [s["who_can_apply"], s["runs"] and (s["runs"] if s["runs"].startswith(("Starts", "Until")) else f"Runs {s['runs']}"), pay(j)]
+        due = f" **Apply by {day(last, year=True)}.**" if last else ""
+        return f"- **[{text(j['title'])}]({link(j['url'])})**, {text(j['employer'])}, {where(j)}.{due} " + " ".join(f"{text(f).rstrip('.')}." for f in facts if f)
 
-    def page_of(w):
-        some = w.get("jobs") or []
-        return some[0]["url"] if len(some) == 1 else w.get("url") or url_of.get(w["hospital"]) or me["dates"]
-
-    def place_of(w):
-        return f", {text(w['place'])}" if w.get("place") else ""
+    for one, many, some in by_year:
+        # A last day comes first, then one job of each hospital before anyone's second, so forty openings of one hospital hide nobody.
+        some = sorted(some, key=lambda j: apply_by.get(j["url"]) or "9999")
+        nth, seen_at = {}, {}
+        for j in some:
+            nth[j["url"]] = seen_at[j["employer_slug"]] = seen_at.get(j["employer_slug"], 0) + 1
+        some.sort(key=lambda j: (not apply_by.get(j["url"]), nth[j["url"]] if not apply_by.get(j["url"]) else 0))
+        who = employers_of(some)
+        dated = sum(1 for j in some if apply_by.get(j["url"]))
+        page(f"class-year/{many.lower()}.md", f"Nurse externships and student nurse jobs for {many.lower()} (2027)",
+             f"{len(some)} open nurse externships and student nurse jobs that take nursing {many.lower()}, at {names(who, 3)}: who can apply, dates and pay.",
+             [f"**{len(some)} open at {len(who)} employer{'s' if len(who) != 1 else ''}. Updated {updated}.**", "",
+              f"Your class year now, in the 2026-27 school year. Hospitals say it in many ways (\"completed two clinical semesters\", \"graduating in May 2028\"), so we read each posting whole and put it under the years it leaves open. "
+              f"{'The ones with a last day to apply come first. ' if dated else ''}Read the posting before you count on it.", "",
+              f"[The same jobs by class year on NursingJobs.Now]({link('/nurse-externship-programs#your-year')})", "",
+              f"{back} · [Other class years](../README.md#by-class-year)", ""] + [said(j) for j in some])
 
     if dates:
         months = {}
         for w in dates:
-            opened = not w.get("opens") or w["opens"] <= read
+            opened = w["open"]
             months.setdefault("Open now" if opened else dt.date.fromisoformat(w["opens"]).strftime("Opening in %B %Y"), []).append(w)
-        shortest = min((dt.date.fromisoformat(w["closes"]) - dt.date.fromisoformat(w["opens"])).days + 1 for w in dates if w.get("opens") and w.get("closes"))
         often = [w["hospital"] for w in dates]
         lines = [f"**{len(dates)} application windows at {len({w['hospital'] for w in dates})} hospitals and health systems, the first and last day to apply. "
                  f"Read on their own program pages and postings, last checked {day(doc['application_dates']['checked'], year=True)}.**", "",
-                 f"The shortest is open for {'a single day' if shortest == 1 else f'{shortest} days'}. Confirm the day and the hour on the hospital's own page before you count on it.", "",
+                 "Check the hospital’s page before applying. Some programs close early once they have enough applicants.", "",
                  f"[Add these dates to your calendar]({link(me['calendar'])}) · [The same dates on NursingJobs.Now]({link(me['dates'])}) · [All {me['what']}](README.md)", "",
-                 f"[Get each week's dates by email]({link(me['dates'])}), free, on Sundays, Tuesdays and Fridays: what opens or closes in the next 7 days.", "",
+                 f"[Get upcoming deadlines by email]({link(me['dates'])}) for free. Each update covers the next seven days or the next available dates.", "",
                  f"Dates that hospitals publish later come into your calendar by themselves if you subscribe instead: give your calendar app this address (in Google Calendar, Other calendars, From URL): `{SITE}{me['calendar']}`", ""]
+        # Include every state with dates, even before there is an open job there.
+        places = sorted({code for w in dates for code in w["states"]})
+        if places:
+            lines += ["## Dates, calendars and email alerts by state", "",
+                      " · ".join(f"[{states.get(code, {}).get('name', code)}]({link(dates_in(code))})" for code in places), ""]
         for month, some in months.items():
             lines += [f"## {month}", ""]
             for w in some:
                 begins = f" Starts {text(w['start'])}." if w.get("start") else ""
-                words = apply_words(w, read)
-                lines.append(f"- **[{text(w['hospital'])}]({link(page_of(w))})**{place_of(w)}: {words[0].upper() + words[1:]}.{begins} {text(w['note'])}")
+                words = text(w["apply"])
+                lines.append(f"- **[{text(w['hospital'])}]({link(page_of(w))})**{place_of(w)}: {words}.{begins} {text(w['note'])}")
             lines.append("")
         page("application-dates.md", me["dates_title"],
              f"When {names(sorted(set(often), key=lambda n: (-often.count(n), n)), 3)} take applications: {len(dates)} windows with first day, last day and start date.", lines)
+    else:
+        page("application-dates.md", me["dates_title"], "Upcoming hospital application dates.", [
+            "No upcoming application dates are published yet.", "",
+            f"[Get dates by email]({link(me['dates'])}) · [Browse open jobs](README.md)", "",
+        ])
 
     other_kind, other_words = me["other"]
     other = LISTS[other_kind]
@@ -394,6 +429,9 @@ def main():
     if specialties:
         readme += ["## By specialty", "", ", ".join(f"[{name[0].upper() + name[1:]}](specialties/{key}.md) ({len(some)})" for (key, name), some in specialties), "",
                    "Only the jobs whose title names a unit or a license are counted here.", ""]
+    if by_year:
+        readme += ["## By class year", "", ", ".join(f"[{many}](class-year/{many.lower()}.md) ({len(some)})" for _, many, some in by_year), "",
+                   "What each posting asks of a student, the dates it runs and its last day to apply. A job can take more than one year, and one that names none is only in the lists below.", ""]
     if starts:
         readme += ["## By start date", "", ", ".join(f"[{label}](starts/{slug(label)}.md) ({len(some)})" for label, some in starts), "",
                    "Only the jobs whose title names a start are counted here.", ""]
@@ -404,7 +442,7 @@ def main():
         readme += ["## Application dates ahead", "", f"The nearest {DATES_SHOWN} of {len(dates)}. [Every date, with what each program asks](application-dates.md)." if len(dates) > DATES_SHOWN
                    else "[What each program asks](application-dates.md).", "", "| Hospital | Apply | Starts |", "|---|---|---|"]
         for w in dates[:DATES_SHOWN]:
-            readme.append(f"| [{text(w['hospital'])}]({link(page_of(w))}){place_of(w)} | {apply_words(w, read)} | {text(w['start'] or '')} |")
+            readme.append(f"| [{text(w['hospital'])}]({link(page_of(w))}){place_of(w)} | {text(w['apply'])} | {text(w['start'] or '')} |")
         readme.append("")
     readme += ["## Guides", ""] + [f"- [{label}]({link(path)})" for label, path in me["guides"]] + [""]
     foot = ["", "## Missing a hospital, or is a job closed?", "", "Write to hello@nursingjobs.now with the hospital or the job, and we look at it.", ""]
@@ -430,7 +468,8 @@ def main():
     written["data/jobs.json"] = json.dumps({
         "source": "NursingJobs.Now (https://nursingjobs.now)", "license": "CC BY 4.0", "updated": read, "note": note,
         "jobs": [{"hospital": j["employer"], "title": j["title"], "places": j["places"], "states": j["states"], "pay_per_hour": j["pay"], "specialty": (j.get("specialty") or {}).get("name"), "units": [units[u]["name"] for u in j.get("units") or [] if u in units],
-                  "start": j["start"]["label"] if j.get("start") else None, "apply_by": apply_by.get(j["url"]), "posted_on": j["posted"], "url": link(j["url"])} for j in jobs],
+                  "start": j["start"]["label"] if j.get("start") else None, "apply_by": apply_by.get(j["url"]),
+                  **({k: j["student"][k] for k in ("who_can_apply", "class_years", "runs")} if j.get("student") else {}), "posted_on": j["posted"], "url": link(j["url"])} for j in jobs],
     }, indent=1, ensure_ascii=False) + "\n"
     pages = f"https://{OWNER}.github.io/{me['repo']}/"
     written["data/pages.txt"] = "\n".join([pages] + sorted(pages + p[:-3] + ".html" for p in written if p.endswith(".md") and p != "README.md")) + "\n"
@@ -441,7 +480,7 @@ def main():
         with open(full, "w") as f:
             f.write(body)
     # An employer or a start that no longer has enough jobs has no page: an old one would show closed jobs as open.
-    for folder in ("states", "employers", "starts", "specialties", "cities"):
+    for folder in ("states", "employers", "starts", "specialties", "cities", "class-year"):
         full = os.path.join(ROOT, folder)
         for name in os.listdir(full) if os.path.isdir(full) else []:
             if name.endswith(".md") and f"{folder}/{name}" not in written:
