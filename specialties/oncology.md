@@ -1,17 +1,17 @@
 ---
 title: "New Grad Oncology Nurse Jobs and Residencies (2027)"
-description: "50 open new grad nurse jobs and nurse residencies for a new Oncology nurse, at University Hospitals, Allegheny Health Network, Cleveland Clinic and others. Updated every day."
+description: "49 open new grad nurse jobs and nurse residencies for a new Oncology nurse, at University Hospitals, Allegheny Health Network, Cleveland Clinic and others. Updated every day."
 ---
 
 # New Grad Oncology Nurse Jobs and Residencies (2027)
 
-**50 open at 29 employers in 21 states, newest first. Updated Dec 30, 2026.**
+**49 open at 28 employers in 21 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Oncology nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/oncology?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 29 employers side by side, with their pay, start dates and states.
+**[New grad Oncology nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/oncology?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 28 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [Oncology nurse pay, state by state](https://nursingjobs.now/salaries/oncology-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -20,7 +20,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Mercy | [Registered Nurse- Oncology Neuro- Nights- Full-Time (New Grads Welcome To Apply)](https://nursingjobs.now/jobs/mercy/registered-nurse-oncology-neuro-nights-full-time-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Dec 28 |
-| Banner Health | [Registered Nurse RN New Grad Oncology PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-oncology-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) |  |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Oncology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, FL | $35.97 to $50.77/hr |  | Dec 28 |
 | University of Maryland Medical System | [Registered Nurse (RN), New Graduate, MS Oncology](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-ms-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Glen Burnie, MD |  |  | Dec 23 |
 | Sanford Health | [Oncology RN Inpatient- May 2027 New Grad](https://nursingjobs.now/jobs/sanford-health/oncology-rn-inpatient-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | ND, Bismarck | $33 to $48/hr |  | Dec 23 |

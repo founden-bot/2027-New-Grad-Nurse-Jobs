@@ -1,22 +1,23 @@
 ---
 title: "New Grad Observation Unit Nurse Jobs and Residencies (2027)"
-description: "18 open new grad nurse jobs and nurse residencies for a new Observation Unit nurse, at Cleveland Clinic, University Hospitals, Munson Healthcare and others. Updated every day."
+description: "19 open new grad nurse jobs and nurse residencies for a new Observation Unit nurse, at Cleveland Clinic, University Hospitals, Munson Healthcare and others. Updated every day."
 ---
 
 # New Grad Observation Unit Nurse Jobs and Residencies (2027)
 
-**18 open at 12 employers in 9 states, newest first. Updated Dec 30, 2026.**
+**19 open at 13 employers in 9 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Observation Unit nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/observation?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 12 employers side by side, with their pay, start dates and states.
+**[New grad Observation Unit nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/observation?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 13 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Ascension | [New Grad Registered Nurse Med Surg Observation](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-med-surg-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $48.10/hr |  | Dec 30 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Observation-1st Cohort-Through March 2027 Grads-Able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-observation-1st-cohort-through-march-2027-grads-able-to-start-by-june?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $39.40 to $51.17/hr |  | Dec 22 |
 | Cleveland Clinic | [New Grad RN Resident – Med/Surg & Observation Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-observation-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Warrensville Hts, OH |  |  | Dec 21 |
 | Inova | [Registered Nurse Fellow (RN) Observation Unit](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-observation-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Leesburg, VA | $39 to $68.51/hr |  | Dec 19 |

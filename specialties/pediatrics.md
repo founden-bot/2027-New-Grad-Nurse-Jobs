@@ -1,30 +1,30 @@
 ---
 title: "New Grad Pediatric Nurse Jobs and Residencies (2027)"
-description: "31 open new grad nurse jobs and nurse residencies for a new Pediatric nurse, at Pediatric Home Service, Care Options for Kids, MUSC Health and others. Updated every day."
+description: "30 open new grad nurse jobs and nurse residencies for a new Pediatric nurse, at Pediatric Home Service, Care Options for Kids, MUSC Health and others. Updated every day."
 ---
 
 # New Grad Pediatric Nurse Jobs and Residencies (2027)
 
-**31 open at 15 employers in 13 states, newest first. Updated Dec 30, 2026.**
+**30 open at 14 employers in 12 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Pediatric nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/pediatrics?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 15 employers side by side, with their pay, start dates and states.
+**[New grad Pediatric nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/pediatrics?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 14 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Pediatric Home Service | [Pediatric RN/LPNs New Grads 1:1 Home Health / Western Nebraska](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-rn-lpns-new-grads-1-1-home-health-western-nebraska?utm_source=github&utm_medium=new-grad-nurse-list) | Omaha, NE |  |  | Dec 31 |
+| Pediatric Home Service | [Pediatric RN/LPNs New Grads 1:1 Home Health / Minneapolis & Twin Cities](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-rn-lpns-new-grads-1-1-home-health-minneapolis-twin-cities?utm_source=github&utm_medium=new-grad-nurse-list) | Roseville, MN | $25 to $31/hr |  | Dec 31 |
+| Pediatric Home Service | [Pediatric RN/LPNs New Grads 1:1 Home Health / Grand Island, NE](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-rn-lpns-new-grads-1-1-home-health-grand-island-ne?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Island, NE |  |  | Dec 31 |
 | Pediatric Home Service | [New Grads / Pediatric RNs & LPNs near Kansas City Kansas & Topeka](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-rns-lpns-near-kansas-city-kansas-topeka?utm_source=github&utm_medium=new-grad-nurse-list) | Atchison, KS; Bern, KS; Blue Rapids, KS; Gardner, KS; Garnett, KS; Kansas City, KS; Lawrence, KS; Leavenworth, KS; Louisburg, KS; Manhattan, KS; Olathe, KS; Overland Park, KS; Ozawkie, KS; Paola, KS; Prairie Village, KS; Shawnee, KS; Tonganoxie, KS |  |  | Dec 23 |
 | Pediatric Home Service | [New Grads / Pediatric Home Health RNs & LPNs near Wichita, KS](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-home-health-rns-lpns-near-wichita-ks?utm_source=github&utm_medium=new-grad-nurse-list) | Arkansas City, KS; Augusta, KS; Cheney, KS; Clay Center, KS; Derby, KS; Emporia, KS; Goddard, KS; Hutchinson, KS; Salina, KS; Wellington, KS; Wichita, KS |  |  | Dec 23 |
 | Pediatric Home Service | [New Grads / Pediatric Home Health RNs & LPNs near Western Kansas](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-home-health-rns-lpns-near-western-kansas?utm_source=github&utm_medium=new-grad-nurse-list) | Dodge City, KS; Garden City, KS; Kinsley, KS; Liberal, KS; Long Island, KS; Mcpherson, KS; Ulysses, KS |  |  | Dec 23 |
 | Star Pediatrics by Abound Health | [Pediatric Homecare Nurses – New Grads Welcome](https://nursingjobs.now/jobs/star-pediatrics-by-abound-health/pediatric-homecare-nurses-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | East Orange, NJ; Edison, NJ; Paramus, NJ; Union City, NJ; Wayne, NJ; Westfield, NJ | $33 to $45/hr |  | Dec 22 |
 | Star Pediatrics by Abound Health | [New Grad - RN/LPN Pediatric Homecare](https://nursingjobs.now/jobs/star-pediatrics-by-abound-health/new-grad-rn-lpn-pediatric-homecare?utm_source=github&utm_medium=new-grad-nurse-list) | Howell, NJ; Lakewood, NJ | $33 to $45/hr |  | Dec 17 |
-| Pediatric Home Service | [New Graduate Pediatric RN/LPN / 1:1 Home Health / Western Nebraska](https://nursingjobs.now/jobs/pediatric-home-service/new-graduate-pediatric-rn-lpn-1-1-home-health-western-nebraska?utm_source=github&utm_medium=new-grad-nurse-list) | Omaha, NE |  |  | Dec 17 |
-| Pediatric Home Service | [New Graduate Pediatric RN/LPN / 1:1 Home Health / Minneapolis & Twin Cities](https://nursingjobs.now/jobs/pediatric-home-service/new-graduate-pediatric-rn-lpn-1-1-home-health-minneapolis-twin-cities?utm_source=github&utm_medium=new-grad-nurse-list) | Roseville, MN | $25 to $31/hr |  | Dec 17 |
-| Pediatric Home Service | [New Graduate Pediatric RN/LPN / 1:1 Home Health / Grand Island, NE](https://nursingjobs.now/jobs/pediatric-home-service/new-graduate-pediatric-rn-lpn-1-1-home-health-grand-island-ne?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Island, NE |  |  | Dec 17 |
 | Pediatric Home Service | [New Graduate Pediatric RN/LPN Opportunities / Missouri](https://nursingjobs.now/jobs/pediatric-home-service/new-graduate-pediatric-rn-lpn-opportunities-missouri?utm_source=github&utm_medium=new-grad-nurse-list) | Adrian, MO; Arnold, MO; Ashland, MO; Belle, MO; Blue Springs, MO; Cadet, MO; Cape Girardeau, MO; Catawissa, MO; Chesterfield, MO; Florissant, MO; Granby, MO; Green Ridge, MO; Jonesburg, MO; O Fallon, MO; Piedmont, MO; Saint Louis, MO; Weatherby, MO |  |  | Dec 17 |
 | Pediatric Home Service | [December New Graduate Peds RN & LVN in Dallas, TX and Surrounding Areas](https://nursingjobs.now/jobs/pediatric-home-service/december-new-graduate-peds-rn-lvn-in-dallas-tx-and-surrounding-areas?utm_source=github&utm_medium=new-grad-nurse-list) | Dallas, TX; Richardson, TX |  |  | Dec 17 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Adult & Pediatric Operating Rooms](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-adult-pediatric-operating-rooms?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 17 |
@@ -46,5 +46,4 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Care Options for Kids | [New Grad Pediatric Nurse (RN) - Evening Shifts](https://nursingjobs.now/jobs/care-options-for-kids/new-grad-pediatric-nurse-rn-evening-shifts?utm_source=github&utm_medium=new-grad-nurse-list) | Neptune, NJ |  |  | Nov 5 |
 | Mercy | [Mercy Peds/PICU June 2027 RN Residency](https://nursingjobs.now/jobs/mercy/mercy-peds-picu-june-2027-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Nov 2 |
 | BJC HealthCare | [New Graduate Nurse at St. Louis Children's Hospital -January - May Graduates - 2027](https://nursingjobs.now/jobs/bjc-healthcare/new-graduate-nurse-at-st-louis-children-s-hospital-january-may-graduates-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO | $32 to $48.28/hr |  | Oct 1 |
-| Calvert Health System | [Graduate Nurse - Med Surg & Peds](https://nursingjobs.now/jobs/calvert-health-system/graduate-nurse-med-surg-peds?utm_source=github&utm_medium=new-grad-nurse-list) | Prince Frederick, MD | $35.54 to $36.25/hr |  | Jul 22 |
 | Dayton Children's Hospital | [RN Residency - Specialty Peds](https://nursingjobs.now/jobs/dayton-childrens-hospital/rn-residency-specialty-peds?utm_source=github&utm_medium=new-grad-nurse-list) | Dayton Children's - Main Campus |  |  | Jun 8 |

@@ -5,19 +5,19 @@ description: "12 open new grad nurse jobs and nurse residencies for a new Dialys
 
 # New Grad Dialysis Nurse Jobs and Residencies (2027)
 
-**12 open at 9 employers in 10 states, newest first. Updated Dec 30, 2026.**
+**12 open at 9 employers in 10 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad Dialysis nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/dialysis?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 9 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Cleveland Clinic | [RN New Grad – Advanced Renal Medical Unit](https://nursingjobs.now/jobs/cleveland-clinic/rn-new-grad-advanced-renal-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 28 |
+| Cleveland Clinic | [RN New Grad – Advanced Renal Medical Unit](https://nursingjobs.now/jobs/cleveland-clinic/rn-new-grad-advanced-renal-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident - Medical Renal and Urology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-medical-renal-and-urology?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 22 |
 | Ascension | [New Grad Registered Nurse Residency Renal](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-renal?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Dec 22 |
 | Cleveland Clinic | [New Grad RN Resident - Dialysis](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-dialysis?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 18 |

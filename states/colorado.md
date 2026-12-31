@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Colorado (2027)"
-description: "24 open new grad nurse jobs and nurse residencies in Colorado, at Intermountain Health, Denver Health, Universal Health Services and others. Updated every day."
+description: "25 open new grad nurse jobs and nurse residencies in Colorado, at Intermountain Health, Denver Health, Universal Health Services and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Colorado (2027)
 
-**24 open at 10 employers, newest first. Updated Dec 30, 2026.**
+**25 open at 10 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Colorado on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/colorado?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -23,7 +23,7 @@ Read from the hospitals' own job sites. [Colorado on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 Before you sign: [what Colorado law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/colorado.html).
 
@@ -31,6 +31,7 @@ Before you sign: [what Colorado law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Denver Health | [New Graduate Registered Nurse (RN) - Labor & Delivery](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion C - 790 Delaware Street, Denver, CO 80204 | $39.60/hr |  | Dec 30 |
 | Banner Health | [New Grad Registered Nurse RN MedSurg Float Pool](https://nursingjobs.now/jobs/banner-health/new-grad-registered-nurse-rn-medsurg-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Banner North Colorado Medical Center (1801 16th St) | $32.65 to $54.41/hr |  | Dec 17 |
 | Intermountain Health | [New Grad RN Acuity Adaptable](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-acuity-adaptable?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Lutheran Hospital | $37.45 to $57.29/hr |  | Dec 15 |
 | Fresenius Medical Care | [New Graduate RN - Walsenburg, CO](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-rn-walsenburg-co?utm_source=github&utm_medium=new-grad-nurse-list) | Walsenburg, CO | $32.95 to $49.78/hr |  | Dec 14 |

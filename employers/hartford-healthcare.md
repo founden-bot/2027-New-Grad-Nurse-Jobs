@@ -1,15 +1,15 @@
 ---
 title: "Hartford HealthCare: new grad nurse jobs and nurse residencies (2027)"
-description: "31 open new grad nurse jobs and nurse residencies at Hartford HealthCare. Updated every day."
+description: "30 open new grad nurse jobs and nurse residencies at Hartford HealthCare. Updated every day."
 ---
 
 # Hartford HealthCare: new grad nurse jobs and nurse residencies (2027)
 
-**31 open, newest first. Updated Dec 30, 2026.**
+**30 open, newest first. Updated Dec 31, 2026.**
 
 Read from its own job site. [Hartford HealthCare on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/hartford-healthcare?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
@@ -42,7 +42,6 @@ Read from its own job site. [Hartford HealthCare on NursingJobs.Now](https://nur
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Medicine (Per Diem)](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-medicine-per-diem?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Nov 2 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Bone and Joint Inpatient](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-bone-and-joint-inpatient?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Oct 29 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) Medicine-to-ED Bridge Program](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-medicine-to-ed-bridge-program?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Sep 28 |
-| Hartford HealthCare | [Registered Nurse (RN, GN) - Medicine Step Down](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-medicine-step-down?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Sep 18 |
 | Hartford HealthCare | [Registered Nurse (RN,GN) - Surgical Svc](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-surgical-svc?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Sep 2 |
 | Hartford HealthCare | [Registered Nurse - Graduate Nurse (RN, GN) - Med Surg Telemetry](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-graduate-nurse-rn-gn-med-surg-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Willimantic, CT |  |  | Aug 20 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Surgical Cardiology](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-surgical-cardiology?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Jul 30 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Kentucky (2027)"
-description: "16 open new grad nurse jobs and nurse residencies in Kentucky, at Baptist Health (Kentucky), Mercy Health (Ohio and Kentucky), St. Elizabeth Healthcare and others. Updated every day."
+description: "17 open new grad nurse jobs and nurse residencies in Kentucky, at Baptist Health (Kentucky), Mercy Health (Ohio and Kentucky), Fresenius Medical Care and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Kentucky (2027)
 
-**16 open at 8 employers, newest first. Updated Dec 30, 2026.**
+**17 open at 8 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Kentucky on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kentucky?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -13,7 +13,7 @@ Read from the hospitals' own job sites. [Kentucky on NursingJobs.Now](https://nu
 
 **City by city, with the hospitals, units and pay side by side:** [Cincinnati, OH](https://nursingjobs.now/nurse-residency-programs/in/cincinnati-oh?utm_source=github&utm_medium=new-grad-nurse-list), [Louisville, KY](https://nursingjobs.now/nurse-residency-programs/in/louisville-ky?utm_source=github&utm_medium=new-grad-nurse-list), [Paducah, KY](https://nursingjobs.now/nurse-residency-programs/in/paducah-ky?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 Before you sign: [what Kentucky law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/kentucky.html).
 
@@ -21,6 +21,7 @@ Before you sign: [what Kentucky law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Fresenius Medical Care | [New Graduate Nurse - Hazard, KY](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-hazard-ky?utm_source=github&utm_medium=new-grad-nurse-list) | Hazard, KY |  |  | Dec 30 |
 | Mercy Health (Ohio and Kentucky) | [Registered Nurse (RN) New Grad Critical Care Float Pool - Lourdes Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/registered-nurse-rn-new-grad-critical-care-float-pool-lourdes-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Paducah, KY |  |  | Dec 18 |
 | Mercy Health (Ohio and Kentucky) | [Registered Nurse (RN) - New Graduate ACE - Lourdes Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/registered-nurse-rn-new-graduate-ace-lourdes-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Paducah, KY |  |  | Dec 18 |
 | Baptist Health (Kentucky) | [New and Upcoming RN Graduates](https://nursingjobs.now/jobs/baptist-health-kentucky/new-and-upcoming-rn-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Elizabethtown, KY |  |  | Dec 17 |

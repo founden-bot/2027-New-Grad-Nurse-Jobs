@@ -5,17 +5,17 @@ description: "9 open new grad nurse jobs and nurse residencies in San Antonio, T
 
 # New grad nurse jobs and residencies in San Antonio, TX (2027)
 
-**9 open at 1 employer, newest first. Updated Dec 30, 2026.**
+**9 open at 1 employer, newest first. Updated Dec 31, 2026.**
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Texas](../states/texas.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Tenet Healthcare | [Registered Nurse New Graduate (RN) - Med Surg](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Nov 4 |
-| Tenet Healthcare | [Registered Nurse New Graduate (RN) Telemetry](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Oct 20 |
 | Tenet Healthcare | [Registered Nurse New Graduate (RN) - PCU](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Oct 20 |
+| Tenet Healthcare | [Registered Nurse New Graduate (RN) - Telemetry](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Oct 19 |
 | Tenet Healthcare | [Registered Nurse New Graduate - North Central Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-north-central-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Sep 2 |
 | Tenet Healthcare | [Registered Nurse New Graduate - Westover Hills Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-westover-hills-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Apr 18, 2025 |
 | Tenet Healthcare | [Registered Nurse New Graduate - St. Luke's Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-st-luke-s-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Apr 4, 2025 |

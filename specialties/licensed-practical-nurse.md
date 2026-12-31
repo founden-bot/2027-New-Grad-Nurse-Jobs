@@ -1,15 +1,15 @@
 ---
 title: "New Grad LPN Jobs and Residencies (2027)"
-description: "69 open new grad nurse jobs and nurse residencies for a new LPN, at BAYADA Home Health Care, Care Options for Kids, Mercy and others. Updated every day."
+description: "70 open new grad nurse jobs and nurse residencies for a new LPN, at BAYADA Home Health Care, Care Options for Kids, Mercy and others. Updated every day."
 ---
 
 # New Grad LPN Jobs and Residencies (2027)
 
-**69 open at 22 employers in 20 states, newest first. Updated Dec 30, 2026.**
+**70 open at 23 employers in 20 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [LPN pay, state by state](https://nursingjobs.now/salaries/licensed-practical-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -17,11 +17,16 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Cura Health | [New Grad Licensed Practical Nurse (LPN) at Cura of Sauk Centre](https://nursingjobs.now/jobs/cura-health/new-grad-licensed-practical-nurse-lpn-at-cura-of-sauk-centre?utm_source=github&utm_medium=new-grad-nurse-list) | Sauk Centre, Minnesota, United States | $28.50/hr |  | Dec 30 |
+| CHS (Community Health Systems) | [NI/ New Grad LPN 4S](https://nursingjobs.now/jobs/chs-community-health-systems/ni-new-grad-lpn-4s?utm_source=github&utm_medium=new-grad-nurse-list) | Dothan, AL |  |  | Dec 30 |
+| BAYADA Home Health Care | [New Grad Licensed Practical Nurse - Homecare 1:1](https://nursingjobs.now/jobs/bayada/new-grad-licensed-practical-nurse-homecare-1-1?utm_source=github&utm_medium=new-grad-nurse-list) | Woodbine, NJ 08270 | $27 to $29/hr |  | Dec 30 |
+| BAYADA Home Health Care | [New Grad LPN](https://nursingjobs.now/jobs/bayada/new-grad-lpn?utm_source=github&utm_medium=new-grad-nurse-list) | Sewell, NJ 08080 and 1 more place | $27 to $29/hr |  | Dec 30 |
+| BAYADA Home Health Care | [Homecare LPN - New Grad Residency Program](https://nursingjobs.now/jobs/bayada/homecare-lpn-new-grad-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Egg Harbor Township, NJ 08234 | $27 to $29/hr |  | Dec 30 |
 | Maxim Healthcare Services | [LVN - New Graduate Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-new-graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Novato, CA | $30 to $40/hr |  | Dec 29 |
 | Maxim Healthcare Services | [LPN New Grad Homecare Humble](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-new-grad-homecare-humble?utm_source=github&utm_medium=new-grad-nurse-list) | Atascocita, TX | $26 to $30/hr |  | Dec 28 |
 | BAYADA Home Health Care | [New Graduate LPN / Nurse Residency Program / St. Paul](https://nursingjobs.now/jobs/bayada/new-graduate-lpn-nurse-residency-program-st-paul?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Paul, MN 55102 | $25 to $27/hr |  | Dec 24 |
 | BAYADA Home Health Care | [New Grad LPN - Nurse Residency in Minneapolis](https://nursingjobs.now/jobs/bayada/new-grad-lpn-nurse-residency-in-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN 55401 | $25 to $27/hr |  | Dec 24 |
-| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 5 more places | $25 to $29/hr |  | Dec 24 |
+| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 4 more places | $25/hr |  | Dec 24 |
 | WVU Medicine | [UHC-GN LPN-7 North](https://nursingjobs.now/jobs/wvu-medicine/uhc-gn-lpn-7-north?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  |  | Dec 22 |
 | Maxim Healthcare Services | [LPN/LVN Novice Nurse- New Nursing Graduates!](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-lvn-novice-nurse-new-nursing-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Philadelphia, PA |  |  | Dec 22 |
 | BAYADA Home Health Care | [LPN - Nurse Residency](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Providence, RI 02901 |  |  | Dec 22 |
@@ -39,12 +44,9 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Innovive Health | [New Graduate Licensed Practical Nurse (Massachusetts)](https://nursingjobs.now/jobs/innovive-health/new-graduate-licensed-practical-nurse-massachusetts?utm_source=github&utm_medium=new-grad-nurse-list) | MA |  |  | Nov 25 |
 | BAYADA Home Health Care | [New Graduate LPN - Nurse Residency](https://nursingjobs.now/jobs/bayada/new-graduate-lpn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Milford, DE 19963 | $27/hr |  | Nov 25 |
 | Mercy | [LPN or LPN-Graduate Nurse Resident (FT, Nights)](https://nursingjobs.now/jobs/mercy/lpn-or-lpn-graduate-nurse-resident-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Nov 23 |
-| BAYADA Home Health Care | [New Grad Licensed Practical Nurse - Homecare 1:1](https://nursingjobs.now/jobs/bayada/new-grad-licensed-practical-nurse-homecare-1-1?utm_source=github&utm_medium=new-grad-nurse-list) | Cape May Court House, NJ 08210 | $27 to $29/hr |  | Nov 23 |
-| BAYADA Home Health Care | [Homecare LPN - New Grad Residency Program](https://nursingjobs.now/jobs/bayada/homecare-lpn-new-grad-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Egg Harbor Township, NJ 08234 | $27 to $29/hr |  | Nov 23 |
 | Avera Health | [Licensed Practical Nurse (LPN) / Behavioral Health Adult C Unit / New Grad](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-adult-c-unit-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Sioux Falls, SD | $25 to $35/hr |  | Nov 23 |
 | Avera Health | [Licensed Practical Nurse (LPN) / Behavioral Health Adolescent Unit / New Grad](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-adolescent-unit-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Sioux Falls, SD | $25 to $35/hr |  | Nov 23 |
 | CSL Plasma | [New Graduate LPN, Licensed Practical Nurse - Las Cruces, NM](https://nursingjobs.now/jobs/csl-plasma/new-graduate-lpn-licensed-practical-nurse-las-cruces-nm?utm_source=github&utm_medium=new-grad-nurse-list) | Las Cruces, NM |  |  | Nov 18 |
-| BAYADA Home Health Care | [New Grad LPN](https://nursingjobs.now/jobs/bayada/new-grad-lpn?utm_source=github&utm_medium=new-grad-nurse-list) | Toms River, NJ 08755 and 1 more place | $27 to $29/hr |  | Nov 17 |
 | Mercy | [LPN GN - Ortho 3C part time nights](https://nursingjobs.now/jobs/mercy/lpn-gn-ortho-3c-part-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Nov 11 |
 | Vibra Healthcare | [LPN Licensed Practical Nurse Full Time Nights NEW GRADS 13K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-licensed-practical-nurse-full-time-nights-new-grads-13k?utm_source=github&utm_medium=new-grad-nurse-list) | New Bedford, MA | $31/hr |  | Nov 9 |
 | Mercy | [LPN or LPN-Graduate Nurse Resident - CDU (FT, Nights)](https://nursingjobs.now/jobs/mercy/lpn-or-lpn-graduate-nurse-resident-cdu-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Nov 6 |
@@ -56,7 +58,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Care Options for Kids | [New Graduate Licensed Practical Nurse](https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-licensed-practical-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Laurel, NJ and 1 more place |  |  | Nov 5 |
 | Care Options for Kids | [New Graduate LPN](https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-lpn?utm_source=github&utm_medium=new-grad-nurse-list) | Freehold, NJ |  |  | Nov 5 |
 | Care Options for Kids | [New Grad Licensed Practical Nurse (LPN)/ Registered Nurse (RN)](https://nursingjobs.now/jobs/care-options-for-kids/new-grad-licensed-practical-nurse-lpn-registered-nurse-rn?utm_source=github&utm_medium=new-grad-nurse-list) | State College, PA | $30 to $32/hr |  | Nov 5 |
-| Blessing Hospital | [Inpatient Licensed Practical Nurse (LPN)/New Grad](https://nursingjobs.now/jobs/blessing-hospital/inpatient-licensed-practical-nurse-lpn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Quincy, IL | $22.32 to $33.48/hr |  | Nov 4 |
 | BAYADA Home Health Care | [Licensed Practical Nurse- Full-Time New Grad Residency](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-full-time-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tinton Falls, NJ 07701 | $30/hr |  | Nov 3 |
 | Phoebe Putney Health System | [Fall 2026 New Graduate LPN Phoebe Sumter - Americus, GA](https://nursingjobs.now/jobs/phoebe-putney-health-system/fall-2026-new-graduate-lpn-phoebe-sumter-americus-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Americus, GA |  |  | Nov 1 |
 | Vibra Healthcare | [LPN Licensed Practical Nurse Full Time Nights NEW GRADS 8K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-licensed-practical-nurse-full-time-nights-new-grads-8k?utm_source=github&utm_medium=new-grad-nurse-list) | Providence, RI | $31 to $40/hr |  | Oct 23 |

@@ -5,9 +5,9 @@ description: "11 open new grad nurse jobs and nurse residencies in Bridgeport, W
 
 # New grad nurse jobs and residencies in Bridgeport, WV (2027)
 
-**11 open at 1 employer, newest first. Updated Dec 30, 2026.**
+**11 open at 1 employer, newest first. Updated Dec 31, 2026.**
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of West Virginia](../states/west-virginia.md) · [Other cities](../README.md#by-city)
 

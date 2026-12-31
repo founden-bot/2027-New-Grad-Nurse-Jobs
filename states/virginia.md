@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Virginia (2027)"
-description: "52 open new grad nurse jobs and nurse residencies in Virginia, at Centra Health, Inova, Mary Washington Healthcare and others. Updated every day."
+description: "49 open new grad nurse jobs and nurse residencies in Virginia, at Centra Health, Inova, Sentara Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Virginia (2027)
 
-**52 open at 10 employers, newest first. Updated Dec 30, 2026.**
+**49 open at 10 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/virginia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -26,7 +26,7 @@ Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 Before you sign: [what Virginia law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/virginia.html).
 
@@ -46,11 +46,8 @@ Before you sign: [what Virginia law lets an employer ask back from a nurse who l
 | Mary Washington Healthcare | [2027 New Grad-RN-Orthopedics-5W-1st Cohort-through March 2027 grads able to start by June 30th)](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-orthopedics-5w-1st-cohort-through-march-2027-grads-able-to-start-by-june?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $39.40 to $51.17/hr |  | Dec 22 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Observation-1st Cohort-Through March 2027 Grads-Able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-observation-1st-cohort-through-march-2027-grads-able-to-start-by-june?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $39.40 to $51.17/hr |  | Dec 22 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Medical Care/Comprehensive Medical/Oncology-1st Cohort-Through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-medical-care-comprehensive-medical-oncology-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $39.40 to $51.17/hr |  | Dec 22 |
-| Mary Washington Healthcare | [2027 New Grad-RN-MW Emergency Dept-1st Cohort-Through March 2027 Grads-Able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-mw-emergency-dept-1st-cohort-through-march-2027-grads-able-to-start-by?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $41.37 to $53.73/hr |  | Dec 22 |
-| UVA Health | [Registered Nurse Residency Emergency Services](https://nursingjobs.now/jobs/uva-health/registered-nurse-residency-emergency-services?utm_source=github&utm_medium=new-grad-nurse-list) | Manassas, VA |  |  | Dec 21 |
 | Inova | [Registered Nurse Fellow (RN) Observation Unit](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-observation-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Leesburg, VA | $39 to $68.51/hr |  | Dec 19 |
 | Bon Secours | [Registered Nurse (RN) - New Grad - Neurology Telemetry Unit - Maryview Medical Center](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-new-grad-neurology-telemetry-unit-maryview-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Portsmouth, VA | $34.33 to $54.93/hr |  | Dec 18 |
-| Bon Secours | [New Graduate - Registered Nurse (RN) - Emergency Department - Maryview Medical Center](https://nursingjobs.now/jobs/bon-secours/new-graduate-registered-nurse-rn-emergency-department-maryview-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Portsmouth, VA | $34.33 to $54.93/hr |  | Dec 18 |
 | Inova | [Registered Nurse Fellow (RN) Pediatric Emergency Department](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-pediatric-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Falls Church, VA | $39 to $64.25/hr |  | Dec 17 |
 | Inova | [Registered Nurse Fellow (RN) Emergency Department](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Alexandria, VA | $39 to $64.25/hr |  | Dec 17 |
 | VCU Health | [New Graduate RN – Cardiothoracic Surgery Progressive Care - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-rn-cardiothoracic-surgery-progressive-care-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr |  | Dec 16 |

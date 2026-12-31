@@ -5,7 +5,7 @@ description: "12 open new grad nurse jobs and nurse residencies in Kansas, at Pe
 
 # New grad nurse jobs and residencies in Kansas (2027)
 
-**12 open at 8 employers, newest first. Updated Dec 30, 2026.**
+**12 open at 8 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kansas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -21,18 +21,18 @@ Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nurs
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| AdventHealth | [Nurse Residency Program - Kansas Locations](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-kansas-locations?utm_source=github&utm_medium=new-grad-nurse-list) | Shawnee Mission, KS and 3 more places | $32.83 to $61.05/hr |  | Dec 30 |
 | Pediatric Home Service | [New Grads / Pediatric RNs & LPNs near Kansas City Kansas & Topeka](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-rns-lpns-near-kansas-city-kansas-topeka?utm_source=github&utm_medium=new-grad-nurse-list) | Atchison, KS; Bern, KS; Blue Rapids, KS; Gardner, KS; Garnett, KS; Kansas City, KS; Lawrence, KS; Leavenworth, KS; Louisburg, KS; Manhattan, KS; Olathe, KS; Overland Park, KS; Ozawkie, KS; Paola, KS; Prairie Village, KS; Shawnee, KS; Tonganoxie, KS |  |  | Dec 23 |
 | Pediatric Home Service | [New Grads / Pediatric Home Health RNs & LPNs near Wichita, KS](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-home-health-rns-lpns-near-wichita-ks?utm_source=github&utm_medium=new-grad-nurse-list) | Arkansas City, KS; Augusta, KS; Cheney, KS; Clay Center, KS; Derby, KS; Emporia, KS; Goddard, KS; Hutchinson, KS; Salina, KS; Wellington, KS; Wichita, KS |  |  | Dec 23 |
 | Pediatric Home Service | [New Grads / Pediatric Home Health RNs & LPNs near Western Kansas](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-home-health-rns-lpns-near-western-kansas?utm_source=github&utm_medium=new-grad-nurse-list) | Dodge City, KS; Garden City, KS; Kinsley, KS; Liberal, KS; Long Island, KS; Mcpherson, KS; Ulysses, KS |  |  | Dec 23 |
 | The University of Kansas Health System | [New Graduate Nurse - Olathe Campus](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/new-graduate-nurse-olathe-campus?utm_source=github&utm_medium=new-grad-nurse-list) | Olathe, KS |  |  | Dec 20 |
 | The University of Kansas Health System | [New Graduate Nurse - Kansas City Campus](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/new-graduate-nurse-kansas-city-campus?utm_source=github&utm_medium=new-grad-nurse-list) | Kansas City, KS |  |  | Dec 20 |
-| AdventHealth | [Nurse Residency Program - Kansas Locations](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-kansas-locations?utm_source=github&utm_medium=new-grad-nurse-list) | Lenexa, KS and 3 more places | $32.83 to $61.05/hr |  | Nov 11 |
 | Stormont Vail Health | [New Grad RN - Medical Specialty](https://nursingjobs.now/jobs/stormont-vail-health/new-grad-rn-medical-specialty?utm_source=github&utm_medium=new-grad-nurse-list) | Topeka, KS |  |  | Nov 3 |
 | LMH Health | [New Grad RN - Emergency Department - Nights](https://nursingjobs.now/jobs/lmh-health/new-grad-rn-emergency-department-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Lawrence, KS |  |  | Nov 2 |
 | CommonSpirit Health | [Nurse Resident RN Kansas](https://nursingjobs.now/jobs/commonspirit-health/nurse-resident-rn-kansas?utm_source=github&utm_medium=new-grad-nurse-list) | Garden City, KS | $30.58 to $47.71/hr |  | Oct 26 |

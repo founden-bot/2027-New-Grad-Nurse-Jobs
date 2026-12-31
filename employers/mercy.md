@@ -1,20 +1,24 @@
 ---
 title: "Mercy: new grad nurse jobs and nurse residencies (2027)"
-description: "76 open new grad nurse jobs and nurse residencies at Mercy. Updated every day."
+description: "78 open new grad nurse jobs and nurse residencies at Mercy. Updated every day."
 ---
 
 # Mercy: new grad nurse jobs and nurse residencies (2027)
 
-**76 open, newest first. Updated Dec 30, 2026.**
+**78 open, newest first. Updated Dec 31, 2026.**
 
 Read from its own job site. [Mercy on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/mercy?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mercy | [Registered Nurse or Graduate Nurse Ortho 3C Full Time Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-ortho-3c-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Dec 30 |
+| Mercy | [RN/GN - Part time, Nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Dec 30 |
+| Mercy | [RN/GN (Acute Rehab) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-acute-rehab-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Dec 30 |
+| Mercy | [Nurse Resident – ICU Step Down / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-icu-step-down-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Dec 30 |
 | Mercy | [RN or Graduate Nurse Resident - Emergency Dept (FT)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-emergency-dept-ft?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 29 |
 | Mercy | [Registered Nurse- Oncology Neuro- Nights- Full-Time (New Grads Welcome To Apply)](https://nursingjobs.now/jobs/mercy/registered-nurse-oncology-neuro-nights-full-time-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Dec 28 |
 | Mercy | [RN or Graduate Nurse Resident - Surgical (PT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-surgical-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 23 |
@@ -24,7 +28,6 @@ Read from its own job site. [Mercy on NursingJobs.Now](https://nursingjobs.now/n
 | Mercy | [RN/GN (PCU) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-pcu-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Dec 14 |
 | Mercy | [RN GN Cardiac Stepdown- FT Days](https://nursingjobs.now/jobs/mercy/rn-gn-cardiac-stepdown-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Dec 14 |
 | Mercy | [Mercy Joplin New Graduate Nurse - ICU/Step Down](https://nursingjobs.now/jobs/mercy/mercy-joplin-new-graduate-nurse-icu-step-down?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Joplin |  |  | Dec 14 |
-| Mercy | [Registered Nurse (GN/RN) - ARU (FT, Days)](https://nursingjobs.now/jobs/mercy/registered-nurse-gn-rn-aru-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 11 |
 | Mercy | [RN - Graduate Nurse Residency, Mercy Hospital South](https://nursingjobs.now/jobs/mercy/rn-graduate-nurse-residency-mercy-hospital-south?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Dec 10 |
 | Mercy | [RN - Graduate Nurse Residency, Critical Care, Mercy South](https://nursingjobs.now/jobs/mercy/rn-graduate-nurse-residency-critical-care-mercy-south?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Dec 10 |
 | Mercy | [Mercy St Louis RN Residency - Operating Room](https://nursingjobs.now/jobs/mercy/mercy-st-louis-rn-residency-operating-room?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Dec 7 |
@@ -74,7 +77,6 @@ Read from its own job site. [Mercy on NursingJobs.Now](https://nursingjobs.now/n
 | Mercy | [Registered Nurse or Graduate Nurse Medical Telemetry 7D](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-medical-telemetry-7d?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Oct 6 |
 | Mercy | [Registered Nurse or Graduate Nurse Medical Telemetry 4C](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-medical-telemetry-4c?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Oct 6 |
 | Mercy | [Registered Nurse or Graduate Nurse Cardiac Medical Intermediate 4A](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-cardiac-medical-intermediate-4a?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Oct 6 |
-| Mercy | [RN/GN - Part time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Oct 5 |
 | Mercy | [LPN or LPN-Graduate Nurse Resident - Surgical (PT, Nights)](https://nursingjobs.now/jobs/mercy/lpn-or-lpn-graduate-nurse-resident-surgical-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Oct 1 |
 | Mercy | [Graduate Nurse Resident (GN/RN) - Surgical (FT, Nights)](https://nursingjobs.now/jobs/mercy/graduate-nurse-resident-gn-rn-surgical-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Oct 1 |
 | Mercy | [Registered Nurse (RN/GN) - Neuro (FT, Days)](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-gn-neuro-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Sep 30 |

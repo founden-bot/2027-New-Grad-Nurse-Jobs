@@ -1,27 +1,28 @@
 ---
 title: "New Grad Neuro Nurse Jobs and Residencies (2027)"
-description: "78 open new grad nurse jobs and nurse residencies for a new Neuro nurse, at Mercy, Cleveland Clinic, Allegheny Health Network and others. Updated every day."
+description: "79 open new grad nurse jobs and nurse residencies for a new Neuro nurse, at Mercy, Cleveland Clinic, Allegheny Health Network and others. Updated every day."
 ---
 
 # New Grad Neuro Nurse Jobs and Residencies (2027)
 
-**78 open at 31 employers in 22 states, newest first. Updated Dec 30, 2026.**
+**79 open at 32 employers in 23 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Neuro nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/neuro?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 31 employers side by side, with their pay, start dates and states.
+**[New grad Neuro nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/neuro?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 32 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Providence | [RN Resident - Neuroscience](https://nursingjobs.now/jobs/providence/rn-resident-neuroscience?utm_source=github&utm_medium=new-grad-nurse-list) | Portland, OR | $57.90 to $84.50/hr |  | Dec 30 |
+| Cleveland Clinic | [New Grad RN Resident – Neuro Med/Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 30 |
 | Mass General Brigham | [Graduate Nurse TPP - Neurology Unit - MGH](https://nursingjobs.now/jobs/mass-general-brigham/graduate-nurse-tpp-neurology-unit-mgh?utm_source=github&utm_medium=new-grad-nurse-list) | 45 Fruit Street Boston (Lunder Building) | $41.72 to $108.29/hr |  | Dec 29 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Neuro Surgical](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-neuro-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Dec 29 |
 | Mercy | [Registered Nurse- Oncology Neuro- Nights- Full-Time (New Grads Welcome To Apply)](https://nursingjobs.now/jobs/mercy/registered-nurse-oncology-neuro-nights-full-time-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Dec 28 |
 | Cleveland Clinic | [New Grad RN Resident – Stroke/Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-stroke-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Warrensville Hts, OH |  |  | Dec 28 |
-| Cleveland Clinic | [New Grad RN Resident – Neuro Med/Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 28 |
 | Banner Health | [Registered Nurse RN New Grad Neuro Progressive Care PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-neuro-progressive-care-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) |  |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Residency Urology Stroke](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-urology-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Residency Neurology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-neurology?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 27 |

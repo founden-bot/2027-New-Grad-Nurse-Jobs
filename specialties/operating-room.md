@@ -5,13 +5,13 @@ description: "22 open new grad nurse jobs and nurse residencies for a new OR and
 
 # New Grad OR and Perioperative Nurse Jobs and Residencies (2027)
 
-**22 open at 14 employers in 13 states, newest first. Updated Dec 30, 2026.**
+**22 open at 14 employers in 13 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad OR and Perioperative nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/operating-room?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 14 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [OR and Perioperative nurse pay, state by state](https://nursingjobs.now/salaries/or-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 

@@ -1,11 +1,11 @@
 ---
 title: "New grad nursing jobs: License deadline"
-description: "43 nursing openings with the hiring requirements from each posting, organized by state."
+description: "42 nursing openings with the hiring requirements from each posting, organized by state."
 ---
 
 # New grad nursing jobs: License deadline
 
-**43 openings at 16 employers. Updated Dec 30, 2026.**
+**42 openings at 16 employers. Updated Dec 31, 2026.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=deadline&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 
@@ -14,7 +14,6 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 
 ## Arizona
 
-- **[RN Med Surgical Care Nights - New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surgical-care-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list)** · HonorHealth · Shea Medical Center - 9003 E Shea Blvd Scottsdale, AZ 85260. Have an Arizona or compact RN license at hire. The posting calls for Arizona licensure within 60 days of hire.
 - **[RN Med/Surg BMT IP- New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-bmt-ip-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list)** · HonorHealth · Shea Medical Center - 9003 E Shea Blvd Scottsdale, AZ 85260. Have an Arizona or compact RN license at hire. The posting calls for Arizona licensure within 60 days of hire.
 - **[RN Med/Surg / Nights / New Grads Welcome](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-nights-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list)** · HonorHealth · Osborn Medical Center - 7400 E Osborn Rd Scottsdale, AZ 85251. Have an Arizona or compact RN license at hire. The posting calls for Arizona licensure within 60 days of hire.
 

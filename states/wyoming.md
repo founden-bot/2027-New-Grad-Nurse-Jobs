@@ -1,17 +1,17 @@
 ---
 title: "New grad nurse jobs and residencies in Wyoming (2027)"
-description: "4 open new grad nurse jobs and nurse residencies in Wyoming, at Banner Health. Updated every day."
+description: "5 open new grad nurse jobs and nurse residencies in Wyoming, at Banner Health, Sheridan Memorial Hospital. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Wyoming (2027)
 
-**4 open at 1 employer, newest first. Updated Dec 30, 2026.**
+**5 open at 2 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Wyoming on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/wyoming?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
 [When Wyoming employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=WY&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 Before you sign: [what Wyoming law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/wyoming.html).
 
@@ -19,6 +19,7 @@ Before you sign: [what Wyoming law lets an employer ask back from a nurse who le
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Sheridan Memorial Hospital | [Clinic Registered Nurse (RN) – New Graduate](https://nursingjobs.now/jobs/sheridan-memorial-hospital/clinic-registered-nurse-rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Sheridan, WY |  |  | Dec 30 |
 | Banner Health | [RN New Graduate Medical Surgical Unit](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-medical-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Platte County Memorial Hosp (201 14th St) |  |  | Dec 16 |
 | Banner Health | [RN New Graduate Inpatient Medical Surgical Unit](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-inpatient-medical-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Washakie Medical Center (400 S 15th St) |  |  | Dec 10 |
 | Banner Health | [RN New Graduate Neurology PCU](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-neurology-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Wyoming Medical Center Central (1233 E Second St) |  |  | Dec 3 |

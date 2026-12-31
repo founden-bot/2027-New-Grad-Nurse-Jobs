@@ -1,20 +1,22 @@
 ---
 title: "Ascension: new grad nurse jobs and nurse residencies (2027)"
-description: "18 open new grad nurse jobs and nurse residencies at Ascension. Updated every day."
+description: "20 open new grad nurse jobs and nurse residencies at Ascension. Updated every day."
 ---
 
 # Ascension: new grad nurse jobs and nurse residencies (2027)
 
-**18 open, newest first. Updated Dec 30, 2026.**
+**20 open, newest first. Updated Dec 31, 2026.**
 
 Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/ascension?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Ascension | [New Grad Registered Nurse Med Surg Observation](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-med-surg-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $48.10/hr |  | Dec 30 |
+| Ascension | [New Grad Registered Nurse ED](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-ed?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $48.10/hr |  | Dec 30 |
 | Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL and 3 more places | $34.07 to $56.11/hr |  | Dec 29 |
 | Ascension | [Registered Nurse Resident Stepdown](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Residency Urology Stroke](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-urology-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Dec 28 |

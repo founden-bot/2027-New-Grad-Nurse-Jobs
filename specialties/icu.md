@@ -1,17 +1,17 @@
 ---
 title: "New Grad ICU Nurse Jobs and Residencies (2027)"
-description: "54 open new grad nurse jobs and nurse residencies for a new ICU nurse, at Mercy, Mercy Health (Ohio and Kentucky), Cleveland Clinic and others. Updated every day."
+description: "53 open new grad nurse jobs and nurse residencies for a new ICU nurse, at Mercy, Cleveland Clinic, OhioHealth and others. Updated every day."
 ---
 
 # New Grad ICU Nurse Jobs and Residencies (2027)
 
-**54 open at 31 employers in 18 states, newest first. Updated Dec 30, 2026.**
+**53 open at 31 employers in 19 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad ICU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/icu?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 31 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [ICU nurse pay, state by state](https://nursingjobs.now/salaries/icu-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -20,10 +20,12 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Providence | [RN Resident - ICU](https://nursingjobs.now/jobs/providence/rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Newberg, OR | $56.76 to $80.39/hr |  | Dec 30 |
+| Mercy | [Nurse Resident – ICU Step Down / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-icu-step-down-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Dec 30 |
+| Cleveland Clinic | [New Grad RN Resident - Surgical ICU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-surgical-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 30 |
+| Cleveland Clinic | [New Grad RN Resident - ICU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 1 more place |  |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) New Graduate MICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-graduate-micu?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  |  | Dec 29 |
 | Mary Washington Healthcare | [2027 New Grad-RN-SICU-1st Cohort-Through March 2027 grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-sicu-1st-cohort-through-march-2027-grads-able-to-start-by-june-30th?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg | $41.37 to $53.73/hr |  | Dec 28 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Critical Care and Step Downs- MW and Stafford-1st Cohort-through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-critical-care-and-step-downs-mw-and-stafford-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg; Stafford | $39.40 to $51.17/hr |  | Dec 28 |
-| Cleveland Clinic | [New Grad RN Resident - ICU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 1 more place |  |  | Dec 28 |
 | Centra Health | [DECEMBER 2026 RN NEW GRAD-Specialty A-LGH (C24 Surgical Trauma ICU-PT/7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-specialty-a-lgh-c24-surgical-trauma-icu-pt-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 28 |
 | Mercy | [RN or Graduate Nurse Resident - ICU (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-icu-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 21 |
 | Allegheny Health Network | [RN - ICU (New Grad) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-icu-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 19 |
@@ -43,7 +45,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Hartford HealthCare | [Registered Nurse Resident Acute (RN, GN) - Neonatal Intensive Care Unit](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-resident-acute-rn-gn-neonatal-intensive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | New Britain, CT |  |  | Dec 8 |
 | East Tennessee Children's Hospital | [June 2027 Nurse Residency, Pediatric Intensive Care Unit (PICU)](https://nursingjobs.now/jobs/east-tennessee-childrens-hospital/june-2027-nurse-residency-pediatric-intensive-care-unit-picu?utm_source=github&utm_medium=new-grad-nurse-list) | Knoxville, TN |  |  | Dec 8 |
 | East Tennessee Children's Hospital | [June 2027 Nurse Residency, Neonatal Intensive Care Unit (NICU)](https://nursingjobs.now/jobs/east-tennessee-childrens-hospital/june-2027-nurse-residency-neonatal-intensive-care-unit-nicu?utm_source=github&utm_medium=new-grad-nurse-list) | Knoxville, TN |  |  | Dec 8 |
-| Cleveland Clinic | [New Grad RN Resident – ICU Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-icu-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Canton, OH |  |  | Dec 8 |
 | LifePoint Health | [Registered Nurse (RN), ICU - New Grad](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Wilson, NC |  |  | Dec 5 |
 | Palomar Health | [Nurse Resident- Intensive Care Unit](https://nursingjobs.now/jobs/palomar-health/nurse-resident-intensive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 4 |
 | Allegheny Health Network | [Graduate Nurse Neuro ICU, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-neuro-icu-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 4 |
@@ -58,8 +59,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Mercy | [RN or GN - Stepdown Unit (Critical Care)](https://nursingjobs.now/jobs/mercy/rn-or-gn-stepdown-unit-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Nov 4 |
 | University Hospitals | [Registered Nurse (RN) Surgical Oncology / MICU Stepdown (New Grad)](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-surgical-oncology-micu-stepdown-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Nov 3 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure - Stepdown / Critical Care](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure-stepdown-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI |  |  | Oct 30 |
-| Mercy Health (Ohio and Kentucky) | [New Grad Registered Nurse (RN) - Intensive Care Unit (ICU) Stepdown - Progressive Care Unit (PCU) - The Jewish Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/new-grad-registered-nurse-rn-intensive-care-unit-icu-stepdown-progressive-care-unit-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Cincinnati, OH |  |  | Oct 23 |
-| Mercy Health (Ohio and Kentucky) | [New Grad Registered Nurse (RN) - ICU Stepdown - The Jewish Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/new-grad-registered-nurse-rn-icu-stepdown-the-jewish-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Cincinnati, OH |  |  | Oct 23 |
 | Freeman Health System | [Graduate Nurse / Freeman West ICU Step-Down Unit / Full-Time Nights - $6,000 Sign-On Bonus](https://nursingjobs.now/jobs/freeman-health-system/graduate-nurse-freeman-west-icu-step-down-unit-full-time-nights-6-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | 1102 W 32nd Street Freeman Hospital West |  |  | Oct 7 |
 | Freeman Health System | [Graduate Nurse / Freeman West ICU Step-Down Unit / Full-Time Days / $6,000 Sign-On Bonus](https://nursingjobs.now/jobs/freeman-health-system/graduate-nurse-freeman-west-icu-step-down-unit-full-time-days-6-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | 1102 W 32nd Street Freeman Hospital West |  |  | Oct 7 |
 | Mercy | [New Grad RN Residency - Telemetry 2-ICU Career Path](https://nursingjobs.now/jobs/mercy/new-grad-rn-residency-telemetry-2-icu-career-path?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Sep 29 |

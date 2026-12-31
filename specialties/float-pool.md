@@ -1,22 +1,23 @@
 ---
 title: "New Grad Float Pool Nurse Jobs and Residencies (2027)"
-description: "32 open new grad nurse jobs and nurse residencies for a new Float Pool nurse, at UPMC, Corewell Health, Denver Health and others. Updated every day."
+description: "33 open new grad nurse jobs and nurse residencies for a new Float Pool nurse, at UPMC, Corewell Health, Denver Health and others. Updated every day."
 ---
 
 # New Grad Float Pool Nurse Jobs and Residencies (2027)
 
-**32 open at 15 employers in 11 states, newest first. Updated Dec 30, 2026.**
+**33 open at 15 employers in 11 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad Float Pool nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/float-pool?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 15 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Intermountain Health | [New Graduate Nurse: Resource Pool](https://nursingjobs.now/jobs/intermountain-health/new-graduate-nurse-resource-pool?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45/hr |  | Dec 30 |
 | Mercy Health (Ohio and Kentucky) | [Registered Nurse (RN) New Grad Critical Care Float Pool - Lourdes Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/registered-nurse-rn-new-grad-critical-care-float-pool-lourdes-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Paducah, KY |  |  | Dec 18 |
 | Intermountain Health | [Resource Pool New Grad RNs](https://nursingjobs.now/jobs/intermountain-health/resource-pool-new-grad-rns?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr |  | Dec 17 |
 | Banner Health | [New Grad Registered Nurse RN MedSurg Float Pool](https://nursingjobs.now/jobs/banner-health/new-grad-registered-nurse-rn-medsurg-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Banner North Colorado Medical Center (1801 16th St) | $32.65 to $54.41/hr |  | Dec 17 |

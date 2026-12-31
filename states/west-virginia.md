@@ -1,15 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in West Virginia (2027)"
-description: "17 open new grad nurse jobs and nurse residencies in West Virginia, at WVU Medicine, Marshall Health Network. Updated every day."
+description: "16 open new grad nurse jobs and nurse residencies in West Virginia, at WVU Medicine, Marshall Health Network. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in West Virginia (2027)
 
-**17 open at 2 employers, newest first. Updated Dec 30, 2026.**
+**16 open at 2 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [West Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/west-virginia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
@@ -17,7 +17,6 @@ Read from the hospitals' own job sites. [West Virginia on NursingJobs.Now](https
 |---|---|---|---|---|---|
 | WVU Medicine | [UHC: Graduate Nurse, 5S (Ortho/Neuro) (Day)](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-5s-ortho-neuro-day?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  |  | Dec 22 |
 | WVU Medicine | [UHC-GN LPN-7 North](https://nursingjobs.now/jobs/wvu-medicine/uhc-gn-lpn-7-north?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  |  | Dec 22 |
-| WVU Medicine | [Graduate Nurse - (Med/Surg)](https://nursingjobs.now/jobs/wvu-medicine/graduate-nurse-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | St. Joseph's Hospital (STJ) |  |  | Dec 22 |
 | WVU Medicine | [Graduate Nurse (GN) - 5N OR](https://nursingjobs.now/jobs/wvu-medicine/graduate-nurse-gn-5n-or?utm_source=github&utm_medium=new-grad-nurse-list) | Ruby Memorial Hospital (WVUH) |  |  | Dec 22 |
 | Marshall Health Network | [Graduate Registered Nurse](https://nursingjobs.now/jobs/marshall-health-network/graduate-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Point Pleasant, WV |  |  | Dec 17 |
 | Marshall Health Network | [Graduate Nurse (GN) - SMMC Winter 2026](https://nursingjobs.now/jobs/marshall-health-network/graduate-nurse-gn-smmc-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Huntington, WV |  |  | Dec 17 |

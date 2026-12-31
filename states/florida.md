@@ -5,7 +5,7 @@ description: "86 open new grad nurse jobs and nurse residencies in Florida, at O
 
 # New grad nurse jobs and residencies in Florida (2027)
 
-**86 open at 15 employers, newest first. Updated Dec 30, 2026.**
+**86 open at 15 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/florida?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -39,12 +39,14 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Ascension | [New Grad Registered Nurse Med Surg Observation](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-med-surg-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $48.10/hr |  | Dec 30 |
+| Ascension | [New Grad Registered Nurse ED](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-ed?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $48.10/hr |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg and Urology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-and-urology?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 29 |
 | Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL and 3 more places | $34.07 to $56.11/hr |  | Dec 29 |
 | Empath Health | [Nurse Resident](https://nursingjobs.now/jobs/empath-health/nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Sarasota, FL |  |  | Dec 28 |
@@ -99,7 +101,6 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 | Orlando Health | [Nurse Resident - Acute Care - Nights - Care Team - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-nights-care-team-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Nov 10 |
 | Halifax Health | [RN Resident: General Medicine (7-East)](https://nursingjobs.now/jobs/halifax-health/rn-resident-general-medicine-7-east?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach |  |  | Nov 9 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - St Petersburg, FL](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-st-petersburg-fl?utm_source=github&utm_medium=new-grad-nurse-list) | St Petersburg, FL |  |  | Nov 9 |
-| Halifax Health | [RN Resident- Intensive Medical Care](https://nursingjobs.now/jobs/halifax-health/rn-resident-intensive-medical-care?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach |  |  | Nov 5 |
 | Orlando Health | [Nurse Resident, Ortho Trauma- Orlando Regional Medical Center](https://nursingjobs.now/jobs/orlando-health/nurse-resident-ortho-trauma-orlando-regional-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 3 |
 | Orlando Health | [Nurse Resident - Neuro Med Surg - Days - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-neuro-med-surg-days-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Oct 28 |
 | Baptist Health Care (Pensacola) | [Baptist Nurse Residency -Fall 2026](https://nursingjobs.now/jobs/baptist-health-care-pensacola/baptist-nurse-residency-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL |  |  | Oct 26 |
@@ -107,7 +108,6 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 | Moffitt Cancer Center | [3C- NURSE RESIDENT RN I BMT CI- Night Shift](https://nursingjobs.now/jobs/moffitt-cancer-center/3c-nurse-resident-rn-i-bmt-ci-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Magnolia Hospital | $38.45 to $57.65/hr |  | Oct 19 |
 | Orlando Health | [Nurse Resident, Acute Care - Med Surg A3 - Nights - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-med-surg-a3-nights-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Oct 8 |
 | AdventHealth | [Dade City Nurse Residency Program](https://nursingjobs.now/jobs/adventhealth/dade-city-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Dade City, FL | $31.85 to $52.76/hr |  | Oct 1 |
-| Empath Health | [RN Nurse Resident](https://nursingjobs.now/jobs/empath-health/rn-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Palm Harbor, FL |  |  | Sep 22 |
 | AdventHealth | [Port Charlotte Nurse Residency](https://nursingjobs.now/jobs/adventhealth/port-charlotte-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Port Charlotte, FL | $31.53 to $52.24/hr |  | Sep 2 |
 | Halifax Health | [RN Resident- Cardiac Telemetry](https://nursingjobs.now/jobs/halifax-health/rn-resident-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach |  |  | Aug 20 |
 | Moffitt Cancer Center | [Nurse Resident RN I BMT CI- Night Shift](https://nursingjobs.now/jobs/moffitt-cancer-center/nurse-resident-rn-i-bmt-ci-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Magnolia Hospital | $38.45 to $57.65/hr |  | Aug 5 |

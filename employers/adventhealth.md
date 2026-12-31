@@ -5,16 +5,18 @@ description: "22 open new grad nurse jobs and nurse residencies at AdventHealth.
 
 # AdventHealth: new grad nurse jobs and nurse residencies (2027)
 
-**22 open, newest first. Updated Dec 30, 2026.**
+**22 open, newest first. Updated Dec 31, 2026.**
 
 Read from its own job site. [AdventHealth on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| AdventHealth | [Nurse Residency Program - Kansas Locations](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-kansas-locations?utm_source=github&utm_medium=new-grad-nurse-list) | Shawnee Mission, KS and 3 more places | $32.83 to $61.05/hr |  | Dec 30 |
+| AdventHealth | [Nurse Residency Program - Durand](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-durand?utm_source=github&utm_medium=new-grad-nurse-list) | Durand, WI | $34.96 to $53.01/hr |  | Dec 30 |
 | AdventHealth | [Nurse Residency Program Winter Cohort](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-winter-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Ocala, FL and 6 more places | $31.85 to $52.76/hr |  | Dec 21 |
 | AdventHealth | [Nurse Residency Program Spring Cohort](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-spring-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Ocala, FL | $31.85 to $52.76/hr |  | Dec 21 |
 | AdventHealth | [New Grad RN](https://nursingjobs.now/jobs/adventhealth/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, CO and 4 more places | $34.60 to $59.83/hr |  | Dec 9 |
@@ -23,8 +25,6 @@ Read from its own job site. [AdventHealth on NursingJobs.Now](https://nursingjob
 | AdventHealth | [Heart of Florida/Lake Wales -Nurse Residency](https://nursingjobs.now/jobs/adventhealth/heart-of-florida-lake-wales-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Davenport, FL and 1 more place | $31.53 to $52.24/hr |  | Nov 16 |
 | AdventHealth | [Dade City/Zephyrhills Nurse Residency](https://nursingjobs.now/jobs/adventhealth/dade-city-zephyrhills-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Zephyrhills, FL and 1 more place | $31.53 to $52.24/hr |  | Nov 16 |
 | AdventHealth | [Tampa Bay Locations - Nurse Residency](https://nursingjobs.now/jobs/adventhealth/tampa-bay-locations-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tarpon Springs, FL and 4 more places | $31.53 to $52.24/hr |  | Nov 11 |
-| AdventHealth | [Nurse Residency Program - Kansas Locations](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-kansas-locations?utm_source=github&utm_medium=new-grad-nurse-list) | Lenexa, KS and 3 more places | $32.83 to $61.05/hr |  | Nov 11 |
-| AdventHealth | [Nurse Residency Program - Durand](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-durand?utm_source=github&utm_medium=new-grad-nurse-list) | Durand, WI | $34.96 to $53.01/hr |  | Nov 11 |
 | AdventHealth | [Nurse Residency AdventHealth Polk, NC](https://nursingjobs.now/jobs/adventhealth/nurse-residency-adventhealth-polk-nc?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, NC | $31.96 to $50.62/hr |  | Oct 30 |
 | AdventHealth | [Dade City Nurse Residency Program](https://nursingjobs.now/jobs/adventhealth/dade-city-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Dade City, FL | $31.85 to $52.76/hr |  | Oct 1 |
 | AdventHealth | [Fort Worth, TX Heritage Nurse Residency FALL](https://nursingjobs.now/jobs/adventhealth/fort-worth-tx-heritage-nurse-residency-fall?utm_source=github&utm_medium=new-grad-nurse-list) | Burleson, TX | $33.61 to $62.53/hr |  | Sep 18 |

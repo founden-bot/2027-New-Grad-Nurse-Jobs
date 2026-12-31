@@ -5,11 +5,11 @@ description: "3 open new grad nurse jobs and nurse residencies in Hershey, Penns
 
 # New grad nurse jobs and residencies in Hershey, PA (2027)
 
-**3 open at 1 employer, newest first. Updated Dec 30, 2026.**
+**3 open at 1 employer, newest first. Updated Dec 31, 2026.**
 
 **[New grad RN jobs and nurse residencies in the Harrisburg, PA area](https://nursingjobs.now/nurse-residency-programs/in/harrisburg-pa?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 4 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Pennsylvania](../states/pennsylvania.md) · [Other cities](../README.md#by-city)
 

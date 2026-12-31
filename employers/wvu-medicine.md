@@ -1,15 +1,15 @@
 ---
 title: "WVU Medicine: new grad nurse jobs and nurse residencies (2027)"
-description: "15 open new grad nurse jobs and nurse residencies at WVU Medicine. Updated every day."
+description: "14 open new grad nurse jobs and nurse residencies at WVU Medicine. Updated every day."
 ---
 
 # WVU Medicine: new grad nurse jobs and nurse residencies (2027)
 
-**15 open, newest first. Updated Dec 30, 2026.**
+**14 open, newest first. Updated Dec 31, 2026.**
 
 Read from its own job site. [WVU Medicine on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/wvu-medicine?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
@@ -17,7 +17,6 @@ Read from its own job site. [WVU Medicine on NursingJobs.Now](https://nursingjob
 |---|---|---|---|---|---|
 | WVU Medicine | [UHC: Graduate Nurse, 5S (Ortho/Neuro) (Day)](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-5s-ortho-neuro-day?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  |  | Dec 22 |
 | WVU Medicine | [UHC-GN LPN-7 North](https://nursingjobs.now/jobs/wvu-medicine/uhc-gn-lpn-7-north?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  |  | Dec 22 |
-| WVU Medicine | [Graduate Nurse - (Med/Surg)](https://nursingjobs.now/jobs/wvu-medicine/graduate-nurse-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | St. Joseph's Hospital (STJ) |  |  | Dec 22 |
 | WVU Medicine | [Graduate Nurse (GN) - 5N OR](https://nursingjobs.now/jobs/wvu-medicine/graduate-nurse-gn-5n-or?utm_source=github&utm_medium=new-grad-nurse-list) | Ruby Memorial Hospital (WVUH) |  |  | Dec 22 |
 | WVU Medicine | [UHC-Graduate Nurse-6 North](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-6-north?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  |  | Dec 14 |
 | WVU Medicine | [UHC-Graduate Nurse Day Shift-7N Telemetry](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-day-shift-7n-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  |  | Dec 13 |

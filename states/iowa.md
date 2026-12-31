@@ -5,13 +5,11 @@ description: "6 open new grad nurse jobs and nurse residencies in Iowa, at Child
 
 # New grad nurse jobs and residencies in Iowa (2027)
 
-**6 open at 6 employers, newest first. Updated Dec 30, 2026.**
+**6 open at 6 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Iowa on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/iowa?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
 [When Iowa employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=IA&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
-
-**City by city, with the hospitals, units and pay side by side:** [Omaha, NE](https://nursingjobs.now/nurse-residency-programs/in/omaha-ne?utm_source=github&utm_medium=new-grad-nurse-list).
 
 ## When to apply in Iowa
 
@@ -23,7 +21,7 @@ Read from the hospitals' own job sites. [Iowa on NursingJobs.Now](https://nursin
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 Before you sign: [what Iowa law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/iowa.html).
 

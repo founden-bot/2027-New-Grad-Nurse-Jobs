@@ -1,22 +1,24 @@
 ---
 title: "New Grad Ortho Nurse Jobs and Residencies (2027)"
-description: "42 open new grad nurse jobs and nurse residencies for a new Ortho nurse, at Cleveland Clinic, Advocate Health, Beth Israel Lahey Health and others. Updated every day."
+description: "43 open new grad nurse jobs and nurse residencies for a new Ortho nurse, at Cleveland Clinic, Advocate Health, Beth Israel Lahey Health and others. Updated every day."
 ---
 
 # New Grad Ortho Nurse Jobs and Residencies (2027)
 
-**42 open at 27 employers in 18 states, newest first. Updated Dec 30, 2026.**
+**43 open at 26 employers in 18 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Ortho nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/orthopedics?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 27 employers side by side, with their pay, start dates and states.
+**[New grad Ortho nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/orthopedics?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 26 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mercy | [Registered Nurse or Graduate Nurse Ortho 3C Full Time Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-ortho-3c-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Dec 30 |
+| Cleveland Clinic | [New Grad RN Resident – Acute Care Orthopaedic Surgery and Ortho Trauma Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-acute-care-orthopaedic-surgery-and-ortho-trauma-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Akron, OH |  |  | Dec 30 |
 | Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Ortho/surgical](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-ortho-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 29 |
 | Cleveland Clinic | [New Grad RN Resident - Orthopedics](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 26 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - D4 Orthopedics - FT Nights](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-d4-orthopedics-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Dec 23 |
@@ -26,7 +28,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Ascension | [New Grad Registered Nurse Residency Orthopedics](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 21 |
 | Beth Israel Lahey Health | [Nurse Resident- Rosenberg 6- Surgical Ortho Trauma- 36hr Rotating](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-rosenberg-6-surgical-ortho-trauma-36hr-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $38 to $98.19/hr |  | Dec 17 |
 | Mercy Health (Ohio and Kentucky) | [New Grad Registered Nurse (RN) - Orthopedics Neurology - Lourdes Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/new-grad-registered-nurse-rn-orthopedics-neurology-lourdes-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Paducah, KY |  |  | Dec 16 |
-| University of Maryland Medical System | [Registered Nurse (RN), New Graduate, Ortho](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-ortho?utm_source=github&utm_medium=new-grad-nurse-list) | Glen Burnie, MD |  |  | Dec 15 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Orthopedics & Trauma/Spine](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-orthopedics-trauma-spine?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |
 | Cleveland Clinic | [RN Resident - Orthopaedic and Spine](https://nursingjobs.now/jobs/cleveland-clinic/rn-resident-orthopaedic-and-spine?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
 | Cleveland Clinic | [New Grad RN Resident – Ortho/Neuro/Trauma](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-ortho-neuro-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Mayfield Hts, OH |  |  | Dec 8 |

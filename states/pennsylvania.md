@@ -5,7 +5,7 @@ description: "180 open new grad nurse jobs and nurse residencies in Pennsylvania
 
 # New grad nurse jobs and residencies in Pennsylvania (2027)
 
-**180 open at 18 employers, newest first. Updated Dec 30, 2026.**
+**180 open at 18 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -23,7 +23,7 @@ Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https:
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 Before you sign: [what Pennsylvania law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/pennsylvania.html).
 
@@ -37,7 +37,7 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | Jefferson Health | [Graduate Nurse](https://nursingjobs.now/jobs/jefferson-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Allentown, PA; Bethlehem, PA; East Stroudsburg, PA; Pottsville, PA; Lehighton, PA; Dickson City, PA; Hazleton, PA; Easton, PA |  |  | Dec 28 |
 | Allegheny Health Network | [Graduate Nurse 7A Neurovascular Telemetry, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-7a-neurovascular-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 25 |
 | BAYADA Home Health Care | [RN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Cloud, MN 56301 and 4 more places | $26/hr |  | Dec 24 |
-| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 5 more places | $25 to $29/hr |  | Dec 24 |
+| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 4 more places | $25/hr |  | Dec 24 |
 | Maxim Healthcare Services | [LPN/LVN Novice Nurse- New Nursing Graduates!](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-lvn-novice-nurse-new-nursing-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Philadelphia, PA |  |  | Dec 22 |
 | LifePoint Health | [Graduate Nurse (GN)](https://nursingjobs.now/jobs/lifepoint-health/graduate-nurse-gn?utm_source=github&utm_medium=new-grad-nurse-list) | Roaring Spring, PA and 1 more place |  |  | Dec 22 |
 | Allegheny Health Network | [RN - Telemetry/Med Surg (NEW GRAD) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-telemetry-med-surg-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 19 |

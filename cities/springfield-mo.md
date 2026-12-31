@@ -1,20 +1,21 @@
 ---
 title: "New grad nurse jobs and residencies in Springfield, MO (2027)"
-description: "18 open new grad nurse jobs and nurse residencies in Springfield, Missouri, at Mercy, CoxHealth. Updated every day."
+description: "19 open new grad nurse jobs and nurse residencies in Springfield, Missouri, at Mercy, CoxHealth. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Springfield, MO (2027)
 
-**18 open at 2 employers, newest first. Updated Dec 30, 2026.**
+**19 open at 2 employers, newest first. Updated Dec 31, 2026.**
 
 **[New grad RN jobs and nurse residencies in the Springfield, MO area](https://nursingjobs.now/nurse-residency-programs/in/springfield-mo?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Missouri](../states/missouri.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mercy | [Registered Nurse or Graduate Nurse Ortho 3C Full Time Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-ortho-3c-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Dec 30 |
 | Mercy | [New Graduate Nurse - Emergency Department (Nights)](https://nursingjobs.now/jobs/mercy/new-graduate-nurse-emergency-department-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Dec 21 |
 | Mercy | [Registered Nurse or Graduate Nurse Med Surg 7B](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-med-surg-7b?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Dec 3 |
 | Mercy | [Registered Nurse or Graduate Nurse- Cardiac Medical Intermediate 4B](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-cardiac-medical-intermediate-4b?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Nov 24 |

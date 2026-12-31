@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Wisconsin (2027)"
-description: "39 open new grad nurse jobs and nurse residencies in Wisconsin, at Advocate Health, SSM Health, Rogers Behavioral Health and others. Updated every day."
+description: "42 open new grad nurse jobs and nurse residencies in Wisconsin, at Advocate Health, SSM Health, ThedaCare and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Wisconsin (2027)
 
-**39 open at 9 employers, newest first. Updated Dec 30, 2026.**
+**42 open at 10 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -22,13 +22,17 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| SSM Health | [Graduate Nurse - Registered Nurse - Post-Licensure](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI and 1 more place |  |  | Dec 28 |
+| ThedaCare | [Peabody Registered Nurse (RN) - Short-Term Rehab - Flexible Schedule - Sign On Bonus - New Grads Welcome](https://nursingjobs.now/jobs/thedacare/peabody-registered-nurse-rn-short-term-rehab-flexible-schedule-sign-on-bonus-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Appleton, WI |  |  | Dec 30 |
+| SSM Health | [Registered Nurse Resident Post Licensure - Emergency Department](https://nursingjobs.now/jobs/ssm-health/registered-nurse-resident-post-licensure-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI |  |  | Dec 30 |
+| SSM Health | [Graduate Nurse - Registered Nurse - Post-Licensure](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI and 1 more place |  |  | Dec 30 |
+| Mayo Clinic | [Nurse Residency-Medical Surgical/Transitional Care-RN](https://nursingjobs.now/jobs/mayo-clinic/nurse-residency-medical-surgical-transitional-care-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Sparta, WI | $36.78/hr |  | Dec 30 |
+| AdventHealth | [Nurse Residency Program - Durand](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-durand?utm_source=github&utm_medium=new-grad-nurse-list) | Durand, WI | $34.96 to $53.01/hr |  | Dec 30 |
 | Advocate Health | [New Grad Registered Nurse- Abdominal Transplant](https://nursingjobs.now/jobs/advocate-health/new-grad-registered-nurse-abdominal-transplant?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr |  | Dec 15 |
 | SSM Health | [Graduate Nurse - Registered Nurse](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Baraboo, WI and 2 more places |  |  | Dec 13 |
 | Advocate Health | [New Grad Registered Nurse (RN - Post Surgical](https://nursingjobs.now/jobs/advocate-health/new-grad-registered-nurse-rn-post-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr |  | Dec 9 |
@@ -38,7 +42,6 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 | ThedaCare | [RN Clinical Nurse (Ambulatory) - New Grads Welcome](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Neenah, WI |  |  | Nov 23 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure - Intensive Care Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure-intensive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI |  |  | Nov 17 |
 | Advocate Health | [New Graduate Registered Nurse (RN) - Progressive Care Unit](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Grafton, WI | $38.20 to $57.30/hr |  | Nov 13 |
-| AdventHealth | [Nurse Residency Program - Durand](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-durand?utm_source=github&utm_medium=new-grad-nurse-list) | Durand, WI | $34.96 to $53.01/hr |  | Nov 11 |
 | Advocate Health | [New Graduate Registered Nurse (RN) - MS1 General Surgical Unit](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-ms1-general-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Grafton, WI | $38.20 to $57.30/hr |  | Oct 31 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Post Licensure - Stepdown / Critical Care](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure-stepdown-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI |  |  | Oct 30 |
 | Advocate Health | [New Graduate Nurse (RN) - Cardiac Medical Telemetry](https://nursingjobs.now/jobs/advocate-health/new-graduate-nurse-rn-cardiac-medical-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr |  | Oct 18 |

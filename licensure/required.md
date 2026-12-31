@@ -1,11 +1,11 @@
 ---
 title: "New grad nursing jobs: License required"
-description: "53 nursing openings with the hiring requirements from each posting, organized by state."
+description: "51 nursing openings with the hiring requirements from each posting, organized by state."
 ---
 
 # New grad nursing jobs: License required
 
-**53 openings at 5 employers. Updated Dec 30, 2026.**
+**51 openings at 5 employers. Updated Dec 31, 2026.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=required&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 
@@ -48,10 +48,8 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 - **[RN/GN - Medical ICU 6A](https://nursingjobs.now/jobs/mercy/rn-gn-medical-icu-6a?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Mercy Hospital Springfield. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
 - **[RN/GN - Neuro Trauma ICU 4E](https://nursingjobs.now/jobs/mercy/rn-gn-neuro-trauma-icu-4e?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Mercy Hospital Springfield. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
 - **[RN/GN - Neuro Trauma Intermediate 6D](https://nursingjobs.now/jobs/mercy/rn-gn-neuro-trauma-intermediate-6d?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Mercy Hospital Springfield. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
-- **[RN/GN - Part time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Mercy Hospital Jefferson. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
 - **[RN/GN 7H Burn Unit](https://nursingjobs.now/jobs/mercy/rn-gn-7h-burn-unit?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Mercy Hospital Springfield. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
 - **[RN/GN-Cardiac Intermediate 4D](https://nursingjobs.now/jobs/mercy/rn-gn-cardiac-intermediate-4d?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Mercy Hospital Springfield. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
-- **[Registered Nurse (GN/RN) - ARU (FT, Days)](https://nursingjobs.now/jobs/mercy/registered-nurse-gn-rn-aru-ft-days?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Mercy Hospital Southeast. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
 - **[Registered Nurse (RN/GN) - Cardiac Pavilion (PT, Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-gn-cardiac-pavilion-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Mercy Hospital Southeast. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
 - **[Registered Nurse (RN/GN) - Neuro (FT, Days)](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-gn-neuro-ft-days?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Mercy Hospital Southeast. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
 - **[Registered Nurse (RN/GN) - Neuro (FT, Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-gn-neuro-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Mercy Hospital Southeast. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.

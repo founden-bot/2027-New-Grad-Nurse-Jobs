@@ -5,13 +5,13 @@ description: "34 open new grad nurse jobs and nurse residencies for a new Psych 
 
 # New Grad Psych and Behavioral Health Nurse Jobs and Residencies (2027)
 
-**34 open at 22 employers in 14 states, newest first. Updated Dec 30, 2026.**
+**34 open at 22 employers in 14 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad Psych and Behavioral Health nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 22 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [Psych and Behavioral Health nurse pay, state by state](https://nursingjobs.now/salaries/psychiatric-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 

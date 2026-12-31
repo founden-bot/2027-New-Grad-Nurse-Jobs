@@ -1,20 +1,21 @@
 ---
 title: "New grad nurse jobs and residencies in Denver, CO (2027)"
-description: "11 open new grad nurse jobs and nurse residencies in Denver, Colorado, at Denver Health, Intermountain Health, AdventHealth. Updated every day."
+description: "12 open new grad nurse jobs and nurse residencies in Denver, Colorado, at Denver Health, Intermountain Health, AdventHealth. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Denver, CO (2027)
 
-**11 open at 3 employers, newest first. Updated Dec 30, 2026.**
+**12 open at 3 employers, newest first. Updated Dec 31, 2026.**
 
 **[New grad RN jobs and nurse residencies in the Denver, CO area](https://nursingjobs.now/nurse-residency-programs/in/denver-co?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 6 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Colorado](../states/colorado.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Denver Health | [New Graduate Registered Nurse (RN) - Labor & Delivery](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion C - 790 Delaware Street, Denver, CO 80204 | $39.60/hr |  | Dec 30 |
 | AdventHealth | [New Grad RN](https://nursingjobs.now/jobs/adventhealth/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, CO and 4 more places | $34.60 to $59.83/hr |  | Dec 9 |
 | Intermountain Health | [Perioperative Services Registered Nurse NEW GRAD](https://nursingjobs.now/jobs/intermountain-health/perioperative-services-registered-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Joseph Hospital | $37.45 to $57.29/hr |  | Dec 8 |
 | Denver Health | [New Graduate Registered Nurse (RN) - Acute Care Float Pool](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-acute-care-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion C - 790 Delaware Street, Denver, CO 80204 | $36 to $57.77/hr |  | Dec 7 |

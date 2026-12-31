@@ -1,21 +1,22 @@
 ---
 title: "SSM Health: new grad nurse jobs and nurse residencies (2027)"
-description: "23 open new grad nurse jobs and nurse residencies at SSM Health. Updated every day."
+description: "24 open new grad nurse jobs and nurse residencies at SSM Health. Updated every day."
 ---
 
 # SSM Health: new grad nurse jobs and nurse residencies (2027)
 
-**23 open, newest first. Updated Dec 30, 2026.**
+**24 open, newest first. Updated Dec 31, 2026.**
 
 Read from its own job site. [SSM Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/ssm-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| SSM Health | [Graduate Nurse - Registered Nurse - Post-Licensure](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI and 1 more place |  |  | Dec 28 |
+| SSM Health | [Registered Nurse Resident Post Licensure - Emergency Department](https://nursingjobs.now/jobs/ssm-health/registered-nurse-resident-post-licensure-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI |  |  | Dec 30 |
+| SSM Health | [Graduate Nurse - Registered Nurse - Post-Licensure](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI and 1 more place |  |  | Dec 30 |
 | SSM Health | [Graduate Nurse Opportunities](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO and 4 more places | $34.41 to $55.06/hr |  | Dec 24 |
 | SSM Health | [Graduate Nurse - Stepdown](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO and 1 more place |  |  | Dec 23 |
 | SSM Health | [Graduate Nurse - Neurology](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-neurology?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO |  |  | Dec 23 |

@@ -5,7 +5,7 @@ description: "When Kaiser Permanente, AdventHealth, CommonSpirit Health and othe
 
 # Nurse Residency Application Dates 2027
 
-**146 application windows at 70 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 30, 2026.**
+**146 application windows at 70 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 31, 2026.**
 
 Check the hospital’s page before applying. Some programs close early once they have enough applicants.
 

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Oklahoma (2027)"
-description: "19 open new grad nurse jobs and nurse residencies in Oklahoma, at INTEGRIS Health, Mercy, Ardent Health and others. Updated every day."
+description: "20 open new grad nurse jobs and nurse residencies in Oklahoma, at INTEGRIS Health, Mercy, Ardent Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Oklahoma (2027)
 
-**19 open at 8 employers, newest first. Updated Dec 30, 2026.**
+**20 open at 8 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -21,7 +21,7 @@ Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 Before you sign: [what Oklahoma law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/oklahoma.html).
 
@@ -29,6 +29,7 @@ Before you sign: [what Oklahoma law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mercy | [Nurse Resident – ICU Step Down / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-icu-step-down-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Dec 30 |
 | Mercy | [Registered Nurse- Oncology Neuro- Nights- Full-Time (New Grads Welcome To Apply)](https://nursingjobs.now/jobs/mercy/registered-nurse-oncology-neuro-nights-full-time-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Dec 28 |
 | INTEGRIS Health | [Nurse Resident - Winter Grad - Woodward Hospital Swing Bed - Nights](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-woodward-hospital-swing-bed-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Woodward, OK |  |  | Dec 24 |
 | SSM Health | [Graduate Nurse - Registered Nurse (RN)](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Midwest City, OK and 1 more place |  |  | Dec 21 |

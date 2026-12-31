@@ -1,17 +1,17 @@
 ---
 title: "New grad nurse jobs and residencies in South Carolina (2027)"
-description: "45 open new grad nurse jobs and nurse residencies in South Carolina, at MUSC Health, McLeod Health, Bon Secours and others. Updated every day."
+description: "44 open new grad nurse jobs and nurse residencies in South Carolina, at MUSC Health, Bon Secours, McLeod Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in South Carolina (2027)
 
-**45 open at 9 employers, newest first. Updated Dec 30, 2026.**
+**44 open at 9 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/south-carolina?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
 [When South Carolina employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=SC&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
-**City by city, with the hospitals, units and pay side by side:** [Charleston, SC](https://nursingjobs.now/nurse-residency-programs/in/charleston-sc?utm_source=github&utm_medium=new-grad-nurse-list), [Charlotte, NC](https://nursingjobs.now/nurse-residency-programs/in/charlotte-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Myrtle Beach, SC](https://nursingjobs.now/nurse-residency-programs/in/myrtle-beach-sc?utm_source=github&utm_medium=new-grad-nurse-list), [Columbia, SC](https://nursingjobs.now/nurse-residency-programs/in/columbia-sc?utm_source=github&utm_medium=new-grad-nurse-list).
+**City by city, with the hospitals, units and pay side by side:** [Charleston, SC](https://nursingjobs.now/nurse-residency-programs/in/charleston-sc?utm_source=github&utm_medium=new-grad-nurse-list), [Charlotte, NC](https://nursingjobs.now/nurse-residency-programs/in/charlotte-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Columbia, SC](https://nursingjobs.now/nurse-residency-programs/in/columbia-sc?utm_source=github&utm_medium=new-grad-nurse-list).
 
 ## When to apply in South Carolina
 
@@ -22,12 +22,13 @@ Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](http
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Fresenius Medical Care | [New Graduate Nurse - Summerville, SC](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-summerville-sc?utm_source=github&utm_medium=new-grad-nurse-list) | Summerville, SC |  |  | Dec 30 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - ART PACU](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-art-pacu?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 21 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Adult & Pediatric Operating Rooms](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-adult-pediatric-operating-rooms?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 17 |
 | MUSC Health | [New Grad RN - Medsurg Camden-Nights](https://nursingjobs.now/jobs/musc-health/new-grad-rn-medsurg-camden-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Camden |  |  | Dec 17 |
@@ -71,5 +72,3 @@ Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](http
 | McLeod Health | [Registered Nurse - Medical Surgical - New Graduate](https://nursingjobs.now/jobs/mcleod-health/registered-nurse-medical-surgical-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Little River, SC |  |  | Apr 22 |
 | Conway Medical Center | [Nurse Residency Program/Vizient](https://nursingjobs.now/jobs/conway-medical-center/nurse-residency-program-vizient?utm_source=github&utm_medium=new-grad-nurse-list) | Conway, SC |  |  | Feb 13, 2026 |
 | McLeod Health | [New Graduate Nurse - RN - Cardiovascular Surgery - PRN](https://nursingjobs.now/jobs/mcleod-health/new-graduate-nurse-rn-cardiovascular-surgery-prn?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, SC |  |  | Aug 6, 2025 |
-| McLeod Health | [RN New Graduate 2026 Seacoast](https://nursingjobs.now/jobs/mcleod-health/rn-new-graduate-2026-seacoast?utm_source=github&utm_medium=new-grad-nurse-list) | Little River, SC |  |  | Mar 4, 2025 |
-| McLeod Health | [RN New Graduate 2026 Loris](https://nursingjobs.now/jobs/mcleod-health/rn-new-graduate-2026-loris?utm_source=github&utm_medium=new-grad-nurse-list) | Loris, SC |  |  | Mar 4, 2025 |

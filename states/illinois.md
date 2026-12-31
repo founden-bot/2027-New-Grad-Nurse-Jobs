@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Illinois (2027)"
-description: "25 open new grad nurse jobs and nurse residencies in Illinois, at Ascension, Endeavor Health, OSF HealthCare and others. Updated every day."
+description: "24 open new grad nurse jobs and nurse residencies in Illinois, at Ascension, Endeavor Health, OSF HealthCare and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Illinois (2027)
 
-**25 open at 13 employers, newest first. Updated Dec 30, 2026.**
+**24 open at 13 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/illinois?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -23,7 +23,7 @@ Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 Before you sign: [what Illinois law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/illinois.html).
 
@@ -46,7 +46,6 @@ Before you sign: [what Illinois law lets an employer ask back from a nurse who l
 | OSF HealthCare | [Registered Nurse RN May 2027 New Graduates](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-may-2027-new-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | PEORIA, IL | $40.80 to $53.70/hr |  | Nov 25 |
 | SSM Health | [Graduate Nurse - Progressive Care Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Vernon, IL | $31.21 to $49.94/hr |  | Nov 24 |
 | Endeavor Health | [RN Resident-Rot- LOH Nursing Admin](https://nursingjobs.now/jobs/endeavor-health/rn-resident-rot-loh-nursing-admin?utm_source=github&utm_medium=new-grad-nurse-list) | LOH Naperville Main Hospital | $37.25 to $57.74/hr |  | Nov 19 |
-| Blessing Hospital | [Inpatient Licensed Practical Nurse (LPN)/New Grad](https://nursingjobs.now/jobs/blessing-hospital/inpatient-licensed-practical-nurse-lpn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Quincy, IL | $22.32 to $33.48/hr |  | Nov 4 |
 | BJC HealthCare | [New Graduate Nurse at Memorial Hospital Belleville - Shiloh](https://nursingjobs.now/jobs/bjc-healthcare/new-graduate-nurse-at-memorial-hospital-belleville-shiloh?utm_source=github&utm_medium=new-grad-nurse-list) | Belleville, IL | $32 to $48.28/hr |  | Oct 28 |
 | Northwestern Medicine | [Registered Nurse-New Graduate Inpatient Nursing](https://nursingjobs.now/jobs/northwestern-medicine/registered-nurse-new-graduate-inpatient-nursing?utm_source=github&utm_medium=new-grad-nurse-list) | McHenry, IL |  |  | Oct 21 |
 | Endeavor Health | [Registered Nurse - Transition to Practice - Emergency Department - Night](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-transition-to-practice-emergency-department-night?utm_source=github&utm_medium=new-grad-nurse-list) | EMH Main Hospital Elmhurst | $37.25 to $57.74/hr |  | Oct 21 |

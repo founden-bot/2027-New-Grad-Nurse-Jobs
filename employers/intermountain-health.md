@@ -1,20 +1,22 @@
 ---
 title: "Intermountain Health: new grad nurse jobs and nurse residencies (2027)"
-description: "20 open new grad nurse jobs and nurse residencies at Intermountain Health. Updated every day."
+description: "22 open new grad nurse jobs and nurse residencies at Intermountain Health. Updated every day."
 ---
 
 # Intermountain Health: new grad nurse jobs and nurse residencies (2027)
 
-**20 open, newest first. Updated Dec 30, 2026.**
+**22 open, newest first. Updated Dec 31, 2026.**
 
 Read from its own job site. [Intermountain Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/intermountain-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Intermountain Health | [Registered Nurse New Graduate Inpatient Rehabilitation](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-inpatient-rehabilitation?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health McKay-Dee Hospital | $32.27/hr |  | Dec 30 |
+| Intermountain Health | [New Graduate Nurse: Resource Pool](https://nursingjobs.now/jobs/intermountain-health/new-graduate-nurse-resource-pool?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45/hr |  | Dec 30 |
 | Intermountain Health | [Registered Nurse New Graduate Surgical Inpatient Unit](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-surgical-inpatient-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health LDS Hospital | $32.27/hr |  | Dec 29 |
 | Intermountain Health | [Registered Nurse New Graduate Med/Surg Unit](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-med-surg-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Logan Regional Hospital | $32.27/hr |  | Dec 29 |
 | Intermountain Health | [New Grad Registered Nurse Medical Surgical](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Spanish Fork Hospital | $32.27/hr |  | Dec 29 |

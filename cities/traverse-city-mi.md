@@ -5,9 +5,9 @@ description: "22 open new grad nurse jobs and nurse residencies in Traverse City
 
 # New grad nurse jobs and residencies in Traverse City, MI (2027)
 
-**22 open at 1 employer, newest first. Updated Dec 30, 2026.**
+**22 open at 1 employer, newest first. Updated Dec 31, 2026.**
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Michigan](../states/michigan.md) · [Other cities](../README.md#by-city)
 

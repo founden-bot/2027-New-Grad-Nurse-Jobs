@@ -1,11 +1,11 @@
 ---
 title: "New grad nursing jobs: Before graduation"
-description: "116 nursing openings with the hiring requirements from each posting, organized by state."
+description: "111 nursing openings with the hiring requirements from each posting, organized by state."
 ---
 
 # New grad nursing jobs: Before graduation
 
-**116 openings at 24 employers. Updated Dec 30, 2026.**
+**111 openings at 24 employers. Updated Dec 31, 2026.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=school&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 
@@ -22,13 +22,9 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 
 ## Arizona
 
-- **[Registered Nurse New Grad RN Cardiothoracic PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-new-grad-rn-cardiothoracic-pcu?utm_source=github&utm_medium=new-grad-nurse-list)** · Banner Health · BUMC Tucson (1625 N Campbell Ave). Banner recommends applying no earlier than 60 days before graduation. It lists a current, temporary, interim or compact RN license for the state of practice.
 - **[Registered Nurse New Grad RN Medical Surgical PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-new-grad-rn-medical-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list)** · Banner Health · BUMC Tucson (1625 N Campbell Ave). Banner recommends applying no earlier than 60 days before graduation. It lists a current, temporary, interim or compact RN license for the state of practice.
-- **[Registered Nurse RN New Grad Medical Surgical](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list)** · Banner Health · BUMC Tucson (1625 N Campbell Ave). Banner recommends applying no earlier than 60 days before graduation. It lists a current, temporary, interim or compact RN license for the state of practice.
 - **[Registered Nurse RN New Grad Medical Surgical Bariatric](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-medical-surgical-bariatric?utm_source=github&utm_medium=new-grad-nurse-list)** · Banner Health · BUMC Phoenix (1111 E McDowell Rd). Banner recommends applying no earlier than 30 days before graduation. It lists a current, temporary, interim or compact RN license for the state of practice.
 - **[Registered Nurse RN New Grad Neuro Progressive Care PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-neuro-progressive-care-pcu?utm_source=github&utm_medium=new-grad-nurse-list)** · Banner Health · BUMC Tucson (1625 N Campbell Ave). Banner recommends applying no earlier than 60 days before graduation. It lists a current, temporary, interim or compact RN license for the state of practice.
-- **[Registered Nurse RN New Grad Oncology PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-oncology-pcu?utm_source=github&utm_medium=new-grad-nurse-list)** · Banner Health · BUMC Tucson (1625 N Campbell Ave). Banner recommends applying no earlier than 60 days before graduation. It lists a current, temporary, interim or compact RN license for the state of practice.
-- **[Registered Nurse RN New Grad Surgical PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list)** · Banner Health · BUMC Tucson (1625 N Campbell Ave). Banner recommends applying no earlier than 60 days before graduation. It lists a current, temporary, interim or compact RN license for the state of practice.
 - **[Registered Nurse RN New Graduate Medical Surgical](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-graduate-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list)** · Banner Health · BUMC South Tucson (2800 E Ajo Way). Banner recommends applying no earlier than 60 days before graduation. It lists a current, temporary, interim or compact RN license for the state of practice.
 
 ## Connecticut
@@ -181,7 +177,6 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 ## Virginia
 
 - **[2027 New Grad-RN-Critical Care and Step Downs- MW and Stafford-1st Cohort-through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-critical-care-and-step-downs-mw-and-stafford-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list)** · Mary Washington Healthcare · Fredericksburg; Stafford. The first cohort includes November 2026 through March 2027 graduates. List your expected graduation month on your résumé. Pass the NCLEX and hold a Virginia or compact RN license before starting.
-- **[2027 New Grad-RN-MW Emergency Dept-1st Cohort-Through March 2027 Grads-Able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-mw-emergency-dept-1st-cohort-through-march-2027-grads-able-to-start-by?utm_source=github&utm_medium=new-grad-nurse-list)** · Mary Washington Healthcare · Fredericksburg. The first cohort includes November 2026 through March 2027 graduates. List your expected graduation month on your résumé. Pass the NCLEX and hold a Virginia or compact RN license before starting.
 - **[2027 New Grad-RN-Medical Care/Comprehensive Medical/Oncology-1st Cohort-Through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-medical-care-comprehensive-medical-oncology-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list)** · Mary Washington Healthcare · Fredericksburg. The first cohort includes November 2026 through March 2027 graduates. List your expected graduation month on your résumé. Pass the NCLEX and hold a Virginia or compact RN license before starting.
 - **[2027 New Grad-RN-Observation-1st Cohort-Through March 2027 Grads-Able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-observation-1st-cohort-through-march-2027-grads-able-to-start-by-june?utm_source=github&utm_medium=new-grad-nurse-list)** · Mary Washington Healthcare · Fredericksburg. The first cohort includes November 2026 through March 2027 graduates. List your expected graduation month on your résumé. Pass the NCLEX and hold a Virginia or compact RN license before starting.
 - **[2027 New Grad-RN-Orthopedics-5W-1st Cohort-through March 2027 grads able to start by June 30th)](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-orthopedics-5w-1st-cohort-through-march-2027-grads-able-to-start-by-june?utm_source=github&utm_medium=new-grad-nurse-list)** · Mary Washington Healthcare · Fredericksburg. The first cohort includes November 2026 through March 2027 graduates. List your expected graduation month on your résumé. Pass the NCLEX and hold a Virginia or compact RN license before starting.

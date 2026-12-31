@@ -1,24 +1,22 @@
 ---
 title: "Trinity Health: new grad nurse jobs and nurse residencies (2027)"
-description: "11 open new grad nurse jobs and nurse residencies at Trinity Health. Updated every day."
+description: "9 open new grad nurse jobs and nurse residencies at Trinity Health. Updated every day."
 ---
 
 # Trinity Health: new grad nurse jobs and nurse residencies (2027)
 
-**11 open, newest first. Updated Dec 30, 2026.**
+**9 open, newest first. Updated Dec 31, 2026.**
 
 Read from its own job site. [Trinity Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/trinity-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Trinity Health | [Graduate Registered Nurse Residency Program](https://nursingjobs.now/jobs/trinity-health/graduate-registered-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Stafford Springs, CT and 2 more places | $37.25 to $63.81/hr |  | Dec 29 |
-| Trinity Health | [Graduate Nurse - L&D](https://nursingjobs.now/jobs/trinity-health/graduate-nurse-l-d?utm_source=github&utm_medium=new-grad-nurse-list) | Germantown, MD | $40.09 to $57.35/hr |  | Dec 28 |
 | Trinity Health | [RN - Registered Nurse - New Grads](https://nursingjobs.now/jobs/trinity-health/rn-registered-nurse-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, OH | $38.76 to $54.02/hr |  | Dec 25 |
-| Trinity Health | [Registered Nurse/Graduate Nurse – IMC](https://nursingjobs.now/jobs/trinity-health/registered-nurse-graduate-nurse-imc?utm_source=github&utm_medium=new-grad-nurse-list) | Silver Spring, MD | $40.09 to $57.35/hr |  | Dec 23 |
 | Trinity Health | [Nurse Residency Program - 2027 Spring/Summer Graduates](https://nursingjobs.now/jobs/trinity-health/nurse-residency-program-2027-spring-summer-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Boise, ID |  |  | Dec 1 |
 | Trinity Health | [Jumpstart RN Progressive Care Unit New Grads](https://nursingjobs.now/jobs/trinity-health/jumpstart-rn-progressive-care-unit-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | DES MOINES, IA |  |  | Nov 5 |
 | Trinity Health | [New Graduate Nurse Nurse Opportunity](https://nursingjobs.now/jobs/trinity-health/new-graduate-nurse-nurse-opportunity?utm_source=github&utm_medium=new-grad-nurse-list) | Athens, GA |  | **Jan 8** | Oct 8 |

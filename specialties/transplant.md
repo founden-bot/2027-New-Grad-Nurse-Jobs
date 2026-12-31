@@ -5,13 +5,13 @@ description: "11 open new grad nurse jobs and nurse residencies for a new Transp
 
 # New Grad Transplant Nurse Jobs and Residencies (2027)
 
-**11 open at 9 employers in 8 states, newest first. Updated Dec 30, 2026.**
+**11 open at 9 employers in 8 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad Transplant nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/transplant?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 9 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 

@@ -1,17 +1,17 @@
 ---
 title: "New Grad Cardiac Nurse Jobs and Residencies (2027)"
-description: "57 open new grad nurse jobs and nurse residencies for a new Cardiac nurse, at Cleveland Clinic, Mercy, Hartford HealthCare and others. Updated every day."
+description: "56 open new grad nurse jobs and nurse residencies for a new Cardiac nurse, at Cleveland Clinic, Mercy, Hartford HealthCare and others. Updated every day."
 ---
 
 # New Grad Cardiac Nurse Jobs and Residencies (2027)
 
-**57 open at 25 employers in 15 states, newest first. Updated Dec 30, 2026.**
+**56 open at 24 employers in 14 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 25 employers side by side, with their pay, start dates and states.
+**[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 24 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -19,7 +19,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 |---|---|---|---|---|---|
 | Beth Israel Lahey Health | [New Graduate Nurse Residency- Cardiology, Klarman 9](https://nursingjobs.now/jobs/beth-israel-lahey-health/new-graduate-nurse-residency-cardiology-klarman-9?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $38 to $98.19/hr |  | Dec 29 |
 | Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY-LGH C32 Cardiac Intermediate Unit-FT/7p-7a](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-c32-cardiac-intermediate-unit-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 28 |
-| Banner Health | [Registered Nurse New Grad RN Cardiothoracic PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-new-grad-rn-cardiothoracic-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) |  |  | Dec 28 |
 | Beth Israel Lahey Health | [Nurse Resident, 5W Cardiology, 24 Hours Rotating](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-5w-cardiology-24-hours-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Dec 21 |
 | Providence | [RN Resident - Cardiac Acute Care](https://nursingjobs.now/jobs/providence/rn-resident-cardiac-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Richland, WA | $42.89 to $84.68/hr |  | Dec 19 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiovascular Medicine Stepdown Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiovascular-medicine-stepdown-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 17 |

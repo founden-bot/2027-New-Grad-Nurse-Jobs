@@ -1,23 +1,23 @@
 ---
 title: "New Grad L&D and Mother-Baby Nurse Jobs and Residencies (2027)"
-description: "14 open new grad nurse jobs and nurse residencies for a new L&D and Mother-Baby nurse, at Munson Healthcare, Ardent Health, Emory Healthcare and others. Updated every day."
+description: "14 open new grad nurse jobs and nurse residencies for a new L&D and Mother-Baby nurse, at Munson Healthcare, Ardent Health, Denver Health and others. Updated every day."
 ---
 
 # New Grad L&D and Mother-Baby Nurse Jobs and Residencies (2027)
 
-**14 open at 10 employers in 9 states, newest first. Updated Dec 30, 2026.**
+**14 open at 10 employers in 9 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad L&D and Mother-Baby nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/labor-and-delivery?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 10 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Trinity Health | [Graduate Nurse - L&D](https://nursingjobs.now/jobs/trinity-health/graduate-nurse-l-d?utm_source=github&utm_medium=new-grad-nurse-list) | Germantown, MD | $40.09 to $57.35/hr |  | Dec 28 |
+| Denver Health | [New Graduate Registered Nurse (RN) - Labor & Delivery](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion C - 790 Delaware Street, Denver, CO 80204 | $39.60/hr |  | Dec 30 |
 | Penn State Health | [Graduate Nurse - Womens Services](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-womens-services?utm_source=github&utm_medium=new-grad-nurse-list) | Enola, PA |  |  | Dec 28 |
 | Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Women's Services](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-women-s-services?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
 | Hartford HealthCare | [Registered Nurse Resident Acute (RN, GN) - Family Birthing Center](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-resident-acute-rn-gn-family-birthing-center?utm_source=github&utm_medium=new-grad-nurse-list) | New Britain, CT |  |  | Dec 7 |

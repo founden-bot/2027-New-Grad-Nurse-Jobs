@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in New York (2027)"
-description: "58 open new grad nurse jobs and nurse residencies in New York, at Rochester Regional Health, Finger Lakes Health, NYU Langone Health and others. Updated every day."
+description: "57 open new grad nurse jobs and nurse residencies in New York, at Rochester Regional Health, Finger Lakes Health, NYU Langone Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in New York (2027)
 
-**58 open at 24 employers, newest first. Updated Dec 30, 2026.**
+**57 open at 24 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-york?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -23,7 +23,7 @@ Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 Before you sign: [what New York law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/new-york.html).
 
@@ -69,7 +69,6 @@ Before you sign: [what New York law lets an employer ask back from a nurse who l
 | Finger Lakes Health | [RN New Grad Residency Med/Surg Soldiers and Sailors Memorial Hospital](https://nursingjobs.now/jobs/finger-lakes-health/rn-new-grad-residency-med-surg-soldiers-and-sailors-memorial-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Penn Yan, NY | $41.93/hr |  | Oct 2 |
 | Finger Lakes Health | [RN New Grad Residency February 2027, Med/Surg II West](https://nursingjobs.now/jobs/finger-lakes-health/rn-new-grad-residency-february-2027-med-surg-ii-west?utm_source=github&utm_medium=new-grad-nurse-list) | Geneva, NY | $41.93/hr |  | Oct 2 |
 | Trinity Health | [RN Resident - Vizient Nurse Residency Program](https://nursingjobs.now/jobs/trinity-health/rn-resident-vizient-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Syracuse, NY | $39.90 to $40.90/hr |  | Sep 28 |
-| Rochester Regional Health | [New Graduate Registered Nurse: Newark Wayne Community Hospital Adult ED Fellowship - Newark, NY](https://nursingjobs.now/jobs/rochester-regional-health/new-graduate-registered-nurse-newark-wayne-community-hospital-adult-ed-fellowship-newark?utm_source=github&utm_medium=new-grad-nurse-list) | Newark, NY | $40.94 to $54.58/hr |  | Sep 13 |
 | Rochester Regional Health | [New Graduate Registered Nurse: Perioperative Explore Program - Unity Hospital - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/new-graduate-registered-nurse-perioperative-explore-program-unity-hospital-rochester-ny?utm_source=github&utm_medium=new-grad-nurse-list) | Rochester, NY | $39.82 to $53.47/hr |  | Aug 24 |
 | Rochester Regional Health | [New Graduate LPN - Medical - Surgical - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/new-graduate-lpn-medical-surgical-rochester-ny?utm_source=github&utm_medium=new-grad-nurse-list) | Rochester, NY | $27.54 to $33.66/hr |  | Jul 20 |
 | Rochester Regional Health | [New Graduate Licensed Practical Nurse (LPN)- Dialysis - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/new-graduate-licensed-practical-nurse-lpn-dialysis-rochester-ny?utm_source=github&utm_medium=new-grad-nurse-list) | Rochester, NY | $26.52 to $32.64/hr |  | Jul 19 |

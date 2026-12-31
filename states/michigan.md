@@ -5,7 +5,7 @@ description: "58 open new grad nurse jobs and nurse residencies in Michigan, at 
 
 # New grad nurse jobs and residencies in Michigan (2027)
 
-**58 open at 17 employers, newest first. Updated Dec 30, 2026.**
+**58 open at 17 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/michigan?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -20,17 +20,17 @@ Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Fresenius Medical Care | [New Graduate Nurse- RN - Lansing, MI](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-lansing-mi?utm_source=github&utm_medium=new-grad-nurse-list) | Lansing, MI |  |  | Dec 28 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - D4 Orthopedics - FT Nights](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-d4-orthopedics-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Dec 23 |
 | Hurley Medical Center | [Graduate Nurse-Oncology-PT100](https://nursingjobs.now/jobs/hurley-medical-center/graduate-nurse-oncology-pt100?utm_source=github&utm_medium=new-grad-nurse-list) | Flint, MI |  |  | Dec 21 |
 | Munson Healthcare | [Graduate Nurse- B4 General Medical- FT/Night Shift](https://nursingjobs.now/jobs/munson-healthcare/graduate-nurse-b4-general-medical-ft-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Dec 17 |
 | Mary Free Bed Rehabilitation Hospital | [New Grad Registered Nurse](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Saginaw, MI | $32.05/hr |  | Dec 16 |
+| Fresenius Medical Care | [New Graduate Nurse- RN - Lansing, MI](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-lansing-mi?utm_source=github&utm_medium=new-grad-nurse-list) | Lansing, MI |  |  | Dec 16 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - All Specialties and Shifts - Munson Healthcare Paul Oliver](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-all-specialties-and-shifts-munson-healthcare-paul?utm_source=github&utm_medium=new-grad-nurse-list) | Frankfort, Michigan |  |  | Dec 14 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - All Specialties and Shifts - Munson Healthcare Otsego Memorial](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-all-specialties-and-shifts-munson-healthcare-otsego?utm_source=github&utm_medium=new-grad-nurse-list) | Gaylord, Michigan |  |  | Dec 14 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - All Specialties and Shifts - Munson Healthcare Manistee](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-all-specialties-and-shifts-munson-healthcare-manistee?utm_source=github&utm_medium=new-grad-nurse-list) | Manistee, Michigan |  |  | Dec 14 |

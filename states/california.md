@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in California (2027)"
-description: "24 open new grad nurse jobs and nurse residencies in California, at Palomar Health, Kaweah Health, Maxim Healthcare Services and others. Updated every day."
+description: "23 open new grad nurse jobs and nurse residencies in California, at Palomar Health, Kaweah Health, Maxim Healthcare Services and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in California (2027)
 
-**24 open at 7 employers, newest first. Updated Dec 30, 2026.**
+**23 open at 7 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [California on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/california?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -44,7 +44,7 @@ Read from the hospitals' own job sites. [California on NursingJobs.Now](https://
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 Before you sign: [what California law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/california.html).
 
@@ -59,15 +59,14 @@ Before you sign: [what California law lets an employer ask back from a nurse who
 | Adventist Health | [RN I, New Grad, Emergency Department, Full Time, Night Shift](https://nursingjobs.now/jobs/adventist-health/rn-i-new-grad-emergency-department-full-time-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Clearlake, CA | $55.77 to $83.59/hr |  | Dec 17 |
 | Universal Health Services | [New Graduate & New to Specialty Registered Nurse Program - Emergency Department](https://nursingjobs.now/jobs/universal-health-services/new-graduate-new-to-specialty-registered-nurse-program-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | MURRIETA, CA | $50.50/hr |  | Dec 14 |
 | Ro Health | [RN Pediatric School Nurse (New Grads Welcome - Paid Training)](https://nursingjobs.now/jobs/ro-health/rn-pediatric-school-nurse-new-grads-welcome-paid-training?utm_source=github&utm_medium=new-grad-nurse-list) | Walnut Creek, CA | $41 to $45/hr |  | Dec 14 |
-| Palomar Health | [Nurse Resident- IMC](https://nursingjobs.now/jobs/palomar-health/nurse-resident-imc?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 14 |
 | Kaweah Health | [Registered Nurse- M/S Renal 4N: Full Time Night and Day Shifts, Sign on Bonus up to $10k and Relocation Assistance Available. New Grad Nurses Welcome to Apply!](https://nursingjobs.now/jobs/kaweah-health/registered-nurse-m-s-renal-4n-full-time-night-and-day-shifts-sign-on-bonus-up-to-10k-and?utm_source=github&utm_medium=new-grad-nurse-list) | Visalia, California | $48.30 to $72.45/hr |  | Dec 10 |
 | Palomar Health | [Nurse Resident- Surgery](https://nursingjobs.now/jobs/palomar-health/nurse-resident-surgery?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 8 |
 | Palomar Health | [Nurse Resident- Intensive Care Unit](https://nursingjobs.now/jobs/palomar-health/nurse-resident-intensive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 4 |
-| Palomar Health | [Nurse Resident- Trauma Stepdown](https://nursingjobs.now/jobs/palomar-health/nurse-resident-trauma-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 1 |
 | Palomar Health | [Nurse Resident- Ortho Acute](https://nursingjobs.now/jobs/palomar-health/nurse-resident-ortho-acute?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 1 |
 | Palomar Health | [Nurse Resident- Neuro Acute](https://nursingjobs.now/jobs/palomar-health/nurse-resident-neuro-acute?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 1 |
 | Palomar Health | [Nurse Resident- Medical Oncology](https://nursingjobs.now/jobs/palomar-health/nurse-resident-medical-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 1 |
 | Palomar Health | [Nurse Resident- Labor-Delivery-Recovery](https://nursingjobs.now/jobs/palomar-health/nurse-resident-labor-delivery-recovery?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 1 |
+| Palomar Health | [Nurse Resident- IMC](https://nursingjobs.now/jobs/palomar-health/nurse-resident-imc?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 1 |
 | Palomar Health | [Nurse Resident - Surgical Acute](https://nursingjobs.now/jobs/palomar-health/nurse-resident-surgical-acute?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 1 |
 | Palomar Health | [Nurse Resident - Med Surg Tele OBS](https://nursingjobs.now/jobs/palomar-health/nurse-resident-med-surg-tele-obs?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 1 |
 | Palomar Health | [Nurse Resident - Med Surg Tele](https://nursingjobs.now/jobs/palomar-health/nurse-resident-med-surg-tele?utm_source=github&utm_medium=new-grad-nurse-list) | Poway, CA | $54.15 to $78.82/hr |  | Dec 1 |

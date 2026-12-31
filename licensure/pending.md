@@ -1,11 +1,11 @@
 ---
 title: "New grad nursing jobs: License pending"
-description: "23 nursing openings with the hiring requirements from each posting, organized by state."
+description: "22 nursing openings with the hiring requirements from each posting, organized by state."
 ---
 
 # New grad nursing jobs: License pending
 
-**23 openings at 4 employers. Updated Dec 30, 2026.**
+**22 openings at 4 employers. Updated Dec 31, 2026.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=pending&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 
@@ -18,7 +18,6 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 - **[RN Resident- Cardiac Telemetry](https://nursingjobs.now/jobs/halifax-health/rn-resident-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list)** · Halifax Health · US-FL-Daytona Beach. No license is required at hire. Get your Florida RN license within 90 days of hire.
 - **[RN Resident- Deltona Medical Surgical Unit](https://nursingjobs.now/jobs/halifax-health/rn-resident-deltona-medical-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list)** · Halifax Health · US-FL-Deltona. No license is required at hire. Get your Florida RN license within 90 days of hire.
 - **[RN Resident- Halifax Behavioral Services (Child & Adolescents)](https://nursingjobs.now/jobs/halifax-health/rn-resident-halifax-behavioral-services-child-adolescents?utm_source=github&utm_medium=new-grad-nurse-list)** · Halifax Health · US-FL-Daytona Beach. No license is required at hire. Get your Florida RN license within 90 days of hire.
-- **[RN Resident- Intensive Medical Care](https://nursingjobs.now/jobs/halifax-health/rn-resident-intensive-medical-care?utm_source=github&utm_medium=new-grad-nurse-list)** · Halifax Health · US-FL-Daytona Beach. No license is required at hire. Get your Florida RN license within 90 days of hire.
 - **[RN Resident- Neuroscience](https://nursingjobs.now/jobs/halifax-health/rn-resident-neuroscience?utm_source=github&utm_medium=new-grad-nurse-list)** · Halifax Health · US-FL-Daytona Beach. No license is required at hire. Get your Florida RN license within 90 days of hire.
 - **[RN Resident- Orthopedics](https://nursingjobs.now/jobs/halifax-health/rn-resident-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list)** · Halifax Health · France Tower. No license is required at hire. Get your Florida RN license within 90 days of hire.
 - **[RN Resident: General Medicine (7-East)](https://nursingjobs.now/jobs/halifax-health/rn-resident-general-medicine-7-east?utm_source=github&utm_medium=new-grad-nurse-list)** · Halifax Health · US-FL-Daytona Beach. No license is required at hire. Get your Florida RN license within 90 days of hire.

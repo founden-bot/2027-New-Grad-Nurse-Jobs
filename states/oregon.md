@@ -1,13 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in Oregon (2027)"
-description: "4 open new grad nurse jobs and nurse residencies in Oregon, at Providence, Adventist Health, Kaiser Permanente. Updated every day."
+description: "5 open new grad nurse jobs and nurse residencies in Oregon, at Providence, Adventist Health, Kaiser Permanente. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Oregon (2027)
 
-**4 open at 3 employers, newest first. Updated Dec 30, 2026.**
+**5 open at 3 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Oregon on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/oregon?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+**City by city, with the hospitals, units and pay side by side:** [Portland, OR](https://nursingjobs.now/nurse-residency-programs/in/portland-or?utm_source=github&utm_medium=new-grad-nurse-list).
 
 ## When to apply in Oregon
 
@@ -19,12 +21,13 @@ Read from the hospitals' own job sites. [Oregon on NursingJobs.Now](https://nurs
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Providence | [RN Resident - Neuroscience](https://nursingjobs.now/jobs/providence/rn-resident-neuroscience?utm_source=github&utm_medium=new-grad-nurse-list) | Portland, OR | $57.90 to $84.50/hr |  | Dec 30 |
 | Providence | [RN Resident - ICU](https://nursingjobs.now/jobs/providence/rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Newberg, OR | $56.76 to $80.39/hr |  | Dec 30 |
 | Providence | [RN Resident - Medical Surgical](https://nursingjobs.now/jobs/providence/rn-resident-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukie, OR | $56.07 to $80.10/hr |  | Dec 29 |
 | Kaiser Permanente | [Emergency Department RN Fellowship (Full-Time)](https://nursingjobs.now/jobs/kaiser-permanente/emergency-department-rn-fellowship-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Hillsboro, OR | $56.74 to $84.16/hr |  | Dec 21 |
