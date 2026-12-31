@@ -445,6 +445,27 @@ def main():
             f"[Get dates by email]({link(me['dates'])}) · [Browse open jobs](README.md)", "",
         ])
 
+    # A residency can open, close and start on three different days. Lead with
+    # the last day to apply, including short windows that have yet to open.
+    soon = []
+    if kind == "residencies" and dates:
+        checked = doc["application_dates"]["checked"]
+        through = (dt.date.fromisoformat(checked) + dt.timedelta(days=15)).isoformat()
+        due = sorted((w for w in dates if checked <= (w.get("closes") or "") <= through),
+                     key=lambda w: (w["closes"], w["hospital"], w["id"]))
+        if due:
+            soon = [f"## Residency deadlines through {day(through, year=True)}", "",
+                    f"Checked {day(checked, year=True)}. These are application deadlines. Some hospitals open applications for only a few days.", ""]
+            for w in due:
+                target = page_of(w)
+                base, _, anchor = target.partition("#")
+                tagged = base + ("&" if "?" in base else "?") + "utm_campaign=residency-deadlines"
+                href = link(tagged + ("#" + anchor if anchor else ""))
+                dates_text = text(w["apply"])
+                location = place_of(w) or (", " + ", ".join(w["states"]) if w["states"] else "")
+                soon.append(f"- **[{text(w['hospital'])}]({href})**{location}. {dates_text}.")
+            soon += ["", f"[All application windows](application-dates.md) · [Add dates to your calendar]({link(me['calendar'])})", ""]
+
     other_kind, other_words = me["other"]
     other = LISTS[other_kind]
     with_pay = sum(1 for j in jobs if j.get("pay"))
@@ -453,7 +474,7 @@ def main():
         f"**{len(jobs):,} open jobs at {len(by_hospital)} hospitals and care companies in {len(by_state)} states. Updated {updated}.**", "",
         f"[NursingJobs.Now]({link(me['page'])}) reads the hospitals' own job sites every night and this list follows once a day. A job is "
         f"added when the hospital posts it and taken off when the hospital takes it down. Pay is shown only where the posting states it ({with_pay:,} of them do).", "",
-        f"> {note}", "", me["before"], "", *outage, *related,
+        f"> {note}", "", me["before"], "", *soon, *outage, *related,
         f"- {other_words}: [{other['title']}](https://github.com/{OWNER}/{other['repo']})",
         *([f"- When hospitals take applications: [{me['dates_title']}](application-dates.md), {len(dates)} windows"] if dates else []),
         f"- Meet the people who hire: [Nurse hiring events and job fairs](https://github.com/{OWNER}/Nurse-Hiring-Events), the days hospitals interview nurses, in person and online",
