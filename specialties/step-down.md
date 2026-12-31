@@ -1,15 +1,15 @@
 ---
 title: "New Grad Step-Down and PCU Nurse Jobs and Residencies (2027)"
-description: "98 open new grad nurse jobs and nurse residencies for a new Step-Down and PCU nurse, at Cleveland Clinic, Orlando Health, Banner Health and others. Updated every day."
+description: "97 open new grad nurse jobs and nurse residencies for a new Step-Down and PCU nurse, at Cleveland Clinic, Orlando Health, Banner Health and others. Updated every day."
 ---
 
 # New Grad Step-Down and PCU Nurse Jobs and Residencies (2027)
 
-**98 open at 35 employers in 21 states, newest first. Updated Dec 30, 2026.**
+**97 open at 34 employers in 21 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Step-Down and PCU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/step-down?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 35 employers side by side, with their pay, start dates and states.
+**[New grad Step-Down and PCU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/step-down?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 34 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
@@ -75,7 +75,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Banner Health | [RN New Graduate Neurology PCU](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-neurology-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Wyoming Medical Center Central (1233 E Second St) |  |  | Dec 3 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Step Down Medicine](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-step-down-medicine?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Dec 2 |
 | Palomar Health | [Nurse Resident- Trauma Stepdown](https://nursingjobs.now/jobs/palomar-health/nurse-resident-trauma-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 1 |
-| Baptist Health South Florida | [Registered Nurse, Transitional Step Down RN Residency for Experienced RNs](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-transitional-step-down-rn-residency-for-experienced-rns?utm_source=github&utm_medium=new-grad-nurse-list) | South Florida, FL | $36.31 to $50.47/hr |  | Dec 1 |
 | ChristianaCare | [Nurse Residency Program: Progressive Care Track](https://nursingjobs.now/jobs/christianacare/nurse-residency-program-progressive-care-track?utm_source=github&utm_medium=new-grad-nurse-list) | Christiana Hospital; Wilmington Hospital | $39.38/hr |  | Nov 25 |
 | SSM Health | [Graduate Nurse - Progressive Care Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Vernon, IL | $31.21 to $49.94/hr |  | Nov 24 |
 | Sentara Health | [Registered Nurse (RN) - Intermediate Care Unit (Stepdown) - New Grads](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-intermediate-care-unit-stepdown-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Norfolk, VA | $36 to $61.01/hr |  | Nov 20 |

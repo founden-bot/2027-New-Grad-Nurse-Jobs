@@ -5,7 +5,7 @@ description: "136 open new grad nurse jobs and nurse residencies in Missouri, at
 
 # New grad nurse jobs and residencies in Missouri (2027)
 
-**136 open at 20 employers, newest first. Updated Dec 30, 2026.**
+**136 open at 21 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Missouri on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/missouri?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -48,6 +48,7 @@ Before you sign: [what Missouri law lets an employer ask back from a nurse who l
 | Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Neurosciences](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-neurosciences?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 15 |
 | EyeCare Partners | [Registered Nurse, Pre-Op - Post-Op - Operating Room (PRN) - PRN Schedule - Open to New Grads! - Hannibal, MO](https://nursingjobs.now/jobs/eyecare-partners/registered-nurse-pre-op-post-op-operating-room-prn-prn-schedule-open-to-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Hannibal, MO |  |  | Dec 15 |
 | Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Progressive Care Unit, Weekend Option](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-progressive-care-unit-weekend-option?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 14 |
+| Ro Health | [RN Pediatric School Nurse (New Grads Welcome - Paid Training) St. Louis](https://nursingjobs.now/jobs/ro-health/rn-pediatric-school-nurse-new-grads-welcome-paid-training-st-louis?utm_source=github&utm_medium=new-grad-nurse-list) | St. Louis, MO | $35 to $38/hr |  | Dec 14 |
 | Mercy | [RN/GN (PCU) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-pcu-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Dec 14 |
 | Mercy | [RN GN Cardiac Stepdown- FT Days](https://nursingjobs.now/jobs/mercy/rn-gn-cardiac-stepdown-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Dec 14 |
 | Mercy | [Mercy Joplin New Graduate Nurse - ICU/Step Down](https://nursingjobs.now/jobs/mercy/mercy-joplin-new-graduate-nurse-icu-step-down?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Joplin |  |  | Dec 14 |
@@ -152,7 +153,6 @@ Before you sign: [what Missouri law lets an employer ask back from a nurse who l
 | Cooperative Home Care | [New Grad Nurse LPN Positions](https://nursingjobs.now/jobs/cooperative-home-care/new-grad-nurse-lpn-positions?utm_source=github&utm_medium=new-grad-nurse-list) | St. Louis, MO and 1 more place | $32 to $35/hr |  | Jul 6 |
 | Mercy | [Graduate Nurse - Mercy Lebanon, Full Time](https://nursingjobs.now/jobs/mercy/graduate-nurse-mercy-lebanon-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Lebanon |  |  | Jul 2 |
 | MU Health Care | [2026/2027 Graduate Nurse - Various Shifts & Locations Available](https://nursingjobs.now/jobs/mu-health-care/2026-2027-graduate-nurse-various-shifts-locations-available?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia, MO | $28.35/hr |  | Jun 30 |
-| CoxHealth | [Experienced Nurse Resident](https://nursingjobs.now/jobs/coxhealth/experienced-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Springfield, MO |  |  | Jun 24 |
 | North Kansas City Hospital | [Graduate Nurse Residency Program Winter 2026](https://nursingjobs.now/jobs/north-kansas-city-hospital/graduate-nurse-residency-program-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | North Kansas City, MO | $34.50/hr |  | Jun 15 |
 | Saint Luke's Health System | [RN - Residency (New Grad) - Saint Luke's Hospital (Plaza) - August-December 2026 Graduates](https://nursingjobs.now/jobs/saint-lukes-health-system/rn-residency-new-grad-saint-luke-s-hospital-plaza-august-december-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Luke's Hospital / 4401 Wornall Rd / Kansas City / MO |  |  | Jun 4 |
 | Saint Luke's Health System | [RN - Residency (New Grad) - Saint Luke's East - August-December 2026 Graduates](https://nursingjobs.now/jobs/saint-lukes-health-system/rn-residency-new-grad-saint-luke-s-east-august-december-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Luke's East Hospital / 100 NE Saint Lukes Blvd / Lees Summit / MO |  |  | Jun 1 |

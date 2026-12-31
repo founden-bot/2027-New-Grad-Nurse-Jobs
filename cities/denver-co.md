@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Denver, CO (2027)"
-description: "13 open new grad nurse jobs and nurse residencies in Denver, Colorado, at Denver Health, Intermountain Health, AdventHealth. Updated every day."
+description: "11 open new grad nurse jobs and nurse residencies in Denver, Colorado, at Denver Health, Intermountain Health, AdventHealth. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Denver, CO (2027)
 
-**13 open at 3 employers, newest first. Updated Dec 30, 2026.**
+**11 open at 3 employers, newest first. Updated Dec 30, 2026.**
 
 **[New grad RN jobs and nurse residencies in the Denver, CO area](https://nursingjobs.now/nurse-residency-programs/in/denver-co?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 6 employers side by side, with their units, start dates and pay.
 
@@ -15,9 +15,7 @@ description: "13 open new grad nurse jobs and nurse residencies in Denver, Color
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| AdventHealth | [RMR Nurse Resident Hiring Event- Denver College of Nursing](https://nursingjobs.now/jobs/adventhealth/rmr-nurse-resident-hiring-event-denver-college-of-nursing?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $34.60 to $59.83/hr |  | Dec 9 |
 | AdventHealth | [New Grad RN](https://nursingjobs.now/jobs/adventhealth/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, CO and 4 more places | $34.60 to $59.83/hr |  | Dec 9 |
-| AdventHealth | [AdventHealth Nurse Resident Hiring Event at Top Golf](https://nursingjobs.now/jobs/adventhealth/adventhealth-nurse-resident-hiring-event-at-top-golf?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $34.60 to $59.83/hr |  | Dec 9 |
 | Intermountain Health | [Perioperative Services Registered Nurse NEW GRAD](https://nursingjobs.now/jobs/intermountain-health/perioperative-services-registered-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Joseph Hospital | $37.45 to $57.29/hr |  | Dec 8 |
 | Denver Health | [New Graduate Registered Nurse (RN) - Acute Care Float Pool](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-acute-care-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion C - 790 Delaware Street, Denver, CO 80204 | $36 to $57.77/hr |  | Dec 7 |
 | Denver Health | [New Graduate Registered Nurse (RN) - Ortho Trauma](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-ortho-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion B - 780 Delaware Street, Denver, CO 80204 | $36 to $57.77/hr |  | Dec 4 |

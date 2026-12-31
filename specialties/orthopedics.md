@@ -1,11 +1,11 @@
 ---
 title: "New Grad Ortho Nurse Jobs and Residencies (2027)"
-description: "41 open new grad nurse jobs and nurse residencies for a new Ortho nurse, at Advocate Health, Beth Israel Lahey Health, Cleveland Clinic and others. Updated every day."
+description: "42 open new grad nurse jobs and nurse residencies for a new Ortho nurse, at Cleveland Clinic, Advocate Health, Beth Israel Lahey Health and others. Updated every day."
 ---
 
 # New Grad Ortho Nurse Jobs and Residencies (2027)
 
-**41 open at 27 employers in 18 states, newest first. Updated Dec 30, 2026.**
+**42 open at 27 employers in 18 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
@@ -28,6 +28,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Mercy Health (Ohio and Kentucky) | [New Grad Registered Nurse (RN) - Orthopedics Neurology - Lourdes Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/new-grad-registered-nurse-rn-orthopedics-neurology-lourdes-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Paducah, KY |  |  | Dec 16 |
 | University of Maryland Medical System | [Registered Nurse (RN), New Graduate, Ortho](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-ortho?utm_source=github&utm_medium=new-grad-nurse-list) | Glen Burnie, MD |  |  | Dec 15 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Orthopedics & Trauma/Spine](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-orthopedics-trauma-spine?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |
+| Cleveland Clinic | [RN Resident - Orthopaedic and Spine](https://nursingjobs.now/jobs/cleveland-clinic/rn-resident-orthopaedic-and-spine?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
 | Cleveland Clinic | [New Grad RN Resident – Ortho/Neuro/Trauma](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-ortho-neuro-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Mayfield Hts, OH |  |  | Dec 8 |
 | Cleveland Clinic | [New Grad RN Resident - Orthopaedics](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-orthopaedics?utm_source=github&utm_medium=new-grad-nurse-list) | Canton, OH |  |  | Dec 8 |
 | Denver Health | [New Graduate Registered Nurse (RN) - Ortho Trauma](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-ortho-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion B - 780 Delaware Street, Denver, CO 80204 | $36 to $57.77/hr |  | Dec 4 |

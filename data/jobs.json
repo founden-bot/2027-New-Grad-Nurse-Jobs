@@ -5570,28 +5570,6 @@
    "url": "https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-rosenberg-6-surgical-ortho-trauma-36hr-rotating?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "Baptist Health South Florida",
-   "title": "Registered Nurse, Transitional Critical Care RN Residency for Experienced RNs",
-   "places": [
-    "South Florida, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": {
-    "low": 39.65,
-    "high": 51.15
-   },
-   "specialty": "ICU nurse",
-   "units": [
-    "ICU"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-transitional-critical-care-rn-residency-for-experienced-rns?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
    "hospital": "Baptist Health (Kentucky)",
    "title": "New and Upcoming RN Graduates",
    "places": [
@@ -6758,6 +6736,50 @@
    "apply_by": null,
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-progressive-care-unit-weekend-option?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Ro Health",
+   "title": "RN Pediatric School Nurse (New Grads Welcome - Paid Training) St. Louis",
+   "places": [
+    "St. Louis, MO"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": {
+    "low": 35,
+    "high": 38
+   },
+   "specialty": "School nurse",
+   "units": [
+    "Pediatric"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/ro-health/rn-pediatric-school-nurse-new-grads-welcome-paid-training-st-louis?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Ro Health",
+   "title": "RN Pediatric School Nurse (New Grads Welcome - Paid Training)",
+   "places": [
+    "Walnut Creek, CA"
+   ],
+   "states": [
+    "CA"
+   ],
+   "pay_per_hour": {
+    "low": 41,
+    "high": 45
+   },
+   "specialty": "School nurse",
+   "units": [
+    "Pediatric"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/ro-health/rn-pediatric-school-nurse-new-grads-welcome-paid-training?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Palomar Health",
@@ -7968,6 +7990,28 @@
   },
   {
    "hospital": "Fresenius Medical Care",
+   "title": "New Graduate Registered Nurse - RN - Omaha, NE",
+   "places": [
+    "Omaha, NE"
+   ],
+   "states": [
+    "NE"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "licensure": {
+    "kind": "deadline",
+    "label": "License deadline",
+    "note": "Obtain your nursing license within 90 days of hire."
+   },
+   "posted_on": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-omaha-ne?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Fresenius Medical Care",
    "title": "New Graduate Registered Nurse - RN - Des Moines, IA",
    "places": [
     "Des Moines, IA"
@@ -8026,6 +8070,30 @@
    "apply_by": null,
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/connecticut-childrens/new-graduate-nurse-spring-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list"
+  },
+  {
+   "hospital": "Cleveland Clinic",
+   "title": "RN Resident - Orthopaedic and Spine",
+   "places": [
+    "Cleveland, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Ortho"
+   ],
+   "start": null,
+   "apply_by": null,
+   "licensure": {
+    "kind": "pending",
+    "label": "License pending",
+    "note": "The posting accepts current or pending RN licensure. Check when the license must be active."
+   },
+   "posted_on": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/cleveland-clinic/rn-resident-orthopaedic-and-spine?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Cleveland Clinic",
@@ -8919,26 +8987,6 @@
   },
   {
    "hospital": "AdventHealth",
-   "title": "RMR Nurse Resident Hiring Event- Denver College of Nursing",
-   "places": [
-    "Denver, CO"
-   ],
-   "states": [
-    "CO"
-   ],
-   "pay_per_hour": {
-    "low": 34.6,
-    "high": 59.83
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/adventhealth/rmr-nurse-resident-hiring-event-denver-college-of-nursing?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "AdventHealth",
    "title": "New Grad RN",
    "places": [
     "Louisville, CO",
@@ -8960,26 +9008,6 @@
    "apply_by": null,
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/adventhealth/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "AdventHealth",
-   "title": "AdventHealth Nurse Resident Hiring Event at Top Golf",
-   "places": [
-    "Denver, CO"
-   ],
-   "states": [
-    "CO"
-   ],
-   "pay_per_hour": {
-    "low": 34.6,
-    "high": 59.83
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/adventhealth/adventhealth-nurse-resident-hiring-event-at-top-golf?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "VCU Health",
@@ -11863,50 +11891,6 @@
    "apply_by": null,
    "posted_on": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/carilion-clinic/rise-rn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Baptist Health South Florida",
-   "title": "Registered Nurse, Transitional Step Down RN Residency for Experienced RNs",
-   "places": [
-    "South Florida, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": {
-    "low": 36.31,
-    "high": 50.47
-   },
-   "specialty": "Tele nurse",
-   "units": [
-    "Step-Down and PCU"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-01",
-   "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-transitional-step-down-rn-residency-for-experienced-rns?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Baptist Health South Florida",
-   "title": "Registered Nurse, Transitional Emergency Care RN Residency for Experienced RNs",
-   "places": [
-    "South Florida, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": {
-    "low": 39.65,
-    "high": 51.15
-   },
-   "specialty": "ER nurse",
-   "units": [
-    "ER"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-01",
-   "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-transitional-emergency-care-rn-residency-for-experienced-rns?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "TriHealth",
@@ -17622,26 +17606,6 @@
    "apply_by": null,
    "posted_on": "2026-10-31",
    "url": "https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-ms1-general-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list"
-  },
-  {
-   "hospital": "Sentara Health",
-   "title": "Events: Sentara’s Registered Nurse Early Talent hiring events",
-   "places": [
-    "Virginia Beach, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "pay_per_hour": {
-    "low": 36,
-    "high": 36
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-10-30",
-   "url": "https://nursingjobs.now/jobs/sentara-health/events-sentara-s-registered-nurse-early-talent-hiring-events?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "SSM Health",
@@ -26105,21 +26069,24 @@
    "url": "https://nursingjobs.now/jobs/the-christ-hospital-health-network/new-grad-registered-nurse-med-surg-cincinnati-oh?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
-   "hospital": "CoxHealth",
-   "title": "Experienced Nurse Resident",
+   "hospital": "Ro Health",
+   "title": "RN | School Nurse | East Los Angeles | New Grads Welcome | 26-27 School Year | 559325",
    "places": [
-    "Springfield, MO"
+    "East Los Angeles, CA"
    ],
    "states": [
-    "MO"
+    "CA"
    ],
-   "pay_per_hour": null,
-   "specialty": null,
+   "pay_per_hour": {
+    "low": 38,
+    "high": 42
+   },
+   "specialty": "School nurse",
    "units": [],
    "start": null,
    "apply_by": null,
    "posted_on": "2026-06-24",
-   "url": "https://nursingjobs.now/jobs/coxhealth/experienced-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list"
+   "url": "https://nursingjobs.now/jobs/ro-health/rn-school-nurse-east-los-angeles-new-grads-welcome-26-27-school-year-559325?utm_source=github&utm_medium=new-grad-nurse-list"
   },
   {
    "hospital": "Corewell Health",

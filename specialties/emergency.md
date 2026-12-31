@@ -1,15 +1,15 @@
 ---
 title: "New Grad ER Nurse Jobs and Residencies (2027)"
-description: "51 open new grad nurse jobs and nurse residencies for a new ER nurse, at Inova, MUSC Health, Mercy and others. Updated every day."
+description: "50 open new grad nurse jobs and nurse residencies for a new ER nurse, at Inova, MUSC Health, Mercy and others. Updated every day."
 ---
 
 # New Grad ER Nurse Jobs and Residencies (2027)
 
-**51 open at 36 employers in 18 states, newest first. Updated Dec 30, 2026.**
+**50 open at 35 employers in 17 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad ER nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/emergency?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 36 employers side by side, with their pay, start dates and states.
+**[New grad ER nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/emergency?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 35 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
@@ -49,7 +49,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Allegheny Health Network | [RN - Emergency Dept (New Grad) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-emergency-dept-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 9 |
 | St. Luke's University Health Network | [Graduate Nurse and Registered Nurse Emergency Department Internship - Summer 2027 Cohort (Opportunities At Select Campuses)](https://nursingjobs.now/jobs/st-lukes-university-health-network/graduate-nurse-and-registered-nurse-emergency-department-internship-summer-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Easton, PA - 1872 St Lukes Blvd; Coaldale, PA - 360 W Ruddle St; Lehighton, PA - 500 St. Luke's Drive; Stroudsburg, PA - 100 St. Lukes Lane; Quakertown, PA - 3000 John Fries Highway; Allentown, PA - 1736 Hamilton St; Easton, PA - 250 S 21st St; Orwigsburg, PA - 100 Paramount Blvd; Sellersville, PA - 700 Lawn Ave; Bethlehem, PA - 801 Ostrum St; Allentown, PA - 421 Chew St and 1 more place |  |  | Dec 2 |
 | Mount Sinai Health System | [2027 Emergency Department New Grad RN Fellowship](https://nursingjobs.now/jobs/mount-sinai-health-system/2027-emergency-department-new-grad-rn-fellowship?utm_source=github&utm_medium=new-grad-nurse-list) |  |  |  | Dec 1 |
-| Baptist Health South Florida | [Registered Nurse, Transitional Emergency Care RN Residency for Experienced RNs](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-transitional-emergency-care-rn-residency-for-experienced-rns?utm_source=github&utm_medium=new-grad-nurse-list) | South Florida, FL | $39.65 to $51.15/hr |  | Dec 1 |
 | Cleveland Clinic | [New Grad RN Resident - Emergency Deparment](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-deparment?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Nov 30 |
 | Centra Health | [2026 DECEMBER RN NEW GRAD ONLY-BMH Emergency Room-FT 3p-3a](https://nursingjobs.now/jobs/centra-health/2026-december-rn-new-grad-only-bmh-emergency-room-ft-3p-3a?utm_source=github&utm_medium=new-grad-nurse-list) | Bedford, VA | $31.05 to $48.13/hr |  | Nov 24 |
 | Western Missouri Medical Center | [ED Graduate Nurse (Nights)](https://nursingjobs.now/jobs/western-missouri-medical-center/ed-graduate-nurse-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Warrensburg, MO |  |  | Nov 23 |

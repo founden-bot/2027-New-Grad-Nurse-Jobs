@@ -1,11 +1,11 @@
 ---
 title: "New grad nursing jobs: License deadline"
-description: "42 nursing openings with the hiring requirements from each posting, organized by state."
+description: "43 nursing openings with the hiring requirements from each posting, organized by state."
 ---
 
 # New grad nursing jobs: License deadline
 
-**42 openings at 16 employers. Updated Dec 30, 2026.**
+**43 openings at 16 employers. Updated Dec 30, 2026.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=deadline&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 
@@ -58,6 +58,10 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 - **[Registered Nurse (RN) New Graduate IMCU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-graduate-imcu?utm_source=github&utm_medium=new-grad-nurse-list)** · LifePoint Health · Hickory, NC. The role requires an active North Carolina or compact RN license. If relocating, update your licensure for your new primary state of residence before employment starts.
 - **[Registered Nurse (RN) New Graduate Neuro Science](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-graduate-neuro-science?utm_source=github&utm_medium=new-grad-nurse-list)** · LifePoint Health · Hickory, NC. The role requires an active North Carolina or compact RN license. If relocating, update your licensure for your new primary state of residence before employment starts.
 - **[Registered Nurse (RN) New Graduate Post Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-graduate-post-surgical?utm_source=github&utm_medium=new-grad-nurse-list)** · LifePoint Health · Hickory, NC. The role requires an active North Carolina or compact RN license. If relocating, update your licensure for your new primary state of residence before employment starts.
+
+## Nebraska
+
+- **[New Graduate Registered Nurse - RN - Omaha, NE](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-omaha-ne?utm_source=github&utm_medium=new-grad-nurse-list)** · Fresenius Medical Care · Omaha, NE. Obtain your nursing license within 90 days of hire.
 
 ## New Hampshire
 

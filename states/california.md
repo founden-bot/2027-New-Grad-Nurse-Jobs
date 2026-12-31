@@ -1,13 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in California (2027)"
-description: "22 open new grad nurse jobs and nurse residencies in California, at Palomar Health, Kaweah Health, Maxim Healthcare Services and others. Updated every day."
+description: "24 open new grad nurse jobs and nurse residencies in California, at Palomar Health, Kaweah Health, Maxim Healthcare Services and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in California (2027)
 
-**22 open at 6 employers, newest first. Updated Dec 30, 2026.**
+**24 open at 7 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [California on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/california?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+
+**City by city, with the hospitals, units and pay side by side:** [San Francisco-Oakland, CA](https://nursingjobs.now/nurse-residency-programs/in/san-francisco-oakland-ca?utm_source=github&utm_medium=new-grad-nurse-list).
 
 ## When to apply in California
 
@@ -56,6 +58,7 @@ Before you sign: [what California law lets an employer ask back from a nurse who
 | Maxim Healthcare Services | [LVN - New Graduate Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-new-graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Novato, CA | $30 to $40/hr |  | Dec 29 |
 | Adventist Health | [RN I, New Grad, Emergency Department, Full Time, Night Shift](https://nursingjobs.now/jobs/adventist-health/rn-i-new-grad-emergency-department-full-time-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Clearlake, CA | $55.77 to $83.59/hr |  | Dec 17 |
 | Universal Health Services | [New Graduate & New to Specialty Registered Nurse Program - Emergency Department](https://nursingjobs.now/jobs/universal-health-services/new-graduate-new-to-specialty-registered-nurse-program-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | MURRIETA, CA | $50.50/hr |  | Dec 14 |
+| Ro Health | [RN Pediatric School Nurse (New Grads Welcome - Paid Training)](https://nursingjobs.now/jobs/ro-health/rn-pediatric-school-nurse-new-grads-welcome-paid-training?utm_source=github&utm_medium=new-grad-nurse-list) | Walnut Creek, CA | $41 to $45/hr |  | Dec 14 |
 | Palomar Health | [Nurse Resident- IMC](https://nursingjobs.now/jobs/palomar-health/nurse-resident-imc?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 14 |
 | Kaweah Health | [Registered Nurse- M/S Renal 4N: Full Time Night and Day Shifts, Sign on Bonus up to $10k and Relocation Assistance Available. New Grad Nurses Welcome to Apply!](https://nursingjobs.now/jobs/kaweah-health/registered-nurse-m-s-renal-4n-full-time-night-and-day-shifts-sign-on-bonus-up-to-10k-and?utm_source=github&utm_medium=new-grad-nurse-list) | Visalia, California | $48.30 to $72.45/hr |  | Dec 10 |
 | Palomar Health | [Nurse Resident- Surgery](https://nursingjobs.now/jobs/palomar-health/nurse-resident-surgery?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 8 |
@@ -72,3 +75,4 @@ Before you sign: [what California law lets an employer ask back from a nurse who
 | Kaweah Health | [Registered Nurse- M/S Ortho Neuro: Various Shifts, Sign on Bonus up to $10K and Relocation Assistance Available. New Grads Welcome to Apply!](https://nursingjobs.now/jobs/kaweah-health/registered-nurse-m-s-ortho-neuro-various-shifts-sign-on-bonus-up-to-10k-and-relocation?utm_source=github&utm_medium=new-grad-nurse-list) | Visalia, California | $48.30 to $72.45/hr |  | Nov 10 |
 | Kaweah Health | [Registered Nurse - M/S Oncology 3S: Full Time Day and Night Shifts, Sign on Bonus up to $10k and Relocation Assistance Available. New Grad Nurses Welcome to Apply!](https://nursingjobs.now/jobs/kaweah-health/registered-nurse-m-s-oncology-3s-full-time-day-and-night-shifts-sign-on-bonus-up-to-10k?utm_source=github&utm_medium=new-grad-nurse-list) | Visalia, California | $48.30 to $72.45/hr |  | Oct 28 |
 | Adventist Health | [RN Emergency - Transition to Practice - Night Shift Full Time](https://nursingjobs.now/jobs/adventist-health/rn-emergency-transition-to-practice-night-shift-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Glendale, CA | $54.20 to $74.34/hr |  | Aug 11 |
+| Ro Health | [RN / School Nurse / East Los Angeles / New Grads Welcome / 26-27 School Year / 559325](https://nursingjobs.now/jobs/ro-health/rn-school-nurse-east-los-angeles-new-grads-welcome-26-27-school-year-559325?utm_source=github&utm_medium=new-grad-nurse-list) | East Los Angeles, CA | $38 to $42/hr |  | Jun 24 |

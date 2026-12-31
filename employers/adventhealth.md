@@ -1,11 +1,11 @@
 ---
 title: "AdventHealth: new grad nurse jobs and nurse residencies (2027)"
-description: "24 open new grad nurse jobs and nurse residencies at AdventHealth. Updated every day."
+description: "22 open new grad nurse jobs and nurse residencies at AdventHealth. Updated every day."
 ---
 
 # AdventHealth: new grad nurse jobs and nurse residencies (2027)
 
-**24 open, newest first. Updated Dec 30, 2026.**
+**22 open, newest first. Updated Dec 30, 2026.**
 
 Read from its own job site. [AdventHealth on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -17,9 +17,7 @@ Read from its own job site. [AdventHealth on NursingJobs.Now](https://nursingjob
 |---|---|---|---|---|---|
 | AdventHealth | [Nurse Residency Program Winter Cohort](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-winter-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Ocala, FL and 6 more places | $31.85 to $52.76/hr |  | Dec 21 |
 | AdventHealth | [Nurse Residency Program Spring Cohort](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-spring-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Ocala, FL | $31.85 to $52.76/hr |  | Dec 21 |
-| AdventHealth | [RMR Nurse Resident Hiring Event- Denver College of Nursing](https://nursingjobs.now/jobs/adventhealth/rmr-nurse-resident-hiring-event-denver-college-of-nursing?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $34.60 to $59.83/hr |  | Dec 9 |
 | AdventHealth | [New Grad RN](https://nursingjobs.now/jobs/adventhealth/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, CO and 4 more places | $34.60 to $59.83/hr |  | Dec 9 |
-| AdventHealth | [AdventHealth Nurse Resident Hiring Event at Top Golf](https://nursingjobs.now/jobs/adventhealth/adventhealth-nurse-resident-hiring-event-at-top-golf?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $34.60 to $59.83/hr |  | Dec 9 |
 | AdventHealth | [Nurse Residency Program - Illinois Locations](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-illinois-locations?utm_source=github&utm_medium=new-grad-nurse-list) | La Grange, IL and 3 more places | $33.94 to $57.08/hr |  | Dec 8 |
 | AdventHealth | [Sebring/Lake Placid/Wauchula - Nurse Residency](https://nursingjobs.now/jobs/adventhealth/sebring-lake-placid-wauchula-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Sebring, FL | $31.53 to $52.24/hr |  | Nov 20 |
 | AdventHealth | [Heart of Florida/Lake Wales -Nurse Residency](https://nursingjobs.now/jobs/adventhealth/heart-of-florida-lake-wales-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Davenport, FL and 1 more place | $31.53 to $52.24/hr |  | Nov 16 |

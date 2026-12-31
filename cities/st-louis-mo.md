@@ -1,13 +1,13 @@
 ---
 title: "New grad nurse jobs and residencies in St. Louis, MO (2027)"
-description: "38 open new grad nurse jobs and nurse residencies in St. Louis, Missouri, at Mercy, SSM Health, BJC HealthCare and others. Updated every day."
+description: "39 open new grad nurse jobs and nurse residencies in St. Louis, Missouri, at Mercy, SSM Health, BJC HealthCare and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in St. Louis, MO (2027)
 
-**38 open at 6 employers, newest first. Updated Dec 30, 2026.**
+**39 open at 7 employers, newest first. Updated Dec 30, 2026.**
 
-**[New grad RN jobs and nurse residencies in the St. Louis, MO area](https://nursingjobs.now/nurse-residency-programs/in/st-louis-mo?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 6 employers side by side, with their units, start dates and pay.
+**[New grad RN jobs and nurse residencies in the St. Louis, MO area](https://nursingjobs.now/nurse-residency-programs/in/st-louis-mo?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 7 employers side by side, with their units, start dates and pay.
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
@@ -19,6 +19,7 @@ description: "38 open new grad nurse jobs and nurse residencies in St. Louis, Mi
 | SSM Health | [Graduate Nurse - Stepdown](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO and 1 more place |  |  | Dec 23 |
 | SSM Health | [Graduate Nurse - Medical Surgical](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO and 2 more places |  |  | Dec 23 |
 | Pediatric Home Service | [New Graduate Pediatric RN/LPN Opportunities / Missouri](https://nursingjobs.now/jobs/pediatric-home-service/new-graduate-pediatric-rn-lpn-opportunities-missouri?utm_source=github&utm_medium=new-grad-nurse-list) | Adrian, MO; Arnold, MO; Ashland, MO; Belle, MO; Blue Springs, MO; Cadet, MO; Cape Girardeau, MO; Catawissa, MO; Chesterfield, MO; Florissant, MO; Granby, MO; Green Ridge, MO; Jonesburg, MO; O Fallon, MO; Piedmont, MO; Saint Louis, MO; Weatherby, MO |  |  | Dec 17 |
+| Ro Health | [RN Pediatric School Nurse (New Grads Welcome - Paid Training) St. Louis](https://nursingjobs.now/jobs/ro-health/rn-pediatric-school-nurse-new-grads-welcome-paid-training-st-louis?utm_source=github&utm_medium=new-grad-nurse-list) | St. Louis, MO | $35 to $38/hr |  | Dec 14 |
 | Mercy | [RN GN Cardiac Stepdown- FT Days](https://nursingjobs.now/jobs/mercy/rn-gn-cardiac-stepdown-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Dec 14 |
 | SSM Health | [Graduate Nurse - Telemetry](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  |  | Dec 11 |
 | Mercy | [RN - Graduate Nurse Residency, Mercy Hospital South](https://nursingjobs.now/jobs/mercy/rn-graduate-nurse-residency-mercy-hospital-south?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Dec 10 |

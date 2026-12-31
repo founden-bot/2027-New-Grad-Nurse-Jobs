@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Florida (2027)"
-description: "89 open new grad nurse jobs and nurse residencies in Florida, at Orlando Health, Halifax Health, AdventHealth and others. Updated every day."
+description: "86 open new grad nurse jobs and nurse residencies in Florida, at Orlando Health, Halifax Health, AdventHealth and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Florida (2027)
 
-**89 open at 15 employers, newest first. Updated Dec 30, 2026.**
+**86 open at 15 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/florida?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -62,7 +62,6 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 | Baptist Health South Florida | [New Graduate RNs Residency](https://nursingjobs.now/jobs/baptist-health-south-florida/new-graduate-rns-residency?utm_source=github&utm_medium=new-grad-nurse-list) | South Florida, FL | $34.37 to $43.49/hr |  | Dec 20 |
 | Moffitt Cancer Center | [NURSE RESIDENT RN I SPECIALTY- 2N ICU Night Shift](https://nursingjobs.now/jobs/moffitt-cancer-center/nurse-resident-rn-i-specialty-2n-icu-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Magnolia Hospital | $40.27 to $60.40/hr |  | Dec 18 |
 | Orlando Health | [Nurse Resident, Acute Care](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | OCOEE, FL |  |  | Dec 17 |
-| Baptist Health South Florida | [Registered Nurse, Transitional Critical Care RN Residency for Experienced RNs](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-transitional-critical-care-rn-residency-for-experienced-rns?utm_source=github&utm_medium=new-grad-nurse-list) | South Florida, FL | $39.65 to $51.15/hr |  | Dec 17 |
 | Orlando Health | [Nurse Resident, Trauma Step Down (Nights)](https://nursingjobs.now/jobs/orlando-health/nurse-resident-trauma-step-down-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 16 |
 | Orlando Health | [Nurse Resident, Acute Care - Trauma Med/Surg - Nights - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-trauma-med-surg-nights-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Dec 16 |
 | Moffitt Cancer Center | [Nurse Resident RN I](https://nursingjobs.now/jobs/moffitt-cancer-center/nurse-resident-rn-i?utm_source=github&utm_medium=new-grad-nurse-list) | Moffitt McKinley Hospital and 1 more place | $36.63 to $57.65/hr |  | Dec 16 |
@@ -80,8 +79,6 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 | Orlando Health | [Nurse Resident Registered Nurse - Bariatric Unit - ORMC - Day Shift](https://nursingjobs.now/jobs/orlando-health/nurse-resident-registered-nurse-bariatric-unit-ormc-day-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 7 |
 | Orlando Health | [Nurse Resident, Acute Care - Nights - Neuro Med Surg - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-nights-neuro-med-surg-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Dec 3 |
 | Orlando Health | [Nurse Resident, Acute Care - Medical Oncology](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-medical-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 3 |
-| Baptist Health South Florida | [Registered Nurse, Transitional Step Down RN Residency for Experienced RNs](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-transitional-step-down-rn-residency-for-experienced-rns?utm_source=github&utm_medium=new-grad-nurse-list) | South Florida, FL | $36.31 to $50.47/hr |  | Dec 1 |
-| Baptist Health South Florida | [Registered Nurse, Transitional Emergency Care RN Residency for Experienced RNs](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-transitional-emergency-care-rn-residency-for-experienced-rns?utm_source=github&utm_medium=new-grad-nurse-list) | South Florida, FL | $39.65 to $51.15/hr |  | Dec 1 |
 | Orlando Health | [Nurse Resident, Acute Care - Surgical Oncology](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-surgical-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 30 |
 | Orlando Health | [Nurse Resident - Digestive Health : Med Surg Unit - ORMC - Nights](https://nursingjobs.now/jobs/orlando-health/nurse-resident-digestive-health-med-surg-unit-ormc-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 30 |
 | Moffitt Cancer Center | [3N- Nurse Resident RN I-Night Shift](https://nursingjobs.now/jobs/moffitt-cancer-center/3n-nurse-resident-rn-i-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Magnolia Hospital | $36.63 to $54.93/hr |  | Nov 30 |

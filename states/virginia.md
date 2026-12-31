@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Virginia (2027)"
-description: "53 open new grad nurse jobs and nurse residencies in Virginia, at Centra Health, Sentara Health, Inova and others. Updated every day."
+description: "52 open new grad nurse jobs and nurse residencies in Virginia, at Centra Health, Inova, Mary Washington Healthcare and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Virginia (2027)
 
-**53 open at 10 employers, newest first. Updated Dec 30, 2026.**
+**52 open at 10 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/virginia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -70,7 +70,6 @@ Before you sign: [what Virginia law lets an employer ask back from a nurse who l
 | Inova | [Registered Nurse Fellow (RN) Cardiac Telemetry](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Falls Church, VA | $39 to $64.25/hr |  | Nov 9 |
 | Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY- (LGH D35 Diabetic Renal, FT, 7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-d35-diabetic-renal-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Nov 5 |
 | Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY (LGH B21 Orthopedics, FT, 7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-b21-orthopedics-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Nov 5 |
-| Sentara Health | [Events: Sentara’s Registered Nurse Early Talent hiring events](https://nursingjobs.now/jobs/sentara-health/events-sentara-s-registered-nurse-early-talent-hiring-events?utm_source=github&utm_medium=new-grad-nurse-list) | Virginia Beach, VA | $36/hr |  | Oct 30 |
 | LifePoint Health | [RN New Grad/Nurse Residency](https://nursingjobs.now/jobs/lifepoint-health/rn-new-grad-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Martinsville, VA and 1 more place |  |  | Oct 23 |
 | Sentara Health | [Registered Nurse Vascular IMC - New Grads Welcome! (Days)](https://nursingjobs.now/jobs/sentara-health/registered-nurse-vascular-imc-new-grads-welcome-days?utm_source=github&utm_medium=new-grad-nurse-list) | Norfolk, VA | $41.93 to $61.01/hr |  | Oct 20 |
 | Sentara Health | [Registered Nurse New Graduate Fast-Track Application/Nurse Residency Program – Sentara RMH Medical Center](https://nursingjobs.now/jobs/sentara-health/registered-nurse-new-graduate-fast-track-application-nurse-residency-program-sentara-rmh?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisonburg, VA | $36/hr |  | Oct 6 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Springfield, MO (2027)"
-description: "19 open new grad nurse jobs and nurse residencies in Springfield, Missouri, at Mercy, CoxHealth. Updated every day."
+description: "18 open new grad nurse jobs and nurse residencies in Springfield, Missouri, at Mercy, CoxHealth. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Springfield, MO (2027)
 
-**19 open at 2 employers, newest first. Updated Dec 30, 2026.**
+**18 open at 2 employers, newest first. Updated Dec 30, 2026.**
 
 **[New grad RN jobs and nurse residencies in the Springfield, MO area](https://nursingjobs.now/nurse-residency-programs/in/springfield-mo?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 
@@ -33,4 +33,3 @@ description: "19 open new grad nurse jobs and nurse residencies in Springfield, 
 | Mercy | [RN/GN - Neuro Trauma ICU 4E](https://nursingjobs.now/jobs/mercy/rn-gn-neuro-trauma-icu-4e?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Sep 22 |
 | Mercy | [Nursing Opportunities - GN/LPN/RN 6C - Medical Neurology](https://nursingjobs.now/jobs/mercy/nursing-opportunities-gn-lpn-rn-6c-medical-neurology?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Sep 22 |
 | Mercy | [GN/RN Stepdown (4D) to ICU Pathway](https://nursingjobs.now/jobs/mercy/gn-rn-stepdown-4d-to-icu-pathway?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Sep 22 |
-| CoxHealth | [Experienced Nurse Resident](https://nursingjobs.now/jobs/coxhealth/experienced-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Springfield, MO |  |  | Jun 24 |

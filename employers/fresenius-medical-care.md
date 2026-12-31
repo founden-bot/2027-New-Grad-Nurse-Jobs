@@ -1,11 +1,11 @@
 ---
 title: "Fresenius Medical Care: new grad nurse jobs and nurse residencies (2027)"
-description: "25 open new grad nurse jobs and nurse residencies at Fresenius Medical Care. Updated every day."
+description: "26 open new grad nurse jobs and nurse residencies at Fresenius Medical Care. Updated every day."
 ---
 
 # Fresenius Medical Care: new grad nurse jobs and nurse residencies (2027)
 
-**25 open, newest first. Updated Dec 30, 2026.**
+**26 open, newest first. Updated Dec 30, 2026.**
 
 Read from its own job site. [Fresenius Medical Care on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/fresenius-medical-care?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -21,6 +21,7 @@ Read from its own job site. [Fresenius Medical Care on NursingJobs.Now](https://
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Kansas City, MO](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-kansas-city-mo?utm_source=github&utm_medium=new-grad-nurse-list) | Kansas City, MO |  |  | Dec 18 |
 | Fresenius Medical Care | [New Graduate RN - Walsenburg, CO](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-rn-walsenburg-co?utm_source=github&utm_medium=new-grad-nurse-list) | Walsenburg, CO | $32.95 to $49.78/hr |  | Dec 14 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Sapulpa, OK](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-sapulpa-ok?utm_source=github&utm_medium=new-grad-nurse-list) | Sapulpa, OK |  |  | Dec 11 |
+| Fresenius Medical Care | [New Graduate Registered Nurse - RN - Omaha, NE](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-omaha-ne?utm_source=github&utm_medium=new-grad-nurse-list) | Omaha, NE |  |  | Dec 11 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Des Moines, IA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-des-moines-ia?utm_source=github&utm_medium=new-grad-nurse-list) | Des Moines, IA |  |  | Dec 11 |
 | Fresenius Medical Care | [New Graduate Nurse - West Columbia, SC](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-west-columbia-sc?utm_source=github&utm_medium=new-grad-nurse-list) | West Columbia, SC |  |  | Dec 4 |
 | Fresenius Medical Care | [New Graduate Nurse - Newberry, SC](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-newberry-sc?utm_source=github&utm_medium=new-grad-nurse-list) | Newberry, SC |  |  | Dec 4 |
