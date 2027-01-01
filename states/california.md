@@ -5,11 +5,13 @@ description: "23 new grad nurse jobs and nurse residencies in California, at Pal
 
 # New grad nurse jobs and residencies in California (2027)
 
-**23 listings at 7 employers, newest first. Updated Dec 31, 2026.**
+**23 listings at 7 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites. [California on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/california?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+Read from the hospitals' own job sites.
 
-[Get RN jobs in California by email (all experience levels)](https://nursingjobs.now/job-alerts?state=CA&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+**Compare graduate RN openings across employers by posted location** in [California](https://nursingjobs.now/new-grad-nurse-jobs/california?firstState=CA&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
+[Get new graduate nurse jobs in California by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=CA&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 **City by city, with the hospitals, units and pay side by side:** [San Francisco-Oakland, CA](https://nursingjobs.now/nurse-residency-programs/in/san-francisco-oakland-ca?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -17,11 +19,11 @@ Read from the hospitals' own job sites. [California on NursingJobs.Now](https://
 
 [California deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list) · [Save California dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=CA&utm_source=github&utm_medium=new-grad-nurse-list)
 
-- **[Eisenhower Health](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#eisenhower-health-2026-12-28)**, Rancho Mirage, CA. Scheduled for Dec 28, 2026 to Jan 8, 2027. Check application availability. Starts February 22, 2027.
+- **[Eisenhower Health](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#eisenhower-health-2026-12-28)**, Rancho Mirage, CA. Open now, apply by Jan 8, 2027. Starts February 22, 2027.
 - **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-northern-california-2027-01-03)**, Northern California. Apply Jan 3, 2027 to Jan 5, 2027 at 8:59 pm PT. Starts April 5, 2027.
 - **[Keck Medicine of USC](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#keck-medicine-of-usc-2027-01-04)**, Los Angeles, CA. Apply Jan 4, 2027 to Jan 10, 2027. Starts April 5, 2027.
 - **[Pomona Valley Hospital Medical Center](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#pomona-valley-hospital-medical-center-2027-01-04)**, Pomona, CA. Apply Jan 4, 2027 to Jan 10, 2027. Starts March 22, 2027.
-- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-california-sacramento-2027-01-05)**, Sacramento and Grass Valley, CA. Scheduled for Jan 5, 2027. Check application availability. Starts April 5, 2027.
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-california-sacramento-2027-01-05)**, Sacramento and Grass Valley, CA. Scheduled to start Jan 5, 2027. Check application availability. Starts April 5, 2027.
 - **[Arrowhead Regional Medical Center](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#arrowhead-regional-medical-center-2027-01-08)**, Colton, CA. Apply Jan 8, 2027 to Jan 22, 2027. Starts April 2027.
 - **[UCSF Health](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#ucsf-health-2027-01-11)**, San Francisco, CA. Apply Jan 11, 2027 to Jan 18, 2027. Starts April 12, 2027.
 - **[Loma Linda University Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#loma-linda-university-health-childrens-2027-01-25)**, Loma Linda, CA. Apply Jan 25, 2027 at 8 am PT to Jan 29, 2027 at 12:01 am PT. Starts June 7, 2027.
@@ -29,7 +31,7 @@ Read from the hospitals' own job sites. [California on NursingJobs.Now](https://
 - **[Scripps Health](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#scripps-health-2027-02-07)**, San Diego, CA. Apply Feb 7, 2027 at 12 pm PT to Feb 9, 2027 at 11:59 pm PT. Starts June 1, 2027.
 - **[Cottage Health](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#cottage-health-2027-02-11)**, Santa Barbara, CA. Apply Feb 11, 2027 to Feb 21, 2027. Starts May 17, 2027.
 - **[Loma Linda University Medical Center](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#loma-linda-university-health-adult-2027-02-15)**, Loma Linda and Murrieta, CA. Apply Feb 15, 2027 at 8 am PT to Feb 21, 2027 at 11:59 pm PT. Starts June 7, 2027.
-- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-california-south-2027-03-01)**, Southern California and Central Coast. Scheduled for Mar 1, 2027. Check application availability. Starts August 2027.
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-california-south-2027-03-01)**, Southern California and Central Coast. Scheduled to start Mar 1, 2027. Check application availability. Starts August 2027.
 - **[Stanford Medicine Children's Health](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#stanford-medicine-childrens-health-2027-03-10)**, Palo Alto, CA. Apply Mar 10, 2027 to Mar 17, 2027. Starts August 16, 2027.
 - **[VA Greater Los Angeles](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#va-greater-los-angeles-2027-04-01)**, Greater Los Angeles, CA. Apply Apr 1, 2027 at 10 am PT to Apr 7, 2027 at 11:59 pm PT. Starts September 20, 2027.
 - **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=CA&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-southern-california-2027-04-09)**, Southern California. Apply Apr 9, 2027 to Apr 11, 2027 at 8:59 pm PT. Starts July 19, 2027.

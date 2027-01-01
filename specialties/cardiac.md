@@ -5,11 +5,11 @@ description: "56 new grad nurse jobs and nurse residencies for a new Cardiac nur
 
 # New Grad Cardiac Nurse Jobs and Residencies (2027)
 
-**56 listings at 24 employers in 14 states, newest first. Updated Dec 31, 2026.**
+**56 listings at 24 employers in 14 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 24 employers side by side, with their pay, start dates and states.
+**[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 20 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -49,7 +49,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Cleveland Clinic | [New Grad RN Resident - Advanced Cardiovascular Specialty Care](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-advanced-cardiovascular-specialty-care?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 4 |
 | Henry Ford Health | [Nurse Resident-7W Cardiology Unit](https://nursingjobs.now/jobs/henry-ford-health/nurse-resident-7w-cardiology-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Warren, MI |  |  | Dec 2 |
 | VCU Health | [New Graduate RN – Cardiology - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-rn-cardiology-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr |  | Dec 1 |
-| Mercy | [Registered Nurse or Graduate Nurse- Cardiac Medical Intermediate 4B](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-cardiac-medical-intermediate-4b?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Nov 24 |
+| Mercy | [Registered Nurse or Graduate Nurse- Cardiac Medical Intermediate 4B](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-cardiac-medical-intermediate-4b?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield | $5,000 new grad incentive (Night shift only) |  | Nov 24 |
 | Mercy | [RN or Graduate Nurse Resident (RN/GN) - Cardiac Pavilion (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-cardiac-pavilion-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Nov 24 |
 | Intermountain Health | [New Grad RN Cardiovascular Telemetry](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-cardiovascular-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Joseph Hospital | $37.45 to $57.29/hr |  | Nov 17 |
 | AdventHealth | [Heart of Florida/Lake Wales -Nurse Residency](https://nursingjobs.now/jobs/adventhealth/heart-of-florida-lake-wales-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Davenport, FL and 1 more place | $31.53 to $52.24/hr |  | Nov 16 |
@@ -58,7 +58,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Cleveland Clinic | [New Grad RN Resident - Cardiovascular Progressive Care ICU Pathway](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiovascular-progressive-care-icu-pathway?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Nov 6 |
 | Mercy | [Registered Nurse (RN/GN) - Cardiac Pavilion (PT, Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-gn-cardiac-pavilion-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Nov 2 |
 | Advocate Health | [New Graduate Nurse (RN) - Cardiac Medical Telemetry](https://nursingjobs.now/jobs/advocate-health/new-graduate-nurse-rn-cardiac-medical-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr |  | Oct 18 |
-| Mercy | [Registered Nurse or Graduate Nurse Cardiac Medical Intermediate 4A](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-cardiac-medical-intermediate-4a?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Oct 6 |
+| Mercy | [Registered Nurse or Graduate Nurse Cardiac Medical Intermediate 4A](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-cardiac-medical-intermediate-4a?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield | $5,000 new grad incentive (Night shift only) |  | Oct 6 |
 | Advocate Health | [New Graduate Nurse Medical Surgical Cardiac](https://nursingjobs.now/jobs/advocate-health/new-graduate-nurse-medical-surgical-cardiac?utm_source=github&utm_medium=new-grad-nurse-list) | Cudahy, WI | $38.20 to $57.30/hr |  | Oct 6 |
 | Intermountain Health | [New Graduate RN Cardiac Telemetry](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr |  | Oct 2 |
 | University Hospitals | [New Grad RN (Heart & Vascular Care)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-heart-vascular-care?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Oct 1 |

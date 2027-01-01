@@ -5,7 +5,7 @@ description: "28 new grad nurse jobs and nurse residencies at MUSC Health. Updat
 
 # MUSC Health: new grad nurse jobs and nurse residencies (2027)
 
-**28 listings, newest first. Updated Dec 31, 2026.**
+**28 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [MUSC Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/musc-health?utm_source=github&utm_medium=new-grad-nurse-list).
 

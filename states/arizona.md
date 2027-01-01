@@ -5,11 +5,11 @@ description: "20 new grad nurse jobs and nurse residencies in Arizona, at HonorH
 
 # New grad nurse jobs and residencies in Arizona (2027)
 
-**20 listings at 10 employers, newest first. Updated Dec 31, 2026.**
+**20 listings at 10 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Arizona on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/arizona?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-[Get RN jobs in Arizona by email (all experience levels)](https://nursingjobs.now/job-alerts?state=AZ&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Get new graduate nurse jobs in Arizona by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=AZ&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When Arizona employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=AZ&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
@@ -19,7 +19,7 @@ Read from the hospitals' own job sites. [Arizona on NursingJobs.Now](https://nur
 
 [Arizona deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=AZ&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Arizona dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=AZ&utm_source=github&utm_medium=new-grad-nurse-list)
 
-- **[VA Southern Arizona](https://nursingjobs.now/nurse-residency-deadlines?state=AZ&utm_source=github&utm_medium=new-grad-nurse-list#va-southern-arizona-2027-04-01)**, Tucson, AZ. Published deadline Apr 1, 2027. Check application availability. Starts August 2027.
+- **[VA Southern Arizona](https://nursingjobs.now/nurse-residency-deadlines?state=AZ&utm_source=github&utm_medium=new-grad-nurse-list#va-southern-arizona-2027-04-01)**, Tucson, AZ. Apply by Apr 1, 2027. Starts August 2027.
 - **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=AZ&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-arizona-2027-04-26)**, Arizona. Scheduled for Apr 26, 2027 to Apr 29, 2027. Check application availability. Starts summer 2027.
 - **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=AZ&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-arizona-2027-08-09)**, Arizona. Scheduled for Aug 9, 2027 to Aug 12, 2027. Check application availability. Starts fall 2027.
 

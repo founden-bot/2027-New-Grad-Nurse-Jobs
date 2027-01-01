@@ -5,11 +5,11 @@ description: "12 new grad nurse jobs and nurse residencies in Kansas, at Pediatr
 
 # New grad nurse jobs and residencies in Kansas (2027)
 
-**12 listings at 8 employers, newest first. Updated Dec 31, 2026.**
+**12 listings at 8 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kansas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-[Get RN jobs in Kansas by email (all experience levels)](https://nursingjobs.now/job-alerts?state=KS&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Get new graduate nurse jobs in Kansas by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=KS&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When Kansas employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=KS&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
@@ -19,7 +19,7 @@ Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nurs
 
 [Kansas deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=KS&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Kansas dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=KS&utm_source=github&utm_medium=new-grad-nurse-list)
 
-- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=KS&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-mountain-2027-03-01)**, Colorado, Kansas and Utah. Scheduled for Mar 1, 2027. Check application availability. Starts July 19, 2027.
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=KS&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-mountain-2027-03-01)**, Colorado, Kansas and Utah. Scheduled to start Mar 1, 2027. Check application availability. Starts July 19, 2027.
 
 ## Jobs
 

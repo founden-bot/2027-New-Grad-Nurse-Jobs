@@ -5,11 +5,11 @@ description: "8 new grad nurse jobs and nurse residencies in Alabama, at CHS (Co
 
 # New grad nurse jobs and residencies in Alabama (2027)
 
-**8 listings at 5 employers, newest first. Updated Dec 31, 2026.**
+**8 listings at 5 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Alabama on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/alabama?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-[Get RN jobs in Alabama by email (all experience levels)](https://nursingjobs.now/job-alerts?state=AL&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Get new graduate nurse jobs in Alabama by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=AL&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When Alabama employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=AL&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 

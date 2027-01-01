@@ -5,13 +5,15 @@ description: "39 new grad nurse jobs and nurse residencies in St. Louis, Missour
 
 # New grad nurse jobs and residencies in St. Louis, MO (2027)
 
-**39 listings at 7 employers, newest first. Updated Dec 31, 2026.**
+**39 listings at 7 employers, newest first. Updated Jan 1, 2027.**
 
-**[New grad RN jobs and nurse residencies in the St. Louis, MO area](https://nursingjobs.now/nurse-residency-programs/in/st-louis-mo?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 7 employers side by side, with their units, start dates and pay.
+**[New grad RN jobs and nurse residencies in the St. Louis, MO area](https://nursingjobs.now/nurse-residency-programs/in/st-louis-mo?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 6 employers side by side, with their units, start dates and pay.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
-[Get RN jobs in Missouri by email (all experience levels)](https://nursingjobs.now/job-alerts?state=MO&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+**Compare graduate RN openings across employers by posted location** in [Missouri](https://nursingjobs.now/new-grad-nurse-jobs/missouri?firstState=MO&utm_campaign=graduate-applications&utm_content=city&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
+[Get new graduate nurse jobs in Missouri by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=MO&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Missouri](../states/missouri.md) · [Other cities](../README.md#by-city)
 
@@ -24,15 +26,15 @@ description: "39 new grad nurse jobs and nurse residencies in St. Louis, Missour
 | Ro Health | [RN Pediatric School Nurse (New Grads Welcome - Paid Training) St. Louis](https://nursingjobs.now/jobs/ro-health/rn-pediatric-school-nurse-new-grads-welcome-paid-training-st-louis?utm_source=github&utm_medium=new-grad-nurse-list) | St. Louis, MO | $35 to $38/hr |  | Dec 14 |
 | Mercy | [RN GN Cardiac Stepdown- FT Days](https://nursingjobs.now/jobs/mercy/rn-gn-cardiac-stepdown-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Dec 14 |
 | SSM Health | [Graduate Nurse - Telemetry](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  |  | Dec 11 |
-| Mercy | [RN - Graduate Nurse Residency, Mercy Hospital South](https://nursingjobs.now/jobs/mercy/rn-graduate-nurse-residency-mercy-hospital-south?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Dec 10 |
-| Mercy | [RN - Graduate Nurse Residency, Critical Care, Mercy South](https://nursingjobs.now/jobs/mercy/rn-graduate-nurse-residency-critical-care-mercy-south?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Dec 10 |
+| Mercy | [RN - Graduate Nurse Residency, Mercy Hospital South](https://nursingjobs.now/jobs/mercy/rn-graduate-nurse-residency-mercy-hospital-south?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South | Up to $5,000 new grad incentive (New graduate RNs) |  | Dec 10 |
+| Mercy | [RN - Graduate Nurse Residency, Critical Care, Mercy South](https://nursingjobs.now/jobs/mercy/rn-graduate-nurse-residency-critical-care-mercy-south?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South | Up to $10,000 new grad incentive (New graduate RNs) |  | Dec 10 |
 | BJC HealthCare (Check availability) | [New Graduate Nurse at Barnes-Jewish West County Hospital](https://nursingjobs.now/jobs/bjc-healthcare/new-graduate-nurse-at-barnes-jewish-west-county-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO | $32 to $48.28/hr |  | Dec 8 |
 | Mercy | [Mercy St Louis RN Residency - Operating Room](https://nursingjobs.now/jobs/mercy/mercy-st-louis-rn-residency-operating-room?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Dec 7 |
 | SSM Health | [Graduate Nurse - Vascular, Ear, Nose, and Throat](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-vascular-ear-nose-and-throat?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  |  | Nov 24 |
 | SSM Health | [Graduate Nurse - Telemetry and Stroke](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-telemetry-and-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  |  | Nov 24 |
 | Mercy | [Trauma Surgical Nursing - GN or RN - Days or Nights - Mercy Hospital St Louis](https://nursingjobs.now/jobs/mercy/trauma-surgical-nursing-gn-or-rn-days-or-nights-mercy-hospital-st-louis?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Nov 17 |
 | Mercy | [Mercy NICU July 2027 RN Residency](https://nursingjobs.now/jobs/mercy/mercy-nicu-july-2027-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Nov 17 |
-| Mercy | [New Grad RN Residency / Mercy South](https://nursingjobs.now/jobs/mercy/new-grad-rn-residency-mercy-south?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Nov 13 |
+| Mercy | [New Grad RN Residency / Mercy South](https://nursingjobs.now/jobs/mercy/new-grad-rn-residency-mercy-south?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South | Up to $5,000 new grad incentive (New graduate RNs) |  | Nov 13 |
 | Mercy | [LPN GN-Neuro- PT Days](https://nursingjobs.now/jobs/mercy/lpn-gn-neuro-pt-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Nov 6 |
 | BAYADA Home Health Care | [RN Nurse Residency Program for Private Duty Nursing](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program-for-private-duty-nursing?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia, MO 65202 and 1 more place |  |  | Nov 6 |
 | Mercy | [RN or GN - Stepdown Unit (Critical Care)](https://nursingjobs.now/jobs/mercy/rn-or-gn-stepdown-unit-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Nov 4 |
@@ -50,7 +52,7 @@ description: "39 new grad nurse jobs and nurse residencies in St. Louis, Missour
 | BJC HealthCare (Check availability) | [New Graduate Nurse at Christian Hospital](https://nursingjobs.now/jobs/bjc-healthcare/new-graduate-nurse-at-christian-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO | $32 to $48.28/hr |  | Oct 1 |
 | Mercy | [New Grad RN Residency - Telemetry 2-ICU Career Path](https://nursingjobs.now/jobs/mercy/new-grad-rn-residency-telemetry-2-icu-career-path?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Sep 29 |
 | Mercy | [New Grad RN Residency - Telemetry 2 (Critical Care)](https://nursingjobs.now/jobs/mercy/new-grad-rn-residency-telemetry-2-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Sep 24 |
-| Mercy | [Emergency Department Nurse Residency - Mercy South](https://nursingjobs.now/jobs/mercy/emergency-department-nurse-residency-mercy-south?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Sep 24 |
+| Mercy | [Emergency Department Nurse Residency - Mercy South](https://nursingjobs.now/jobs/mercy/emergency-department-nurse-residency-mercy-south?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South | $5,000 new grad incentive (New graduates) |  | Sep 24 |
 | BJC HealthCare (Check availability) | [New Graduate Nurse at Barnes-Jewish Hospital - Spring 2027 (January - May 2027 Grads)](https://nursingjobs.now/jobs/bjc-healthcare/new-graduate-nurse-at-barnes-jewish-hospital-spring-2027-january-may-2027-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO | $32 to $48.28/hr |  | Sep 16 |
 | BJC HealthCare (Check availability) | [New Graduate Nurse at Barnes-Jewish Hospital - Fall 2026 (December 2026 Grads and before)](https://nursingjobs.now/jobs/bjc-healthcare/new-graduate-nurse-at-barnes-jewish-hospital-fall-2026-december-2026-grads-and-before?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO | $32 to $48.28/hr |  | Sep 16 |
 | Cooperative Home Care | [New Grad Nurse LPN Positions](https://nursingjobs.now/jobs/cooperative-home-care/new-grad-nurse-lpn-positions?utm_source=github&utm_medium=new-grad-nurse-list) | St. Louis, MO and 1 more place | $32 to $35/hr |  | Jul 6 |

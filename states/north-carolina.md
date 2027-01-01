@@ -5,15 +5,17 @@ description: "53 new grad nurse jobs and nurse residencies in North Carolina, at
 
 # New grad nurse jobs and residencies in North Carolina (2027)
 
-**53 listings at 19 employers, newest first. Updated Dec 31, 2026.**
+**53 listings at 19 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+Read from the hospitals' own job sites.
 
-[Get RN jobs in North Carolina by email (all experience levels)](https://nursingjobs.now/job-alerts?state=NC&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+**Compare graduate RN openings across employers by posted location** in [North Carolina](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?firstState=NC&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
+[Get new graduate nurse jobs in North Carolina by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=NC&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When North Carolina employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=NC&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
-**City by city, with the hospitals, units and pay side by side:** [Hickory, NC](https://nursingjobs.now/nurse-residency-programs/in/hickory-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Charlotte, NC](https://nursingjobs.now/nurse-residency-programs/in/charlotte-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Greensboro, NC](https://nursingjobs.now/nurse-residency-programs/in/greensboro-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Fayetteville, NC](https://nursingjobs.now/nurse-residency-programs/in/fayetteville-nc?utm_source=github&utm_medium=new-grad-nurse-list).
+**City by city, with the hospitals, units and pay side by side:** [Hickory, NC](https://nursingjobs.now/nurse-residency-programs/in/hickory-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Charlotte, NC](https://nursingjobs.now/nurse-residency-programs/in/charlotte-nc?utm_source=github&utm_medium=new-grad-nurse-list), [Greensboro, NC](https://nursingjobs.now/nurse-residency-programs/in/greensboro-nc?utm_source=github&utm_medium=new-grad-nurse-list).
 
 ## When to apply in North Carolina
 

@@ -5,15 +5,13 @@ description: "4 new grad nurse jobs and nurse residencies in Rhode Island, at BA
 
 # New grad nurse jobs and residencies in Rhode Island (2027)
 
-**4 listings at 2 employers, newest first. Updated Dec 31, 2026.**
+**4 listings at 2 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Rhode Island on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/rhode-island?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-[Get RN jobs in Rhode Island by email (all experience levels)](https://nursingjobs.now/job-alerts?state=RI&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Get new graduate nurse jobs in Rhode Island by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=RI&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When Rhode Island employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=RI&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
-
-**City by city, with the hospitals, units and pay side by side:** [Providence, RI](https://nursingjobs.now/nurse-residency-programs/in/providence-ri?utm_source=github&utm_medium=new-grad-nurse-list).
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

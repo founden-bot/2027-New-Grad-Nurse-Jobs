@@ -5,11 +5,13 @@ description: "58 new grad nurse jobs and nurse residencies in Michigan, at Munso
 
 # New grad nurse jobs and residencies in Michigan (2027)
 
-**58 listings at 17 employers, newest first. Updated Dec 31, 2026.**
+**58 listings at 17 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/michigan?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+Read from the hospitals' own job sites.
 
-[Get RN jobs in Michigan by email (all experience levels)](https://nursingjobs.now/job-alerts?state=MI&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+**Compare graduate RN openings across employers by posted location** in [Michigan](https://nursingjobs.now/new-grad-nurse-jobs/michigan?firstState=MI&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
+[Get new graduate nurse jobs in Michigan by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=MI&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When Michigan employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=MI&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 

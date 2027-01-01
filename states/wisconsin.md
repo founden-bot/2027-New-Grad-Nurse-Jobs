@@ -5,11 +5,13 @@ description: "42 new grad nurse jobs and nurse residencies in Wisconsin, at Advo
 
 # New grad nurse jobs and residencies in Wisconsin (2027)
 
-**42 listings at 10 employers, newest first. Updated Dec 31, 2026.**
+**42 listings at 10 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+Read from the hospitals' own job sites.
 
-[Get RN jobs in Wisconsin by email (all experience levels)](https://nursingjobs.now/job-alerts?state=WI&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+**Compare graduate RN openings across employers by posted location** in [Wisconsin](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?firstState=WI&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
+[Get new graduate nurse jobs in Wisconsin by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=WI&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When Wisconsin employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=WI&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
@@ -19,7 +21,7 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 
 [Wisconsin deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=WI&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Wisconsin dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=WI&utm_source=github&utm_medium=new-grad-nurse-list)
 
-- **[VA Madison](https://nursingjobs.now/nurse-residency-deadlines?state=WI&utm_source=github&utm_medium=new-grad-nurse-list#va-madison-2027-02-19)**, Madison, WI. Published deadline Feb 19, 2027. Check application availability. Starts August 23, 2027.
+- **[VA Madison](https://nursingjobs.now/nurse-residency-deadlines?state=WI&utm_source=github&utm_medium=new-grad-nurse-list#va-madison-2027-02-19)**, Madison, WI. Apply by Feb 19, 2027. Starts August 23, 2027.
 - **[Aurora Health Care](https://nursingjobs.now/nurse-residency-deadlines?state=WI&utm_source=github&utm_medium=new-grad-nurse-list#advocate-health-wisconsin-2027-03-01)**, Wisconsin. Applications open Mar 1, 2027, no deadline given.
 
 ## Jobs

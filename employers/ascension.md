@@ -5,9 +5,11 @@ description: "20 new grad nurse jobs and nurse residencies at Ascension. Updated
 
 # Ascension: new grad nurse jobs and nurse residencies (2027)
 
-**20 listings, newest first. Updated Dec 31, 2026.**
+**20 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/ascension?utm_source=github&utm_medium=new-grad-nurse-list).
+
+**Compare graduate RN openings across employers by posted location** in [Florida](https://nursingjobs.now/new-grad-nurse-jobs/florida?firstState=FL&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Illinois](https://nursingjobs.now/new-grad-nurse-jobs/illinois?firstState=IL&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Oklahoma](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?firstState=OK&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Texas](https://nursingjobs.now/new-grad-nurse-jobs/texas?firstState=TX&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

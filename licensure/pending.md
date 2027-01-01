@@ -5,7 +5,7 @@ description: "22 nursing openings with the hiring requirements from each posting
 
 # New grad nursing jobs: License pending
 
-**22 openings at 4 employers. Updated Dec 31, 2026.**
+**22 openings at 4 employers. Updated Jan 1, 2027.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=pending&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 

@@ -5,11 +5,11 @@ description: "5 new grad nurse jobs and nurse residencies in Mississippi, at Fre
 
 # New grad nurse jobs and residencies in Mississippi (2027)
 
-**5 listings at 5 employers, newest first. Updated Dec 31, 2026.**
+**5 listings at 5 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Mississippi on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/mississippi?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-[Get RN jobs in Mississippi by email (all experience levels)](https://nursingjobs.now/job-alerts?state=MS&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Get new graduate nurse jobs in Mississippi by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=MS&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When Mississippi employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=MS&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 

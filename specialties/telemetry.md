@@ -5,7 +5,7 @@ description: "71 new grad nurse jobs and nurse residencies for a new Telemetry n
 
 # New Grad Telemetry Nurse Jobs and Residencies (2027)
 
-**71 listings at 30 employers in 22 states, newest first. Updated Dec 31, 2026.**
+**71 listings at 30 employers in 22 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
@@ -54,7 +54,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Allegheny Health Network | [RN - Adult Respiratory & Tele Med Surg (New Grad) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-adult-respiratory-tele-med-surg-new-grad-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 26 |
 | SSM Health | [Graduate Nurse - Telemetry and Stroke](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-telemetry-and-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  |  | Nov 24 |
 | Hartford HealthCare | [Graduate Nurse (GN, RN) - Medical Telemetry](https://nursingjobs.now/jobs/hartford-healthcare/graduate-nurse-gn-rn-medical-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Meriden, CT |  |  | Nov 24 |
-| Mercy | [RN or Graduate Nurse Resident (RN/GN) - Medical Telemetry (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-medical-telemetry-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Nov 23 |
+| Mercy | [RN or Graduate Nurse Resident (RN/GN) - Medical Telemetry (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-medical-telemetry-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast | Up to $7,500 new grad incentive (New RNs) |  | Nov 23 |
 | Allegheny Health Network | [RN - Tele/Med Surg (New Grad) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-tele-med-surg-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Nov 20 |
 | University Hospitals | [New Grad RN (Multi-Specialty Unit + Telemetry)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-multi-specialty-unit-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Nov 17 |
 | Intermountain Health | [New Grad RN Cardiovascular Telemetry](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-cardiovascular-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Joseph Hospital | $37.45 to $57.29/hr |  | Nov 17 |
@@ -70,8 +70,8 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Tenet Healthcare | [Registered Nurse New Graduate (RN) - Telemetry](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Oct 19 |
 | Advocate Health | [New Graduate Nurse (RN) - Cardiac Medical Telemetry](https://nursingjobs.now/jobs/advocate-health/new-graduate-nurse-rn-cardiac-medical-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr |  | Oct 18 |
 | Spartanburg Regional Healthcare System | [New Grad Registered Nurse (RN)- Med Surg Tele (Nights)- Cherokee Medical Center](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/new-grad-registered-nurse-rn-med-surg-tele-nights-cherokee-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Gaffney, SC |  |  | Oct 7 |
-| Mercy | [Registered Nurse or Graduate Nurse Medical Telemetry 7D](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-medical-telemetry-7d?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Oct 6 |
-| Mercy | [Registered Nurse or Graduate Nurse Medical Telemetry 4C](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-medical-telemetry-4c?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Oct 6 |
+| Mercy | [Registered Nurse or Graduate Nurse Medical Telemetry 7D](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-medical-telemetry-7d?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield | $5,000 new grad incentive (Night shift only) |  | Oct 6 |
+| Mercy | [Registered Nurse or Graduate Nurse Medical Telemetry 4C](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-medical-telemetry-4c?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield | $5,000 new grad incentive (Night shift only) |  | Oct 6 |
 | Intermountain Health | [New Graduate RN Cardiac Telemetry](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr |  | Oct 2 |
 | Baystate Health | [Registered Nurse Resident- Medical Surgical, Telemetry](https://nursingjobs.now/jobs/baystate-health/registered-nurse-resident-medical-surgical-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Greenfield, Massachusetts | $37.98 to $62.87/hr |  | Oct 1 |
 | Mercy | [New Grad RN Residency - Telemetry 2-ICU Career Path](https://nursingjobs.now/jobs/mercy/new-grad-rn-residency-telemetry-2-icu-career-path?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Sep 29 |

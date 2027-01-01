@@ -5,7 +5,7 @@ description: "70 new grad nurse jobs and nurse residencies for a new LPN, at BAY
 
 # New Grad LPN Jobs and Residencies (2027)
 
-**70 listings at 23 employers in 20 states, newest first. Updated Dec 31, 2026.**
+**70 listings at 23 employers in 20 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 

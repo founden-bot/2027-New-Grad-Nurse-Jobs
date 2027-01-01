@@ -5,7 +5,7 @@ description: "16 new grad nurse jobs and nurse residencies at Centra Health. Upd
 
 # Centra Health: new grad nurse jobs and nurse residencies (2027)
 
-**16 listings, newest first. Updated Dec 31, 2026.**
+**16 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [Centra Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/centra-health?utm_source=github&utm_medium=new-grad-nurse-list).
 

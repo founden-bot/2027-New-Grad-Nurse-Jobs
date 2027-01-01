@@ -5,11 +5,11 @@ description: "12 new grad nurse jobs and nurse residencies in Vermont, at Alice 
 
 # New grad nurse jobs and residencies in Vermont (2027)
 
-**12 listings at 12 employers, newest first. Updated Dec 31, 2026.**
+**12 listings at 12 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Vermont on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/vermont?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-[Get RN jobs in Vermont by email (all experience levels)](https://nursingjobs.now/job-alerts?state=VT&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Get new graduate nurse jobs in Vermont by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=VT&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 **City by city, with the hospitals, units and pay side by side:** [Burlington, VT](https://nursingjobs.now/nurse-residency-programs/in/burlington-vt?utm_source=github&utm_medium=new-grad-nurse-list).
 

@@ -1,7 +1,7 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "\"Posted on\" is the publication date. \"Apply by\" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.",
  "jobs": [
   {
@@ -274,6 +274,10 @@
    ],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "$5,000",
+    "condition": "Night shift only"
+   },
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-ortho-3c-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -312,6 +316,10 @@
    ],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "$10,000",
+    "condition": "Premium night shift"
+   },
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/mercy/rn-gn-acute-rehab-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -1187,6 +1195,10 @@
    ],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
+   },
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-emergency-dept-ft?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -3000,6 +3012,10 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
+   },
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-surgical-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -3867,6 +3883,10 @@
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
    },
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
+   },
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-oncology-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -3892,6 +3912,10 @@
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
    },
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
+   },
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-icu-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -3912,6 +3936,10 @@
    ],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "$5,000",
+    "condition": "New graduates on nights"
+   },
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/mercy/new-graduate-nurse-emergency-department-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -7676,6 +7704,10 @@
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
    },
+   "graduate_pay": {
+    "incentive": "$10,000",
+    "condition": "Premium night shift"
+   },
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/mercy/rn-gn-pcu-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -9075,6 +9107,10 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "Up to $5,000",
+    "condition": "New graduate RNs"
+   },
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/mercy/rn-graduate-nurse-residency-mercy-hospital-south?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -9095,6 +9131,10 @@
    ],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "Up to $10,000",
+    "condition": "New graduate RNs"
+   },
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/mercy/rn-graduate-nurse-residency-critical-care-mercy-south?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -10536,6 +10576,12 @@
     "label": "Before graduation",
     "note": "Offers can come up to a year in advance, while you’re in school. A temporary practice permit lets you start before sitting for the NCLEX."
    },
+   "graduate_pay": {
+    "incentive": "Up to $21,000",
+    "condition": "Eligible graduate RNs",
+    "minimum": "$41.82",
+    "differential": "Up to $7 for evenings, nights or weekends"
+   },
    "posted_on": "2026-12-07",
    "url": "https://nursingjobs.now/jobs/geisinger/rn-graduate-registered-nurse-geisinger-south-wilkes-barre?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -10994,6 +11040,12 @@
     "label": "Before graduation",
     "note": "Offers can come up to a year in advance, while you’re in school. A temporary practice permit lets you start before sitting for the NCLEX."
    },
+   "graduate_pay": {
+    "incentive": "Up to $21,000",
+    "condition": "Eligible graduate RNs",
+    "minimum": "$41.82",
+    "differential": "Up to $7 for evenings, nights or weekends"
+   },
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/geisinger/rn-graduate-registered-nurse-geisinger-wyoming-valley-wilkes-barre?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -11016,6 +11068,12 @@
     "kind": "school",
     "label": "Before graduation",
     "note": "Offers can come up to a year in advance, while you’re in school. A temporary practice permit lets you start before sitting for the NCLEX."
+   },
+   "graduate_pay": {
+    "incentive": "Up to $21,000",
+    "condition": "Eligible graduate RNs",
+    "minimum": "$40.55",
+    "differential": "Up to $7 for evenings, nights or weekends"
    },
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/geisinger/rn-graduate-registered-nurse-geisinger-community-medical-center-scranton?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -11439,6 +11497,10 @@
     "kind": "required",
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
+   },
+   "graduate_pay": {
+    "incentive": "$5,000",
+    "condition": "Night shift only"
    },
    "posted_on": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-med-surg-7b?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -11872,6 +11934,10 @@
     "kind": "required",
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
+   },
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
    },
    "posted_on": "2026-12-02",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-or-ft-days?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -12687,7 +12753,7 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": "2026-12-31",
+   "apply_by": null,
    "posted_on": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-nurse-graduates-all-main-line-health-hospitals-bryn-mawr-pa?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -13629,6 +13695,10 @@
    ],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "$5,000",
+    "condition": "Night shift only"
+   },
    "posted_on": "2026-11-24",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-cardiac-medical-intermediate-4b?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -13942,6 +14012,10 @@
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
    },
+   "graduate_pay": {
+    "incentive": "Up to $5,000",
+    "condition": "Select departments only"
+   },
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/mercy/rn-gn-neuro-trauma-intermediate-6d?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -13966,6 +14040,10 @@
     "kind": "required",
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
+   },
+   "graduate_pay": {
+    "incentive": "Up to $2,000",
+    "condition": "Select departments only"
    },
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/mercy/rn-gn-medical-icu-6a?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -13992,6 +14070,10 @@
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
    },
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
+   },
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-neuro-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -14017,6 +14099,10 @@
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
    },
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
+   },
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-neuro-ft-days?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -14041,6 +14127,10 @@
     "kind": "required",
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
+   },
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
    },
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-medical-telemetry-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -14080,6 +14170,10 @@
    ],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "$10,000",
+    "condition": "Premium night shift"
+   },
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/mercy/gn-rn-med-surg-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -14616,6 +14710,10 @@
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
    },
+   "graduate_pay": {
+    "incentive": "$10,000",
+    "condition": "Premium night shift"
+   },
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/mercy/rn-gn-behavioral-health-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -14640,6 +14738,10 @@
     "kind": "required",
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
+   },
+   "graduate_pay": {
+    "incentive": "$10,000",
+    "condition": "Premium night shift"
    },
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/mercy/gn-rn-neuro-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -15657,6 +15759,10 @@
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
    },
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
+   },
    "posted_on": "2026-11-13",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rehab-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -15675,6 +15781,10 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "Up to $5,000",
+    "condition": "New graduate RNs"
+   },
    "posted_on": "2026-11-13",
    "url": "https://nursingjobs.now/jobs/mercy/new-grad-rn-residency-mercy-south?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -15813,6 +15923,10 @@
     "kind": "school",
     "label": "Before graduation",
     "note": "Upcoming graduates can apply, including students finishing an ADN or BSN and graduates preparing for the NCLEX-RN."
+   },
+   "graduate_pay": {
+    "incentive": "$5,000",
+    "condition": "Full-time nights"
    },
    "posted_on": "2026-11-12",
    "url": "https://nursingjobs.now/jobs/mercy/new-grad-rn-med-surg-nights?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -17209,6 +17323,10 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
+   },
    "posted_on": "2026-11-06",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-cdu-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -17231,6 +17349,10 @@
     "kind": "required",
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
+   },
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
    },
    "posted_on": "2026-11-06",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-cdu-ft-days?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -18001,6 +18123,12 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "Up to $21,000",
+    "condition": "Eligible graduate RNs",
+    "minimum": "$41.41",
+    "differential": "Up to $7 for evenings, nights or weekends"
+   },
    "posted_on": "2026-11-04",
    "url": "https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-experienced-and-graduate-nurses-geisinger-wyoming-valley-and?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -18211,6 +18339,10 @@
     "kind": "required",
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
+   },
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
    },
    "posted_on": "2026-11-03",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-rn-gn-neuro-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -18596,6 +18728,10 @@
     "kind": "required",
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
+   },
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
    },
    "posted_on": "2026-10-30",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-neuro-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -19243,6 +19379,10 @@
    ],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "$10,000",
+    "condition": "Graduate nurses"
+   },
    "posted_on": "2026-10-23",
    "url": "https://nursingjobs.now/jobs/mercy/rn-oncology-neurology-full-time-nights-new-graduate-nurses-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -20553,6 +20693,10 @@
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
    },
+   "graduate_pay": {
+    "incentive": "$10,000",
+    "condition": "Premium night shift"
+   },
    "posted_on": "2026-10-07",
    "url": "https://nursingjobs.now/jobs/mercy/rn-gn-neuro-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -20834,6 +20978,10 @@
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
    },
+   "graduate_pay": {
+    "incentive": "$5,000",
+    "condition": "Night shift only"
+   },
    "posted_on": "2026-10-06",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-surgical-trauma-3a-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -20856,6 +21004,10 @@
     "kind": "required",
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
+   },
+   "graduate_pay": {
+    "incentive": "$5,000",
+    "condition": "Night shift only"
    },
    "posted_on": "2026-10-06",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-surgical-3b-nights?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -20882,6 +21034,10 @@
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
    },
+   "graduate_pay": {
+    "incentive": "$5,000",
+    "condition": "Night shift only"
+   },
    "posted_on": "2026-10-06",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-medical-telemetry-7d?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -20907,6 +21063,10 @@
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
    },
+   "graduate_pay": {
+    "incentive": "$5,000",
+    "condition": "Night shift only"
+   },
    "posted_on": "2026-10-06",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-medical-telemetry-4c?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -20931,6 +21091,10 @@
     "kind": "required",
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
+   },
+   "graduate_pay": {
+    "incentive": "$5,000",
+    "condition": "Night shift only"
    },
    "posted_on": "2026-10-06",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-cardiac-medical-intermediate-4a?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -21600,6 +21764,10 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
+   },
    "posted_on": "2026-10-01",
    "url": "https://nursingjobs.now/jobs/mercy/graduate-nurse-resident-gn-rn-surgical-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -21895,6 +22063,10 @@
     "kind": "required",
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
+   },
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
    },
    "posted_on": "2026-09-30",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-rn-gn-neuro-ft-days?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -22443,6 +22615,10 @@
    ],
    "start": null,
    "apply_by": null,
+   "graduate_pay": {
+    "incentive": "$5,000",
+    "condition": "New graduates"
+   },
    "posted_on": "2026-09-24",
    "url": "https://nursingjobs.now/jobs/mercy/emergency-department-nurse-residency-mercy-south?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -22650,6 +22826,10 @@
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
    },
+   "graduate_pay": {
+    "incentive": "Up to $2,000",
+    "condition": "Select departments only"
+   },
    "posted_on": "2026-09-22",
    "url": "https://nursingjobs.now/jobs/mercy/rn-gn-neuro-trauma-icu-4e?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -22767,6 +22947,12 @@
     "label": "Before the NCLEX",
     "note": "You can work under a temporary practice permit until you take the NCLEX."
    },
+   "graduate_pay": {
+    "incentive": "Up to $19,000",
+    "condition": "Eligible graduate RNs",
+    "minimum": "$41.50",
+    "differential": "Up to $7 for evenings, nights or weekends"
+   },
    "posted_on": "2026-09-22",
    "url": "https://nursingjobs.now/jobs/geisinger/rn-graduate-registered-nurse-geisinger-jersey-shore-hospital?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -22789,6 +22975,12 @@
     "kind": "exam",
     "label": "Before the NCLEX",
     "note": "You can work under a temporary practice permit until you take the NCLEX."
+   },
+   "graduate_pay": {
+    "incentive": "Up to $19,000",
+    "condition": "Eligible graduate RNs",
+    "minimum": "$41.50",
+    "differential": "Up to $7 for evenings, nights or weekends"
    },
    "posted_on": "2026-09-22",
    "url": "https://nursingjobs.now/jobs/geisinger/rn-graduate-nurse-geisinger-medical-center-muncy?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -22921,6 +23113,10 @@
     "kind": "required",
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
+   },
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
    },
    "posted_on": "2026-09-18",
    "url": "https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-neuro-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -25882,6 +26078,10 @@
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
    },
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
+   },
    "posted_on": "2026-08-03",
    "url": "https://nursingjobs.now/jobs/mercy/graduate-nurse-resident-gn-rn-cpc-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -25904,6 +26104,10 @@
     "kind": "required",
     "label": "License required",
     "note": "This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending."
+   },
+   "graduate_pay": {
+    "incentive": "Up to $7,500",
+    "condition": "New RNs"
    },
    "posted_on": "2026-08-03",
    "url": "https://nursingjobs.now/jobs/mercy/graduate-nurse-resident-gn-rn-cpc-ft-days?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -26401,6 +26605,12 @@
     "kind": "exam",
     "label": "Before the NCLEX",
     "note": "You can work under a temporary practice permit until you take the NCLEX."
+   },
+   "graduate_pay": {
+    "incentive": "Up to $19,000",
+    "condition": "Eligible graduate RNs",
+    "minimum": "$41.50",
+    "differential": "Up to $7 for evenings, nights or weekends"
    },
    "posted_on": "2026-07-27",
    "url": "https://nursingjobs.now/jobs/geisinger/rn-graduate-registered-nurse-geisinger-medical-center-danville?utm_source=github&utm_medium=new-grad-nurse-list"
@@ -28739,6 +28949,12 @@
     "label": "Before the NCLEX",
     "note": "You can work under a temporary practice permit until you take the NCLEX."
    },
+   "graduate_pay": {
+    "incentive": "Up to $21,000",
+    "condition": "Eligible graduate RNs",
+    "minimum": "$40.55",
+    "differential": "Up to $7 for evenings, nights or weekends"
+   },
    "posted_on": "2026-02-26",
    "url": "https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-experienced-and-graduate-nurses-geisinger-community-medical-center?utm_source=github&utm_medium=new-grad-nurse-list"
   },
@@ -29824,6 +30040,12 @@
     "kind": "exam",
     "label": "Before the NCLEX",
     "note": "You can work under a temporary practice permit until you take the NCLEX."
+   },
+   "graduate_pay": {
+    "incentive": "Up to $19,000",
+    "condition": "Eligible graduate RNs",
+    "minimum": "$43.00",
+    "differential": "Up to $7 for evenings, nights or weekends"
    },
    "posted_on": "2024-09-20",
    "url": "https://nursingjobs.now/jobs/geisinger/rn-graduate-registered-nurse-rotation-program?utm_source=github&utm_medium=new-grad-nurse-list"

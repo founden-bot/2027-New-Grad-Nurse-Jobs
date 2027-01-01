@@ -5,11 +5,11 @@ description: "34 new grad nurse jobs and nurse residencies for a new Psych and B
 
 # New Grad Psych and Behavioral Health Nurse Jobs and Residencies (2027)
 
-**34 listings at 22 employers in 14 states, newest first. Updated Dec 31, 2026.**
+**34 listings at 22 employers in 14 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Psych and Behavioral Health nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 22 employers side by side, with their pay, start dates and states.
+**[New grad Psych and Behavioral Health nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 21 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -35,7 +35,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Halifax Health | [RN Resident- Halifax Behavioral Services (Child & Adolescents)](https://nursingjobs.now/jobs/halifax-health/rn-resident-halifax-behavioral-services-child-adolescents?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach |  |  | Nov 24 |
 | Avera Health | [Licensed Practical Nurse (LPN) / Behavioral Health Adult C Unit / New Grad](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-adult-c-unit-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Sioux Falls, SD | $25 to $35/hr |  | Nov 23 |
 | Avera Health | [Licensed Practical Nurse (LPN) / Behavioral Health Adolescent Unit / New Grad](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-adolescent-unit-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Sioux Falls, SD | $25 to $35/hr |  | Nov 23 |
-| Mercy | [RN/GN (Behavioral Health) - Full time, Nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-behavioral-health-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Nov 19 |
+| Mercy | [RN/GN (Behavioral Health) - Full time, Nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-behavioral-health-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson | $10,000 new grad incentive (Premium night shift) |  | Nov 19 |
 | WellSpan Health | [Graduate Nurse - Behavioral Health Adult](https://nursingjobs.now/jobs/wellspan-health/graduate-nurse-behavioral-health-adult?utm_source=github&utm_medium=new-grad-nurse-list) | York, PA |  |  | Nov 17 |
 | Universal Health Services (Check availability) | [Registered Nurse - Behavioral Health - New Grads!](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-behavioral-health-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | CONWAY, SC |  |  | Nov 17 |
 | Kaweah Health | [Registered Nurse- Acute Psych: Various Shifts, Sign on Bonus up to $10k and Relocation Assistance Available. New Grad Nurses Welcome to Apply!](https://nursingjobs.now/jobs/kaweah-health/registered-nurse-acute-psych-various-shifts-sign-on-bonus-up-to-10k-and-relocation?utm_source=github&utm_medium=new-grad-nurse-list) | Visalia, California | $48.30 to $72.45/hr |  | Nov 11 |

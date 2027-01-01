@@ -5,15 +5,13 @@ description: "8 new grad nurse jobs and nurse residencies in New Mexico, at Arde
 
 # New grad nurse jobs and residencies in New Mexico (2027)
 
-**8 listings at 3 employers, newest first. Updated Dec 31, 2026.**
+**8 listings at 3 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [New Mexico on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-mexico?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-[Get RN jobs in New Mexico by email (all experience levels)](https://nursingjobs.now/job-alerts?state=NM&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Get new graduate nurse jobs in New Mexico by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=NM&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When New Mexico employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=NM&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
-
-**City by city, with the hospitals, units and pay side by side:** [Albuquerque, NM](https://nursingjobs.now/nurse-residency-programs/in/albuquerque-nm?utm_source=github&utm_medium=new-grad-nurse-list).
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

@@ -5,11 +5,11 @@ description: "14 new grad nurse jobs and nurse residencies in Louisiana, at LCMC
 
 # New grad nurse jobs and residencies in Louisiana (2027)
 
-**14 listings at 8 employers, newest first. Updated Dec 31, 2026.**
+**14 listings at 8 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Louisiana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/louisiana?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-[Get RN jobs in Louisiana by email (all experience levels)](https://nursingjobs.now/job-alerts?state=LA&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Get new graduate nurse jobs in Louisiana by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=LA&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When Louisiana employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=LA&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 

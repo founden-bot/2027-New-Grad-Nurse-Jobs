@@ -5,7 +5,7 @@ description: "5 new grad nurse jobs and nurse residencies for a new NICU nurse, 
 
 # New Grad NICU Nurse Jobs and Residencies (2027)
 
-**5 listings at 5 employers in 5 states, newest first. Updated Dec 31, 2026.**
+**5 listings at 5 employers in 5 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 

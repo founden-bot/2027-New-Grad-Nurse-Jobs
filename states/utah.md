@@ -5,19 +5,19 @@ description: "5 new grad nurse jobs and nurse residencies in Utah, at Intermount
 
 # New grad nurse jobs and residencies in Utah (2027)
 
-**5 listings at 1 employer, newest first. Updated Dec 31, 2026.**
+**5 listings at 1 employer, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Utah on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/utah?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-[Get RN jobs in Utah by email (all experience levels)](https://nursingjobs.now/job-alerts?state=UT&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Get new graduate nurse jobs in Utah by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=UT&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 ## When to apply in Utah
 
 [Utah deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=UT&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Utah dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=UT&utm_source=github&utm_medium=new-grad-nurse-list)
 
-- **[VA Salt Lake City](https://nursingjobs.now/nurse-residency-deadlines?state=UT&utm_source=github&utm_medium=new-grad-nurse-list#va-salt-lake-city-2027-01-29)**, Salt Lake City, UT. Published deadline Jan 29, 2027. Check application availability. Starts March 22, 2027.
-- **[VA Salt Lake City](https://nursingjobs.now/nurse-residency-deadlines?state=UT&utm_source=github&utm_medium=new-grad-nurse-list#va-salt-lake-city-2027-06-11)**, Salt Lake City, UT. Published deadline Jun 11, 2027. Check application availability. Starts July 26, 2027.
-- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=UT&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-mountain-2027-03-01)**, Colorado, Kansas and Utah. Scheduled for Mar 1, 2027. Check application availability. Starts July 19, 2027.
+- **[VA Salt Lake City](https://nursingjobs.now/nurse-residency-deadlines?state=UT&utm_source=github&utm_medium=new-grad-nurse-list#va-salt-lake-city-2027-01-29)**, Salt Lake City, UT. Apply by Jan 29, 2027. Starts March 22, 2027.
+- **[VA Salt Lake City](https://nursingjobs.now/nurse-residency-deadlines?state=UT&utm_source=github&utm_medium=new-grad-nurse-list#va-salt-lake-city-2027-06-11)**, Salt Lake City, UT. Apply by Jun 11, 2027. Starts July 26, 2027.
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=UT&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-mountain-2027-03-01)**, Colorado, Kansas and Utah. Scheduled to start Mar 1, 2027. Check application availability. Starts July 19, 2027.
 
 ## Jobs
 

@@ -2,21 +2,25 @@
 
 Jobs for new nurses at US hospitals include nurse residencies, new grad RN jobs and graduate nurse (GN) jobs. A residency is a normal paid nursing job whose first six to twelve months include classes and a preceptor.
 
-**1,412 listings at 268 hospitals and care companies in 48 states. Updated Dec 31, 2026.**
+**1,412 listings at 268 hospitals and care companies in 48 states. Updated Jan 1, 2027.**
 
-[NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs?utm_source=github&utm_medium=new-grad-nurse-list) reads the hospitals' own job sites every night and this list updates twice a day. A job is added when the hospital posts it and taken off when the hospital takes it down. Pay is shown only where the posting states it (484 of them do).
+[NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs?utm_source=github&utm_medium=new-grad-nurse-list) reads the hospitals' own job sites every night and this list updates twice a day. A job is added when the hospital posts it and taken off when the hospital takes it down. 493 listings state an hourly rate or hiring minimum.
+
+**[Compare new grad hiring rates, shift pay and incentives](starting-pay.md)** across 51 openings.
 
 > "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 Read the job page before you apply: by when you must hold your license, whether the hospital asks for a BSN, and which start date the posting is for.
 
+**Compare graduate RN openings across employers by posted location** in [California](https://nursingjobs.now/new-grad-nurse-jobs/california?firstState=CA&utm_campaign=graduate-applications&utm_content=overview&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Florida](https://nursingjobs.now/new-grad-nurse-jobs/florida?firstState=FL&utm_campaign=graduate-applications&utm_content=overview&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Illinois](https://nursingjobs.now/new-grad-nurse-jobs/illinois?firstState=IL&utm_campaign=graduate-applications&utm_content=overview&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Massachusetts](https://nursingjobs.now/new-grad-nurse-jobs/massachusetts?firstState=MA&utm_campaign=graduate-applications&utm_content=overview&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Michigan](https://nursingjobs.now/new-grad-nurse-jobs/michigan?firstState=MI&utm_campaign=graduate-applications&utm_content=overview&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Missouri](https://nursingjobs.now/new-grad-nurse-jobs/missouri?firstState=MO&utm_campaign=graduate-applications&utm_content=overview&utm_source=github&utm_medium=new-grad-nurse-list#applications), [New York](https://nursingjobs.now/new-grad-nurse-jobs/new-york?firstState=NY&utm_campaign=graduate-applications&utm_content=overview&utm_source=github&utm_medium=new-grad-nurse-list#applications), [North Carolina](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?firstState=NC&utm_campaign=graduate-applications&utm_content=overview&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Oklahoma](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?firstState=OK&utm_campaign=graduate-applications&utm_content=overview&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Pennsylvania](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?firstState=PA&utm_campaign=graduate-applications&utm_content=overview&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Texas](https://nursingjobs.now/new-grad-nurse-jobs/texas?firstState=TX&utm_campaign=graduate-applications&utm_content=overview&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Wisconsin](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?firstState=WI&utm_campaign=graduate-applications&utm_content=overview&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
 ## Residency deadlines through Jan 15, 2027
 
 Checked Dec 31, 2026. These are application deadlines. Some hospitals open applications for only a few days.
 
-- **[Main Line Health](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-nurse-graduates-all-main-line-health-hospitals-bryn-mawr-pa?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Bryn Mawr, PA. Apply by Dec 31, 2026.
 - **[ChristianaCare](https://nursingjobs.now/nurse-residency-programs/christianacare?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Newark, DE. Apply by Jan 5, 2027.
 - **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-programs/kaiser-permanente?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Northern California. Apply Jan 3, 2027 to Jan 5, 2027 at 8:59 pm PT.
+- **[Eisenhower Health](https://nursingjobs.now/nurse-residency-programs/eisenhower-health?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Rancho Mirage, CA. Open now, apply by Jan 8, 2027.
 - **[Trinity Health](https://nursingjobs.now/jobs/trinity-health/new-graduate-nurse-nurse-opportunity?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Athens, GA. Apply by Jan 8, 2027.
 - **[Keck Medicine of USC](https://nursingjobs.now/nurse-residency-programs/keck-medicine-of-usc?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Los Angeles, CA. Apply Jan 4, 2027 to Jan 10, 2027.
 - **[Nicklaus Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list#nicklaus-childrens-hospital-2027-01-03)**, Miami, FL. Apply Jan 3, 2027 to Jan 10, 2027.
@@ -44,9 +48,9 @@ At our last check, 13 employers with 117 listings had application sites affected
 [Already licensed? Browse RN, LPN, LVN, nurse practitioner and travel jobs](licensed-nurse-jobs.md)
 
 - Still in nursing school? Externships and student nurse jobs have their own list: [Nurse Externships and Student Nurse Jobs, Summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
-- When hospitals take applications: [Nurse Residency Application Dates 2027](application-dates.md), 145 windows
+- When hospitals take applications: [Nurse Residency Application Dates 2027](application-dates.md), 143 windows
 - Meet the people who hire: [Nurse hiring events and job fairs](https://github.com/founden-bot/Nurse-Hiring-Events), the days hospitals interview nurses, in person and online
-- [Get RN jobs by email (all experience levels)](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+- [Get new graduate nurse jobs by email](https://nursingjobs.now/job-alerts?alert=new-grad&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 - Practice questions with answers, as PDF, Word, Canvas, Moodle and Anki files: [dosage calculation, NCLEX-RN and CNA](https://github.com/founden-bot/nursing-practice-questions)
 - Before you sign: [what a contract can make a nurse pay back, state by state](https://github.com/founden-bot/us-nurse-contract-laws)
 - Trained outside the United States: [recruiters that sponsor you, and nurse jobs that offer a visa](https://github.com/founden-bot/USA-Nurse-Jobs-Visa-Sponsorship)
@@ -78,22 +82,22 @@ Only the jobs whose title names a start are counted here.
 
 ## Application dates ahead
 
-The nearest 12 of 145. [Every date, with what each program asks](application-dates.md).
+The nearest 12 of 143. [Every date, with what each program asks](application-dates.md).
 
 | Hospital | Apply | Starts |
 |---|---|---|
 | [CommonSpirit Health](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_source=github&utm_medium=new-grad-nurse-list), Chattanooga, TN | Scheduled for Oct 5, 2026 to Dec 31, 2026. Check application availability | February 15, 2027 |
-| [Main Line Health](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-nurse-graduates-all-main-line-health-hospitals-bryn-mawr-pa?utm_source=github&utm_medium=new-grad-nurse-list), Bryn Mawr, PA | Apply by Dec 31, 2026 |  |
-| [VA Altoona](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=new-grad-nurse-list#va-altoona-2026-12-31), Altoona, PA | Published deadline Dec 31, 2026. Check application availability | March 1, 2027 |
 | [MedStar Georgetown University Hospital](https://nursingjobs.now/nurse-residency-programs/medstar-health?utm_source=github&utm_medium=new-grad-nurse-list), Washington, DC | Published deadline Jan 1, 2027. Check application availability | February 2027 |
 | [MedStar Washington Hospital Center](https://nursingjobs.now/nurse-residency-programs/medstar-health?utm_source=github&utm_medium=new-grad-nurse-list), Washington, DC | Published deadline Jan 1, 2027. Check application availability | February 2027 |
 | [ChristianaCare](https://nursingjobs.now/nurse-residency-programs/christianacare?utm_source=github&utm_medium=new-grad-nurse-list), Newark, DE | Apply by Jan 5, 2027 | February 1 to August 30, 2027 |
-| [Eisenhower Health](https://nursingjobs.now/nurse-residency-programs/eisenhower-health?utm_source=github&utm_medium=new-grad-nurse-list), Rancho Mirage, CA | Scheduled for Dec 28, 2026 to Jan 8, 2027. Check application availability | February 22, 2027 |
+| [Eisenhower Health](https://nursingjobs.now/nurse-residency-programs/eisenhower-health?utm_source=github&utm_medium=new-grad-nurse-list), Rancho Mirage, CA | Open now, apply by Jan 8, 2027 | February 22, 2027 |
 | [Trinity Health](https://nursingjobs.now/jobs/trinity-health/new-graduate-nurse-nurse-opportunity?utm_source=github&utm_medium=new-grad-nurse-list), Athens, GA | Apply by Jan 8, 2027 |  |
 | [MUSC Health](https://nursingjobs.now/nurse-residency-programs/musc-health?utm_source=github&utm_medium=new-grad-nurse-list), Charleston, SC | Apply by Jan 13, 2027 | Spring 2027 |
 | [CommonSpirit Health](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_source=github&utm_medium=new-grad-nurse-list), Nebraska and Iowa | Published deadline Jan 14, 2027. Check application availability | February 2027 |
 | [Emory Healthcare](https://nursingjobs.now/nurse-residency-programs/emory-healthcare?utm_source=github&utm_medium=new-grad-nurse-list), Atlanta, GA | Published deadline Jan 15, 2027. Check application availability | Summer 2027 |
 | [UMass Memorial Health](https://nursingjobs.now/jobs/umass-memorial-health/umass-memorial-medical-center-rn-new-graduate-residency-program-march-2027?utm_source=github&utm_medium=new-grad-nurse-list), Worcester, MA and 1 more | Apply by Jan 15, 2027 | March 2027 |
+| [CommonSpirit Health](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_source=github&utm_medium=new-grad-nurse-list), Bismarck, ND | Published deadline Jan 21, 2027. Check application availability | February 2027 |
+| [Main Line Health](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-operating-room-wynnewood-pa?utm_source=github&utm_medium=new-grad-nurse-list), Wynnewood, PA | Apply by Jan 21, 2027 |  |
 
 ## Guides
 
@@ -105,7 +109,7 @@ The nearest 12 of 145. [Every date, with what each program asks](application-dat
 - [What the NCLEX and a license cost in each state](https://nursingjobs.now/nclex-cost?utm_source=github&utm_medium=new-grad-nurse-list)
 - [Nursing note examples by situation, with blank versions](https://nursingjobs.now/nursing-note-examples?utm_source=github&utm_medium=new-grad-nurse-list)
 
-## The newest 239 jobs
+## The newest 229 jobs
 
 At most 5 of one employer. The state pages above hold all 1,412.
 
@@ -123,9 +127,9 @@ At most 5 of one employer. The state pages above hold all 1,412.
 | Providence | [RN Resident - Neuroscience](https://nursingjobs.now/jobs/providence/rn-resident-neuroscience?utm_source=github&utm_medium=new-grad-nurse-list) | Portland, OR | $57.90 to $84.50/hr |  | Dec 30 |
 | Providence | [RN Resident - ICU](https://nursingjobs.now/jobs/providence/rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Newberg, OR | $56.76 to $80.39/hr |  | Dec 30 |
 | ProMedica | [RN Residency Program - Toledo Hospital - Emergency Department](https://nursingjobs.now/jobs/promedica/rn-residency-program-toledo-hospital-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Toledo |  |  | Dec 30 |
-| Mercy | [Registered Nurse or Graduate Nurse Ortho 3C Full Time Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-ortho-3c-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Dec 30 |
+| Mercy | [Registered Nurse or Graduate Nurse Ortho 3C Full Time Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-ortho-3c-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield | $5,000 new grad incentive (Night shift only) |  | Dec 30 |
 | Mercy | [RN/GN - Part time, Nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Dec 30 |
-| Mercy | [RN/GN (Acute Rehab) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-acute-rehab-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Dec 30 |
+| Mercy | [RN/GN (Acute Rehab) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-acute-rehab-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson | $10,000 new grad incentive (Premium night shift) |  | Dec 30 |
 | Mercy | [Nurse Resident – ICU Step Down / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-icu-step-down-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Dec 30 |
 | Mayo Clinic | [Nurse Residency-Medical Surgical/Transitional Care-RN](https://nursingjobs.now/jobs/mayo-clinic/nurse-residency-medical-surgical-transitional-care-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Sparta, WI | $36.78/hr |  | Dec 30 |
 | Johns Hopkins Medicine | [New Grad RN - Inpatient Surgical - Columbia, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-inpatient-surgical-columbia-md?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia, MD |  |  | Dec 30 |
@@ -161,7 +165,7 @@ At most 5 of one employer. The state pages above hold all 1,412.
 | PIH Health | [New Grad Registered Nurse (RN), PIH Health Good Samaritan Hospital, March 22, 2027 Cohort](https://nursingjobs.now/jobs/pih-health/new-grad-registered-nurse-rn-pih-health-good-samaritan-hospital-march-22-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Los Angeles, CA |  |  | Dec 29 |
 | Onvida Health | [Registered Nurse New Grad / Tower 3 / Night Shift / - Yuma, AZ](https://nursingjobs.now/jobs/onvida-health/registered-nurse-new-grad-tower-3-night-shift-yuma-az?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ |  |  | Dec 29 |
 | North Mississippi Health Services | [Graduate Registered Nurse](https://nursingjobs.now/jobs/north-mississippi-health-services/graduate-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tupelo - Women's Center and 4 more places | $28.42 to $42.63/hr |  | Dec 29 |
-| Mercy | [RN or Graduate Nurse Resident - Emergency Dept (FT)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-emergency-dept-ft?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 29 |
+| Mercy | [RN or Graduate Nurse Resident - Emergency Dept (FT)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-emergency-dept-ft?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast | Up to $7,500 new grad incentive (New RNs) |  | Dec 29 |
 | Maxim Healthcare Services | [Registered Nurse - Homecare - New Grads](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-homecare-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Oakland, CA and 1 more place | $40 to $50/hr |  | Dec 29 |
 | Maxim Healthcare Services | [RN - New Graduate Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-new-graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Novato, CA | $40 to $50/hr |  | Dec 29 |
 | Maxim Healthcare Services | [LVN - New Graduate Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-new-graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Novato, CA | $30 to $40/hr |  | Dec 29 |
@@ -340,16 +344,6 @@ At most 5 of one employer. The state pages above hold all 1,412.
 | Powers Health | [Registered Nurse- Med Surg- New grads welcome on days!](https://nursingjobs.now/jobs/powers-health/registered-nurse-med-surg-new-grads-welcome-on-days?utm_source=github&utm_medium=new-grad-nurse-list) | Munster, IN | $33.50 to $53.63/hr |  | Dec 15 |
 | Penn State Health | [RN Registered Nurse Resident - Med/Surg 1 North](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-resident-med-surg-1-north?utm_source=github&utm_medium=new-grad-nurse-list) | Reading, PA |  |  | Dec 15 |
 | Orlando Health (Check availability) | [Nurse Resident- Variable-FT PCU- Nights](https://nursingjobs.now/jobs/orlando-health/nurse-resident-variable-ft-pcu-nights?utm_source=github&utm_medium=new-grad-nurse-list) | OCOEE, FL |  |  | Dec 15 |
-| Orlando Health (Check availability) | [Graduate Nurse- Variable FT- Health Central - MultiSystem PCU- Days](https://nursingjobs.now/jobs/orlando-health/graduate-nurse-variable-ft-health-central-multisystem-pcu-days?utm_source=github&utm_medium=new-grad-nurse-list) | OCOEE, FL |  |  | Dec 15 |
-| Memorial Healthcare System (South Florida) | [RN Fellowship Spring Cohort - CVICU - Full Time - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-fellowship-spring-cohort-cvicu-full-time-mrh?utm_source=github&utm_medium=new-grad-nurse-list) | Memorial Regional Hospital |  |  | Dec 15 |
-| Inova | [Registered Nurse Fellow (RN) Emergency Level 1 Trauma](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-emergency-level-1-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Falls Church, VA | $39 to $64.25/hr |  | Dec 15 |
-| Inova | [Registered Nurse (RN) New Graduate (February 2027 - May 2027 Graduate)](https://nursingjobs.now/jobs/inova/registered-nurse-rn-new-graduate-february-2027-may-2027-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | VA | $37 to $44.25/hr |  | Dec 15 |
-| EyeCare Partners | [Registered Nurse, Pre-Op - Post-Op - Operating Room (PRN) - PRN Schedule - Open to New Grads! - Hannibal, MO](https://nursingjobs.now/jobs/eyecare-partners/registered-nurse-pre-op-post-op-operating-room-prn-prn-schedule-open-to-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Hannibal, MO |  |  | Dec 15 |
-| CommonSpirit Health (Check availability) | [New Grad RN](https://nursingjobs.now/jobs/commonspirit-health/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Lexington, KY | $30 to $43.50/hr |  | Dec 15 |
-| Baptist Health (Kentucky) | [Progressive Care New Grad Registered Nurse Sign On Bonus Available](https://nursingjobs.now/jobs/baptist-health-kentucky/progressive-care-new-grad-registered-nurse-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, KY |  |  | Dec 15 |
-| Avera Health | [Registered Nurse (RN) / May 2027 New Grad](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Mitchell, SD and 1 more place | $33 to $49.50/hr |  | Dec 15 |
-| Advocate Health | [New Grad Registered Nurse- Abdominal Transplant](https://nursingjobs.now/jobs/advocate-health/new-grad-registered-nurse-abdominal-transplant?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr |  | Dec 15 |
-| WVU Medicine | [UHC-Graduate Nurse-6 North](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-6-north?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  |  | Dec 14 |
 
 ## Missing a hospital, or is a job closed?
 

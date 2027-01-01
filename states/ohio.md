@@ -5,11 +5,11 @@ description: "142 new grad nurse jobs and nurse residencies in Ohio, at Clevelan
 
 # New grad nurse jobs and residencies in Ohio (2027)
 
-**142 listings at 15 employers, newest first. Updated Dec 31, 2026.**
+**142 listings at 15 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/ohio?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-[Get RN jobs in Ohio by email (all experience levels)](https://nursingjobs.now/job-alerts?state=OH&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Get new graduate nurse jobs in Ohio by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=OH&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When Ohio employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=OH&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 

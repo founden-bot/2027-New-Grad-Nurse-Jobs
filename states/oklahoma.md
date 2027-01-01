@@ -5,11 +5,15 @@ description: "20 new grad nurse jobs and nurse residencies in Oklahoma, at INTEG
 
 # New grad nurse jobs and residencies in Oklahoma (2027)
 
-**20 listings at 8 employers, newest first. Updated Dec 31, 2026.**
+**20 listings at 8 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+Read from the hospitals' own job sites.
 
-[Get RN jobs in Oklahoma by email (all experience levels)](https://nursingjobs.now/job-alerts?state=OK&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Compare new grad pay and incentives in Oklahoma](../starting-pay.md#oklahoma)
+
+**Compare graduate RN openings across employers by posted location** in [Oklahoma](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?firstState=OK&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
+[Get new graduate nurse jobs in Oklahoma by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=OK&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When Oklahoma employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=OK&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
@@ -42,11 +46,11 @@ Before you sign: [what Oklahoma law lets an employer ask back from a nurse who l
 | INTEGRIS Health | [Nurse Resident - Baptist & Portland Only](https://nursingjobs.now/jobs/integris-health/nurse-resident-baptist-portland-only?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  |  | Dec 9 |
 | Mercy | [Registered Nurse- Medical Surgical Unit- Full Time (New Grads Welcome to Apply) $10,000-15,000 Sign-On Bonus](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-surgical-unit-full-time-new-grads-welcome-to-apply-10-000-15-000?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Dec 4 |
 | INTEGRIS Health | [Nurse Resident - Winter Grad -Southwest Med Surg - Nights](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-southwest-med-surg-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  |  | Nov 23 |
-| Mercy | [New Grad RN – Med Surg / Nights](https://nursingjobs.now/jobs/mercy/new-grad-rn-med-surg-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Ada |  |  | Nov 12 |
+| Mercy | [New Grad RN – Med Surg / Nights](https://nursingjobs.now/jobs/mercy/new-grad-rn-med-surg-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Ada | $5,000 new grad incentive (Full-time nights) |  | Nov 12 |
 | Stillwater Medical | [RN New Grads Apply Here](https://nursingjobs.now/jobs/stillwater-medical/rn-new-grads-apply-here?utm_source=github&utm_medium=new-grad-nurse-list) | Stillwater, OK |  |  | Nov 9 |
 | Saint Francis Health System | [New Grad Registered Nurse, RN - Float Pool](https://nursingjobs.now/jobs/saint-francis-health-system/new-grad-registered-nurse-rn-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Muskogee Campus - Hospital |  |  | Nov 4 |
 | Mercy | [RN - Medical Surgical (3 North) / New Grads Welcome / Nights / $5,000 Sign-On Bonus](https://nursingjobs.now/jobs/mercy/rn-medical-surgical-3-north-new-grads-welcome-nights-5-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Ada |  |  | Nov 2 |
-| Mercy | [RN Oncology/Neurology Full-time Nights (New Graduate Nurses Welcome to Apply)](https://nursingjobs.now/jobs/mercy/rn-oncology-neurology-full-time-nights-new-graduate-nurses-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Oct 23 |
+| Mercy | [RN Oncology/Neurology Full-time Nights (New Graduate Nurses Welcome to Apply)](https://nursingjobs.now/jobs/mercy/rn-oncology-neurology-full-time-nights-new-graduate-nurses-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City | $10,000 new grad incentive (Graduate nurses) |  | Oct 23 |
 | Ascension | [New Grad Registered Nurse](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tulsa, OK; Owasso, OK; Bartlesville, OK; Sapulpa, OK; Jenks, OK; Broken Arrow, OK | $31.28 to $45/hr |  | Oct 19 |
 | INTEGRIS Health | [Nurse Resident - Winter Grad - Woodward Surgery - FT Days](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-woodward-surgery-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Woodward, OK; OK |  |  | Sep 29 |
 | Ardent Health (Check availability) | [New Grad RN Nurse Residency / Fall 2026](https://nursingjobs.now/jobs/ardent-health/new-grad-rn-nurse-residency-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | TULSA, OK and 1 more place |  |  | Sep 1 |

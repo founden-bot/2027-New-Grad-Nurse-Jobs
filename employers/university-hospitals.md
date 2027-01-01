@@ -5,7 +5,7 @@ description: "30 new grad nurse jobs and nurse residencies at University Hospita
 
 # University Hospitals: new grad nurse jobs and nurse residencies (2027)
 
-**30 listings, newest first. Updated Dec 31, 2026.**
+**30 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [University Hospitals on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/university-hospitals?utm_source=github&utm_medium=new-grad-nurse-list).
 

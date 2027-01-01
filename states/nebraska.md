@@ -5,11 +5,11 @@ description: "9 new grad nurse jobs and nurse residencies in Nebraska, at Great 
 
 # New grad nurse jobs and residencies in Nebraska (2027)
 
-**9 listings at 6 employers, newest first. Updated Dec 31, 2026.**
+**9 listings at 6 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Nebraska on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/nebraska?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-[Get RN jobs in Nebraska by email (all experience levels)](https://nursingjobs.now/job-alerts?state=NE&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Get new graduate nurse jobs in Nebraska by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=NE&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When Nebraska employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=NE&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
@@ -18,7 +18,7 @@ Read from the hospitals' own job sites. [Nebraska on NursingJobs.Now](https://nu
 [Nebraska deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=NE&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Nebraska dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=NE&utm_source=github&utm_medium=new-grad-nurse-list)
 
 - **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=NE&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-nebraska-2027-01-14)**, Nebraska and Iowa. Published deadline Jan 14, 2027. Check application availability. Starts February 2027.
-- **[Nebraska Methodist Health System](https://nursingjobs.now/nurse-residency-deadlines?state=NE&utm_source=github&utm_medium=new-grad-nurse-list#nebraska-methodist-health-system-by-2027-02-10)**, Omaha, NE and 2 more. Published deadline Feb 10, 2027. Check application availability.
+- **[Nebraska Methodist Health System](https://nursingjobs.now/nurse-residency-deadlines?state=NE&utm_source=github&utm_medium=new-grad-nurse-list#nebraska-methodist-health-system-by-2027-02-10)**, Omaha, NE and 2 more. Apply by Feb 10, 2027.
 - **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=NE&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-nebraska-2027-03-26)**, Nebraska and Iowa. Published deadline Mar 26, 2027. Check application availability. Starts April 2027.
 - **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=NE&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-nebraska-2027-06-18)**, Nebraska and Iowa. Published deadline Jun 18, 2027. Check application availability. Starts July 2027.
 

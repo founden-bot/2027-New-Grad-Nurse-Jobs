@@ -5,11 +5,11 @@ description: "89 new grad nurse jobs and nurse residencies for a new Step-Down a
 
 # New Grad Step-Down and PCU Nurse Jobs and Residencies (2027)
 
-**89 listings at 34 employers in 22 states, newest first. Updated Dec 31, 2026.**
+**89 listings at 34 employers in 22 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Step-Down and PCU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/step-down?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 34 employers side by side, with their pay, start dates and states.
+**[New grad Step-Down and PCU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/step-down?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 31 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -48,7 +48,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Orlando Health (Check availability) | [Nurse Resident, Full-Time/Nightshift (Vascular Step-Down)](https://nursingjobs.now/jobs/orlando-health/nurse-resident-full-time-nightshift-vascular-step-down?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 14 |
 | Orlando Health (Check availability) | [Nurse Resident, Full-Time/Nightshift (Cardiac PCU)](https://nursingjobs.now/jobs/orlando-health/nurse-resident-full-time-nightshift-cardiac-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 14 |
 | Orlando Health (Check availability) | [Nurse Resident - Surgical PCU - ORMC - Night Shift](https://nursingjobs.now/jobs/orlando-health/nurse-resident-surgical-pcu-ormc-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 14 |
-| Mercy | [RN/GN (PCU) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-pcu-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Dec 14 |
+| Mercy | [RN/GN (PCU) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-pcu-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson | $10,000 new grad incentive (Premium night shift) |  | Dec 14 |
 | Mercy | [RN GN Cardiac Stepdown- FT Days](https://nursingjobs.now/jobs/mercy/rn-gn-cardiac-stepdown-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Dec 14 |
 | Mercy | [Mercy Joplin New Graduate Nurse - ICU/Step Down](https://nursingjobs.now/jobs/mercy/mercy-joplin-new-graduate-nurse-icu-step-down?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Joplin |  |  | Dec 14 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Main Neuroscience Stepdown and Acute Care](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-main-neuroscience-stepdown-and-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |

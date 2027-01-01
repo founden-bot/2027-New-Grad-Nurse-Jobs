@@ -5,9 +5,11 @@ description: "10 new grad nurse jobs and nurse residencies at Maxim Healthcare S
 
 # Maxim Healthcare Services: new grad nurse jobs and nurse residencies (2027)
 
-**10 listings, newest first. Updated Dec 31, 2026.**
+**10 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/maxim-healthcare-services?utm_source=github&utm_medium=new-grad-nurse-list).
+
+**Compare graduate RN openings across employers by posted location** in [California](https://nursingjobs.now/new-grad-nurse-jobs/california?firstState=CA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Massachusetts](https://nursingjobs.now/new-grad-nurse-jobs/massachusetts?firstState=MA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Michigan](https://nursingjobs.now/new-grad-nurse-jobs/michigan?firstState=MI&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [North Carolina](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?firstState=NC&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Pennsylvania](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?firstState=PA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Texas](https://nursingjobs.now/new-grad-nurse-jobs/texas?firstState=TX&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

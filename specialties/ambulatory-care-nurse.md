@@ -5,7 +5,7 @@ description: "8 new grad nurse jobs and nurse residencies for a new Clinic RN, a
 
 # New Grad Clinic RN Jobs and Residencies (2027)
 
-**8 listings at 7 employers in 6 states, newest first. Updated Dec 31, 2026.**
+**8 listings at 7 employers in 6 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 

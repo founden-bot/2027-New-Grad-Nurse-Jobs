@@ -5,22 +5,24 @@ description: "40 new grad nurse jobs and nurse residencies in Massachusetts, at 
 
 # New grad nurse jobs and residencies in Massachusetts (2027)
 
-**40 listings at 17 employers, newest first. Updated Dec 31, 2026.**
+**40 listings at 17 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites. [Massachusetts on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/massachusetts?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+Read from the hospitals' own job sites.
 
-[Get RN jobs in Massachusetts by email (all experience levels)](https://nursingjobs.now/job-alerts?state=MA&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+**Compare graduate RN openings across employers by posted location** in [Massachusetts](https://nursingjobs.now/new-grad-nurse-jobs/massachusetts?firstState=MA&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
+[Get new graduate nurse jobs in Massachusetts by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=MA&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When Massachusetts employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=MA&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
-**City by city, with the hospitals, units and pay side by side:** [Boston, MA](https://nursingjobs.now/nurse-residency-programs/in/boston-ma?utm_source=github&utm_medium=new-grad-nurse-list), [Providence, RI](https://nursingjobs.now/nurse-residency-programs/in/providence-ri?utm_source=github&utm_medium=new-grad-nurse-list), [Worcester, MA](https://nursingjobs.now/nurse-residency-programs/in/worcester-ma?utm_source=github&utm_medium=new-grad-nurse-list).
+**City by city, with the hospitals, units and pay side by side:** [Boston, MA](https://nursingjobs.now/nurse-residency-programs/in/boston-ma?utm_source=github&utm_medium=new-grad-nurse-list), [Worcester, MA](https://nursingjobs.now/nurse-residency-programs/in/worcester-ma?utm_source=github&utm_medium=new-grad-nurse-list).
 
 ## When to apply in Massachusetts
 
 [Massachusetts deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=MA&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Massachusetts dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=MA&utm_source=github&utm_medium=new-grad-nurse-list)
 
 - **[UMass Memorial Health](https://nursingjobs.now/nurse-residency-deadlines?state=MA&utm_source=github&utm_medium=new-grad-nurse-list#umass-memorial-health-by-2027-01-15)**, Worcester, MA and 1 more. Apply by Jan 15, 2027. Starts March 2027.
-- **[VA Boston](https://nursingjobs.now/nurse-residency-deadlines?state=MA&utm_source=github&utm_medium=new-grad-nurse-list#va-boston-2027-04-01)**, Boston, MA. Published deadline Apr 1, 2027. Check application availability. Starts September 7, 2027.
+- **[VA Boston](https://nursingjobs.now/nurse-residency-deadlines?state=MA&utm_source=github&utm_medium=new-grad-nurse-list#va-boston-2027-04-01)**, Boston, MA. Apply by Apr 1, 2027. Starts September 7, 2027.
 
 ## Jobs
 

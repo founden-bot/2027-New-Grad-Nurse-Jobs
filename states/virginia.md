@@ -5,11 +5,11 @@ description: "49 new grad nurse jobs and nurse residencies in Virginia, at Centr
 
 # New grad nurse jobs and residencies in Virginia (2027)
 
-**49 listings at 10 employers, newest first. Updated Dec 31, 2026.**
+**49 listings at 10 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/virginia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-[Get RN jobs in Virginia by email (all experience levels)](https://nursingjobs.now/job-alerts?state=VA&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Get new graduate nurse jobs in Virginia by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=VA&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When Virginia employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=VA&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 

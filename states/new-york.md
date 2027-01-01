@@ -5,11 +5,13 @@ description: "57 new grad nurse jobs and nurse residencies in New York, at Roche
 
 # New grad nurse jobs and residencies in New York (2027)
 
-**57 listings at 24 employers, newest first. Updated Dec 31, 2026.**
+**57 listings at 24 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-york?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+Read from the hospitals' own job sites.
 
-[Get RN jobs in New York by email (all experience levels)](https://nursingjobs.now/job-alerts?state=NY&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+**Compare graduate RN openings across employers by posted location** in [New York](https://nursingjobs.now/new-grad-nurse-jobs/new-york?firstState=NY&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
+[Get new graduate nurse jobs in New York by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=NY&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When New York employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=NY&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 

@@ -5,11 +5,13 @@ description: "3 new grad nurse jobs and nurse residencies in Tulsa, Oklahoma, at
 
 # New grad nurse jobs and residencies in Tulsa, OK (2027)
 
-**3 listings at 2 employers, newest first. Updated Dec 31, 2026.**
+**3 listings at 2 employers, newest first. Updated Jan 1, 2027.**
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
-[Get RN jobs in Oklahoma by email (all experience levels)](https://nursingjobs.now/job-alerts?state=OK&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+**Compare graduate RN openings across employers by posted location** in [Oklahoma](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?firstState=OK&utm_campaign=graduate-applications&utm_content=city&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
+[Get new graduate nurse jobs in Oklahoma by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=OK&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Oklahoma](../states/oklahoma.md) · [Other cities](../README.md#by-city)
 

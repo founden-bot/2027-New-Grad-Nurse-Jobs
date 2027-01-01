@@ -5,7 +5,7 @@ description: "6 new grad nurse jobs and nurse residencies at HonorHealth. Update
 
 # HonorHealth: new grad nurse jobs and nurse residencies (2027)
 
-**6 listings, newest first. Updated Dec 31, 2026.**
+**6 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [HonorHealth on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/honorhealth?utm_source=github&utm_medium=new-grad-nurse-list).
 

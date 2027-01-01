@@ -5,11 +5,11 @@ description: "14 new grad nurse jobs and nurse residencies for a new L&D and Mot
 
 # New Grad L&D and Mother-Baby Nurse Jobs and Residencies (2027)
 
-**14 listings at 10 employers in 9 states, newest first. Updated Dec 31, 2026.**
+**14 listings at 10 employers in 9 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad L&D and Mother-Baby nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/labor-and-delivery?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 10 employers side by side, with their pay, start dates and states.
+**[New grad L&D and Mother-Baby nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/labor-and-delivery?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 8 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

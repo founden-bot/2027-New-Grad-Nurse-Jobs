@@ -5,11 +5,13 @@ description: "5 new grad nurse jobs and nurse residencies at CommonSpirit Health
 
 # CommonSpirit Health: new grad nurse jobs and nurse residencies (2027)
 
-**5 listings, newest first. Updated Dec 31, 2026.**
+**5 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [CommonSpirit Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
 We could not confirm that CommonSpirit Health is taking applications through its site. These are its last listed jobs. [Check current options](https://github.com/founden-bot/icims-outage-hospitals).
+
+**Compare graduate RN openings across employers by posted location** in [California](https://nursingjobs.now/new-grad-nurse-jobs/california?firstState=CA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Texas](https://nursingjobs.now/new-grad-nurse-jobs/texas?firstState=TX&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

@@ -5,13 +5,15 @@ description: "24 new grad nurse jobs and nurse residencies in Illinois, at Ascen
 
 # New grad nurse jobs and residencies in Illinois (2027)
 
-**24 listings at 13 employers, newest first. Updated Dec 31, 2026.**
+**24 listings at 13 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/illinois?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+Read from the hospitals' own job sites.
 
-[Get RN jobs in Illinois by email (all experience levels)](https://nursingjobs.now/job-alerts?state=IL&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+**Compare graduate RN openings across employers by posted location** in [Illinois](https://nursingjobs.now/new-grad-nurse-jobs/illinois?firstState=IL&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
-**City by city, with the hospitals, units and pay side by side:** [St. Louis, MO](https://nursingjobs.now/nurse-residency-programs/in/st-louis-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Chicago, IL](https://nursingjobs.now/nurse-residency-programs/in/chicago-il?utm_source=github&utm_medium=new-grad-nurse-list).
+[Get new graduate nurse jobs in Illinois by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=IL&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
+**City by city, with the hospitals, units and pay side by side:** [Chicago, IL](https://nursingjobs.now/nurse-residency-programs/in/chicago-il?utm_source=github&utm_medium=new-grad-nurse-list).
 
 ## When to apply in Illinois
 

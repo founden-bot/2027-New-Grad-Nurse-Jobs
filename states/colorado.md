@@ -5,11 +5,11 @@ description: "25 new grad nurse jobs and nurse residencies in Colorado, at Inter
 
 # New grad nurse jobs and residencies in Colorado (2027)
 
-**25 listings at 10 employers, newest first. Updated Dec 31, 2026.**
+**25 listings at 10 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Colorado on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/colorado?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-[Get RN jobs in Colorado by email (all experience levels)](https://nursingjobs.now/job-alerts?state=CO&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Get new graduate nurse jobs in Colorado by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=CO&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [When Colorado employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=CO&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
@@ -20,7 +20,7 @@ Read from the hospitals' own job sites. [Colorado on NursingJobs.Now](https://nu
 [Colorado deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=CO&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Colorado dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=CO&utm_source=github&utm_medium=new-grad-nurse-list)
 
 - **[Children's Hospital Colorado](https://nursingjobs.now/nurse-residency-deadlines?state=CO&utm_source=github&utm_medium=new-grad-nurse-list#childrens-hospital-colorado-2027-02-15)**, Denver area, CO. Apply Feb 15, 2027 to Mar 5, 2027. Starts August 16, 2027.
-- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=CO&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-mountain-2027-03-01)**, Colorado, Kansas and Utah. Scheduled for Mar 1, 2027. Check application availability. Starts July 19, 2027.
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=CO&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-mountain-2027-03-01)**, Colorado, Kansas and Utah. Scheduled to start Mar 1, 2027. Check application availability. Starts July 19, 2027.
 - **[Children's Hospital Colorado](https://nursingjobs.now/nurse-residency-deadlines?state=CO&utm_source=github&utm_medium=new-grad-nurse-list#childrens-hospital-colorado-2027-06-28)**, Denver area, CO. Apply Jun 28, 2027 to Jul 16, 2027. Starts November 8, 2027.
 
 ## Jobs

@@ -5,11 +5,11 @@ description: "6 new grad nurse jobs and nurse residencies in Middlebury, Vermont
 
 # New grad nurse jobs and residencies in Middlebury, VT (2027)
 
-**6 listings at 6 employers, newest first. Updated Dec 31, 2026.**
+**6 listings at 6 employers, newest first. Updated Jan 1, 2027.**
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
-[Get RN jobs in Vermont by email (all experience levels)](https://nursingjobs.now/job-alerts?state=VT&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+[Get new graduate nurse jobs in Vermont by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=VT&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Vermont](../states/vermont.md) · [Other cities](../README.md#by-city)
 

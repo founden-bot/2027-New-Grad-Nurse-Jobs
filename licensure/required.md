@@ -5,7 +5,7 @@ description: "51 nursing openings with the hiring requirements from each posting
 
 # New grad nursing jobs: License required
 
-**51 openings at 5 employers. Updated Dec 31, 2026.**
+**51 openings at 5 employers. Updated Jan 1, 2027.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=required&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 

@@ -5,11 +5,11 @@ description: "179 new grad nurse jobs and nurse residencies for a new Med-Surg n
 
 # New Grad Med-Surg Nurse Jobs and Residencies (2027)
 
-**179 listings at 66 employers in 32 states, newest first. Updated Dec 31, 2026.**
+**179 listings at 66 employers in 32 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Med-Surg nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/med-surg?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 66 employers side by side, with their pay, start dates and states.
+**[New grad Med-Surg nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/med-surg?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 60 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -91,7 +91,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Denver Health | [New Graduate Registered Nurse (RN) - Med/Surg/8A](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-med-surg-8a?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204 | $36 to $57.77/hr |  | Dec 4 |
 | Beth Israel Lahey Health | [Nurse Resident Medical Surgical Hematology/Oncology 36hrs Nights](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-medical-surgical-hematology-oncology-36hrs-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Dec 4 |
 | Orlando Health (Check availability) | [Nurse Resident, Acute Care - Nights - Neuro Med Surg - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-nights-neuro-med-surg-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Dec 3 |
-| Mercy | [Registered Nurse or Graduate Nurse Med Surg 7B](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-med-surg-7b?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Dec 3 |
+| Mercy | [Registered Nurse or Graduate Nurse Med Surg 7B](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-med-surg-7b?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield | $5,000 new grad incentive (Night shift only) |  | Dec 3 |
 | Cleveland Clinic | [New Grad RN Resident - Rapid Observation Med Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-rapid-observation-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 2 |
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg and Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-and-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 2 |
 | Advocate Health | [New Graduate Registered Nurse (RN) - Med/Surg](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Oconomowoc, WI | $38.20 to $57.30/hr |  | Dec 2 |
@@ -107,7 +107,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Orlando Health (Check availability) | [Nurse Resident- South Lake Hospital- MedSurg- Days](https://nursingjobs.now/jobs/orlando-health/nurse-resident-south-lake-hospital-medsurg-days?utm_source=github&utm_medium=new-grad-nurse-list) | CLERMONT, FL |  |  | Nov 24 |
 | Mercy | [Mercy Joplin New Graduate Nurse - MedSurg Opportunities!](https://nursingjobs.now/jobs/mercy/mercy-joplin-new-graduate-nurse-medsurg-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Joplin |  |  | Nov 24 |
 | Avera Health | [Registered Nurse (RN) / Med Surg / December 2026 and May 2027 New Grad](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-med-surg-december-2026-and-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Parkston, SD | $33 to $49.50/hr |  | Nov 24 |
-| Mercy | [GN/RN - Med/Surg - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/gn-rn-med-surg-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson |  |  | Nov 23 |
+| Mercy | [GN/RN - Med/Surg - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/gn-rn-med-surg-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Jefferson | $10,000 new grad incentive (Premium night shift) |  | Nov 23 |
 | INTEGRIS Health | [Nurse Resident - Winter Grad -Southwest Med Surg - Nights](https://nursingjobs.now/jobs/integris-health/nurse-resident-winter-grad-southwest-med-surg-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  |  | Nov 23 |
 | Glens Falls Hospital | [Registered Nurse (RN) - Med-Surg Nurse Residency (September 2027)](https://nursingjobs.now/jobs/glens-falls-hospital/registered-nurse-rn-med-surg-nurse-residency-september-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Glens Falls, NY | $38 to $43/hr |  | Nov 23 |
 | Glens Falls Hospital | [Registered Nurse (RN) - Med-Surg Nurse Residency (June 2027)](https://nursingjobs.now/jobs/glens-falls-hospital/registered-nurse-rn-med-surg-nurse-residency-june-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Glens Falls, NY | $38 to $43/hr |  | Nov 23 |
@@ -124,7 +124,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Intermountain Health | [New Graduate RN Med Surg](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Joseph Hospital | $37.45 to $57.29/hr |  | Nov 17 |
 | Intermountain Health | [New Graduate Nurse Residency Spring Cohort Med Surg ICU Hybrid](https://nursingjobs.now/jobs/intermountain-health/new-graduate-nurse-residency-spring-cohort-med-surg-icu-hybrid?utm_source=github&utm_medium=new-grad-nurse-list) | Holy Rosary Hospital | $34.62 to $52.51/hr |  | Nov 16 |
 | Denver Health | [New Graduate Registered Nurse (RN) - Med/Surg 7A](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-med-surg-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204 | $36 to $57.77/hr |  | Nov 13 |
-| Mercy | [New Grad RN – Med Surg / Nights](https://nursingjobs.now/jobs/mercy/new-grad-rn-med-surg-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Ada |  |  | Nov 12 |
+| Mercy | [New Grad RN – Med Surg / Nights](https://nursingjobs.now/jobs/mercy/new-grad-rn-med-surg-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Ada | $5,000 new grad incentive (Full-time nights) |  | Nov 12 |
 | Saratoga Hospital | [Registered Nurse/Graduate Nurse (RN/GN) - Medical/Surgical - D2](https://nursingjobs.now/jobs/saratoga-hospital/registered-nurse-graduate-nurse-rn-gn-medical-surgical-d2?utm_source=github&utm_medium=new-grad-nurse-list) | Saratoga Springs, NY | $38 to $60/hr |  | Nov 11 |
 | Centra Health | [2026 DECEMBER RN NEW GRAD ONLY-BMH Med Surg-PT/7a-7p](https://nursingjobs.now/jobs/centra-health/2026-december-rn-new-grad-only-bmh-med-surg-pt-7a-7p?utm_source=github&utm_medium=new-grad-nurse-list) | Bedford, VA | $31.05 to $48.13/hr |  | Nov 11 |
 | Allegheny Health Network | [RN - General Medical Surgical (New Grad) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-general-medical-surgical-new-grad-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |

@@ -5,11 +5,11 @@ description: "22 new grad nurse jobs and nurse residencies for a new OR and Peri
 
 # New Grad OR and Perioperative Nurse Jobs and Residencies (2027)
 
-**22 listings at 14 employers in 13 states, newest first. Updated Dec 31, 2026.**
+**22 listings at 14 employers in 13 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad OR and Perioperative nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/operating-room?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 14 employers side by side, with their pay, start dates and states.
+**[New grad OR and Perioperative nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/operating-room?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 12 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -32,7 +32,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Intermountain Health | [Perioperative Services Registered Nurse NEW GRAD](https://nursingjobs.now/jobs/intermountain-health/perioperative-services-registered-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Joseph Hospital | $37.45 to $57.29/hr |  | Dec 8 |
 | Mercy | [Mercy St Louis RN Residency - Operating Room](https://nursingjobs.now/jobs/mercy/mercy-st-louis-rn-residency-operating-room?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital St Louis |  |  | Dec 7 |
 | UAB Medicine | [RN-OR Registered Nurse - Operating Room - Multiple Shifts (New Grad)](https://nursingjobs.now/jobs/uab-medicine/rn-or-registered-nurse-operating-room-multiple-shifts-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Birmingham, AL | $33.75 to $51.75/hr |  | Dec 3 |
-| Mercy | [RN or Graduate Nurse Resident - OR (FT, Days)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-or-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Dec 2 |
+| Mercy | [RN or Graduate Nurse Resident - OR (FT, Days)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-or-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast | Up to $7,500 new grad incentive (New RNs) |  | Dec 2 |
 | Beth Israel Lahey Health | [Perioperative Registered Nurse Residency Program](https://nursingjobs.now/jobs/beth-israel-lahey-health/perioperative-registered-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37 to $95.37/hr |  | Dec 2 |
 | St. Luke's University Health Network | [Graduate Nurse and Registered Nurse Operating Room Internship (Opportunities at Multiple Campuses)](https://nursingjobs.now/jobs/st-lukes-university-health-network/graduate-nurse-and-registered-nurse-operating-room-internship-opportunities-at-multiple?utm_source=github&utm_medium=new-grad-nurse-list) | Orwigsburg, PA - 100 Paramount Blvd; Coaldale, PA - 360 W Ruddle St; Lehighton, PA - 500 St. Luke's Drive; Quakertown, PA - 3000 John Fries Highway; Stroudsburg, PA - 100 St. Lukes Lane; Easton, PA - 1872 St Lukes Blvd; Allentown, PA - 1736 Hamilton St; Easton, PA - 250 S 21st St; Bethlehem, PA - 801 Ostrum St; Allentown, PA - 421 Chew St |  |  | Dec 1 |
 | St. Luke's University Health Network | [Graduate Nurse and Registered Nurse Operating Room Internship (Opportunities at All Campuses)](https://nursingjobs.now/jobs/st-lukes-university-health-network/graduate-nurse-and-registered-nurse-operating-room-internship-opportunities-at-all?utm_source=github&utm_medium=new-grad-nurse-list) | Easton, PA - 1872 St Lukes Blvd; Coaldale, PA - 360 W Ruddle St; Lehighton, PA - 500 St. Luke's Drive; Quakertown, PA - 3000 John Fries Highway; Stroudsburg, PA - 100 St. Lukes Lane; Allentown, PA - 1736 Hamilton St; Easton, PA - 250 S 21st St; Orwigsburg, PA - 100 Paramount Blvd; Bethlehem, PA - 801 Ostrum St; Allentown, PA - 421 Chew St |  |  | Dec 1 |

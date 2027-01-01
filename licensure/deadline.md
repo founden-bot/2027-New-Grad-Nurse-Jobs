@@ -5,7 +5,7 @@ description: "40 nursing openings with the hiring requirements from each posting
 
 # New grad nursing jobs: License deadline
 
-**40 openings at 16 employers. Updated Dec 31, 2026.**
+**40 openings at 16 employers. Updated Jan 1, 2027.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=deadline&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 

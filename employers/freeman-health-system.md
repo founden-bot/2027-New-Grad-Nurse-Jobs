@@ -5,9 +5,11 @@ description: "6 new grad nurse jobs and nurse residencies at Freeman Health Syst
 
 # Freeman Health System: new grad nurse jobs and nurse residencies (2027)
 
-**6 listings, newest first. Updated Dec 31, 2026.**
+**6 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [Freeman Health System on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/freeman-health-system?utm_source=github&utm_medium=new-grad-nurse-list).
+
+**Compare graduate RN openings across employers by posted location** in [Missouri](https://nursingjobs.now/new-grad-nurse-jobs/missouri?firstState=MO&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

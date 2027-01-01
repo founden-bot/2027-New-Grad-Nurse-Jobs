@@ -5,7 +5,7 @@ description: "50 new grad nurse jobs and nurse residencies whose title names Sum
 
 # New grad nurse jobs and residencies starting Summer 2027
 
-**50 listings at 12 employers, newest first. Updated Dec 31, 2026.**
+**50 listings at 12 employers, newest first. Updated Jan 1, 2027.**
 
 **[Summer 2027 nurse residency programs, hospital by hospital](https://nursingjobs.now/nurse-residency-programs/cohort/summer-2027?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now, with units, pay and states.
 

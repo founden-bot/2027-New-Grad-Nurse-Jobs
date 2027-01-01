@@ -5,7 +5,7 @@ description: "7 new grad nurse jobs and nurse residencies at University of Maryl
 
 # University of Maryland Medical System: new grad nurse jobs and nurse residencies (2027)
 
-**7 listings, newest first. Updated Dec 31, 2026.**
+**7 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [University of Maryland Medical System on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/university-of-maryland-medical-system?utm_source=github&utm_medium=new-grad-nurse-list).
 

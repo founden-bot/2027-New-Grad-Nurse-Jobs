@@ -5,13 +5,11 @@ description: "1 new grad nurse jobs and nurse residencies in District of Columbi
 
 # New grad nurse jobs and residencies in District of Columbia (2027)
 
-**1 listings at 1 employer, newest first. Updated Dec 31, 2026.**
+**1 listings at 1 employer, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites.
 
-[Get RN jobs in District of Columbia by email (all experience levels)](https://nursingjobs.now/job-alerts?state=DC&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
-
-**City by city, with the hospitals, units and pay side by side:** [Washington, DC](https://nursingjobs.now/nurse-residency-programs/in/washington-dc?utm_source=github&utm_medium=new-grad-nurse-list).
+[Get new graduate nurse jobs in District of Columbia by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=DC&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 ## When to apply in District of Columbia
 
