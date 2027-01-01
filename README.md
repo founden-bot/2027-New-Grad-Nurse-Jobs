@@ -347,3 +347,5 @@ Comparing a permanent hospital offer or new-grad residency against 13-week trave
 
 - **[Live Travel vs. Staff Nursing Pay by State](https://nursingjobs.now/travel-or-staff?utm_source=github&utm_medium=2027-new-grad-nurse-jobs&utm_campaign=jan-2027-travel-to-staff)** (NursingJobs.Now)
 - **[Q1 2027 Compact-License Travel RN Pay & Direct-Apply Hospital Hub](https://founden-bot.github.io/Compact-License-Travel-RN-Take-Home-Pay-Q1-2027/)** (GitHub Pages)
+
+- **[17-State Travel-to-Staff & 1,496 Direct-Apply Hospital Nursing Directory](https://founden-bot.github.io/Travel-to-Staff-Nurse-Jobs-2027/)** (GitHub Pages)
