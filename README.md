@@ -4,7 +4,7 @@ Jobs for new nurses at US hospitals include nurse residencies, new grad RN jobs 
 
 **1,412 listings at 268 hospitals and care companies in 48 states. Updated Dec 31, 2026.**
 
-[NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs?utm_source=github&utm_medium=new-grad-nurse-list) reads the hospitals' own job sites every night and this list follows once a day. A job is added when the hospital posts it and taken off when the hospital takes it down. Pay is shown only where the posting states it (484 of them do).
+[NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs?utm_source=github&utm_medium=new-grad-nurse-list) reads the hospitals' own job sites every night and this list updates twice a day. A job is added when the hospital posts it and taken off when the hospital takes it down. Pay is shown only where the posting states it (484 of them do).
 
 > "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -14,21 +14,14 @@ Read the job page before you apply: by when you must hold your license, whether 
 
 Checked Dec 31, 2026. These are application deadlines. Some hospitals open applications for only a few days.
 
-- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Chattanooga, TN. Open now, apply by Dec 31, 2026.
 - **[Main Line Health](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-nurse-graduates-all-main-line-health-hospitals-bryn-mawr-pa?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Bryn Mawr, PA. Apply by Dec 31, 2026.
-- **[VA Altoona](https://nursingjobs.now/nurse-residency-deadlines?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list#va-altoona-2026-12-31)**, Altoona, PA. Apply by Dec 31, 2026.
-- **[MedStar Georgetown University Hospital](https://nursingjobs.now/nurse-residency-programs/medstar-health?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Washington, DC. Apply by Jan 1, 2027.
-- **[MedStar Washington Hospital Center](https://nursingjobs.now/nurse-residency-programs/medstar-health?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Washington, DC. Apply by Jan 1, 2027.
 - **[ChristianaCare](https://nursingjobs.now/nurse-residency-programs/christianacare?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Newark, DE. Apply by Jan 5, 2027.
 - **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-programs/kaiser-permanente?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Northern California. Apply Jan 3, 2027 to Jan 5, 2027 at 8:59 pm PT.
-- **[Eisenhower Health](https://nursingjobs.now/nurse-residency-programs/eisenhower-health?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Rancho Mirage, CA. Open now, apply by Jan 8, 2027.
 - **[Trinity Health](https://nursingjobs.now/jobs/trinity-health/new-graduate-nurse-nurse-opportunity?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Athens, GA. Apply by Jan 8, 2027.
 - **[Keck Medicine of USC](https://nursingjobs.now/nurse-residency-programs/keck-medicine-of-usc?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Los Angeles, CA. Apply Jan 4, 2027 to Jan 10, 2027.
 - **[Nicklaus Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list#nicklaus-childrens-hospital-2027-01-03)**, Miami, FL. Apply Jan 3, 2027 to Jan 10, 2027.
 - **[Pomona Valley Hospital Medical Center](https://nursingjobs.now/nurse-residency-programs/pomona-valley-hospital-medical-center?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Pomona, CA. Apply Jan 4, 2027 to Jan 10, 2027.
 - **[MUSC Health](https://nursingjobs.now/nurse-residency-programs/musc-health?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Charleston, SC. Apply by Jan 13, 2027.
-- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Nebraska and Iowa. Apply by Jan 14, 2027.
-- **[Emory Healthcare](https://nursingjobs.now/nurse-residency-programs/emory-healthcare?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Atlanta, GA. Apply by Jan 15, 2027.
 - **[UMass Memorial Health](https://nursingjobs.now/jobs/umass-memorial-health/umass-memorial-medical-center-rn-new-graduate-residency-program-march-2027?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Worcester, MA and 1 more. Apply by Jan 15, 2027.
 
 [All application windows](application-dates.md) · [Add dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?utm_source=github&utm_medium=new-grad-nurse-list)
@@ -89,17 +82,17 @@ The nearest 12 of 145. [Every date, with what each program asks](application-dat
 
 | Hospital | Apply | Starts |
 |---|---|---|
-| [CommonSpirit Health](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_source=github&utm_medium=new-grad-nurse-list), Chattanooga, TN | Open now, apply by Dec 31, 2026 | February 15, 2027 |
+| [CommonSpirit Health](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_source=github&utm_medium=new-grad-nurse-list), Chattanooga, TN | Scheduled for Oct 5, 2026 to Dec 31, 2026. Check application availability | February 15, 2027 |
 | [Main Line Health](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-nurse-graduates-all-main-line-health-hospitals-bryn-mawr-pa?utm_source=github&utm_medium=new-grad-nurse-list), Bryn Mawr, PA | Apply by Dec 31, 2026 |  |
-| [VA Altoona](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=new-grad-nurse-list#va-altoona-2026-12-31), Altoona, PA | Apply by Dec 31, 2026 | March 1, 2027 |
-| [MedStar Georgetown University Hospital](https://nursingjobs.now/nurse-residency-programs/medstar-health?utm_source=github&utm_medium=new-grad-nurse-list), Washington, DC | Apply by Jan 1, 2027 | February 2027 |
-| [MedStar Washington Hospital Center](https://nursingjobs.now/nurse-residency-programs/medstar-health?utm_source=github&utm_medium=new-grad-nurse-list), Washington, DC | Apply by Jan 1, 2027 | February 2027 |
+| [VA Altoona](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=new-grad-nurse-list#va-altoona-2026-12-31), Altoona, PA | Published deadline Dec 31, 2026. Check application availability | March 1, 2027 |
+| [MedStar Georgetown University Hospital](https://nursingjobs.now/nurse-residency-programs/medstar-health?utm_source=github&utm_medium=new-grad-nurse-list), Washington, DC | Published deadline Jan 1, 2027. Check application availability | February 2027 |
+| [MedStar Washington Hospital Center](https://nursingjobs.now/nurse-residency-programs/medstar-health?utm_source=github&utm_medium=new-grad-nurse-list), Washington, DC | Published deadline Jan 1, 2027. Check application availability | February 2027 |
 | [ChristianaCare](https://nursingjobs.now/nurse-residency-programs/christianacare?utm_source=github&utm_medium=new-grad-nurse-list), Newark, DE | Apply by Jan 5, 2027 | February 1 to August 30, 2027 |
-| [Eisenhower Health](https://nursingjobs.now/nurse-residency-programs/eisenhower-health?utm_source=github&utm_medium=new-grad-nurse-list), Rancho Mirage, CA | Open now, apply by Jan 8, 2027 | February 22, 2027 |
+| [Eisenhower Health](https://nursingjobs.now/nurse-residency-programs/eisenhower-health?utm_source=github&utm_medium=new-grad-nurse-list), Rancho Mirage, CA | Scheduled for Dec 28, 2026 to Jan 8, 2027. Check application availability | February 22, 2027 |
 | [Trinity Health](https://nursingjobs.now/jobs/trinity-health/new-graduate-nurse-nurse-opportunity?utm_source=github&utm_medium=new-grad-nurse-list), Athens, GA | Apply by Jan 8, 2027 |  |
 | [MUSC Health](https://nursingjobs.now/nurse-residency-programs/musc-health?utm_source=github&utm_medium=new-grad-nurse-list), Charleston, SC | Apply by Jan 13, 2027 | Spring 2027 |
-| [CommonSpirit Health](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_source=github&utm_medium=new-grad-nurse-list), Nebraska and Iowa | Apply by Jan 14, 2027 | February 2027 |
-| [Emory Healthcare](https://nursingjobs.now/nurse-residency-programs/emory-healthcare?utm_source=github&utm_medium=new-grad-nurse-list), Atlanta, GA | Apply by Jan 15, 2027 | Summer 2027 |
+| [CommonSpirit Health](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_source=github&utm_medium=new-grad-nurse-list), Nebraska and Iowa | Published deadline Jan 14, 2027. Check application availability | February 2027 |
+| [Emory Healthcare](https://nursingjobs.now/nurse-residency-programs/emory-healthcare?utm_source=github&utm_medium=new-grad-nurse-list), Atlanta, GA | Published deadline Jan 15, 2027. Check application availability | Summer 2027 |
 | [UMass Memorial Health](https://nursingjobs.now/jobs/umass-memorial-health/umass-memorial-medical-center-rn-new-graduate-residency-program-march-2027?utm_source=github&utm_medium=new-grad-nurse-list), Worcester, MA and 1 more | Apply by Jan 15, 2027 | March 2027 |
 
 ## Guides
@@ -112,7 +105,7 @@ The nearest 12 of 145. [Every date, with what each program asks](application-dat
 - [What the NCLEX and a license cost in each state](https://nursingjobs.now/nclex-cost?utm_source=github&utm_medium=new-grad-nurse-list)
 - [Nursing note examples by situation, with blank versions](https://nursingjobs.now/nursing-note-examples?utm_source=github&utm_medium=new-grad-nurse-list)
 
-## The newest 234 jobs
+## The newest 239 jobs
 
 At most 5 of one employer. The state pages above hold all 1,412.
 
@@ -352,6 +345,11 @@ At most 5 of one employer. The state pages above hold all 1,412.
 | Inova | [Registered Nurse Fellow (RN) Emergency Level 1 Trauma](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-emergency-level-1-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Falls Church, VA | $39 to $64.25/hr |  | Dec 15 |
 | Inova | [Registered Nurse (RN) New Graduate (February 2027 - May 2027 Graduate)](https://nursingjobs.now/jobs/inova/registered-nurse-rn-new-graduate-february-2027-may-2027-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | VA | $37 to $44.25/hr |  | Dec 15 |
 | EyeCare Partners | [Registered Nurse, Pre-Op - Post-Op - Operating Room (PRN) - PRN Schedule - Open to New Grads! - Hannibal, MO](https://nursingjobs.now/jobs/eyecare-partners/registered-nurse-pre-op-post-op-operating-room-prn-prn-schedule-open-to-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Hannibal, MO |  |  | Dec 15 |
+| CommonSpirit Health (Check availability) | [New Grad RN](https://nursingjobs.now/jobs/commonspirit-health/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Lexington, KY | $30 to $43.50/hr |  | Dec 15 |
+| Baptist Health (Kentucky) | [Progressive Care New Grad Registered Nurse Sign On Bonus Available](https://nursingjobs.now/jobs/baptist-health-kentucky/progressive-care-new-grad-registered-nurse-sign-on-bonus-available?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, KY |  |  | Dec 15 |
+| Avera Health | [Registered Nurse (RN) / May 2027 New Grad](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Mitchell, SD and 1 more place | $33 to $49.50/hr |  | Dec 15 |
+| Advocate Health | [New Grad Registered Nurse- Abdominal Transplant](https://nursingjobs.now/jobs/advocate-health/new-grad-registered-nurse-abdominal-transplant?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukee, WI | $38.20 to $57.30/hr |  | Dec 15 |
+| WVU Medicine | [UHC-Graduate Nurse-6 North](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-6-north?utm_source=github&utm_medium=new-grad-nurse-list) | United Hospital Center (UHC) |  |  | Dec 14 |
 
 ## Missing a hospital, or is a job closed?
 

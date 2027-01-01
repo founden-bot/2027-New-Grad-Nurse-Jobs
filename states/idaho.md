@@ -15,7 +15,7 @@ Read from the hospitals' own job sites. [Idaho on NursingJobs.Now](https://nursi
 
 [Idaho deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=ID&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Idaho dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=ID&utm_source=github&utm_medium=new-grad-nurse-list)
 
-- **[VA Boise](https://nursingjobs.now/nurse-residency-deadlines?state=ID&utm_source=github&utm_medium=new-grad-nurse-list#va-boise-2027-02-26)**, Boise, ID. Apply by Feb 26, 2027. Starts July 25, 2027.
+- **[VA Boise](https://nursingjobs.now/nurse-residency-deadlines?state=ID&utm_source=github&utm_medium=new-grad-nurse-list#va-boise-2027-02-26)**, Boise, ID. Published deadline Feb 26, 2027. Check application availability. Starts July 25, 2027.
 - **[Saint Alphonsus Health System](https://nursingjobs.now/nurse-residency-deadlines?state=ID&utm_source=github&utm_medium=new-grad-nurse-list#saint-alphonsus-2027-07-01)**, Boise, ID. Applications open Jul 1, 2027, no deadline given.
 
 ## Jobs

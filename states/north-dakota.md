@@ -17,9 +17,9 @@ Read from the hospitals' own job sites. [North Dakota on NursingJobs.Now](https:
 
 [North Dakota deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=ND&utm_source=github&utm_medium=new-grad-nurse-list) · [Save North Dakota dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=ND&utm_source=github&utm_medium=new-grad-nurse-list)
 
-- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=ND&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-dakota-2027-01-21)**, Bismarck, ND. Apply by Jan 21, 2027. Starts February 2027.
-- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=ND&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-dakota-2027-05-27)**, Bismarck, ND. Apply by May 27, 2027. Starts June 2027.
-- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=ND&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-dakota-2027-09-03)**, Bismarck, ND. Apply by Sep 3, 2027. Starts October 2027.
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=ND&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-dakota-2027-01-21)**, Bismarck, ND. Published deadline Jan 21, 2027. Check application availability. Starts February 2027.
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=ND&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-dakota-2027-05-27)**, Bismarck, ND. Published deadline May 27, 2027. Check application availability. Starts June 2027.
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=ND&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-dakota-2027-09-03)**, Bismarck, ND. Published deadline Sep 3, 2027. Check application availability. Starts October 2027.
 
 ## Jobs
 

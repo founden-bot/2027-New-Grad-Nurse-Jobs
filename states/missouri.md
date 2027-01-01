@@ -19,7 +19,7 @@ Read from the hospitals' own job sites. [Missouri on NursingJobs.Now](https://nu
 
 [Missouri deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=MO&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Missouri dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=MO&utm_source=github&utm_medium=new-grad-nurse-list)
 
-- **[St. Louis Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=MO&utm_source=github&utm_medium=new-grad-nurse-list#bjc-healthcare-2027-02-01)**, St. Louis, MO. Applications open Feb 1, 2027, no deadline given.
+- **[St. Louis Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=MO&utm_source=github&utm_medium=new-grad-nurse-list#bjc-healthcare-2027-02-01)**, St. Louis, MO. Scheduled for Feb 1, 2027. Check application availability.
 
 ## Jobs
 

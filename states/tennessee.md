@@ -19,7 +19,7 @@ Read from the hospitals' own job sites. [Tennessee on NursingJobs.Now](https://n
 
 [Tennessee deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=TN&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Tennessee dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=TN&utm_source=github&utm_medium=new-grad-nurse-list)
 
-- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=TN&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-tennessee-2026-10-05)**, Chattanooga, TN. Open now, apply by Dec 31, 2026. Starts February 15, 2027.
+- **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-deadlines?state=TN&utm_source=github&utm_medium=new-grad-nurse-list#commonspirit-health-tennessee-2026-10-05)**, Chattanooga, TN. Scheduled for Oct 5, 2026 to Dec 31, 2026. Check application availability. Starts February 15, 2027.
 - **[VA Tennessee Valley](https://nursingjobs.now/nurse-residency-deadlines?state=TN&utm_source=github&utm_medium=new-grad-nurse-list#va-tennessee-valley-2027-01-01)**, Nashville and Murfreesboro, TN. Apply Jan 1, 2027 to Jan 31, 2027. Starts mid-August 2027.
 - **[St. Jude Children's Research Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=TN&utm_source=github&utm_medium=new-grad-nurse-list#st-jude-childrens-research-hospital-2027-01-01)**, Memphis, TN. Apply Jan 1, 2027 to Feb 1, 2027. Starts late June 2027.
 - **[Vanderbilt University Medical Center](https://nursingjobs.now/nurse-residency-deadlines?state=TN&utm_source=github&utm_medium=new-grad-nurse-list#vanderbilt-university-medical-center-2027-01-13)**, Nashville, TN. Apply Jan 13, 2027 to Feb 15, 2027. Starts July 19 or July 26, 2027.

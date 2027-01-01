@@ -15,7 +15,7 @@ Read from the hospitals' own job sites. [Montana on NursingJobs.Now](https://nur
 
 [Montana deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=MT&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Montana dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=MT&utm_source=github&utm_medium=new-grad-nurse-list)
 
-- **[VA Montana](https://nursingjobs.now/nurse-residency-deadlines?state=MT&utm_source=github&utm_medium=new-grad-nurse-list#va-montana-2027-05-21)**, Montana. Apply by May 21, 2027. Starts October 11, 2027.
+- **[VA Montana](https://nursingjobs.now/nurse-residency-deadlines?state=MT&utm_source=github&utm_medium=new-grad-nurse-list#va-montana-2027-05-21)**, Montana. Published deadline May 21, 2027. Check application availability. Starts October 11, 2027.
 - **[Bozeman Health](https://nursingjobs.now/nurse-residency-deadlines?state=MT&utm_source=github&utm_medium=new-grad-nurse-list#bozeman-health-2027-02-08)**, Bozeman, MT. Apply Feb 8, 2027 to Feb 19, 2027. Starts June to August 2027.
 
 ## Jobs

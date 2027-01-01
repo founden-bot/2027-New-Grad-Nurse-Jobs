@@ -20,7 +20,7 @@ Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https:
 [Pennsylvania deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=PA&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Pennsylvania dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=PA&utm_source=github&utm_medium=new-grad-nurse-list)
 
 - **[Main Line Health](https://nursingjobs.now/nurse-residency-deadlines?state=PA&utm_source=github&utm_medium=new-grad-nurse-list#main-line-health-by-2026-12-31)**, Bryn Mawr, PA. Apply by Dec 31, 2026.
-- **[VA Altoona](https://nursingjobs.now/nurse-residency-deadlines?state=PA&utm_source=github&utm_medium=new-grad-nurse-list#va-altoona-2026-12-31)**, Altoona, PA. Apply by Dec 31, 2026. Starts March 1, 2027.
+- **[VA Altoona](https://nursingjobs.now/nurse-residency-deadlines?state=PA&utm_source=github&utm_medium=new-grad-nurse-list#va-altoona-2026-12-31)**, Altoona, PA. Published deadline Dec 31, 2026. Check application availability. Starts March 1, 2027.
 - **[Main Line Health](https://nursingjobs.now/nurse-residency-deadlines?state=PA&utm_source=github&utm_medium=new-grad-nurse-list#main-line-health-by-2027-01-21)**, Wynnewood, PA. Apply by Jan 21, 2027.
 
 ## Jobs

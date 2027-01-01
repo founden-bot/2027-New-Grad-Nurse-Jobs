@@ -20,7 +20,7 @@ Read from the hospitals' own job sites. [Massachusetts on NursingJobs.Now](https
 [Massachusetts deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=MA&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Massachusetts dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=MA&utm_source=github&utm_medium=new-grad-nurse-list)
 
 - **[UMass Memorial Health](https://nursingjobs.now/nurse-residency-deadlines?state=MA&utm_source=github&utm_medium=new-grad-nurse-list#umass-memorial-health-by-2027-01-15)**, Worcester, MA and 1 more. Apply by Jan 15, 2027. Starts March 2027.
-- **[VA Boston](https://nursingjobs.now/nurse-residency-deadlines?state=MA&utm_source=github&utm_medium=new-grad-nurse-list#va-boston-2027-04-01)**, Boston, MA. Apply by Apr 1, 2027. Starts September 7, 2027.
+- **[VA Boston](https://nursingjobs.now/nurse-residency-deadlines?state=MA&utm_source=github&utm_medium=new-grad-nurse-list#va-boston-2027-04-01)**, Boston, MA. Published deadline Apr 1, 2027. Check application availability. Starts September 7, 2027.
 
 ## Jobs
 

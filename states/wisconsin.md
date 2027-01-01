@@ -19,7 +19,7 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 
 [Wisconsin deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=WI&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Wisconsin dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=WI&utm_source=github&utm_medium=new-grad-nurse-list)
 
-- **[VA Madison](https://nursingjobs.now/nurse-residency-deadlines?state=WI&utm_source=github&utm_medium=new-grad-nurse-list#va-madison-2027-02-19)**, Madison, WI. Apply by Feb 19, 2027. Starts August 23, 2027.
+- **[VA Madison](https://nursingjobs.now/nurse-residency-deadlines?state=WI&utm_source=github&utm_medium=new-grad-nurse-list#va-madison-2027-02-19)**, Madison, WI. Published deadline Feb 19, 2027. Check application availability. Starts August 23, 2027.
 - **[Aurora Health Care](https://nursingjobs.now/nurse-residency-deadlines?state=WI&utm_source=github&utm_medium=new-grad-nurse-list#advocate-health-wisconsin-2027-03-01)**, Wisconsin. Applications open Mar 1, 2027, no deadline given.
 
 ## Jobs
