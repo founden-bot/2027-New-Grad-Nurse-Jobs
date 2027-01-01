@@ -165,6 +165,21 @@ def main():
         base, _, section = (url if url.startswith("http") else SITE + url).partition("#")
         return f"{base}{'&' if '?' in base else '?'}{me['tag']}{'#' + section if section else ''}"
 
+    def job_alert(code=None):
+        # The alert is for RN openings at any experience level. The calendar
+        # above each job table has its own, separate deadline subscription.
+        rn = kind == "residencies"
+        title = "Get RN jobs" if rn else "Get nursing jobs"
+        params = [f"state={code}"] if code else []
+        if code:
+            title += f" in {states[code]['name']}"
+        title += " by email"
+        if rn:
+            params.append("alert=registered-nurse%2Frole")
+            title += " (all experience levels)"
+        params.append("utm_campaign=job-alerts")
+        return f"[{title}]({link('/job-alerts?' + '&'.join(params))})"
+
     if SOURCE.startswith("http"):
         req = urllib.request.Request(SOURCE, headers={"User-Agent": "nursingjobsnow-public-list/1.0", "Accept": "application/json"})
         with urllib.request.urlopen(req, timeout=90) as r:
@@ -347,7 +362,7 @@ def main():
         page(f"states/{s['slug']}.md", f"{me['group']} in {s['name']} (2027)",
              f"{n} open {me['what']} in {s['name']}, at {names(who, 3)}. Updated every day.",
              [f"**{n} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
-              f"Read from the hospitals' own job sites.{more}", "", *local_licenses, *near, *local_dates(code, s["name"]), note, "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
+              f"Read from the hospitals' own job sites.{more}", "", job_alert(code), "", *local_licenses, *near, *local_dates(code, s["name"]), note, "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
     for key, some in big:
         name = some[0]["employer"]
         n = len(some)
@@ -364,7 +379,7 @@ def main():
         page(f"cities/{slug(city)}-{code.lower()}.md", f"{me['group']} in {city}, {code} (2027)",
              f"{len(some)} open {me['what']} in {city}, {states[code]['name']}, at {names(who, 3)}. Updated every day.",
              [f"**{len(some)} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "", *whole, note, "",
-              f"{back} · [All of {states[code]['name']}](../states/{states[code]['slug']}.md) · [Other cities](../README.md#by-city)", ""] + rows(some))
+              job_alert(code), "", f"{back} · [All of {states[code]['name']}](../states/{states[code]['slug']}.md) · [Other cities](../README.md#by-city)", ""] + rows(some))
     for (key, name), some in specialties:
         who = employers_of(some)
         u = units.get(key)
@@ -478,7 +493,7 @@ def main():
         f"- {other_words}: [{other['title']}](https://github.com/{OWNER}/{other['repo']})",
         *([f"- When hospitals take applications: [{me['dates_title']}](application-dates.md), {len(dates)} windows"] if dates else []),
         f"- Meet the people who hire: [Nurse hiring events and job fairs](https://github.com/{OWNER}/Nurse-Hiring-Events), the days hospitals interview nurses, in person and online",
-        f"- New jobs by email, three times a week: [nursingjobs.now/alerts]({link('/alerts')})",
+        f"- {job_alert()}",
         f"- Practice questions with answers, as PDF, Word, Canvas, Moodle and Anki files: [dosage calculation, NCLEX-RN and CNA](https://github.com/{OWNER}/nursing-practice-questions)",
         f"- Before you sign: [what a contract can make a nurse pay back, state by state](https://github.com/{OWNER}/us-nurse-contract-laws)",
         f"- Trained outside the United States: [recruiters that sponsor you, and nurse jobs that offer a visa](https://github.com/{OWNER}/USA-Nurse-Jobs-Visa-Sponsorship)",
