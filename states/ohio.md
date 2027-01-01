@@ -9,6 +9,8 @@ description: "142 open new grad nurse jobs and nurse residencies in Ohio, at Cle
 
 Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/ohio?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Ohio by email (all experience levels)](https://nursingjobs.now/job-alerts?state=OH&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 [When Ohio employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=OH&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Cleveland, OH](https://nursingjobs.now/nurse-residency-programs/in/cleveland-oh?utm_source=github&utm_medium=new-grad-nurse-list), [Cincinnati, OH](https://nursingjobs.now/nurse-residency-programs/in/cincinnati-oh?utm_source=github&utm_medium=new-grad-nurse-list), [Columbus, OH](https://nursingjobs.now/nurse-residency-programs/in/columbus-oh?utm_source=github&utm_medium=new-grad-nurse-list), [Akron, OH](https://nursingjobs.now/nurse-residency-programs/in/akron-oh?utm_source=github&utm_medium=new-grad-nurse-list), [Canton, OH](https://nursingjobs.now/nurse-residency-programs/in/canton-oh?utm_source=github&utm_medium=new-grad-nurse-list).

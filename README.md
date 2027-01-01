@@ -17,7 +17,6 @@ Checked Dec 31, 2026. These are application deadlines. Some hospitals open appli
 - **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Chattanooga, TN. Open now, apply by Dec 31, 2026.
 - **[Main Line Health](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-nurse-graduates-all-main-line-health-hospitals-bryn-mawr-pa?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Bryn Mawr, PA. Apply by Dec 31, 2026.
 - **[VA Altoona](https://nursingjobs.now/nurse-residency-deadlines?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list#va-altoona-2026-12-31)**, Altoona, PA. Apply by Dec 31, 2026.
-- **[VA Southern Nevada](https://nursingjobs.now/nurse-residency-deadlines?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list#va-southern-nevada-2026-12-31)**, Las Vegas, NV. Apply by Dec 31, 2026 at 5 pm PT.
 - **[MedStar Georgetown University Hospital](https://nursingjobs.now/nurse-residency-programs/medstar-health?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Washington, DC. Apply by Jan 1, 2027.
 - **[MedStar Washington Hospital Center](https://nursingjobs.now/nurse-residency-programs/medstar-health?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Washington, DC. Apply by Jan 1, 2027.
 - **[ChristianaCare](https://nursingjobs.now/nurse-residency-programs/christianacare?utm_campaign=residency-deadlines&utm_source=github&utm_medium=new-grad-nurse-list)**, Newark, DE. Apply by Jan 5, 2027.
@@ -52,9 +51,9 @@ Checked Dec 31, 2026. These are application deadlines. Some hospitals open appli
 [Already licensed? Browse RN, LPN, LVN, nurse practitioner and travel jobs](licensed-nurse-jobs.md)
 
 - Still in nursing school? Externships and student nurse jobs have their own list: [Nurse Externships and Student Nurse Jobs, Summer 2027](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
-- When hospitals take applications: [Nurse Residency Application Dates 2027](application-dates.md), 146 windows
+- When hospitals take applications: [Nurse Residency Application Dates 2027](application-dates.md), 145 windows
 - Meet the people who hire: [Nurse hiring events and job fairs](https://github.com/founden-bot/Nurse-Hiring-Events), the days hospitals interview nurses, in person and online
-- New jobs by email, three times a week: [nursingjobs.now/alerts](https://nursingjobs.now/alerts?utm_source=github&utm_medium=new-grad-nurse-list)
+- [Get RN jobs by email (all experience levels)](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 - Practice questions with answers, as PDF, Word, Canvas, Moodle and Anki files: [dosage calculation, NCLEX-RN and CNA](https://github.com/founden-bot/nursing-practice-questions)
 - Before you sign: [what a contract can make a nurse pay back, state by state](https://github.com/founden-bot/us-nurse-contract-laws)
 - Trained outside the United States: [recruiters that sponsor you, and nurse jobs that offer a visa](https://github.com/founden-bot/USA-Nurse-Jobs-Visa-Sponsorship)
@@ -86,14 +85,13 @@ Only the jobs whose title names a start are counted here.
 
 ## Application dates ahead
 
-The nearest 12 of 146. [Every date, with what each program asks](application-dates.md).
+The nearest 12 of 145. [Every date, with what each program asks](application-dates.md).
 
 | Hospital | Apply | Starts |
 |---|---|---|
 | [CommonSpirit Health](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_source=github&utm_medium=new-grad-nurse-list), Chattanooga, TN | Open now, apply by Dec 31, 2026 | February 15, 2027 |
 | [Main Line Health](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-nurse-graduates-all-main-line-health-hospitals-bryn-mawr-pa?utm_source=github&utm_medium=new-grad-nurse-list), Bryn Mawr, PA | Apply by Dec 31, 2026 |  |
 | [VA Altoona](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=new-grad-nurse-list#va-altoona-2026-12-31), Altoona, PA | Apply by Dec 31, 2026 | March 1, 2027 |
-| [VA Southern Nevada](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=new-grad-nurse-list#va-southern-nevada-2026-12-31), Las Vegas, NV | Apply by Dec 31, 2026 at 5 pm PT | late July 2027 |
 | [MedStar Georgetown University Hospital](https://nursingjobs.now/nurse-residency-programs/medstar-health?utm_source=github&utm_medium=new-grad-nurse-list), Washington, DC | Apply by Jan 1, 2027 | February 2027 |
 | [MedStar Washington Hospital Center](https://nursingjobs.now/nurse-residency-programs/medstar-health?utm_source=github&utm_medium=new-grad-nurse-list), Washington, DC | Apply by Jan 1, 2027 | February 2027 |
 | [ChristianaCare](https://nursingjobs.now/nurse-residency-programs/christianacare?utm_source=github&utm_medium=new-grad-nurse-list), Newark, DE | Apply by Jan 5, 2027 | February 1 to August 30, 2027 |
@@ -102,6 +100,7 @@ The nearest 12 of 146. [Every date, with what each program asks](application-dat
 | [MUSC Health](https://nursingjobs.now/nurse-residency-programs/musc-health?utm_source=github&utm_medium=new-grad-nurse-list), Charleston, SC | Apply by Jan 13, 2027 | Spring 2027 |
 | [CommonSpirit Health](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_source=github&utm_medium=new-grad-nurse-list), Nebraska and Iowa | Apply by Jan 14, 2027 | February 2027 |
 | [Emory Healthcare](https://nursingjobs.now/nurse-residency-programs/emory-healthcare?utm_source=github&utm_medium=new-grad-nurse-list), Atlanta, GA | Apply by Jan 15, 2027 | Summer 2027 |
+| [UMass Memorial Health](https://nursingjobs.now/jobs/umass-memorial-health/umass-memorial-medical-center-rn-new-graduate-residency-program-march-2027?utm_source=github&utm_medium=new-grad-nurse-list), Worcester, MA and 1 more | Apply by Jan 15, 2027 | March 2027 |
 
 ## Guides
 

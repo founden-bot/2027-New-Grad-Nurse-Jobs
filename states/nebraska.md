@@ -9,6 +9,8 @@ description: "9 open new grad nurse jobs and nurse residencies in Nebraska, at G
 
 Read from the hospitals' own job sites. [Nebraska on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/nebraska?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Nebraska by email (all experience levels)](https://nursingjobs.now/job-alerts?state=NE&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 [When Nebraska employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=NE&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 ## When to apply in Nebraska

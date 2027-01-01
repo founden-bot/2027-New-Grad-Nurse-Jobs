@@ -9,6 +9,8 @@ description: "50 open new grad nurse jobs and nurse residencies in Georgia, at P
 
 Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/georgia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Georgia by email (all experience levels)](https://nursingjobs.now/job-alerts?state=GA&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 [When Georgia employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=GA&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Atlanta, GA](https://nursingjobs.now/nurse-residency-programs/in/atlanta-ga?utm_source=github&utm_medium=new-grad-nurse-list), [Gainesville, GA](https://nursingjobs.now/nurse-residency-programs/in/gainesville-ga?utm_source=github&utm_medium=new-grad-nurse-list), [Macon, GA](https://nursingjobs.now/nurse-residency-programs/in/macon-ga?utm_source=github&utm_medium=new-grad-nurse-list).

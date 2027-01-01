@@ -1,11 +1,11 @@
 ---
 title: "Nurse Residency Application Dates 2027"
-description: "When Kaiser Permanente, AdventHealth, CommonSpirit Health and others take applications: 146 windows with first day, last day and start date."
+description: "When Kaiser Permanente, AdventHealth, CommonSpirit Health and others take applications: 145 windows with first day, last day and start date."
 ---
 
 # Nurse Residency Application Dates 2027
 
-**146 application windows at 70 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 31, 2026.**
+**145 application windows at 69 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 31, 2026.**
 
 Check the hospital’s page before applying. Some programs close early once they have enough applicants.
 
@@ -24,7 +24,6 @@ Dates that hospitals publish later come into your calendar by themselves if you 
 - **[CommonSpirit Health](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_source=github&utm_medium=new-grad-nurse-list)**, Chattanooga, TN: Open now, apply by Dec 31, 2026. Starts February 15, 2027. At CommonSpirit Memorial. Interviews run through January 8. The July program takes applications from February to early June, with no day given yet.
 - **[Main Line Health](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-nurse-graduates-all-main-line-health-hospitals-bryn-mawr-pa?utm_source=github&utm_medium=new-grad-nurse-list)**, Bryn Mawr, PA: Apply by Dec 31, 2026. Nurse Residency Program / Nurse Graduates - All Main Line Health Hospitals - Bryn Mawr, PA
 - **[VA Altoona](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=new-grad-nurse-list#va-altoona-2026-12-31)**, Altoona, PA: Apply by Dec 31, 2026. Starts March 1, 2027. For new BSN graduates. A year of paid training, all of it protected learning time.
-- **[VA Southern Nevada](https://nursingjobs.now/nurse-residency-deadlines?utm_source=github&utm_medium=new-grad-nurse-list#va-southern-nevada-2026-12-31)**, Las Vegas, NV: Apply by Dec 31, 2026 at 5 pm PT. Starts late July 2027. The whole application must arrive by the deadline. For US citizens with a BSN or entry-level MSN and a GPA of 3.0.
 - **[MedStar Georgetown University Hospital](https://nursingjobs.now/nurse-residency-programs/medstar-health?utm_source=github&utm_medium=new-grad-nurse-list)**, Washington, DC: Apply by Jan 1, 2027. Starts February 2027. Pays $42.00 an hour. For ADN, BSN and MSN graduates; with an ADN you enroll in a BSN program within a year of starting.
 - **[MedStar Washington Hospital Center](https://nursingjobs.now/nurse-residency-programs/medstar-health?utm_source=github&utm_medium=new-grad-nurse-list)**, Washington, DC: Apply by Jan 1, 2027. Starts February 2027. Pays $41.37 an hour. For ADN, BSN and MSN graduates; with an ADN you enroll in a BSN program within a year of starting.
 - **[ChristianaCare](https://nursingjobs.now/nurse-residency-programs/christianacare?utm_source=github&utm_medium=new-grad-nurse-list)**, Newark, DE: Apply by Jan 5, 2027. Starts February 1 to August 30, 2027. Progressive care in Newark or Wilmington. The posting lists a two-year commitment, including 15 months on the hiring unit, and a $10,000 charge for leaving early.

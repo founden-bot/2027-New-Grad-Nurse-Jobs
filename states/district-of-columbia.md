@@ -9,6 +9,8 @@ description: "1 open new grad nurse jobs and nurse residencies in District of Co
 
 Read from the hospitals' own job sites.
 
+[Get RN jobs in District of Columbia by email (all experience levels)](https://nursingjobs.now/job-alerts?state=DC&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 **City by city, with the hospitals, units and pay side by side:** [Washington, DC](https://nursingjobs.now/nurse-residency-programs/in/washington-dc?utm_source=github&utm_medium=new-grad-nurse-list).
 
 ## When to apply in District of Columbia

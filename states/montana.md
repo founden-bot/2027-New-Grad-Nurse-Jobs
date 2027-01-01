@@ -9,6 +9,8 @@ description: "4 open new grad nurse jobs and nurse residencies in Montana, at In
 
 Read from the hospitals' own job sites. [Montana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/montana?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Montana by email (all experience levels)](https://nursingjobs.now/job-alerts?state=MT&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 ## When to apply in Montana
 
 [Montana deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=MT&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Montana dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=MT&utm_source=github&utm_medium=new-grad-nurse-list)

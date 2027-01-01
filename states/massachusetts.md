@@ -9,6 +9,8 @@ description: "40 open new grad nurse jobs and nurse residencies in Massachusetts
 
 Read from the hospitals' own job sites. [Massachusetts on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/massachusetts?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Massachusetts by email (all experience levels)](https://nursingjobs.now/job-alerts?state=MA&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 [When Massachusetts employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=MA&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Boston, MA](https://nursingjobs.now/nurse-residency-programs/in/boston-ma?utm_source=github&utm_medium=new-grad-nurse-list), [Providence, RI](https://nursingjobs.now/nurse-residency-programs/in/providence-ri?utm_source=github&utm_medium=new-grad-nurse-list), [Worcester, MA](https://nursingjobs.now/nurse-residency-programs/in/worcester-ma?utm_source=github&utm_medium=new-grad-nurse-list).

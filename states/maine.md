@@ -9,6 +9,8 @@ description: "7 open new grad nurse jobs and nurse residencies in Maine, at Main
 
 Read from the hospitals' own job sites. [Maine on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/maine?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Maine by email (all experience levels)](https://nursingjobs.now/job-alerts?state=ME&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 [When Maine employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=ME&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.

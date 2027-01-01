@@ -9,6 +9,8 @@ description: "20 open new grad nurse jobs and nurse residencies in Arizona, at H
 
 Read from the hospitals' own job sites. [Arizona on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/arizona?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Arizona by email (all experience levels)](https://nursingjobs.now/job-alerts?state=AZ&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 [When Arizona employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=AZ&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Tucson, AZ](https://nursingjobs.now/nurse-residency-programs/in/tucson-az?utm_source=github&utm_medium=new-grad-nurse-list), [Phoenix, AZ](https://nursingjobs.now/nurse-residency-programs/in/phoenix-az?utm_source=github&utm_medium=new-grad-nurse-list).

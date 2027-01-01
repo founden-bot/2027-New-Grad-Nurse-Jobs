@@ -9,6 +9,8 @@ description: "5 open new grad nurse jobs and nurse residencies in Utah, at Inter
 
 Read from the hospitals' own job sites. [Utah on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/utah?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Utah by email (all experience levels)](https://nursingjobs.now/job-alerts?state=UT&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 ## When to apply in Utah
 
 [Utah deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=UT&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Utah dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=UT&utm_source=github&utm_medium=new-grad-nurse-list)

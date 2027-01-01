@@ -9,6 +9,8 @@ description: "5 open new grad nurse jobs and nurse residencies in Arkansas, at U
 
 Read from the hospitals' own job sites. [Arkansas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/arkansas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Arkansas by email (all experience levels)](https://nursingjobs.now/job-alerts?state=AR&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 **City by city, with the hospitals, units and pay side by side:** [Little Rock, AR](https://nursingjobs.now/nurse-residency-programs/in/little-rock-ar?utm_source=github&utm_medium=new-grad-nurse-list).
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.

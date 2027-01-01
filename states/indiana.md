@@ -9,6 +9,8 @@ description: "18 open new grad nurse jobs and nurse residencies in Indiana, at P
 
 Read from the hospitals' own job sites. [Indiana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/indiana?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Indiana by email (all experience levels)](https://nursingjobs.now/job-alerts?state=IN&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 [When Indiana employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=IN&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Chicago, IL](https://nursingjobs.now/nurse-residency-programs/in/chicago-il?utm_source=github&utm_medium=new-grad-nurse-list), [Louisville, KY](https://nursingjobs.now/nurse-residency-programs/in/louisville-ky?utm_source=github&utm_medium=new-grad-nurse-list), [Indianapolis, IN](https://nursingjobs.now/nurse-residency-programs/in/indianapolis-in?utm_source=github&utm_medium=new-grad-nurse-list).

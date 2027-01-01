@@ -9,6 +9,8 @@ description: "137 open new grad nurse jobs and nurse residencies in Missouri, at
 
 Read from the hospitals' own job sites. [Missouri on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/missouri?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Missouri by email (all experience levels)](https://nursingjobs.now/job-alerts?state=MO&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 [When Missouri employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=MO&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [St. Louis, MO](https://nursingjobs.now/nurse-residency-programs/in/st-louis-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Cape Girardeau, MO](https://nursingjobs.now/nurse-residency-programs/in/cape-girardeau-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Springfield, MO](https://nursingjobs.now/nurse-residency-programs/in/springfield-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Kansas City, MO](https://nursingjobs.now/nurse-residency-programs/in/kansas-city-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Joplin, MO](https://nursingjobs.now/nurse-residency-programs/in/joplin-mo?utm_source=github&utm_medium=new-grad-nurse-list).

@@ -9,6 +9,8 @@ description: "12 open new grad nurse jobs and nurse residencies in Vermont, at A
 
 Read from the hospitals' own job sites. [Vermont on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/vermont?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Vermont by email (all experience levels)](https://nursingjobs.now/job-alerts?state=VT&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 **City by city, with the hospitals, units and pay side by side:** [Burlington, VT](https://nursingjobs.now/nurse-residency-programs/in/burlington-vt?utm_source=github&utm_medium=new-grad-nurse-list).
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.

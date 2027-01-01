@@ -9,6 +9,8 @@ description: "14 open new grad nurse jobs and nurse residencies in South Dakota,
 
 Read from the hospitals' own job sites. [South Dakota on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/south-dakota?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in South Dakota by email (all experience levels)](https://nursingjobs.now/job-alerts?state=SD&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 [When South Dakota employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=SD&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Sioux Falls, SD](https://nursingjobs.now/nurse-residency-programs/in/sioux-falls-sd?utm_source=github&utm_medium=new-grad-nurse-list).

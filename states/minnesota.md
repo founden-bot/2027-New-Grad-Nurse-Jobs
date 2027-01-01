@@ -9,6 +9,8 @@ description: "21 open new grad nurse jobs and nurse residencies in Minnesota, at
 
 Read from the hospitals' own job sites. [Minnesota on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/minnesota?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Minnesota by email (all experience levels)](https://nursingjobs.now/job-alerts?state=MN&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 [When Minnesota employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=MN&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Minneapolis-St. Paul, MN](https://nursingjobs.now/nurse-residency-programs/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=new-grad-nurse-list), [Sioux Falls, SD](https://nursingjobs.now/nurse-residency-programs/in/sioux-falls-sd?utm_source=github&utm_medium=new-grad-nurse-list).

@@ -9,6 +9,8 @@ description: "17 open new grad nurse jobs and nurse residencies in Kentucky, at 
 
 Read from the hospitals' own job sites. [Kentucky on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kentucky?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Kentucky by email (all experience levels)](https://nursingjobs.now/job-alerts?state=KY&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 [When Kentucky employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=KY&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Cincinnati, OH](https://nursingjobs.now/nurse-residency-programs/in/cincinnati-oh?utm_source=github&utm_medium=new-grad-nurse-list), [Louisville, KY](https://nursingjobs.now/nurse-residency-programs/in/louisville-ky?utm_source=github&utm_medium=new-grad-nurse-list), [Paducah, KY](https://nursingjobs.now/nurse-residency-programs/in/paducah-ky?utm_source=github&utm_medium=new-grad-nurse-list).

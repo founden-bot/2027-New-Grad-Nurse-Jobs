@@ -9,6 +9,8 @@ description: "58 open new grad nurse jobs and nurse residencies in Michigan, at 
 
 Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/michigan?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Michigan by email (all experience levels)](https://nursingjobs.now/job-alerts?state=MI&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 [When Michigan employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=MI&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 ## When to apply in Michigan

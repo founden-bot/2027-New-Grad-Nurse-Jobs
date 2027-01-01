@@ -9,6 +9,8 @@ description: "86 open new grad nurse jobs and nurse residencies in Florida, at O
 
 Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/florida?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
+[Get RN jobs in Florida by email (all experience levels)](https://nursingjobs.now/job-alerts?state=FL&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
+
 [When Florida employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=FL&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Orlando, FL](https://nursingjobs.now/nurse-residency-programs/in/orlando-fl?utm_source=github&utm_medium=new-grad-nurse-list), [Tampa-St. Petersburg, FL](https://nursingjobs.now/nurse-residency-programs/in/tampa-st-petersburg-fl?utm_source=github&utm_medium=new-grad-nurse-list), [Deltona, FL](https://nursingjobs.now/nurse-residency-programs/in/deltona-fl?utm_source=github&utm_medium=new-grad-nurse-list), [Miami-Fort Lauderdale, FL](https://nursingjobs.now/nurse-residency-programs/in/miami-fort-lauderdale-fl?utm_source=github&utm_medium=new-grad-nurse-list).
