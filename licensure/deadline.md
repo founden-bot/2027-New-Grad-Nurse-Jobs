@@ -1,11 +1,11 @@
 ---
 title: "New grad nursing jobs: License deadline"
-description: "42 nursing openings with the hiring requirements from each posting, organized by state."
+description: "40 nursing openings with the hiring requirements from each posting, organized by state."
 ---
 
 # New grad nursing jobs: License deadline
 
-**42 openings at 16 employers. Updated Dec 31, 2026.**
+**40 openings at 16 employers. Updated Dec 31, 2026.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=deadline&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 
@@ -94,9 +94,7 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 
 - **[Licensed Practical Nurse (LPN) / Behavioral Health Adolescent Unit / New Grad](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-adolescent-unit-new-grad?utm_source=github&utm_medium=new-grad-nurse-list)** · Avera Health · Sioux Falls, SD. Have an active LPN license in the state of practice at hire.
 - **[Licensed Practical Nurse (LPN) / Behavioral Health Adult C Unit / New Grad](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-adult-c-unit-new-grad?utm_source=github&utm_medium=new-grad-nurse-list)** · Avera Health · Sioux Falls, SD. Have an active LPN license in the state of practice at hire.
-- **[Registered Nurse (RN) - December 2026 New Grad](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-december-2026-new-grad?utm_source=github&utm_medium=new-grad-nurse-list)** · Avera Health · Aberdeen, SD. Have an active RN license in the state of practice at hire.
 - **[Registered Nurse (RN) - New Grad - August 2027](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-new-grad-august-2027?utm_source=github&utm_medium=new-grad-nurse-list)** · Avera Health · Sioux Falls, SD. Have an active RN license in the state of practice at hire.
-- **[Registered Nurse (RN) - New Grad - December 2026](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-new-grad-december-2026?utm_source=github&utm_medium=new-grad-nurse-list)** · Avera Health · Sioux Falls, SD. Have an active RN license in the state of practice at hire.
 - **[Registered Nurse (RN) - New Grad / Dec 2026 or May 2027](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-new-grad-dec-2026-or-may-2027?utm_source=github&utm_medium=new-grad-nurse-list)** · Avera Health · Yankton, SD. Have an active RN license in the state of practice at hire.
 - **[Registered Nurse (RN) or Licensed Practical Nurse (LPN) - New Grad / Nursing Home / May 2027](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-new-grad-nursing-home-may-2027?utm_source=github&utm_medium=new-grad-nurse-list)** · Avera Health · Sioux Falls, SD. Have an active RN license in the state of practice at hire.
 - **[Registered Nurse (RN) / Med Surg / December 2026 and May 2027 New Grad](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-med-surg-december-2026-and-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list)** · Avera Health · Parkston, SD. Have an active RN license in the state of practice at hire.

@@ -40,11 +40,11 @@ Checked Dec 31, 2026. These are application deadlines. Some hospitals open appli
 
 [Compare the requirements by state](https://nursingjobs.now/nurse-residency-programs?utm_source=github&utm_medium=new-grad-nurse-list#before-nclex). Each opening appears under one requirement. Check the note for other conditions.
 
-- [Before graduation](licensure/school.md) (111)
-- [Before the NCLEX](licensure/exam.md) (33)
+- [Before graduation](licensure/school.md) (96)
+- [Before the NCLEX](licensure/exam.md) (29)
 - [License pending](licensure/pending.md) (22)
 - [Permit or temporary license](licensure/permit.md) (39)
-- [License deadline](licensure/deadline.md) (42)
+- [License deadline](licensure/deadline.md) (40)
 - [License required](licensure/required.md) (51)
 
 ## More ways to find a job
@@ -68,7 +68,7 @@ Only the jobs whose title names a unit or a license are counted here.
 
 ## By start date
 
-[Winter 2026](starts/winter-2026.md) (21), [December 2026](starts/december-2026.md) (31), [February 2027](starts/february-2027.md) (7), [March 2027](starts/march-2027.md) (11), [Spring 2027](starts/spring-2027.md) (60), [May 2027](starts/may-2027.md) (11), [June 2027](starts/june-2027.md) (6), [Summer 2027](starts/summer-2027.md) (50)
+[February 2027](starts/february-2027.md) (7), [March 2027](starts/march-2027.md) (11), [Spring 2027](starts/spring-2027.md) (60), [May 2027](starts/may-2027.md) (11), [June 2027](starts/june-2027.md) (6), [Summer 2027](starts/summer-2027.md) (50)
 
 Only the jobs whose title names a start are counted here.
 

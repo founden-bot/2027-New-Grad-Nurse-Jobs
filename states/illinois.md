@@ -9,8 +9,6 @@ description: "24 open new grad nurse jobs and nurse residencies in Illinois, at 
 
 Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/illinois?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
-[When Illinois employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=IL&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
-
 **City by city, with the hospitals, units and pay side by side:** [St. Louis, MO](https://nursingjobs.now/nurse-residency-programs/in/st-louis-mo?utm_source=github&utm_medium=new-grad-nurse-list), [Chicago, IL](https://nursingjobs.now/nurse-residency-programs/in/chicago-il?utm_source=github&utm_medium=new-grad-nurse-list).
 
 ## When to apply in Illinois
