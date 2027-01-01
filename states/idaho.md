@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Idaho (2027)"
-description: "3 open new grad nurse jobs and nurse residencies in Idaho, at Ardent Health, Kootenai Health, Trinity Health. Updated every day."
+description: "3 new grad nurse jobs and nurse residencies in Idaho, at Ardent Health, Kootenai Health, Trinity Health. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Idaho (2027)
 
-**3 open at 3 employers, newest first. Updated Dec 31, 2026.**
+**3 listings at 3 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Idaho on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/idaho?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -20,7 +20,7 @@ Read from the hospitals' own job sites. [Idaho on NursingJobs.Now](https://nursi
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
@@ -28,4 +28,4 @@ Read from the hospitals' own job sites. [Idaho on NursingJobs.Now](https://nursi
 |---|---|---|---|---|---|
 | Trinity Health | [Nurse Residency Program - 2027 Spring/Summer Graduates](https://nursingjobs.now/jobs/trinity-health/nurse-residency-program-2027-spring-summer-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Boise, ID |  |  | Dec 1 |
 | Kootenai Health | [Nurse Resident -February & March 2027 cohorts](https://nursingjobs.now/jobs/kootenai-health/nurse-resident-february-march-2027-cohorts?utm_source=github&utm_medium=new-grad-nurse-list) | Coeur d'Alene, ID |  |  | Oct 23 |
-| Ardent Health | [Registered Nurse / New Graduate RN](https://nursingjobs.now/jobs/ardent-health/registered-nurse-new-graduate-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Pocatello, ID |  |  | Jul 27 |
+| Ardent Health (Check availability) | [Registered Nurse / New Graduate RN](https://nursingjobs.now/jobs/ardent-health/registered-nurse-new-graduate-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Pocatello, ID |  |  | Jul 27 |

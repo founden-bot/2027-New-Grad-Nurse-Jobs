@@ -1,15 +1,15 @@
 ---
 title: "New Grad Clinic RN Jobs and Residencies (2027)"
-description: "8 open new grad nurse jobs and nurse residencies for a new Clinic RN, at Cleveland Clinic, Allegheny Health Network, Fairview Health Services and others. Updated every day."
+description: "8 new grad nurse jobs and nurse residencies for a new Clinic RN, at Cleveland Clinic, Allegheny Health Network, Fairview Health Services and others. Updated every day."
 ---
 
 # New Grad Clinic RN Jobs and Residencies (2027)
 
-**8 open at 7 employers in 6 states, newest first. Updated Dec 31, 2026.**
+**8 listings at 7 employers in 6 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [Clinic RN pay, state by state](https://nursingjobs.now/salaries/ambulatory-care-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -18,7 +18,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Sheridan Memorial Hospital | [Clinic Registered Nurse (RN) – New Graduate](https://nursingjobs.now/jobs/sheridan-memorial-hospital/clinic-registered-nurse-rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Sheridan, WY |  |  | Dec 30 |
-| Fairview Health Services | [RN Outpatient Observation (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-outpatient-observation-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr |  | Dec 14 |
+| Fairview Health Services (Check availability) | [RN Outpatient Observation (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-outpatient-observation-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr |  | Dec 14 |
 | Cleveland Clinic | [New Grad RN Resident - Transplant Specialty Care](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-transplant-specialty-care?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 9 |
 | Cleveland Clinic | [New Grad RN Resident - Advanced Cardiovascular Specialty Care](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-advanced-cardiovascular-specialty-care?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 4 |
 | ThedaCare | [RN Clinical Nurse (Ambulatory) - New Grads Welcome](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Neenah, WI |  |  | Nov 23 |

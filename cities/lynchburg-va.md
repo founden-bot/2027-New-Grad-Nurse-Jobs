@@ -1,13 +1,13 @@
 ---
 title: "New grad nurse jobs and residencies in Lynchburg, VA (2027)"
-description: "12 open new grad nurse jobs and nurse residencies in Lynchburg, Virginia, at Centra Health. Updated every day."
+description: "12 new grad nurse jobs and nurse residencies in Lynchburg, Virginia, at Centra Health. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Lynchburg, VA (2027)
 
-**12 open at 1 employer, newest first. Updated Dec 31, 2026.**
+**12 listings at 1 employer, newest first. Updated Dec 31, 2026.**
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [Get RN jobs in Virginia by email (all experience levels)](https://nursingjobs.now/job-alerts?state=VA&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 

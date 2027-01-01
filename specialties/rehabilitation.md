@@ -1,17 +1,17 @@
 ---
 title: "New Grad Rehab Nurse Jobs and Residencies (2027)"
-description: "14 open new grad nurse jobs and nurse residencies for a new Rehab nurse, at ThedaCare, Allegheny Health Network, Mary Free Bed Rehabilitation Hospital and others. Updated every day."
+description: "14 new grad nurse jobs and nurse residencies for a new Rehab nurse, at ThedaCare, Allegheny Health Network, Mary Free Bed Rehabilitation Hospital and others. Updated every day."
 ---
 
 # New Grad Rehab Nurse Jobs and Residencies (2027)
 
-**14 open at 9 employers in 7 states, newest first. Updated Dec 31, 2026.**
+**14 listings at 9 employers in 7 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad Rehab nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/rehabilitation?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 9 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -30,4 +30,4 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Allegheny Health Network | [RN - Acute Inpatient Rehab (NEW GRADS) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-acute-inpatient-rehab-new-grads-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
 | Hurley Medical Center | [Graduate Nurse-Rehab](https://nursingjobs.now/jobs/hurley-medical-center/graduate-nurse-rehab?utm_source=github&utm_medium=new-grad-nurse-list) | Flint, MI |  |  | Oct 22 |
 | ThedaCare | [Rehab RN - Day Shift & New Grads To Apply](https://nursingjobs.now/jobs/thedacare/rehab-rn-day-shift-new-grads-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Appleton, WI |  |  | Oct 8 |
-| Ardent Health | [New Graduate / RN Rehab Hospital](https://nursingjobs.now/jobs/ardent-health/new-graduate-rn-rehab-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Albuquerque, NM |  |  | Aug 12 |
+| Ardent Health (Check availability) | [New Graduate / RN Rehab Hospital](https://nursingjobs.now/jobs/ardent-health/new-graduate-rn-rehab-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Albuquerque, NM |  |  | Aug 12 |

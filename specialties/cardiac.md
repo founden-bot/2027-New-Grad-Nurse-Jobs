@@ -1,17 +1,17 @@
 ---
 title: "New Grad Cardiac Nurse Jobs and Residencies (2027)"
-description: "56 open new grad nurse jobs and nurse residencies for a new Cardiac nurse, at Cleveland Clinic, Mercy, Hartford HealthCare and others. Updated every day."
+description: "56 new grad nurse jobs and nurse residencies for a new Cardiac nurse, at Cleveland Clinic, Mercy, Hartford HealthCare and others. Updated every day."
 ---
 
 # New Grad Cardiac Nurse Jobs and Residencies (2027)
 
-**56 open at 24 employers in 14 states, newest first. Updated Dec 31, 2026.**
+**56 listings at 24 employers in 14 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 24 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -27,14 +27,14 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Cleveland Clinic | [New Grad RN Resident - Cardiac Short Stay/PACU/CARU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiac-short-stay-pacu-caru?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 16 |
 | Cleveland Clinic | [New Grad RN Resident - Acute Cardiology and Nephrology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-acute-cardiology-and-nephrology?utm_source=github&utm_medium=new-grad-nurse-list) | Akron, OH |  |  | Dec 16 |
 | Cleveland Clinic | [New Grad RN – Acute Care Neurology and Cardiac Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-acute-care-neurology-and-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Akron, OH |  |  | Dec 15 |
-| Orlando Health | [Nurse Resident, Full-Time/Nightshift (Cardiac PCU)](https://nursingjobs.now/jobs/orlando-health/nurse-resident-full-time-nightshift-cardiac-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 14 |
+| Orlando Health (Check availability) | [Nurse Resident, Full-Time/Nightshift (Cardiac PCU)](https://nursingjobs.now/jobs/orlando-health/nurse-resident-full-time-nightshift-cardiac-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 14 |
 | Mercy | [RN GN Cardiac Stepdown- FT Days](https://nursingjobs.now/jobs/mercy/rn-gn-cardiac-stepdown-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Dec 14 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Peds Heart Center](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-peds-heart-center?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Adult Cardiac Cath Lab](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-adult-cardiac-cath-lab?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - ART Heart & Vascular Acute Care](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-art-heart-vascular-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Medical Cardiology](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-medical-cardiology?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Dec 14 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - A4 Cardiac Telemetry - FT Days](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-a4-cardiac-telemetry-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Dec 11 |
-| Fairview Health Services | [RN Heart Center (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-heart-center-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr |  | Dec 11 |
+| Fairview Health Services (Check availability) | [RN Heart Center (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-heart-center-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr |  | Dec 11 |
 | Cleveland Clinic | [New Grad RN Resident – High-Acuity Cardiothoracic Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-high-acuity-cardiothoracic-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiovascular Surgery Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiovascular-surgery-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiovascular Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiovascular-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
@@ -42,7 +42,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Cleveland Clinic | [New Grad RN Resident - Cardiothoracic Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiothoracic-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiac Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiac-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Canton, OH |  |  | Dec 10 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Cardiology Graduate Nurses Welcome to Apply!!!](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-cardiology-graduate-nurses-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Dec 9 |
-| CommonSpirit Health | [RN Fellowship Cardiac PCU](https://nursingjobs.now/jobs/commonspirit-health/rn-fellowship-cardiac-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Tacoma, WA | $49.77 to $94.04/hr |  | Dec 9 |
+| CommonSpirit Health (Check availability) | [RN Fellowship Cardiac PCU](https://nursingjobs.now/jobs/commonspirit-health/rn-fellowship-cardiac-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Tacoma, WA | $49.77 to $94.04/hr |  | Dec 9 |
 | Hartford HealthCare | [Registered Nurse - Graduate Nurse (RN, GN) - Cardiology E4](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-graduate-nurse-rn-gn-cardiology-e4?utm_source=github&utm_medium=new-grad-nurse-list) | Norwich, CT |  |  | Dec 8 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Cardiovascular Care Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-cardiovascular-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI |  |  | Dec 7 |
 | Cleveland Clinic | [New Grad RN – Acute Care Cardiology and Cardiothoracic Surgery 7p-7:30a](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-acute-care-cardiology-and-cardiothoracic-surgery-7p-7-30a?utm_source=github&utm_medium=new-grad-nurse-list) | Akron, OH |  |  | Dec 4 |
@@ -69,7 +69,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Mercy | [RN/GN-Cardiac Intermediate 4D](https://nursingjobs.now/jobs/mercy/rn-gn-cardiac-intermediate-4d?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Sep 22 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - Cardiac Care - FT/Night](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-cardiac-care-ft-night?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Sep 9 |
 | Halifax Health | [RN Resident- Cardiac Telemetry](https://nursingjobs.now/jobs/halifax-health/rn-resident-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach |  |  | Aug 20 |
-| Ardent Health | [New Graduate / RN Heart Hospital](https://nursingjobs.now/jobs/ardent-health/new-graduate-rn-heart-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Albuquerque, NM |  |  | Aug 12 |
+| Ardent Health (Check availability) | [New Graduate / RN Heart Hospital](https://nursingjobs.now/jobs/ardent-health/new-graduate-rn-heart-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Albuquerque, NM |  |  | Aug 12 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Surgical Cardiology](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-surgical-cardiology?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Jul 30 |
 | Halifax Health | [RN Resident- Cardiac Intermediate Care](https://nursingjobs.now/jobs/halifax-health/rn-resident-cardiac-intermediate-care?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach and 1 more place |  |  | Jul 27 |
 | McLeod Health | [New Graduate Nurse - RN - Cardiovascular Surgery - PRN](https://nursingjobs.now/jobs/mcleod-health/new-graduate-nurse-rn-cardiovascular-surgery-prn?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, SC |  |  | Aug 6, 2025 |

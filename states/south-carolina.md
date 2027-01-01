@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in South Carolina (2027)"
-description: "44 open new grad nurse jobs and nurse residencies in South Carolina, at MUSC Health, Bon Secours, McLeod Health and others. Updated every day."
+description: "44 new grad nurse jobs and nurse residencies in South Carolina, at MUSC Health, Bon Secours, McLeod Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in South Carolina (2027)
 
-**44 open at 9 employers, newest first. Updated Dec 31, 2026.**
+**44 listings at 9 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/south-carolina?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -24,7 +24,7 @@ Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](http
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
@@ -63,7 +63,7 @@ Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](http
 | Roper St. Francis Healthcare | [Registered Nurse (RN) New Grad Pipeline - Med Surg and Step-down Unit - Roper Hospital](https://nursingjobs.now/jobs/roper-st-francis-healthcare/registered-nurse-rn-new-grad-pipeline-med-surg-and-step-down-unit-roper-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston, SC |  |  | Dec 7 |
 | Fresenius Medical Care | [New Graduate Nurse - West Columbia, SC](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-west-columbia-sc?utm_source=github&utm_medium=new-grad-nurse-list) | West Columbia, SC |  |  | Dec 4 |
 | Fresenius Medical Care | [New Graduate Nurse - Newberry, SC](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-newberry-sc?utm_source=github&utm_medium=new-grad-nurse-list) | Newberry, SC |  |  | Dec 4 |
-| Universal Health Services | [Registered Nurse - Behavioral Health - New Grads!](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-behavioral-health-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | CONWAY, SC |  |  | Nov 17 |
+| Universal Health Services (Check availability) | [Registered Nurse - Behavioral Health - New Grads!](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-behavioral-health-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | CONWAY, SC |  |  | Nov 17 |
 | Tenet Healthcare | [New Grad RN Residency](https://nursingjobs.now/jobs/tenet-healthcare/new-grad-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Rock Hill, SC; Fort Mill, SC |  |  | Nov 2 |
 | MUSC Health | [New Grad Nurses / YOUR FUTURE STARTS HERE](https://nursingjobs.now/jobs/musc-health/new-grad-nurses-your-future-starts-here?utm_source=github&utm_medium=new-grad-nurse-list) | Lancaster |  |  | Oct 18 |
 | MUSC Health | [New Graduate RN- Medical Surgical & ED Nurse Residency - Downtown & Northeast](https://nursingjobs.now/jobs/musc-health/new-graduate-rn-medical-surgical-ed-nurse-residency-downtown-northeast?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia; Lexington |  |  | Oct 16 |

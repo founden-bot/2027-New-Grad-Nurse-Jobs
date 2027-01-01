@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Wisconsin (2027)"
-description: "42 open new grad nurse jobs and nurse residencies in Wisconsin, at Advocate Health, SSM Health, ThedaCare and others. Updated every day."
+description: "42 new grad nurse jobs and nurse residencies in Wisconsin, at Advocate Health, SSM Health, ThedaCare and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Wisconsin (2027)
 
-**42 open at 10 employers, newest first. Updated Dec 31, 2026.**
+**42 listings at 10 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -24,7 +24,7 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 

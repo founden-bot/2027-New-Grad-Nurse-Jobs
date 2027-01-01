@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Indiana (2027)"
-description: "18 open new grad nurse jobs and nurse residencies in Indiana, at Powers Health, Ascension, BAYADA Home Health Care and others. Updated every day."
+description: "18 new grad nurse jobs and nurse residencies in Indiana, at Powers Health, Ascension, BAYADA Home Health Care and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Indiana (2027)
 
-**18 open at 9 employers, newest first. Updated Dec 31, 2026.**
+**18 listings at 9 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Indiana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/indiana?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -15,7 +15,7 @@ Read from the hospitals' own job sites. [Indiana on NursingJobs.Now](https://nur
 
 **City by city, with the hospitals, units and pay side by side:** [Chicago, IL](https://nursingjobs.now/nurse-residency-programs/in/chicago-il?utm_source=github&utm_medium=new-grad-nurse-list), [Louisville, KY](https://nursingjobs.now/nurse-residency-programs/in/louisville-ky?utm_source=github&utm_medium=new-grad-nurse-list), [Indianapolis, IN](https://nursingjobs.now/nurse-residency-programs/in/indianapolis-in?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 

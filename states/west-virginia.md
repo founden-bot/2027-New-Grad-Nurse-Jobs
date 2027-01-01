@@ -1,17 +1,17 @@
 ---
 title: "New grad nurse jobs and residencies in West Virginia (2027)"
-description: "16 open new grad nurse jobs and nurse residencies in West Virginia, at WVU Medicine, Marshall Health Network. Updated every day."
+description: "16 new grad nurse jobs and nurse residencies in West Virginia, at WVU Medicine, Marshall Health Network. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in West Virginia (2027)
 
-**16 open at 2 employers, newest first. Updated Dec 31, 2026.**
+**16 listings at 2 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [West Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/west-virginia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
 [Get RN jobs in West Virginia by email (all experience levels)](https://nursingjobs.now/job-alerts?state=WV&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Texas (2027)"
-description: "33 open new grad nurse jobs and nurse residencies in Texas, at Tenet Healthcare, Ascension, Ardent Health and others. Updated every day."
+description: "33 new grad nurse jobs and nurse residencies in Texas, at Tenet Healthcare, Ascension, Ardent Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Texas (2027)
 
-**33 open at 11 employers, newest first. Updated Dec 31, 2026.**
+**33 listings at 11 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/texas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -36,7 +36,7 @@ Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursi
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
@@ -53,8 +53,8 @@ Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursi
 | Ascension | [New Grad Registered Nurse Residency Orthopedics](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 21 |
 | Ascension | [New Grad Registered Nurse Residency Oncology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Dec 21 |
 | Pediatric Home Service | [December New Graduate Peds RN & LVN in Dallas, TX and Surrounding Areas](https://nursingjobs.now/jobs/pediatric-home-service/december-new-graduate-peds-rn-lvn-in-dallas-tx-and-surrounding-areas?utm_source=github&utm_medium=new-grad-nurse-list) | Dallas, TX; Richardson, TX |  |  | Dec 17 |
-| Universal Health Services | [GRADUATE NURSE RESIDENCY -Spring 2027](https://nursingjobs.now/jobs/universal-health-services/graduate-nurse-residency-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | DENISON, TX |  |  | Dec 15 |
-| Ardent Health | [Graduate Nurse / GN Seton Medical Center Harker Heights Fall 2026](https://nursingjobs.now/jobs/ardent-health/graduate-nurse-gn-seton-medical-center-harker-heights-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Harker Heights, TX |  |  | Nov 9 |
+| Universal Health Services (Check availability) | [GRADUATE NURSE RESIDENCY -Spring 2027](https://nursingjobs.now/jobs/universal-health-services/graduate-nurse-residency-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | DENISON, TX |  |  | Dec 15 |
+| Ardent Health (Check availability) | [Graduate Nurse / GN Seton Medical Center Harker Heights Fall 2026](https://nursingjobs.now/jobs/ardent-health/graduate-nurse-gn-seton-medical-center-harker-heights-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Harker Heights, TX |  |  | Nov 9 |
 | Tenet Healthcare | [Registered Nurse New Graduate (RN) - Med Surg](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Nov 4 |
 | Ascension | [New Grad Registered Nurse Residency Ortho Neuro](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-ortho-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Oct 26 |
 | Tenet Healthcare | [Registered Nurse New Graduate (RN) - PCU](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Oct 20 |
@@ -66,9 +66,9 @@ Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursi
 | CHRISTUS Health | [RN - Nurse Residency - February 8, 2027 - Offering $10K Sign-on Bonus + Relo - Alice, TX](https://nursingjobs.now/jobs/christus-health/rn-nurse-residency-february-8-2027-offering-10k-sign-on-bonus-relo-alice-tx?utm_source=github&utm_medium=new-grad-nurse-list) | Alice, TX |  |  | Sep 28 |
 | AdventHealth | [Fort Worth, TX Heritage Nurse Residency FALL](https://nursingjobs.now/jobs/adventhealth/fort-worth-tx-heritage-nurse-residency-fall?utm_source=github&utm_medium=new-grad-nurse-list) | Burleson, TX | $33.61 to $62.53/hr |  | Sep 18 |
 | Tenet Healthcare | [Registered Nurse New Graduate - North Central Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-north-central-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Sep 2 |
-| Ardent Health | [New Grad RN Nurse Residency / Fall 2026](https://nursingjobs.now/jobs/ardent-health/new-grad-rn-nurse-residency-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | TULSA, OK and 1 more place |  |  | Sep 1 |
-| Ardent Health | [Graduate Nurse / GN BSA Fall/Winter 2026](https://nursingjobs.now/jobs/ardent-health/graduate-nurse-gn-bsa-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Amarillo, TX |  |  | Aug 5 |
-| Ardent Health | [Graduate Nurse / GN Med Surg](https://nursingjobs.now/jobs/ardent-health/graduate-nurse-gn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Amarillo, TX |  |  | Jul 28 |
+| Ardent Health (Check availability) | [New Grad RN Nurse Residency / Fall 2026](https://nursingjobs.now/jobs/ardent-health/new-grad-rn-nurse-residency-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | TULSA, OK and 1 more place |  |  | Sep 1 |
+| Ardent Health (Check availability) | [Graduate Nurse / GN BSA Fall/Winter 2026](https://nursingjobs.now/jobs/ardent-health/graduate-nurse-gn-bsa-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Amarillo, TX |  |  | Aug 5 |
+| Ardent Health (Check availability) | [Graduate Nurse / GN Med Surg](https://nursingjobs.now/jobs/ardent-health/graduate-nurse-gn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Amarillo, TX |  |  | Jul 28 |
 | Tenet Healthcare | [Registered Nurse New Graduate - Westover Hills Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-westover-hills-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Apr 18, 2025 |
 | Tenet Healthcare | [Registered Nurse New Graduate - St. Luke's Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-st-luke-s-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Apr 4, 2025 |
 | Tenet Healthcare | [Registered Nurse New Graduate - Northeast Baptist Hospital](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-northeast-baptist-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Apr 4, 2025 |

@@ -1,17 +1,17 @@
 ---
 title: "New Grad Float Pool Nurse Jobs and Residencies (2027)"
-description: "33 open new grad nurse jobs and nurse residencies for a new Float Pool nurse, at UPMC, Corewell Health, Denver Health and others. Updated every day."
+description: "33 new grad nurse jobs and nurse residencies for a new Float Pool nurse, at UPMC, Corewell Health, Denver Health and others. Updated every day."
 ---
 
 # New Grad Float Pool Nurse Jobs and Residencies (2027)
 
-**33 open at 15 employers in 11 states, newest first. Updated Dec 31, 2026.**
+**33 listings at 15 employers in 11 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad Float Pool nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/float-pool?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 15 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -22,7 +22,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Intermountain Health | [Resource Pool New Grad RNs](https://nursingjobs.now/jobs/intermountain-health/resource-pool-new-grad-rns?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr |  | Dec 17 |
 | Banner Health | [New Grad Registered Nurse RN MedSurg Float Pool](https://nursingjobs.now/jobs/banner-health/new-grad-registered-nurse-rn-medsurg-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Banner North Colorado Medical Center (1801 16th St) | $32.65 to $54.41/hr |  | Dec 17 |
 | Jefferson Health | [RN - New Grad RN Resource Team - Full Time Nights - Jefferson Lansdale](https://nursingjobs.now/jobs/jefferson-health/rn-new-grad-rn-resource-team-full-time-nights-jefferson-lansdale?utm_source=github&utm_medium=new-grad-nurse-list) | Montgomery County, PA |  |  | Dec 14 |
-| Fairview Health Services | [RN Med/Surg Float Pool (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-med-surg-float-pool-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr |  | Dec 14 |
+| Fairview Health Services (Check availability) | [RN Med/Surg Float Pool (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-med-surg-float-pool-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr |  | Dec 14 |
 | Denver Health | [New Graduate Registered Nurse (RN) - Acute Care Float Pool](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-acute-care-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion C - 790 Delaware Street, Denver, CO 80204 | $36 to $57.77/hr |  | Dec 7 |
 | ChristianaCare | [Nurse Residency Program: Float Pool Track](https://nursingjobs.now/jobs/christianacare/nurse-residency-program-float-pool-track?utm_source=github&utm_medium=new-grad-nurse-list) | Christiana Hospital; Wilmington Hospital | $39.38/hr |  | Nov 25 |
 | Cleveland Clinic | [New Grad RN Resident – Float Pool](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Nov 23 |

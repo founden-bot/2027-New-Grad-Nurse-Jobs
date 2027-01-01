@@ -1,15 +1,15 @@
 ---
 title: "New Grad Home Health RN Jobs and Residencies (2027)"
-description: "11 open new grad nurse jobs and nurse residencies for a new Home health RN, at Maxim Healthcare Services, BAYADA Home Health Care, Sanzie HealthCare Services and others. Updated every day."
+description: "11 new grad nurse jobs and nurse residencies for a new Home health RN, at Maxim Healthcare Services, BAYADA Home Health Care, Sanzie HealthCare Services and others. Updated every day."
 ---
 
 # New Grad Home Health RN Jobs and Residencies (2027)
 
-**11 open at 6 employers in 7 states, newest first. Updated Dec 31, 2026.**
+**11 listings at 6 employers in 7 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [Home health RN pay, state by state](https://nursingjobs.now/salaries/home-health-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 

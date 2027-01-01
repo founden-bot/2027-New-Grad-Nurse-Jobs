@@ -1,17 +1,17 @@
 ---
 title: "New Grad OR and Perioperative Nurse Jobs and Residencies (2027)"
-description: "22 open new grad nurse jobs and nurse residencies for a new OR and Perioperative nurse, at Allegheny Health Network, Beth Israel Lahey Health, Intermountain Health and others. Updated every day."
+description: "22 new grad nurse jobs and nurse residencies for a new OR and Perioperative nurse, at Allegheny Health Network, Beth Israel Lahey Health, Intermountain Health and others. Updated every day."
 ---
 
 # New Grad OR and Perioperative Nurse Jobs and Residencies (2027)
 
-**22 open at 14 employers in 13 states, newest first. Updated Dec 31, 2026.**
+**22 listings at 14 employers in 13 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad OR and Perioperative nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/operating-room?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 14 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [OR and Perioperative nurse pay, state by state](https://nursingjobs.now/salaries/or-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -24,7 +24,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Beth Israel Lahey Health | [Nurse Resident, Operating Room- Full-time](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-operating-room-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Exeter, NH | $35 to $63.15/hr |  | Dec 21 |
 | Main Line Health | [Nurse Residency Program / Operating Room - Wynnewood, PA](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-operating-room-wynnewood-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Wynnewood, PA | $45/hr | **Jan 21** | Dec 18 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Adult & Pediatric Operating Rooms](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-adult-pediatric-operating-rooms?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 17 |
-| Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Operating Room](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-operating-room?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
+| Emory Healthcare (Check availability) | [RN Nurse Residency Program, Summer 2027 - Operating Room](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-operating-room?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiac Short Stay/PACU/CARU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiac-short-stay-pacu-caru?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 16 |
 | EyeCare Partners | [Registered Nurse, Pre-Op - Post-Op - Operating Room (PRN) - PRN Schedule - Open to New Grads! - Hannibal, MO](https://nursingjobs.now/jobs/eyecare-partners/registered-nurse-pre-op-post-op-operating-room-prn-prn-schedule-open-to-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Hannibal, MO |  |  | Dec 15 |
 | Rochester Regional Health | [New Graduate Registered Nurse Perioperative Explore Program - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/new-graduate-registered-nurse-perioperative-explore-program-rochester-ny?utm_source=github&utm_medium=new-grad-nurse-list) | Rochester, NY | $39.82 to $53.47/hr |  | Dec 10 |
@@ -38,6 +38,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | St. Luke's University Health Network | [Graduate Nurse and Registered Nurse Operating Room Internship (Opportunities at All Campuses)](https://nursingjobs.now/jobs/st-lukes-university-health-network/graduate-nurse-and-registered-nurse-operating-room-internship-opportunities-at-all?utm_source=github&utm_medium=new-grad-nurse-list) | Easton, PA - 1872 St Lukes Blvd; Coaldale, PA - 360 W Ruddle St; Lehighton, PA - 500 St. Luke's Drive; Quakertown, PA - 3000 John Fries Highway; Stroudsburg, PA - 100 St. Lukes Lane; Allentown, PA - 1736 Hamilton St; Easton, PA - 250 S 21st St; Orwigsburg, PA - 100 Paramount Blvd; Bethlehem, PA - 801 Ostrum St; Allentown, PA - 421 Chew St |  |  | Dec 1 |
 | Allegheny Health Network | [RN - Operating Room (April/May New Grad) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-operating-room-april-may-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Nov 10 |
 | Allegheny Health Network | [RN - New Grad - Peri-Operative Opportunities, Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-new-grad-peri-operative-opportunities-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Nov 10 |
-| FirstHealth of the Carolinas | [RN New Grad-Surgical Services](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/rn-new-grad-surgical-services?utm_source=github&utm_medium=new-grad-nurse-list) | Raeford, NC |  |  | Sep 21 |
+| FirstHealth of the Carolinas (Check availability) | [RN New Grad-Surgical Services](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/rn-new-grad-surgical-services?utm_source=github&utm_medium=new-grad-nurse-list) | Raeford, NC |  |  | Sep 21 |
 | Munson Healthcare | [$27,000 Sign On - Operating Room Registered Nurse and Graduate Nurse Opportunities - Traverse City, MI](https://nursingjobs.now/jobs/munson-healthcare/27-000-sign-on-operating-room-registered-nurse-and-graduate-nurse-opportunities-traverse?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Sep 9 |
 | Rochester Regional Health | [New Graduate Registered Nurse: Perioperative Explore Program - Unity Hospital - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/new-graduate-registered-nurse-perioperative-explore-program-unity-hospital-rochester-ny?utm_source=github&utm_medium=new-grad-nurse-list) | Rochester, NY | $39.82 to $53.47/hr |  | Aug 24 |

@@ -1,27 +1,27 @@
 ---
 title: "New grad nurse jobs and residencies starting Spring 2027"
-description: "60 open new grad nurse jobs and nurse residencies whose title names Spring 2027, at MUSC Health, UPMC, Saint Luke's Health System and others. Updated every day."
+description: "60 new grad nurse jobs and nurse residencies whose title names Spring 2027, at MUSC Health, UPMC, Saint Luke's Health System and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies starting Spring 2027
 
-**60 open at 16 employers, newest first. Updated Dec 31, 2026.**
+**60 listings at 16 employers, newest first. Updated Dec 31, 2026.**
 
 **[Spring 2027 nurse residency programs, hospital by hospital](https://nursingjobs.now/nurse-residency-programs/cohort/spring-2027?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now, with units, pay and states.
 
 Only jobs whose title names this start are here. Many postings leave the date out of the title.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other start dates](../README.md#by-start-date)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - ART PACU](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-art-pacu?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 21 |
-| Piedmont Healthcare | [RN Residency Spring 2027 Med Surg - Piedmont Macon North](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-spring-2027-med-surg-piedmont-macon-north?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA |  |  | Dec 17 |
-| Piedmont Healthcare | [RN Residency Spring 2027 - Piedmont Augusta Med Surg](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-spring-2027-piedmont-augusta-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Augusta, GA |  |  | Dec 17 |
+| Piedmont Healthcare (Check availability) | [RN Residency Spring 2027 Med Surg - Piedmont Macon North](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-spring-2027-med-surg-piedmont-macon-north?utm_source=github&utm_medium=new-grad-nurse-list) | Macon, GA |  |  | Dec 17 |
+| Piedmont Healthcare (Check availability) | [RN Residency Spring 2027 - Piedmont Augusta Med Surg](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-spring-2027-piedmont-augusta-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Augusta, GA |  |  | Dec 17 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Adult & Pediatric Operating Rooms](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-adult-pediatric-operating-rooms?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 17 |
-| Universal Health Services | [GRADUATE NURSE RESIDENCY -Spring 2027](https://nursingjobs.now/jobs/universal-health-services/graduate-nurse-residency-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | DENISON, TX |  |  | Dec 15 |
+| Universal Health Services (Check availability) | [GRADUATE NURSE RESIDENCY -Spring 2027](https://nursingjobs.now/jobs/universal-health-services/graduate-nurse-residency-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | DENISON, TX |  |  | Dec 15 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Transplant Acute Care](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-transplant-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - SJCH Pediatric Pre/Post](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-sjch-pediatric-pre-post?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Peds Heart Center](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-peds-heart-center?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston |  |  | Dec 14 |
@@ -57,7 +57,7 @@ Only jobs whose title names this start are here. Many postings leave the date ou
 | Saint Luke's Health System | [Registered Nurse Residency - Saint Luke's East - Spring 2027 Graduates](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-residency-saint-luke-s-east-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Luke's East Hospital / 100 NE Saint Lukes Blvd / Lees Summit / MO |  |  | Oct 1 |
 | Saint Luke's Health System | [RN Residency - Saint Luke's South - Spring 2027 Graduates](https://nursingjobs.now/jobs/saint-lukes-health-system/rn-residency-saint-luke-s-south-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Luke's South Hospital / 12300 Metcalf Ave / Overland Park / KS |  |  | Oct 1 |
 | Saint Luke's Health System | [RN Residency - Saint Luke's Plaza - Spring 2027 Graduates](https://nursingjobs.now/jobs/saint-lukes-health-system/rn-residency-saint-luke-s-plaza-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Luke's Hospital / 4401 Wornall Rd / Kansas City / MO |  |  | Oct 1 |
-| BJC HealthCare | [New Graduate Nurse at Barnes-Jewish Hospital - Spring 2027 (January - May 2027 Grads)](https://nursingjobs.now/jobs/bjc-healthcare/new-graduate-nurse-at-barnes-jewish-hospital-spring-2027-january-may-2027-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO | $32 to $48.28/hr |  | Sep 16 |
+| BJC HealthCare (Check availability) | [New Graduate Nurse at Barnes-Jewish Hospital - Spring 2027 (January - May 2027 Grads)](https://nursingjobs.now/jobs/bjc-healthcare/new-graduate-nurse-at-barnes-jewish-hospital-spring-2027-january-may-2027-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO | $32 to $48.28/hr |  | Sep 16 |
 | UPMC | [Graduate Nurse: UPMC Kane Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-kane-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Kane, PA | $39.50 to $46.39/hr |  | Aug 18 |
 | UPMC | [Graduate Nurse: UPMC Northwest (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-northwest-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Seneca, PA | $39.50 to $46.39/hr |  | Aug 17 |
 | UPMC | [Graduate Nurse: UPMC Western Psychiatric Hospital - Spring 2027 Graduates](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-western-psychiatric-hospital-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Aug 16 |
@@ -68,7 +68,7 @@ Only jobs whose title names this start are here. Many postings leave the date ou
 | UPMC | [Graduate Nurse: UPMC Jameson (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-jameson-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | New Castle, PA | $39.50 to $46.39/hr |  | Aug 7 |
 | UPMC | [Graduate Nurse: UPMC Horizon (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-horizon-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Farrell, PA | $39.50 to $46.39/hr |  | Aug 7 |
 | UPMC | [Graduate Nurse: UPMC Altoona (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |
-| Novant Health | [RN New Grad Residency- Spring 2027 Cohort](https://nursingjobs.now/jobs/novant-health/rn-new-grad-residency-spring-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, Winston, Bolivia |  |  | Aug 3 |
+| Novant Health (Check availability) | [RN New Grad Residency- Spring 2027 Cohort](https://nursingjobs.now/jobs/novant-health/rn-new-grad-residency-spring-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, Winston, Bolivia |  |  | Aug 3 |
 | UPMC | [Graduate Nurse: UPMC Williamsport Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-williamsport-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Williamsport, PA | $41 to $53.28/hr |  | Aug 2 |
 | UPMC | [Graduate Nurse: UPMC Wellsboro Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-wellsboro-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Wellsboro, PA | $41 to $53.28/hr |  | Aug 2 |
 | UPMC | [Graduate Nurse: UPMC Cole Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-cole-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Coudersport, PA |  |  | Aug 2 |

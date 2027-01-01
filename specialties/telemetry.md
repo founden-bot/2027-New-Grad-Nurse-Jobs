@@ -1,17 +1,17 @@
 ---
 title: "New Grad Telemetry Nurse Jobs and Residencies (2027)"
-description: "71 open new grad nurse jobs and nurse residencies for a new Telemetry nurse, at Allegheny Health Network, Cleveland Clinic, Mercy and others. Updated every day."
+description: "71 new grad nurse jobs and nurse residencies for a new Telemetry nurse, at Allegheny Health Network, Cleveland Clinic, Mercy and others. Updated every day."
 ---
 
 # New Grad Telemetry Nurse Jobs and Residencies (2027)
 
-**71 open at 30 employers in 22 states, newest first. Updated Dec 31, 2026.**
+**71 listings at 30 employers in 22 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad Telemetry nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/telemetry?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 30 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [Telemetry nurse pay, state by state](https://nursingjobs.now/salaries/telemetry-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 

@@ -1,17 +1,17 @@
 ---
 title: "New Grad ICU Nurse Jobs and Residencies (2027)"
-description: "53 open new grad nurse jobs and nurse residencies for a new ICU nurse, at Mercy, Cleveland Clinic, OhioHealth and others. Updated every day."
+description: "53 new grad nurse jobs and nurse residencies for a new ICU nurse, at Mercy, Cleveland Clinic, OhioHealth and others. Updated every day."
 ---
 
 # New Grad ICU Nurse Jobs and Residencies (2027)
 
-**53 open at 31 employers in 19 states, newest first. Updated Dec 31, 2026.**
+**53 listings at 31 employers in 19 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad ICU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/icu?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 31 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [ICU nurse pay, state by state](https://nursingjobs.now/salaries/icu-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -35,7 +35,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | OhioHealth | [Critical Care/ED Nurse Residency - Columbus/Central Ohio](https://nursingjobs.now/jobs/ohiohealth/critical-care-ed-nurse-residency-columbus-central-ohio?utm_source=github&utm_medium=new-grad-nurse-list) | RIVERSIDE METHODIST HOSPITAL | $34.68 to $43.81/hr |  | Dec 18 |
 | Moffitt Cancer Center | [NURSE RESIDENT RN I SPECIALTY- 2N ICU Night Shift](https://nursingjobs.now/jobs/moffitt-cancer-center/nurse-resident-rn-i-specialty-2n-icu-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Magnolia Hospital | $40.27 to $60.40/hr |  | Dec 18 |
 | Mercy Health (Ohio and Kentucky) | [Registered Nurse (RN) New Grad Critical Care Float Pool - Lourdes Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/registered-nurse-rn-new-grad-critical-care-float-pool-lourdes-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Paducah, KY |  |  | Dec 18 |
-| Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Critical Care](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
+| Emory Healthcare (Check availability) | [RN Nurse Residency Program, Summer 2027 - Critical Care](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
 | Mercy Health (Ohio and Kentucky) | [New Grad Registered Nurse (RN) - Coronary Care Unit (CCU) - Fairfield Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/new-grad-registered-nurse-rn-coronary-care-unit-ccu-fairfield-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Fairfield, OH |  |  | Dec 16 |
 | Memorial Healthcare System (South Florida) | [RN Fellowship Spring Cohort - CVICU - Full Time - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-fellowship-spring-cohort-cvicu-full-time-mrh?utm_source=github&utm_medium=new-grad-nurse-list) | Memorial Regional Hospital |  |  | Dec 15 |
 | Mercy | [Mercy Joplin New Graduate Nurse - ICU/Step Down](https://nursingjobs.now/jobs/mercy/mercy-joplin-new-graduate-nurse-icu-step-down?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Joplin |  |  | Dec 14 |

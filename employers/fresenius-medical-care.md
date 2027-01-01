@@ -1,15 +1,15 @@
 ---
 title: "Fresenius Medical Care: new grad nurse jobs and nurse residencies (2027)"
-description: "28 open new grad nurse jobs and nurse residencies at Fresenius Medical Care. Updated every day."
+description: "28 new grad nurse jobs and nurse residencies at Fresenius Medical Care. Updated every day."
 ---
 
 # Fresenius Medical Care: new grad nurse jobs and nurse residencies (2027)
 
-**28 open, newest first. Updated Dec 31, 2026.**
+**28 listings, newest first. Updated Dec 31, 2026.**
 
 Read from its own job site. [Fresenius Medical Care on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/fresenius-medical-care?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 

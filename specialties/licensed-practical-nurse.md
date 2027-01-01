@@ -1,15 +1,15 @@
 ---
 title: "New Grad LPN Jobs and Residencies (2027)"
-description: "70 open new grad nurse jobs and nurse residencies for a new LPN, at BAYADA Home Health Care, Care Options for Kids, Mercy and others. Updated every day."
+description: "70 new grad nurse jobs and nurse residencies for a new LPN, at BAYADA Home Health Care, Care Options for Kids, Mercy and others. Updated every day."
 ---
 
 # New Grad LPN Jobs and Residencies (2027)
 
-**70 open at 23 employers in 20 states, newest first. Updated Dec 31, 2026.**
+**70 listings at 23 employers in 20 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [LPN pay, state by state](https://nursingjobs.now/salaries/licensed-practical-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -48,7 +48,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Avera Health | [Licensed Practical Nurse (LPN) / Behavioral Health Adolescent Unit / New Grad](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-behavioral-health-adolescent-unit-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Sioux Falls, SD | $25 to $35/hr |  | Nov 23 |
 | CSL Plasma | [New Graduate LPN, Licensed Practical Nurse - Las Cruces, NM](https://nursingjobs.now/jobs/csl-plasma/new-graduate-lpn-licensed-practical-nurse-las-cruces-nm?utm_source=github&utm_medium=new-grad-nurse-list) | Las Cruces, NM |  |  | Nov 18 |
 | Mercy | [LPN GN - Ortho 3C part time nights](https://nursingjobs.now/jobs/mercy/lpn-gn-ortho-3c-part-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Nov 11 |
-| Vibra Healthcare | [LPN Licensed Practical Nurse Full Time Nights NEW GRADS 13K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-licensed-practical-nurse-full-time-nights-new-grads-13k?utm_source=github&utm_medium=new-grad-nurse-list) | New Bedford, MA | $31/hr |  | Nov 9 |
+| Vibra Healthcare (Check availability) | [LPN Licensed Practical Nurse Full Time Nights NEW GRADS 13K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-licensed-practical-nurse-full-time-nights-new-grads-13k?utm_source=github&utm_medium=new-grad-nurse-list) | New Bedford, MA | $31/hr |  | Nov 9 |
 | Mercy | [LPN or LPN-Graduate Nurse Resident - CDU (FT, Nights)](https://nursingjobs.now/jobs/mercy/lpn-or-lpn-graduate-nurse-resident-cdu-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Nov 6 |
 | Mercy | [LPN GN-Neuro- PT Days](https://nursingjobs.now/jobs/mercy/lpn-gn-neuro-pt-days?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital South |  |  | Nov 6 |
 | Care Options for Kids | [New Graduate Pediatric Nurse LPN](https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-pediatric-nurse-lpn?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 5 |
@@ -60,10 +60,10 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Care Options for Kids | [New Grad Licensed Practical Nurse (LPN)/ Registered Nurse (RN)](https://nursingjobs.now/jobs/care-options-for-kids/new-grad-licensed-practical-nurse-lpn-registered-nurse-rn?utm_source=github&utm_medium=new-grad-nurse-list) | State College, PA | $30 to $32/hr |  | Nov 5 |
 | BAYADA Home Health Care | [Licensed Practical Nurse- Full-Time New Grad Residency](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-full-time-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tinton Falls, NJ 07701 | $30/hr |  | Nov 3 |
 | Phoebe Putney Health System | [Fall 2026 New Graduate LPN Phoebe Sumter - Americus, GA](https://nursingjobs.now/jobs/phoebe-putney-health-system/fall-2026-new-graduate-lpn-phoebe-sumter-americus-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Americus, GA |  |  | Nov 1 |
-| Vibra Healthcare | [LPN Licensed Practical Nurse Full Time Nights NEW GRADS 8K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-licensed-practical-nurse-full-time-nights-new-grads-8k?utm_source=github&utm_medium=new-grad-nurse-list) | Providence, RI | $31 to $40/hr |  | Oct 23 |
+| Vibra Healthcare (Check availability) | [LPN Licensed Practical Nurse Full Time Nights NEW GRADS 8K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-licensed-practical-nurse-full-time-nights-new-grads-8k?utm_source=github&utm_medium=new-grad-nurse-list) | Providence, RI | $31 to $40/hr |  | Oct 23 |
 | Mercy | [Nursing Opportunities - GN/LPN/RN - 6b - Medical Pulmonology](https://nursingjobs.now/jobs/mercy/nursing-opportunities-gn-lpn-rn-6b-medical-pulmonology?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Springfield |  |  | Oct 23 |
-| Vibra Healthcare | [LPN New Grad Licensed Practical Nurse Full Time Part Time PRN Days Nights 12K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-new-grad-licensed-practical-nurse-full-time-part-time-prn-days-nights-12k?utm_source=github&utm_medium=new-grad-nurse-list) | Rochdale, MA | $33/hr |  | Oct 21 |
-| Vibra Healthcare | [LPN Licensed Practical New Grad Full Time 5K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-licensed-practical-new-grad-full-time-5k?utm_source=github&utm_medium=new-grad-nurse-list) | Rochdale, MA | $32/hr |  | Oct 21 |
+| Vibra Healthcare (Check availability) | [LPN New Grad Licensed Practical Nurse Full Time Part Time PRN Days Nights 12K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-new-grad-licensed-practical-nurse-full-time-part-time-prn-days-nights-12k?utm_source=github&utm_medium=new-grad-nurse-list) | Rochdale, MA | $33/hr |  | Oct 21 |
+| Vibra Healthcare (Check availability) | [LPN Licensed Practical New Grad Full Time 5K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-licensed-practical-new-grad-full-time-5k?utm_source=github&utm_medium=new-grad-nurse-list) | Rochdale, MA | $32/hr |  | Oct 21 |
 | Vanderbilt University Medical Center | [Licensed Practical Nurse - Home Care Academy - New Graduates Welcome! ($2500 Sign-on Bonus)](https://nursingjobs.now/jobs/vanderbilt-university-medical-center/licensed-practical-nurse-home-care-academy-new-graduates-welcome-2500-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | Nashville, TN |  |  | Oct 20 |
 | ScionHealth | [LPN/RN New Grad](https://nursingjobs.now/jobs/scionhealth/lpn-rn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, MS |  |  | Oct 13 |
 | BAYADA Home Health Care | [LPN New Grad Residency](https://nursingjobs.now/jobs/bayada/lpn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Raleigh, NC 27601 | $27 to $29/hr |  | Oct 6 |
@@ -84,6 +84,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Sanford Health | [New Graduate LPN - Licensed Practical Nurse - Sioux Falls](https://nursingjobs.now/jobs/sanford-health/new-graduate-lpn-licensed-practical-nurse-sioux-falls?utm_source=github&utm_medium=new-grad-nurse-list) | SD, Sioux Falls | $21.75 to $29.50/hr |  | May 21 |
 | BAYADA Home Health Care | [Licensed Practical Nurse - New Grad](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC 28212 | $26 to $30/hr |  | Apr 20 |
 | BAYADA Home Health Care | [LPN - New Grad](https://nursingjobs.now/jobs/bayada/lpn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Gastonia, NC 28054 | $26 to $30/hr |  | Apr 20 |
-| FirstHealth of the Carolinas | [LPN / New Grad -2026](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/lpn-new-grad-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Pinehurst, NC |  |  | Dec 29, 2025 |
+| FirstHealth of the Carolinas (Check availability) | [LPN / New Grad -2026](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/lpn-new-grad-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Pinehurst, NC |  |  | Dec 29, 2025 |
 | Gifford Health Care | [New Grad LPN and RN Residency Program - Med/Surg](https://nursingjobs.now/jobs/gifford-health-care/new-grad-lpn-and-rn-residency-program-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Randolph, VT | $25.22 to $48.38/hr |  | Aug 26, 2024 |
 | Walker Methodist | [LPN and RN, LTC & TCU, new grads](https://nursingjobs.now/jobs/walker-methodist/lpn-and-rn-ltc-tcu-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, Minnesota |  |  | Jul 17, 2017 |

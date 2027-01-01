@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Massachusetts (2027)"
-description: "40 open new grad nurse jobs and nurse residencies in Massachusetts, at Beth Israel Lahey Health, Vibra Healthcare, Baystate Health and others. Updated every day."
+description: "40 new grad nurse jobs and nurse residencies in Massachusetts, at Beth Israel Lahey Health, Vibra Healthcare, Baystate Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Massachusetts (2027)
 
-**40 open at 17 employers, newest first. Updated Dec 31, 2026.**
+**40 listings at 17 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Massachusetts on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/massachusetts?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -24,7 +24,7 @@ Read from the hospitals' own job sites. [Massachusetts on NursingJobs.Now](https
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
@@ -46,7 +46,7 @@ Read from the hospitals' own job sites. [Massachusetts on NursingJobs.Now](https
 | Whittier Health Network | [New Grad Registered Nurse - Whittier Rehabilitation Hospital](https://nursingjobs.now/jobs/whittier-health-network/new-grad-registered-nurse-whittier-rehabilitation-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Bradford, MA | $40/hr |  | Dec 4 |
 | Beth Israel Lahey Health | [Nurse Resident Medical Surgical Hematology/Oncology 36hrs Nights](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-medical-surgical-hematology-oncology-36hrs-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Dec 4 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - Boston, MA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-boston-ma?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA |  |  | Dec 3 |
-| Universal Health Services | [Registered Nurse (RN) - New Graduate](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | SOUTH ATTLEBORO, MA and 1 more place | $42 to $60/hr |  | Dec 2 |
+| Universal Health Services (Check availability) | [Registered Nurse (RN) - New Graduate](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | SOUTH ATTLEBORO, MA and 1 more place | $42 to $60/hr |  | Dec 2 |
 | Dana-Farber Cancer Institute | [Oncology Nurse Residency Program - New Graduate Nurse INPATIENT NURSE (36 hrs/week)](https://nursingjobs.now/jobs/dana-farber-cancer-institute/oncology-nurse-residency-program-new-graduate-nurse-inpatient-nurse-36-hrs-week?utm_source=github&utm_medium=new-grad-nurse-list) | Brookline Job Posting Location |  |  | Dec 2 |
 | Beth Israel Lahey Health | [Perioperative Registered Nurse Residency Program](https://nursingjobs.now/jobs/beth-israel-lahey-health/perioperative-registered-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37 to $95.37/hr |  | Dec 2 |
 | Beth Israel Lahey Health | [Nurse Resident 7 Central Medical Surgical Ortho Neurosurgery Trauma 36 Nights](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-7-central-medical-surgical-ortho-neurosurgery-trauma-36-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Nov 29 |
@@ -54,14 +54,14 @@ Read from the hospitals' own job sites. [Massachusetts on NursingJobs.Now](https
 | Innovive Health | [New Graduate Licensed Practical Nurse (Massachusetts)](https://nursingjobs.now/jobs/innovive-health/new-graduate-licensed-practical-nurse-massachusetts?utm_source=github&utm_medium=new-grad-nurse-list) | MA |  |  | Nov 25 |
 | Beth Israel Lahey Health | [Nurse Resident, 7 Central, Medical Surgical Ortho Neurosurgery Trauma, 24 hours, Day/Night Rotation](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-7-central-medical-surgical-ortho-neurosurgery-trauma-24-hours-day-night?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Nov 19 |
 | Beth Israel Lahey Health | [Nurse Resident, 6 West, Medical Surgical Neurology, 36 hours, Day/Night Rotation](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-6-west-medical-surgical-neurology-36-hours-day-night-rotation?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Nov 18 |
-| Vibra Healthcare | [RN New Grad Registered Nurse RN 17K Full Time](https://nursingjobs.now/jobs/vibra-healthcare/rn-new-grad-registered-nurse-rn-17k-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | New Bedford, MA | $39/hr |  | Nov 9 |
-| Vibra Healthcare | [LPN Licensed Practical Nurse Full Time Nights NEW GRADS 13K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-licensed-practical-nurse-full-time-nights-new-grads-13k?utm_source=github&utm_medium=new-grad-nurse-list) | New Bedford, MA | $31/hr |  | Nov 9 |
+| Vibra Healthcare (Check availability) | [RN New Grad Registered Nurse RN 17K Full Time](https://nursingjobs.now/jobs/vibra-healthcare/rn-new-grad-registered-nurse-rn-17k-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | New Bedford, MA | $39/hr |  | Nov 9 |
+| Vibra Healthcare (Check availability) | [LPN Licensed Practical Nurse Full Time Nights NEW GRADS 13K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-licensed-practical-nurse-full-time-nights-new-grads-13k?utm_source=github&utm_medium=new-grad-nurse-list) | New Bedford, MA | $31/hr |  | Nov 9 |
 | Encompass Health | [Registered Nurse Residency](https://nursingjobs.now/jobs/encompass-health/registered-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA and 4 more places |  |  | Nov 4 |
 | Tenet Healthcare | [New Graduate Registered Nurse (RN) - Emergency Department](https://nursingjobs.now/jobs/tenet-healthcare/new-graduate-registered-nurse-rn-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Framingham, MA | $33.50 to $73.31/hr |  | Oct 29 |
-| Vibra Healthcare | [RN Registered Nurse New Grads Full Time 5K](https://nursingjobs.now/jobs/vibra-healthcare/rn-registered-nurse-new-grads-full-time-5k?utm_source=github&utm_medium=new-grad-nurse-list) | Rochdale, MA | $36/hr |  | Oct 21 |
-| Vibra Healthcare | [RN New Grad Registered Nurse 12K Full Time Part Time PRN Days Nights](https://nursingjobs.now/jobs/vibra-healthcare/rn-new-grad-registered-nurse-12k-full-time-part-time-prn-days-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Rochdale, MA | $36/hr |  | Oct 21 |
-| Vibra Healthcare | [LPN New Grad Licensed Practical Nurse Full Time Part Time PRN Days Nights 12K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-new-grad-licensed-practical-nurse-full-time-part-time-prn-days-nights-12k?utm_source=github&utm_medium=new-grad-nurse-list) | Rochdale, MA | $33/hr |  | Oct 21 |
-| Vibra Healthcare | [LPN Licensed Practical New Grad Full Time 5K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-licensed-practical-new-grad-full-time-5k?utm_source=github&utm_medium=new-grad-nurse-list) | Rochdale, MA | $32/hr |  | Oct 21 |
+| Vibra Healthcare (Check availability) | [RN Registered Nurse New Grads Full Time 5K](https://nursingjobs.now/jobs/vibra-healthcare/rn-registered-nurse-new-grads-full-time-5k?utm_source=github&utm_medium=new-grad-nurse-list) | Rochdale, MA | $36/hr |  | Oct 21 |
+| Vibra Healthcare (Check availability) | [RN New Grad Registered Nurse 12K Full Time Part Time PRN Days Nights](https://nursingjobs.now/jobs/vibra-healthcare/rn-new-grad-registered-nurse-12k-full-time-part-time-prn-days-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Rochdale, MA | $36/hr |  | Oct 21 |
+| Vibra Healthcare (Check availability) | [LPN New Grad Licensed Practical Nurse Full Time Part Time PRN Days Nights 12K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-new-grad-licensed-practical-nurse-full-time-part-time-prn-days-nights-12k?utm_source=github&utm_medium=new-grad-nurse-list) | Rochdale, MA | $33/hr |  | Oct 21 |
+| Vibra Healthcare (Check availability) | [LPN Licensed Practical New Grad Full Time 5K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-licensed-practical-new-grad-full-time-5k?utm_source=github&utm_medium=new-grad-nurse-list) | Rochdale, MA | $32/hr |  | Oct 21 |
 | Baystate Health | [Nurse Resident, Springfield 6400 Med Surg FT Nights](https://nursingjobs.now/jobs/baystate-health/nurse-resident-springfield-6400-med-surg-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Springfield, Massachusetts | $41.82 to $66.30/hr |  | Oct 21 |
 | UMass Memorial Health | [Harrington New Graduate Registered Nurse Residency Program](https://nursingjobs.now/jobs/umass-memorial-health/harrington-new-graduate-registered-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Southbridge, MA |  |  | Oct 20 |
 | Tenet Healthcare | [New Graduate Registered Nurse (RN)](https://nursingjobs.now/jobs/tenet-healthcare/new-graduate-registered-nurse-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA and 1 more place | $33.50 to $73.31/hr |  | Oct 20 |

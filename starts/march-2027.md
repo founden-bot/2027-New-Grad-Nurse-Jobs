@@ -1,17 +1,17 @@
 ---
 title: "New grad nurse jobs and residencies starting March 2027"
-description: "11 open new grad nurse jobs and nurse residencies whose title names March 2027, at Mary Washington Healthcare, Boston Children's Hospital, Kootenai Health and others. Updated every day."
+description: "11 new grad nurse jobs and nurse residencies whose title names March 2027, at Mary Washington Healthcare, Boston Children's Hospital, Kootenai Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies starting March 2027
 
-**11 open at 6 employers, newest first. Updated Dec 31, 2026.**
+**11 listings at 6 employers, newest first. Updated Dec 31, 2026.**
 
 **[March 2027 nurse residency programs, hospital by hospital](https://nursingjobs.now/nurse-residency-programs/cohort/march-2027?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now, with units, pay and states.
 
 Only jobs whose title names this start are here. Many postings leave the date out of the title.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other start dates](../README.md#by-start-date)
 

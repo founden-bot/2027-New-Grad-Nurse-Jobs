@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in District of Columbia (2027)"
-description: "1 open new grad nurse jobs and nurse residencies in District of Columbia, at Universal Health Services. Updated every day."
+description: "1 new grad nurse jobs and nurse residencies in District of Columbia, at Universal Health Services. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in District of Columbia (2027)
 
-**1 open at 1 employer, newest first. Updated Dec 31, 2026.**
+**1 listings at 1 employer, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites.
 
@@ -26,10 +26,10 @@ Read from the hospitals' own job sites.
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Universal Health Services | [New Grad RN Residency Program All Specialties (February 2027 Cohort)](https://nursingjobs.now/jobs/universal-health-services/new-grad-rn-residency-program-all-specialties-february-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | WASHINGTON, Washington, DC | $41.70/hr |  | Oct 4 |
+| Universal Health Services (Check availability) | [New Grad RN Residency Program All Specialties (February 2027 Cohort)](https://nursingjobs.now/jobs/universal-health-services/new-grad-rn-residency-program-all-specialties-february-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | WASHINGTON, Washington, DC | $41.70/hr |  | Oct 4 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Nebraska (2027)"
-description: "9 open new grad nurse jobs and nurse residencies in Nebraska, at Great Plains Health, Pediatric Home Service, Children's Nebraska and others. Updated every day."
+description: "9 new grad nurse jobs and nurse residencies in Nebraska, at Great Plains Health, Pediatric Home Service, Children's Nebraska and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Nebraska (2027)
 
-**9 open at 6 employers, newest first. Updated Dec 31, 2026.**
+**9 listings at 6 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Nebraska on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/nebraska?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -24,7 +24,7 @@ Read from the hospitals' own job sites. [Nebraska on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 Before you sign: [what Nebraska law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/nebraska.html).
 

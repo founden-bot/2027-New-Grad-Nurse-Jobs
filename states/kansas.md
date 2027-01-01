@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Kansas (2027)"
-description: "12 open new grad nurse jobs and nurse residencies in Kansas, at Pediatric Home Service, Saint Luke's Health System, The University of Kansas Health System and others. Updated every day."
+description: "12 new grad nurse jobs and nurse residencies in Kansas, at Pediatric Home Service, Saint Luke's Health System, The University of Kansas Health System and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Kansas (2027)
 
-**12 open at 8 employers, newest first. Updated Dec 31, 2026.**
+**12 listings at 8 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kansas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -23,7 +23,7 @@ Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nurs
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 
@@ -37,7 +37,7 @@ Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nurs
 | The University of Kansas Health System | [New Graduate Nurse - Kansas City Campus](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/new-graduate-nurse-kansas-city-campus?utm_source=github&utm_medium=new-grad-nurse-list) | Kansas City, KS |  |  | Dec 20 |
 | Stormont Vail Health | [New Grad RN - Medical Specialty](https://nursingjobs.now/jobs/stormont-vail-health/new-grad-rn-medical-specialty?utm_source=github&utm_medium=new-grad-nurse-list) | Topeka, KS |  |  | Nov 3 |
 | LMH Health | [New Grad RN - Emergency Department - Nights](https://nursingjobs.now/jobs/lmh-health/new-grad-rn-emergency-department-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Lawrence, KS |  |  | Nov 2 |
-| CommonSpirit Health | [Nurse Resident RN Kansas](https://nursingjobs.now/jobs/commonspirit-health/nurse-resident-rn-kansas?utm_source=github&utm_medium=new-grad-nurse-list) | Garden City, KS | $30.58 to $47.71/hr |  | Oct 26 |
+| CommonSpirit Health (Check availability) | [Nurse Resident RN Kansas](https://nursingjobs.now/jobs/commonspirit-health/nurse-resident-rn-kansas?utm_source=github&utm_medium=new-grad-nurse-list) | Garden City, KS | $30.58 to $47.71/hr |  | Oct 26 |
 | Saint Luke's Health System | [RN Residency - Saint Luke's South - Spring 2027 Graduates](https://nursingjobs.now/jobs/saint-lukes-health-system/rn-residency-saint-luke-s-south-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Luke's South Hospital / 12300 Metcalf Ave / Overland Park / KS |  |  | Oct 1 |
 | Saint Luke's Health System | [RN-Residency (New Grad) - Saint Luke's South - August-December 2026 Graduates](https://nursingjobs.now/jobs/saint-lukes-health-system/rn-residency-new-grad-saint-luke-s-south-august-december-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Luke's South Hospital / 12300 Metcalf Ave / Overland Park / KS |  |  | Jul 14 |
 | HaysMed | [RN Resident (Sign-On Bonus)](https://nursingjobs.now/jobs/haysmed/rn-resident-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | Hays, KS | $31 to $47/hr |  | Nov 6, 2023 |

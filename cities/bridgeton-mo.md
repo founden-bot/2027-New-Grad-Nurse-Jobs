@@ -1,15 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in Bridgeton, MO (2027)"
-description: "5 open new grad nurse jobs and nurse residencies in Bridgeton, Missouri, at SSM Health. Updated every day."
+description: "5 new grad nurse jobs and nurse residencies in Bridgeton, Missouri, at SSM Health. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Bridgeton, MO (2027)
 
-**5 open at 1 employer, newest first. Updated Dec 31, 2026.**
+**5 listings at 1 employer, newest first. Updated Dec 31, 2026.**
 
 **[New grad RN jobs and nurse residencies in the St. Louis, MO area](https://nursingjobs.now/nurse-residency-programs/in/st-louis-mo?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 7 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [Get RN jobs in Missouri by email (all experience levels)](https://nursingjobs.now/job-alerts?state=MO&alert=registered-nurse%2Frole&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 

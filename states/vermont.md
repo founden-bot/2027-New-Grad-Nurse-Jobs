@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Vermont (2027)"
-description: "12 open new grad nurse jobs and nurse residencies in Vermont, at Alice Hyde Medical Center, Brattleboro Memorial Hospital, Central Vermont Medical Center and others. Updated every day."
+description: "12 new grad nurse jobs and nurse residencies in Vermont, at Alice Hyde Medical Center, Brattleboro Memorial Hospital, Central Vermont Medical Center and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Vermont (2027)
 
-**12 open at 12 employers, newest first. Updated Dec 31, 2026.**
+**12 listings at 12 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Vermont on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/vermont?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -13,7 +13,7 @@ Read from the hospitals' own job sites. [Vermont on NursingJobs.Now](https://nur
 
 **City by city, with the hospitals, units and pay side by side:** [Burlington, VT](https://nursingjobs.now/nurse-residency-programs/in/burlington-vt?utm_source=github&utm_medium=new-grad-nurse-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other states](../README.md#by-state)
 

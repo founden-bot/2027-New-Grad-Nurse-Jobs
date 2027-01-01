@@ -1,17 +1,17 @@
 ---
 title: "New Grad Neuro Nurse Jobs and Residencies (2027)"
-description: "79 open new grad nurse jobs and nurse residencies for a new Neuro nurse, at Mercy, Cleveland Clinic, Allegheny Health Network and others. Updated every day."
+description: "79 new grad nurse jobs and nurse residencies for a new Neuro nurse, at Mercy, Cleveland Clinic, Allegheny Health Network and others. Updated every day."
 ---
 
 # New Grad Neuro Nurse Jobs and Residencies (2027)
 
-**79 open at 32 employers in 23 states, newest first. Updated Dec 31, 2026.**
+**79 listings at 32 employers in 23 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad Neuro nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/neuro?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 32 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -42,12 +42,12 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | LifePoint Health | [Registered Nurse (RN) New Graduate Neuro Science](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-graduate-neuro-science?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  |  | Dec 9 |
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg & Neurology/Stroke](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-neurology-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 9 |
 | VCU Health | [New Graduate RN - Acute Neuroscience/Progressive Care - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-rn-acute-neuroscience-progressive-care-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr |  | Dec 8 |
-| Orlando Health | [Nurse Resident, Neuro Trauma](https://nursingjobs.now/jobs/orlando-health/nurse-resident-neuro-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 8 |
+| Orlando Health (Check availability) | [Nurse Resident, Neuro Trauma](https://nursingjobs.now/jobs/orlando-health/nurse-resident-neuro-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 8 |
 | Cleveland Clinic | [New Grad RN Resident – Ortho/Neuro/Trauma](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-ortho-neuro-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Mayfield Hts, OH |  |  | Dec 8 |
 | Cleveland Clinic | [New Grad RN Resident - Neuro Medical Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-medical-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Canton, OH |  |  | Dec 8 |
 | Cleveland Clinic | [New Grad RN Resident – Neuro/Stroke](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Mayfield Hts, OH |  |  | Dec 7 |
 | Allegheny Health Network | [Graduate Nurse Neuro ICU, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-neuro-icu-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 4 |
-| Orlando Health | [Nurse Resident, Acute Care - Nights - Neuro Med Surg - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-nights-neuro-med-surg-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Dec 3 |
+| Orlando Health (Check availability) | [Nurse Resident, Acute Care - Nights - Neuro Med Surg - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-nights-neuro-med-surg-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Dec 3 |
 | Banner Health | [RN New Graduate Neurology PCU](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-neurology-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Wyoming Medical Center Central (1233 E Second St) |  |  | Dec 3 |
 | Palomar Health | [Nurse Resident- Neuro Acute](https://nursingjobs.now/jobs/palomar-health/nurse-resident-neuro-acute?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 1 |
 | Penn State Health | [GN Graduate Nurse Neuro/Trauma - Med Surg 7 East](https://nursingjobs.now/jobs/penn-state-health/gn-graduate-nurse-neuro-trauma-med-surg-7-east?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Nov 30 |
@@ -61,7 +61,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Beth Israel Lahey Health | [Nurse Resident, 7 Central, Medical Surgical Ortho Neurosurgery Trauma, 24 hours, Day/Night Rotation](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-7-central-medical-surgical-ortho-neurosurgery-trauma-24-hours-day-night?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Nov 19 |
 | GBMC HealthCare | [Unit 58 Post- Surgery Ortho/Neurosurgery/ENT, New Graduate Registered Nurse 1, 7PM - 7:30AM with $7,500 SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/unit-58-post-surgery-ortho-neurosurgery-ent-new-graduate-registered-nurse-1-7pm-7-30am?utm_source=github&utm_medium=new-grad-nurse-list) | GBMC Hospital | $32.18 to $49.46/hr |  | Nov 18 |
 | Beth Israel Lahey Health | [Nurse Resident, 6 West, Medical Surgical Neurology, 36 hours, Day/Night Rotation](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-6-west-medical-surgical-neurology-36-hours-day-night-rotation?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Nov 18 |
-| Orlando Health | [Nurse Resident, Neuro Step Down-Orlando Regional Medical Center](https://nursingjobs.now/jobs/orlando-health/nurse-resident-neuro-step-down-orlando-regional-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 17 |
+| Orlando Health (Check availability) | [Nurse Resident, Neuro Step Down-Orlando Regional Medical Center](https://nursingjobs.now/jobs/orlando-health/nurse-resident-neuro-step-down-orlando-regional-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 17 |
 | Hartford HealthCare | [Graduate Nurse (GN) - Telemetry/Stroke](https://nursingjobs.now/jobs/hartford-healthcare/graduate-nurse-gn-telemetry-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Meriden, CT |  |  | Nov 13 |
 | Allegheny Health Network | [Graduate Nurse 9C Neuro Trauma Telemetry, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-9c-neuro-trauma-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Kaweah Health | [Registered Nurse- M/S Ortho Neuro: Various Shifts, Sign on Bonus up to $10K and Relocation Assistance Available. New Grads Welcome to Apply!](https://nursingjobs.now/jobs/kaweah-health/registered-nurse-m-s-ortho-neuro-various-shifts-sign-on-bonus-up-to-10k-and-relocation?utm_source=github&utm_medium=new-grad-nurse-list) | Visalia, California | $48.30 to $72.45/hr |  | Nov 10 |
@@ -73,7 +73,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | MultiCare Health System | [RN Resident/Fellow Deaconess Ortho Neuro Surgical February 22nd cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-deaconess-ortho-neuro-surgical-february-22nd-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane, Washington | $43.85 to $80.58/hr |  | Nov 4 |
 | Mercy | [Registered Nurse (RN/GN) - Neuro (FT, Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-gn-neuro-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Nov 3 |
 | Mercy | [RN or Graduate Nurse Resident (RN/GN) - Neuro (PT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-neuro-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Southeast |  |  | Oct 30 |
-| Orlando Health | [Nurse Resident - Neuro Med Surg - Days - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-neuro-med-surg-days-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Oct 28 |
+| Orlando Health (Check availability) | [Nurse Resident - Neuro Med Surg - Days - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-neuro-med-surg-days-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Oct 28 |
 | Ascension | [New Grad Registered Nurse Residency Ortho Neuro](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-ortho-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Oct 26 |
 | Mercy | [RN Oncology/Neurology Full-time Nights (New Graduate Nurses Welcome to Apply)](https://nursingjobs.now/jobs/mercy/rn-oncology-neurology-full-time-nights-new-graduate-nurses-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Mercy Hospital Oklahoma City |  |  | Oct 23 |
 | Intermountain Health | [New Grad Registered Nurse Neuro Trauma Night Shift](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse-neuro-trauma-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr |  | Oct 21 |

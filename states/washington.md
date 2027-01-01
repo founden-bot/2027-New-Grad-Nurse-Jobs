@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Washington (2027)"
-description: "9 open new grad nurse jobs and nurse residencies in Washington, at Providence, MultiCare Health System, CommonSpirit Health. Updated every day."
+description: "9 new grad nurse jobs and nurse residencies in Washington, at Providence, MultiCare Health System, CommonSpirit Health. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Washington (2027)
 
-**9 open at 3 employers, newest first. Updated Dec 31, 2026.**
+**9 listings at 3 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Washington on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/washington?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -27,7 +27,7 @@ Read from the hospitals' own job sites. [Washington on NursingJobs.Now](https://
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 Before you sign: [what Washington law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/washington.html).
 
@@ -38,8 +38,8 @@ Before you sign: [what Washington law lets an employer ask back from a nurse who
 | Providence | [RN Resident – Cohort February 2027](https://nursingjobs.now/jobs/providence/rn-resident-cohort-february-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Walla Walla, WA | $41.79 to $76.73/hr |  | Dec 30 |
 | Providence | [RN Resident - Cardiac Acute Care](https://nursingjobs.now/jobs/providence/rn-resident-cardiac-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Richland, WA | $42.89 to $84.68/hr |  | Dec 19 |
 | MultiCare Health System | [RN Resident/Fellow - Medical/Onc Deaconess February 22nd Nights cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-medical-onc-deaconess-february-22nd-nights-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane, Washington | $43.85 to $80.58/hr |  | Dec 18 |
-| CommonSpirit Health | [Medical - Surgical RN Residency](https://nursingjobs.now/jobs/commonspirit-health/medical-surgical-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tacoma, WA | $49.77 to $94.04/hr |  | Dec 16 |
-| CommonSpirit Health | [RN Fellowship Cardiac PCU](https://nursingjobs.now/jobs/commonspirit-health/rn-fellowship-cardiac-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Tacoma, WA | $49.77 to $94.04/hr |  | Dec 9 |
+| CommonSpirit Health (Check availability) | [Medical - Surgical RN Residency](https://nursingjobs.now/jobs/commonspirit-health/medical-surgical-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tacoma, WA | $49.77 to $94.04/hr |  | Dec 16 |
+| CommonSpirit Health (Check availability) | [RN Fellowship Cardiac PCU](https://nursingjobs.now/jobs/commonspirit-health/rn-fellowship-cardiac-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Tacoma, WA | $49.77 to $94.04/hr |  | Dec 9 |
 | Providence | [RN Resident - 9RP Acute Care](https://nursingjobs.now/jobs/providence/rn-resident-9rp-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Richland, WA | $42.89 to $84.68/hr |  | Nov 6 |
 | MultiCare Health System | [RN Resident/Fellow Med/Oncology Valley February 22rd cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-med-oncology-valley-february-22rd-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane Valley, Washington | $43.85 to $80.58/hr |  | Nov 4 |
 | MultiCare Health System | [RN Resident/Fellow Deaconess Ortho Neuro Surgical February 22nd cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-deaconess-ortho-neuro-surgical-february-22nd-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane, Washington | $43.85 to $80.58/hr |  | Nov 4 |

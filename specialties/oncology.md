@@ -1,17 +1,17 @@
 ---
 title: "New Grad Oncology Nurse Jobs and Residencies (2027)"
-description: "49 open new grad nurse jobs and nurse residencies for a new Oncology nurse, at University Hospitals, Allegheny Health Network, Cleveland Clinic and others. Updated every day."
+description: "49 new grad nurse jobs and nurse residencies for a new Oncology nurse, at University Hospitals, Allegheny Health Network, Cleveland Clinic and others. Updated every day."
 ---
 
 # New Grad Oncology Nurse Jobs and Residencies (2027)
 
-**49 open at 28 employers in 21 states, newest first. Updated Dec 31, 2026.**
+**49 listings at 28 employers in 21 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad Oncology nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/oncology?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 28 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [Oncology nurse pay, state by state](https://nursingjobs.now/salaries/oncology-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -30,7 +30,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Ascension | [New Grad Registered Nurse Residency Oncology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Dec 21 |
 | Hartford HealthCare | [Registered Nurse - Graduate Nurse (RN, GN) - Oncology A2](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-graduate-nurse-rn-gn-oncology-a2?utm_source=github&utm_medium=new-grad-nurse-list) | Norwich, CT |  |  | Dec 20 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Oncology](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Dec 17 |
-| Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Oncology](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
+| Emory Healthcare (Check availability) | [RN Nurse Residency Program, Summer 2027 - Oncology](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
 | Mercy Health (Ohio and Kentucky) | [Registered Nurse (RN) New Grad - Med-Surg Oncology - St. Rita's Medical Center](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/registered-nurse-rn-new-grad-med-surg-oncology-st-rita-s-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Lima, OH |  |  | Dec 16 |
 | Centra Health | [2026 DECEMBER RN NEW GRAD ONLY-LGH B41 Oncology-FT/7p-7a](https://nursingjobs.now/jobs/centra-health/2026-december-rn-new-grad-only-lgh-b41-oncology-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 16 |
 | Ascension | [Registered Nurse Resident Neurology Oncology](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-neurology-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr |  | Dec 16 |
@@ -43,11 +43,11 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Allegheny Health Network | [RN Bone Marrow Transplant/Heme/Onc (New Grad), West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-bone-marrow-transplant-heme-onc-new-grad-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 7 |
 | Denver Health | [New Graduate Registered Nurse (RN) - 9A Medicine/Oncology](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-9a-medicine-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204 | $36 to $57.77/hr |  | Dec 4 |
 | Beth Israel Lahey Health | [Nurse Resident Medical Surgical Hematology/Oncology 36hrs Nights](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-medical-surgical-hematology-oncology-36hrs-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Dec 4 |
-| Orlando Health | [Nurse Resident, Acute Care - Medical Oncology](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-medical-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 3 |
+| Orlando Health (Check availability) | [Nurse Resident, Acute Care - Medical Oncology](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-medical-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 3 |
 | University Hospitals | [Registered Nurse (RN) Medical Oncology (New Grad)](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-medical-oncology-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 2 |
 | Dana-Farber Cancer Institute | [Oncology Nurse Residency Program - New Graduate Nurse INPATIENT NURSE (36 hrs/week)](https://nursingjobs.now/jobs/dana-farber-cancer-institute/oncology-nurse-residency-program-new-graduate-nurse-inpatient-nurse-36-hrs-week?utm_source=github&utm_medium=new-grad-nurse-list) | Brookline Job Posting Location |  |  | Dec 2 |
 | Palomar Health | [Nurse Resident- Medical Oncology](https://nursingjobs.now/jobs/palomar-health/nurse-resident-medical-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 1 |
-| Orlando Health | [Nurse Resident, Acute Care - Surgical Oncology](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-surgical-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 30 |
+| Orlando Health (Check availability) | [Nurse Resident, Acute Care - Surgical Oncology](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-surgical-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 30 |
 | Allegheny Health Network | [RN - Oncology (New Grad) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-oncology-new-grad-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 24 |
 | Intermountain Health | [New Graduate Registered Nurse Oncology](https://nursingjobs.now/jobs/intermountain-health/new-graduate-registered-nurse-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $26.50/hr |  | Nov 19 |
 | Intermountain Health | [New Graduate Respiratory Oncology Ortho RN](https://nursingjobs.now/jobs/intermountain-health/new-graduate-respiratory-oncology-ortho-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Joseph Hospital | $37.45 to $57.29/hr |  | Nov 17 |

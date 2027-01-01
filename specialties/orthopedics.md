@@ -1,17 +1,17 @@
 ---
 title: "New Grad Ortho Nurse Jobs and Residencies (2027)"
-description: "43 open new grad nurse jobs and nurse residencies for a new Ortho nurse, at Cleveland Clinic, Advocate Health, Beth Israel Lahey Health and others. Updated every day."
+description: "43 new grad nurse jobs and nurse residencies for a new Ortho nurse, at Cleveland Clinic, Advocate Health, Beth Israel Lahey Health and others. Updated every day."
 ---
 
 # New Grad Ortho Nurse Jobs and Residencies (2027)
 
-**43 open at 26 employers in 18 states, newest first. Updated Dec 31, 2026.**
+**43 listings at 26 employers in 18 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
 **[New grad Ortho nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/orthopedics?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 26 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -35,7 +35,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Denver Health | [New Graduate Registered Nurse (RN) - Ortho Trauma](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-ortho-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Main Campus - Pavilion B - 780 Delaware Street, Denver, CO 80204 | $36 to $57.77/hr |  | Dec 4 |
 | Palomar Health | [Nurse Resident- Ortho Acute](https://nursingjobs.now/jobs/palomar-health/nurse-resident-ortho-acute?utm_source=github&utm_medium=new-grad-nurse-list) | Escondido, CA | $54.15 to $78.82/hr |  | Dec 1 |
 | Beth Israel Lahey Health | [Nurse Resident 7 Central Medical Surgical Ortho Neurosurgery Trauma 36 Nights](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-7-central-medical-surgical-ortho-neurosurgery-trauma-36-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Nov 29 |
-| Orlando Health | [Nurse Resident, Ortho Spine- Orlando Regional Medical Center](https://nursingjobs.now/jobs/orlando-health/nurse-resident-ortho-spine-orlando-regional-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 25 |
+| Orlando Health (Check availability) | [Nurse Resident, Ortho Spine- Orlando Regional Medical Center](https://nursingjobs.now/jobs/orlando-health/nurse-resident-ortho-spine-orlando-regional-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 25 |
 | Beth Israel Lahey Health | [Nurse Resident, 7 Central, Medical Surgical Ortho Neurosurgery Trauma, 24 hours, Day/Night Rotation](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-7-central-medical-surgical-ortho-neurosurgery-trauma-24-hours-day-night?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, MA | $37/hr |  | Nov 19 |
 | GBMC HealthCare | [Unit 58 Post- Surgery Ortho/Neurosurgery/ENT, New Graduate Registered Nurse 1, 7PM - 7:30AM with $7,500 SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/unit-58-post-surgery-ortho-neurosurgery-ent-new-graduate-registered-nurse-1-7pm-7-30am?utm_source=github&utm_medium=new-grad-nurse-list) | GBMC Hospital | $32.18 to $49.46/hr |  | Nov 18 |
 | Intermountain Health | [New Graduate Respiratory Oncology Ortho RN](https://nursingjobs.now/jobs/intermountain-health/new-graduate-respiratory-oncology-ortho-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Joseph Hospital | $37.45 to $57.29/hr |  | Nov 17 |
@@ -47,7 +47,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - D4 Orthopedics - FT Days](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-d4-orthopedics-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Nov 9 |
 | Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY (LGH B21 Orthopedics, FT, 7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-b21-orthopedics-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Nov 5 |
 | MultiCare Health System | [RN Resident/Fellow Deaconess Ortho Neuro Surgical February 22nd cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-deaconess-ortho-neuro-surgical-february-22nd-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane, Washington | $43.85 to $80.58/hr |  | Nov 4 |
-| Orlando Health | [Nurse Resident, Ortho Trauma- Orlando Regional Medical Center](https://nursingjobs.now/jobs/orlando-health/nurse-resident-ortho-trauma-orlando-regional-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 3 |
+| Orlando Health (Check availability) | [Nurse Resident, Ortho Trauma- Orlando Regional Medical Center](https://nursingjobs.now/jobs/orlando-health/nurse-resident-ortho-trauma-orlando-regional-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 3 |
 | NYU Langone Health | [2026 Fall/Winter New Graduate RN Posting - Orthopedic Hospital](https://nursingjobs.now/jobs/nyu-langone-health/2026-fall-winter-new-graduate-rn-posting-orthopedic-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | New York, NY |  |  | Oct 28 |
 | Ascension | [New Grad Registered Nurse Residency Ortho Neuro](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-ortho-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Oct 26 |
 | SSM Health | [Graduate Nurse - Orthopedics](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-orthopedics?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Louis, MO |  |  | Oct 15 |

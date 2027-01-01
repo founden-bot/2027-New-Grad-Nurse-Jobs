@@ -1,12 +1,12 @@
 # New Grad Nurse Jobs and Nurse Residencies, 2027
 
-Open jobs for new nurses at US hospitals: nurse residencies, new grad RN jobs and graduate nurse (GN) jobs. A residency is a normal paid nursing job whose first six to twelve months include classes and a preceptor.
+Jobs for new nurses at US hospitals include nurse residencies, new grad RN jobs and graduate nurse (GN) jobs. A residency is a normal paid nursing job whose first six to twelve months include classes and a preceptor.
 
-**1,412 open jobs at 268 hospitals and care companies in 48 states. Updated Dec 31, 2026.**
+**1,412 listings at 268 hospitals and care companies in 48 states. Updated Dec 31, 2026.**
 
 [NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs?utm_source=github&utm_medium=new-grad-nurse-list) reads the hospitals' own job sites every night and this list follows once a day. A job is added when the hospital posts it and taken off when the hospital takes it down. Pay is shown only where the posting states it (484 of them do).
 
-> "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+> "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 Read the job page before you apply: by when you must hold your license, whether the hospital asks for a BSN, and which start date the posting is for.
 
@@ -33,7 +33,7 @@ Checked Dec 31, 2026. These are application deadlines. Some hospitals open appli
 
 [All application windows](application-dates.md) · [Add dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?utm_source=github&utm_medium=new-grad-nurse-list)
 
-117 of these jobs are at 13 employers whose own job sites are down since the iCIMS outage of December 17, 2026. They stay here as last read, and [this list](https://github.com/founden-bot/icims-outage-hospitals) says how to apply meanwhile.
+At our last check, 13 employers with 117 listings had application sites affected by the iCIMS outage. [Check the latest status and other ways to apply](https://github.com/founden-bot/icims-outage-hospitals).
 
 ## Applying before graduation or the NCLEX
 
@@ -112,7 +112,7 @@ The nearest 12 of 145. [Every date, with what each program asks](application-dat
 - [What the NCLEX and a license cost in each state](https://nursingjobs.now/nclex-cost?utm_source=github&utm_medium=new-grad-nurse-list)
 - [Nursing note examples by situation, with blank versions](https://nursingjobs.now/nursing-note-examples?utm_source=github&utm_medium=new-grad-nurse-list)
 
-## The newest 235 jobs
+## The newest 234 jobs
 
 At most 5 of one employer. The state pages above hold all 1,412.
 
@@ -292,14 +292,14 @@ At most 5 of one employer. The state pages above hold all 1,412.
 | University Hospitals | [Registered Nurse (New Grad) Step Down](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-new-grad-step-down?utm_source=github&utm_medium=new-grad-nurse-list) | Westlake, OH |  |  | Dec 17 |
 | Star Pediatrics by Abound Health | [New Grad - RN/LPN Pediatric Homecare](https://nursingjobs.now/jobs/star-pediatrics-by-abound-health/new-grad-rn-lpn-pediatric-homecare?utm_source=github&utm_medium=new-grad-nurse-list) | Howell, NJ; Lakewood, NJ | $33 to $45/hr |  | Dec 17 |
 | Premier Health | [Premier Health RN Residency Program](https://nursingjobs.now/jobs/premier-health/premier-health-rn-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | OH |  |  | Dec 17 |
-| Piedmont Healthcare | [RN Residency Summer 2027- Piedmont Henry](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-henry?utm_source=github&utm_medium=new-grad-nurse-list) | Stockbridge, GA |  |  | Dec 17 |
-| Piedmont Healthcare | [RN Residency Summer 2027 – Piedmont Fayette](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-fayette?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, GA |  |  | Dec 17 |
-| Piedmont Healthcare | [RN Residency Summer 2027 – Piedmont Cartersville](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-cartersville?utm_source=github&utm_medium=new-grad-nurse-list) | Cartersville, GA |  |  | Dec 17 |
-| Piedmont Healthcare | [RN Residency Summer 2027 - Piedmont Walton](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-walton?utm_source=github&utm_medium=new-grad-nurse-list) | Monroe, GA |  |  | Dec 17 |
-| Piedmont Healthcare | [RN Residency Summer 2027 - Piedmont Rockdale](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-rockdale?utm_source=github&utm_medium=new-grad-nurse-list) | Conyers, GA |  |  | Dec 17 |
+| Piedmont Healthcare (Check availability) | [RN Residency Summer 2027- Piedmont Henry](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-henry?utm_source=github&utm_medium=new-grad-nurse-list) | Stockbridge, GA |  |  | Dec 17 |
+| Piedmont Healthcare (Check availability) | [RN Residency Summer 2027 – Piedmont Fayette](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-fayette?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, GA |  |  | Dec 17 |
+| Piedmont Healthcare (Check availability) | [RN Residency Summer 2027 – Piedmont Cartersville](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-cartersville?utm_source=github&utm_medium=new-grad-nurse-list) | Cartersville, GA |  |  | Dec 17 |
+| Piedmont Healthcare (Check availability) | [RN Residency Summer 2027 - Piedmont Walton](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-walton?utm_source=github&utm_medium=new-grad-nurse-list) | Monroe, GA |  |  | Dec 17 |
+| Piedmont Healthcare (Check availability) | [RN Residency Summer 2027 - Piedmont Rockdale](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-rockdale?utm_source=github&utm_medium=new-grad-nurse-list) | Conyers, GA |  |  | Dec 17 |
 | Oswego Health | [Graduate Nurse - Med/Surg](https://nursingjobs.now/jobs/oswego-health/graduate-nurse-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Oswego, NY | $34.68/hr |  | Dec 17 |
 | Oswego Health | [Graduate Nurse - Inpatient Psych](https://nursingjobs.now/jobs/oswego-health/graduate-nurse-inpatient-psych?utm_source=github&utm_medium=new-grad-nurse-list) | Oswego, NY | $34.68/hr |  | Dec 17 |
-| Orlando Health | [Nurse Resident, Acute Care](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | OCOEE, FL |  |  | Dec 17 |
+| Orlando Health (Check availability) | [Nurse Resident, Acute Care](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | OCOEE, FL |  |  | Dec 17 |
 | North Country Healthcare | [Registered Nurse- New Graduate- UCVH- Med/Surg (Full time- Onsite)](https://nursingjobs.now/jobs/north-country-healthcare/registered-nurse-new-graduate-ucvh-med-surg-full-time-onsite?utm_source=github&utm_medium=new-grad-nurse-list) | Colebrook, NH | $41.39/hr |  | Dec 17 |
 | North Country Healthcare | [Registered Nurse- New Graduate- UCVH- ED (Full Time- Onsite)](https://nursingjobs.now/jobs/north-country-healthcare/registered-nurse-new-graduate-ucvh-ed-full-time-onsite?utm_source=github&utm_medium=new-grad-nurse-list) | Colebrook, NH | $41.39/hr |  | Dec 17 |
 | Munson Healthcare | [Graduate Nurse- B4 General Medical- FT/Night Shift](https://nursingjobs.now/jobs/munson-healthcare/graduate-nurse-b4-general-medical-ft-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, Michigan |  |  | Dec 17 |
@@ -313,25 +313,25 @@ At most 5 of one employer. The state pages above hold all 1,412.
 | Inova | [Registered Nurse Fellow (RN) Pediatric Emergency Department](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-pediatric-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Falls Church, VA | $39 to $64.25/hr |  | Dec 17 |
 | Inova | [Registered Nurse Fellow (RN) Emergency Department](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Alexandria, VA | $39 to $64.25/hr |  | Dec 17 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Oncology](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Dec 17 |
-| FirstHealth of the Carolinas | [RN New Grad - May 2027](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/rn-new-grad-may-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Rockingham, NC |  |  | Dec 17 |
+| FirstHealth of the Carolinas (Check availability) | [RN New Grad - May 2027](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/rn-new-grad-may-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Rockingham, NC |  |  | Dec 17 |
 | Endeavor Health | [Registered Nurse - Transition to Practice - Emergency Department](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-transition-to-practice-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | EMH Main Hospital Elmhurst | $37.25 to $57.74/hr |  | Dec 17 |
-| Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Women's Services](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-women-s-services?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
-| Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Operating Room](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-operating-room?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
-| Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Oncology](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
-| Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Emergency Services](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-emergency-services?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
-| Emory Healthcare | [RN Nurse Residency Program, Summer 2027 - Critical Care](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
+| Emory Healthcare (Check availability) | [RN Nurse Residency Program, Summer 2027 - Women's Services](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-women-s-services?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
+| Emory Healthcare (Check availability) | [RN Nurse Residency Program, Summer 2027 - Operating Room](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-operating-room?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
+| Emory Healthcare (Check availability) | [RN Nurse Residency Program, Summer 2027 - Oncology](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
+| Emory Healthcare (Check availability) | [RN Nurse Residency Program, Summer 2027 - Emergency Services](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-emergency-services?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
+| Emory Healthcare (Check availability) | [RN Nurse Residency Program, Summer 2027 - Critical Care](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
 | Bon Secours | [Registered Nurse (RN) - New Graduate - St Francis](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-new-graduate-st-francis?utm_source=github&utm_medium=new-grad-nurse-list) | Greenville, SC |  |  | Dec 17 |
 | Baptist Health (Kentucky) | [New and Upcoming RN Graduates](https://nursingjobs.now/jobs/baptist-health-kentucky/new-and-upcoming-rn-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Elizabethtown, KY |  |  | Dec 17 |
 | Adventist Health | [RN I, New Grad, Emergency Department, Full Time, Night Shift](https://nursingjobs.now/jobs/adventist-health/rn-i-new-grad-emergency-department-full-time-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Clearlake, CA | $55.77 to $83.59/hr |  | Dec 17 |
 | VCU Health | [New Graduate RN – Cardiothoracic Surgery Progressive Care - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-rn-cardiothoracic-surgery-progressive-care-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr |  | Dec 16 |
-| Orlando Health | [Nurse Resident, Trauma Step Down (Nights)](https://nursingjobs.now/jobs/orlando-health/nurse-resident-trauma-step-down-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 16 |
-| Orlando Health | [Nurse Resident, Acute Care - Trauma Med/Surg - Nights - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-trauma-med-surg-nights-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Dec 16 |
+| Orlando Health (Check availability) | [Nurse Resident, Trauma Step Down (Nights)](https://nursingjobs.now/jobs/orlando-health/nurse-resident-trauma-step-down-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Dec 16 |
+| Orlando Health (Check availability) | [Nurse Resident, Acute Care - Trauma Med/Surg - Nights - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-trauma-med-surg-nights-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Dec 16 |
 | Moffitt Cancer Center | [Nurse Resident RN I](https://nursingjobs.now/jobs/moffitt-cancer-center/nurse-resident-rn-i?utm_source=github&utm_medium=new-grad-nurse-list) | Moffitt McKinley Hospital and 1 more place | $36.63 to $57.65/hr |  | Dec 16 |
 | Mercy Health (Ohio and Kentucky) | [Registered Nurse (RN) New Grad - Med-Surg Oncology - St. Rita's Medical Center](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/registered-nurse-rn-new-grad-med-surg-oncology-st-rita-s-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Lima, OH |  |  | Dec 16 |
 | Mercy Health (Ohio and Kentucky) | [New Grad Registered Nurse (RN) - Progressive Care Unit (Step down) - Fairfield Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/new-grad-registered-nurse-rn-progressive-care-unit-step-down-fairfield-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Fairfield, OH |  |  | Dec 16 |
 | Mercy Health (Ohio and Kentucky) | [New Grad Registered Nurse (RN) - Orthopedics Neurology - Lourdes Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/new-grad-registered-nurse-rn-orthopedics-neurology-lourdes-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Paducah, KY |  |  | Dec 16 |
 | Mary Free Bed Rehabilitation Hospital | [New Grad Registered Nurse](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Saginaw, MI | $32.05/hr |  | Dec 16 |
-| CommonSpirit Health | [Medical - Surgical RN Residency](https://nursingjobs.now/jobs/commonspirit-health/medical-surgical-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tacoma, WA | $49.77 to $94.04/hr |  | Dec 16 |
+| CommonSpirit Health (Check availability) | [Medical - Surgical RN Residency](https://nursingjobs.now/jobs/commonspirit-health/medical-surgical-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Tacoma, WA | $49.77 to $94.04/hr |  | Dec 16 |
 | Centra Health | [December 2026 RN New Grad Only-SCH ED-FT/11a-11p](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-sch-ed-ft-11a-11p?utm_source=github&utm_medium=new-grad-nurse-list) | Farmville, VA | $31.05 to $48.13/hr |  | Dec 16 |
 | Centra Health | [2026 DECEMBER RN NEW GRAD ONLY-LGH B41 Oncology-FT/7p-7a](https://nursingjobs.now/jobs/centra-health/2026-december-rn-new-grad-only-lgh-b41-oncology-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Dec 16 |
 | Bon Secours | [Registered Nurse (RN) - New Grad - Med Surg - St. Francis Downtown](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-new-grad-med-surg-st-francis-downtown?utm_source=github&utm_medium=new-grad-nurse-list) | Greenville, SC |  |  | Dec 16 |
@@ -339,20 +339,19 @@ At most 5 of one employer. The state pages above hold all 1,412.
 | Bon Secours | [New Grad Registered Nurse (RN) - Med Surg - St. Francis Downtown](https://nursingjobs.now/jobs/bon-secours/new-grad-registered-nurse-rn-med-surg-st-francis-downtown?utm_source=github&utm_medium=new-grad-nurse-list) | Greenville, SC |  |  | Dec 16 |
 | Allegheny Health Network | [RN E8 Medical Telemetry (New Grad), West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-e8-medical-telemetry-new-grad-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 16 |
 | WellSpan Health | [Graduate Nurse - IMCU - Full-Time](https://nursingjobs.now/jobs/wellspan-health/graduate-nurse-imcu-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | York, PA |  |  | Dec 15 |
-| Universal Health Services | [GRADUATE NURSE RESIDENCY -Spring 2027](https://nursingjobs.now/jobs/universal-health-services/graduate-nurse-residency-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | DENISON, TX |  |  | Dec 15 |
+| Universal Health Services (Check availability) | [GRADUATE NURSE RESIDENCY -Spring 2027](https://nursingjobs.now/jobs/universal-health-services/graduate-nurse-residency-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | DENISON, TX |  |  | Dec 15 |
 | SolutionHealth | [Graduate Nurse- FITCH- Full Time](https://nursingjobs.now/jobs/solutionhealth/graduate-nurse-fitch-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Manchester, NH |  |  | Dec 15 |
 | SolutionHealth | [Graduate Nurse - CICU - Full Time (January 2027 Cohort)](https://nursingjobs.now/jobs/solutionhealth/graduate-nurse-cicu-full-time-january-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | NH |  |  | Dec 15 |
 | Shodair | [Inpatient Registered Nurse Residency/Fellowship Program](https://nursingjobs.now/jobs/shodair/inpatient-registered-nurse-residency-fellowship-program?utm_source=github&utm_medium=new-grad-nurse-list) | Helena, MT | $46/hr |  | Dec 15 |
 | Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Neurosciences](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-neurosciences?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 15 |
 | Powers Health | [Registered Nurse- Med Surg- New grads welcome on days!](https://nursingjobs.now/jobs/powers-health/registered-nurse-med-surg-new-grads-welcome-on-days?utm_source=github&utm_medium=new-grad-nurse-list) | Munster, IN | $33.50 to $53.63/hr |  | Dec 15 |
 | Penn State Health | [RN Registered Nurse Resident - Med/Surg 1 North](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-resident-med-surg-1-north?utm_source=github&utm_medium=new-grad-nurse-list) | Reading, PA |  |  | Dec 15 |
-| Orlando Health | [Nurse Resident- Variable-FT PCU- Nights](https://nursingjobs.now/jobs/orlando-health/nurse-resident-variable-ft-pcu-nights?utm_source=github&utm_medium=new-grad-nurse-list) | OCOEE, FL |  |  | Dec 15 |
-| Orlando Health | [Graduate Nurse- Variable FT- Health Central - MultiSystem PCU- Days](https://nursingjobs.now/jobs/orlando-health/graduate-nurse-variable-ft-health-central-multisystem-pcu-days?utm_source=github&utm_medium=new-grad-nurse-list) | OCOEE, FL |  |  | Dec 15 |
+| Orlando Health (Check availability) | [Nurse Resident- Variable-FT PCU- Nights](https://nursingjobs.now/jobs/orlando-health/nurse-resident-variable-ft-pcu-nights?utm_source=github&utm_medium=new-grad-nurse-list) | OCOEE, FL |  |  | Dec 15 |
+| Orlando Health (Check availability) | [Graduate Nurse- Variable FT- Health Central - MultiSystem PCU- Days](https://nursingjobs.now/jobs/orlando-health/graduate-nurse-variable-ft-health-central-multisystem-pcu-days?utm_source=github&utm_medium=new-grad-nurse-list) | OCOEE, FL |  |  | Dec 15 |
 | Memorial Healthcare System (South Florida) | [RN Fellowship Spring Cohort - CVICU - Full Time - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-fellowship-spring-cohort-cvicu-full-time-mrh?utm_source=github&utm_medium=new-grad-nurse-list) | Memorial Regional Hospital |  |  | Dec 15 |
 | Inova | [Registered Nurse Fellow (RN) Emergency Level 1 Trauma](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-emergency-level-1-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Falls Church, VA | $39 to $64.25/hr |  | Dec 15 |
 | Inova | [Registered Nurse (RN) New Graduate (February 2027 - May 2027 Graduate)](https://nursingjobs.now/jobs/inova/registered-nurse-rn-new-graduate-february-2027-may-2027-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | VA | $37 to $44.25/hr |  | Dec 15 |
 | EyeCare Partners | [Registered Nurse, Pre-Op - Post-Op - Operating Room (PRN) - PRN Schedule - Open to New Grads! - Hannibal, MO](https://nursingjobs.now/jobs/eyecare-partners/registered-nurse-pre-op-post-op-operating-room-prn-prn-schedule-open-to-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Hannibal, MO |  |  | Dec 15 |
-| CommonSpirit Health | [New Grad RN](https://nursingjobs.now/jobs/commonspirit-health/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Lexington, KY | $30 to $43.50/hr |  | Dec 15 |
 
 ## Missing a hospital, or is a job closed?
 
