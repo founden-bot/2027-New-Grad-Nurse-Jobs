@@ -19,8 +19,8 @@ Read from the hospitals' own job sites. [Arkansas on NursingJobs.Now](https://nu
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| University of Arkansas for Medical Sciences | [RN New Grad Resident Program Fall 2027](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-new-grad-resident-program-fall-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Little Rock |  |  | Dec 22 |
-| LifePoint Health | [RN New Grad](https://nursingjobs.now/jobs/lifepoint-health/rn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, AL and 1 more place |  |  | Nov 23 |
-| University of Arkansas for Medical Sciences | [RN New Grad Resident Program Summer 2027](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-new-grad-resident-program-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Little Rock |  |  | Nov 16 |
-| Arkansas Children's | [RN I New Graduate Resident](https://nursingjobs.now/jobs/arkansas-childrens/rn-i-new-graduate-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Little Rock and 1 more place |  |  | Nov 2 |
+| University of Arkansas for Medical Sciences | [RN New Grad Resident Program Fall 2027](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-new-grad-resident-program-fall-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Little Rock, AR |  |  | Dec 22 |
+| LifePoint Health | [RN New Grad](https://nursingjobs.now/jobs/lifepoint-health/rn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Hot Springs, AR |  |  | Nov 23 |
+| University of Arkansas for Medical Sciences | [RN New Grad Resident Program Summer 2027](https://nursingjobs.now/jobs/university-of-arkansas-for-medical-sciences/rn-new-grad-resident-program-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Little Rock, AR |  |  | Nov 16 |
+| Arkansas Children's | [RN I New Graduate Resident](https://nursingjobs.now/jobs/arkansas-childrens/rn-i-new-graduate-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Little Rock, AR; Springdale, AR |  |  | Nov 2 |
 | Baxter Health | [Registered Nurse (RN) Resident - RN Residency Program](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-resident-rn-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Mountain Home, AR |  |  | Nov 30, 2023 |

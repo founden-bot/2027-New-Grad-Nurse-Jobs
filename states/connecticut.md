@@ -23,7 +23,7 @@ Before you sign: [what Connecticut law lets an employer ask back from a nurse wh
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Trinity Health | [Graduate Registered Nurse Residency Program](https://nursingjobs.now/jobs/trinity-health/graduate-registered-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Stafford Springs, CT and 2 more places | $37.25 to $63.81/hr |  | Dec 29 |
+| Trinity Health | [Graduate Registered Nurse Residency Program](https://nursingjobs.now/jobs/trinity-health/graduate-registered-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Stafford Springs, CT; Waterbury, CT; Hartford, CT | $37.25 to $63.81/hr |  | Dec 29 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Neuro Surgical](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-neuro-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Dec 29 |
 | Hartford HealthCare | [Registered Nurse - Graduate Nurse (RN, GN) - Med Surg A3](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-graduate-nurse-rn-gn-med-surg-a3?utm_source=github&utm_medium=new-grad-nurse-list) | Norwich, CT |  |  | Dec 28 |
 | Hartford HealthCare | [Registered Nurse (GN, RN) - Telemetry](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-gn-rn-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Torrington, CT |  |  | Dec 28 |

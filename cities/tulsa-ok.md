@@ -17,6 +17,6 @@ description: "3 new grad nurse jobs and nurse residencies in Tulsa, Oklahoma, at
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Ascension | [New Grad Registered Nurse](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tulsa, OK; Owasso, OK; Bartlesville, OK; Sapulpa, OK; Jenks, OK; Broken Arrow, OK | $31.28 to $45/hr |  | Oct 19 |
-| Ardent Health (Check availability) | [New Grad RN Nurse Residency / Fall 2026](https://nursingjobs.now/jobs/ardent-health/new-grad-rn-nurse-residency-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | TULSA, OK and 1 more place |  |  | Sep 1 |
-| Ardent Health (Check availability) | [New Grad RN / Fall 2026](https://nursingjobs.now/jobs/ardent-health/new-grad-rn-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | TULSA, OK and 1 more place |  |  | Sep 1 |
+| Ascension | [New Grad Registered Nurse](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tulsa, OK | $31.28 to $45/hr |  | Oct 19 |
+| Ardent Health (Check availability) | [New Grad RN Nurse Residency / Fall 2026](https://nursingjobs.now/jobs/ardent-health/new-grad-rn-nurse-residency-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Tulsa, OK |  |  | Sep 1 |
+| Ardent Health (Check availability) | [New Grad RN / Fall 2026](https://nursingjobs.now/jobs/ardent-health/new-grad-rn-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Tulsa, OK |  |  | Sep 1 |

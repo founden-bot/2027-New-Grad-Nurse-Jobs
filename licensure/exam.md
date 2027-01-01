@@ -27,10 +27,10 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 
 ## Minnesota
 
-- **[New Grad LPN - Nurse Residency in Minneapolis](https://nursingjobs.now/jobs/bayada/new-grad-lpn-nurse-residency-in-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list)** · BAYADA Home Health Care · Minneapolis, MN 55401. Minnesota RN or LPN licensure can be pending if you have an NCLEX date.
-- **[New Graduate LPN / Nurse Residency Program / St. Paul](https://nursingjobs.now/jobs/bayada/new-graduate-lpn-nurse-residency-program-st-paul?utm_source=github&utm_medium=new-grad-nurse-list)** · BAYADA Home Health Care · Saint Paul, MN 55102. Minnesota RN or LPN licensure can be pending if you have an NCLEX date.
-- **[RN Nurse Residency Program / New Grad / Minneapolis](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program-new-grad-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list)** · BAYADA Home Health Care · Minneapolis, MN 55402. Minnesota RN or LPN licensure can be pending if you have an NCLEX date.
-- **[Registered Nurse / RN New Grad Residency / St. Paul](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-new-grad-residency-st-paul?utm_source=github&utm_medium=new-grad-nurse-list)** · BAYADA Home Health Care · Saint Paul, MN 55102. Minnesota RN or LPN licensure can be pending if you have an NCLEX date.
+- **[New Grad LPN - Nurse Residency in Minneapolis](https://nursingjobs.now/jobs/bayada/new-grad-lpn-nurse-residency-in-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list)** · BAYADA Home Health Care · Minneapolis, MN. Minnesota RN or LPN licensure can be pending if you have an NCLEX date.
+- **[New Graduate LPN / Nurse Residency Program / St. Paul](https://nursingjobs.now/jobs/bayada/new-graduate-lpn-nurse-residency-program-st-paul?utm_source=github&utm_medium=new-grad-nurse-list)** · BAYADA Home Health Care · St. Paul, MN. Minnesota RN or LPN licensure can be pending if you have an NCLEX date.
+- **[RN Nurse Residency Program / New Grad / Minneapolis](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program-new-grad-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list)** · BAYADA Home Health Care · Minneapolis, MN. Minnesota RN or LPN licensure can be pending if you have an NCLEX date.
+- **[Registered Nurse / RN New Grad Residency / St. Paul](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-new-grad-residency-st-paul?utm_source=github&utm_medium=new-grad-nurse-list)** · BAYADA Home Health Care · St. Paul, MN. Minnesota RN or LPN licensure can be pending if you have an NCLEX date.
 
 ## Pennsylvania
 

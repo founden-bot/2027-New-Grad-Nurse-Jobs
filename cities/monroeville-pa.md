@@ -19,7 +19,7 @@ description: "6 new grad nurse jobs and nurse residencies in Monroeville, Pennsy
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  |  | Nov 27 |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Monroeville, PA |  |  | Nov 27 |
 | Allegheny Health Network | [RN (New Grads Only) Surgical/Medsurg, Forbes Hospital - Monroeville, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-new-grads-only-surgical-medsurg-forbes-hospital-monroeville-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Monroeville, PA |  |  | Nov 10 |
 | Allegheny Health Network | [RN (New Grads Only) Ortho/Stroke/Trauma, Forbes Hospital - Monroeville, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-new-grads-only-ortho-stroke-trauma-forbes-hospital-monroeville-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Monroeville, PA |  |  | Nov 10 |
 | Allegheny Health Network | [RN (New Grads Only) Intermediate Care Unit, Forbes Hospital - Monroeville, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-new-grads-only-intermediate-care-unit-forbes-hospital-monroeville-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Monroeville, PA |  |  | Nov 10 |

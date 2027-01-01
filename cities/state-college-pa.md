@@ -17,6 +17,6 @@ description: "3 new grad nurse jobs and nurse residencies in State College, Penn
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 4 more places | $25/hr |  | Dec 24 |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  |  | Nov 27 |
+| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | State College, PA | $25/hr |  | Dec 24 |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | State College, PA |  |  | Nov 27 |
 | Care Options for Kids | [New Grad Licensed Practical Nurse (LPN)/ Registered Nurse (RN)](https://nursingjobs.now/jobs/care-options-for-kids/new-grad-licensed-practical-nurse-lpn-registered-nurse-rn?utm_source=github&utm_medium=new-grad-nurse-list) | State College, PA | $30 to $32/hr |  | Nov 5 |

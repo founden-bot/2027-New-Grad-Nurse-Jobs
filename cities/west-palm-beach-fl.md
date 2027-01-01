@@ -20,5 +20,5 @@ description: "3 new grad nurse jobs and nurse residencies in West Palm Beach, Fl
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Tenet Healthcare | [St. Mary's Medical Center New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/st-mary-s-medical-center-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | West Palm Beach, FL |  |  | Mar 13 |
-| Tenet Healthcare | [Palm Beach Health Network New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-health-network-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | Delray Beach, FL; Palm Beach Gardens, FL; West Palm Beach, FL; Boca Raton, FL |  |  | Mar 13 |
+| Tenet Healthcare | [Palm Beach Health Network New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-health-network-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | West Palm Beach, FL |  |  | Mar 13 |
 | Tenet Healthcare | [Good Samaritan Medical Center New Graduate RN's - Now Hiring!](https://nursingjobs.now/jobs/tenet-healthcare/good-samaritan-medical-center-new-graduate-rn-s-now-hiring?utm_source=github&utm_medium=new-grad-nurse-list) | West Palm Beach, FL |  |  | Mar 13 |

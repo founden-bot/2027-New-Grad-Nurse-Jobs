@@ -19,7 +19,7 @@ description: "7 new grad nurse jobs and nurse residencies in Williamsport, Penns
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  |  | Nov 27 |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Williamsport, PA |  |  | Nov 27 |
 | UPMC | [Graduate Nurse: Journey to ICU- Acute Care Track (UPMC Williamsport)](https://nursingjobs.now/jobs/upmc/graduate-nurse-journey-to-icu-acute-care-track-upmc-williamsport?utm_source=github&utm_medium=new-grad-nurse-list) | Williamsport, PA | $41 to $53.28/hr |  | Aug 3 |
 | UPMC | [Graduate Nurse: UPMC Williamsport Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-williamsport-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Williamsport, PA | $41 to $53.28/hr |  | Aug 2 |
 | UPMC | [Graduate Nurse: UPMC Williamsport Fall/Winter 2026](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-williamsport-fall-winter-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Williamsport, PA | $41 to $53.28/hr |  | Aug 2 |

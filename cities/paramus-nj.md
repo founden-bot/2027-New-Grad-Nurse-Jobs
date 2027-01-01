@@ -17,6 +17,6 @@ description: "3 new grad nurse jobs and nurse residencies in Paramus, New Jersey
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Star Pediatrics by Abound Health | [Pediatric Homecare Nurses – New Grads Welcome](https://nursingjobs.now/jobs/star-pediatrics-by-abound-health/pediatric-homecare-nurses-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | East Orange, NJ; Edison, NJ; Paramus, NJ; Union City, NJ; Wayne, NJ; Westfield, NJ | $33 to $45/hr |  | Dec 22 |
+| Star Pediatrics by Abound Health | [Pediatric Homecare Nurses – New Grads Welcome](https://nursingjobs.now/jobs/star-pediatrics-by-abound-health/pediatric-homecare-nurses-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Paramus, NJ | $33 to $45/hr |  | Dec 22 |
 | Valley Health System (New Jersey) | [Labor & Delivery RN Fellowship, Full Time Nights](https://nursingjobs.now/jobs/valley-health-system-nj/labor-delivery-rn-fellowship-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Paramus, NJ | $47.80 to $59.75/hr |  | Dec 3 |
-| BAYADA Home Health Care | [Licensed Practical Nurse Residency Program (LPN)](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-residency-program-lpn?utm_source=github&utm_medium=new-grad-nurse-list) | Paramus, NJ 07652 and 1 more place | $28 to $32/hr |  | Jun 2 |
+| BAYADA Home Health Care | [Licensed Practical Nurse Residency Program (LPN)](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-residency-program-lpn?utm_source=github&utm_medium=new-grad-nurse-list) | Paramus, NJ | $28 to $32/hr |  | Jun 2 |

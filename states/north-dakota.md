@@ -29,8 +29,8 @@ Read from the hospitals' own job sites. [North Dakota on NursingJobs.Now](https:
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Sanford Health | [Oncology RN Inpatient- May 2027 New Grad](https://nursingjobs.now/jobs/sanford-health/oncology-rn-inpatient-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | ND, Bismarck | $33 to $48/hr |  | Dec 23 |
-| Sanford Health | [New Graduate RN - Registered Nurse - Fargo](https://nursingjobs.now/jobs/sanford-health/new-graduate-rn-registered-nurse-fargo?utm_source=github&utm_medium=new-grad-nurse-list) | ND, Fargo | $34 to $48/hr |  | Dec 1 |
+| Sanford Health | [Oncology RN Inpatient- May 2027 New Grad](https://nursingjobs.now/jobs/sanford-health/oncology-rn-inpatient-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Bismarck, ND | $33 to $48/hr |  | Dec 23 |
+| Sanford Health | [New Graduate RN - Registered Nurse - Fargo](https://nursingjobs.now/jobs/sanford-health/new-graduate-rn-registered-nurse-fargo?utm_source=github&utm_medium=new-grad-nurse-list) | Fargo, ND | $34 to $48/hr |  | Dec 1 |
 | Altru Health System | [Registered Nurse, RN - New Grads - Residency Program](https://nursingjobs.now/jobs/altru-health-system/registered-nurse-rn-new-grads-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Forks, ND | $33.80 to $50.69/hr |  | Sep 15 |
 | Essentia Health | [New Grad RN - Nurse Resident - Fargo, ND](https://nursingjobs.now/jobs/essentia-health/new-grad-rn-nurse-resident-fargo-nd?utm_source=github&utm_medium=new-grad-nurse-list) | Fargo, ND |  |  | Jul 17 |
-| Sanford Health | [New Graduate RN - Registered Nurse - Bismarck](https://nursingjobs.now/jobs/sanford-health/new-graduate-rn-registered-nurse-bismarck?utm_source=github&utm_medium=new-grad-nurse-list) | ND, Bismarck | $33 to $48/hr |  | Jul 13 |
+| Sanford Health | [New Graduate RN - Registered Nurse - Bismarck](https://nursingjobs.now/jobs/sanford-health/new-graduate-rn-registered-nurse-bismarck?utm_source=github&utm_medium=new-grad-nurse-list) | Bismarck, ND | $33 to $48/hr |  | Jul 13 |

@@ -19,7 +19,7 @@ description: "4 new grad nurse jobs and nurse residencies in Mechanicsburg, Penn
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ and 7 more places |  |  | Dec 29 |
+| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Mechanicsburg, PA |  |  | Dec 29 |
 | UPMC | [Graduate Nurse Spring/Summer 2027 Grads: UPMC West Shore](https://nursingjobs.now/jobs/upmc/graduate-nurse-spring-summer-2027-grads-upmc-west-shore?utm_source=github&utm_medium=new-grad-nurse-list) | Mechanicsburg, PA | $41 to $53.28/hr |  | Aug 11 |
 | UPMC | [Graduate Nurse December 2026 Grads: UPMC West Shore](https://nursingjobs.now/jobs/upmc/graduate-nurse-december-2026-grads-upmc-west-shore?utm_source=github&utm_medium=new-grad-nurse-list) | Mechanicsburg, PA | $41 to $53.28/hr |  | May 26 |
 | Encompass Health | [Nurse Residency](https://nursingjobs.now/jobs/encompass-health/nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Mechanicsburg, PA |  |  | Oct 15, 2025 |

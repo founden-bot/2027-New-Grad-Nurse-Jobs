@@ -17,7 +17,7 @@ description: "5 new grad nurse jobs and nurse residencies in Canton, Ohio, at Cl
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Cleveland Clinic | [New Grad RN Resident - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 2 more places |  |  | Dec 30 |
+| Cleveland Clinic | [New Grad RN Resident - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Canton, OH |  |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiac Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiac-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Canton, OH |  |  | Dec 10 |
 | Cleveland Clinic | [New Grad RN Resident - Orthopaedics](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-orthopaedics?utm_source=github&utm_medium=new-grad-nurse-list) | Canton, OH |  |  | Dec 8 |
 | Cleveland Clinic | [New Grad RN Resident - Neuro Medical Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-medical-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Canton, OH |  |  | Dec 8 |

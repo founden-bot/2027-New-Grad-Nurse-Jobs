@@ -15,6 +15,6 @@ description: "3 new grad nurse jobs and nurse residencies in St. Cloud, Minnesot
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| BAYADA Home Health Care | [RN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Cloud, MN 56301 and 4 more places | $26/hr |  | Dec 24 |
-| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 4 more places | $25/hr |  | Dec 24 |
-| CentraCare | [Graduate Nurse Residency Program](https://nursingjobs.now/jobs/centracare/graduate-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | MN; Saint Cloud, MN; Paynesville, MN; Long Prairie, MN; Melrose, MN; Sauk Centre, MN; Willmar, MN | $44.57 to $74.37/hr |  | Oct 1 |
+| BAYADA Home Health Care | [RN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | St. Cloud, MN | $26/hr |  | Dec 24 |
+| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | St. Cloud, MN | $25/hr |  | Dec 24 |
+| CentraCare | [Graduate Nurse Residency Program](https://nursingjobs.now/jobs/centracare/graduate-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | St. Cloud, MN | $44.57 to $74.37/hr |  | Oct 1 |

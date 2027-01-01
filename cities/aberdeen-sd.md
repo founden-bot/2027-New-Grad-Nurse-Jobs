@@ -15,6 +15,6 @@ description: "3 new grad nurse jobs and nurse residencies in Aberdeen, South Dak
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Avera Health | [Registered Nurse (RN) / May 2027 New Grad](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Mitchell, SD and 1 more place | $33 to $49.50/hr |  | Dec 15 |
+| Avera Health | [Registered Nurse (RN) / May 2027 New Grad](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Aberdeen, SD | $33 to $49.50/hr |  | Dec 15 |
 | Avera Health | [Registered Nurse (RN) - December 2026 New Grad](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-december-2026-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Aberdeen, SD | $33.50/hr |  | Nov 23 |
-| Sanford Health | [RN New Grad - Aberdeen Medical Center - Full Time](https://nursingjobs.now/jobs/sanford-health/rn-new-grad-aberdeen-medical-center-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | SD, Aberdeen |  |  | Nov 20 |
+| Sanford Health | [RN New Grad - Aberdeen Medical Center - Full Time](https://nursingjobs.now/jobs/sanford-health/rn-new-grad-aberdeen-medical-center-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Aberdeen, SD |  |  | Nov 20 |

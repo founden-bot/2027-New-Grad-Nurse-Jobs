@@ -15,6 +15,6 @@ description: "3 new grad nurse jobs and nurse residencies in Dover, Ohio, at Cle
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Cleveland Clinic | [New Grad RN Resident - Med Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH and 5 more places |  |  | Dec 30 |
+| Cleveland Clinic | [New Grad RN Resident - Med Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Dover, OH |  |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident - Medical/Surgical](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Dover, OH |  |  | Dec 23 |
 | Cleveland Clinic | [New Grad RN Resident - Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Dover, OH |  |  | Dec 7 |

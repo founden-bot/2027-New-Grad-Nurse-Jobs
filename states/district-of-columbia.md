@@ -30,4 +30,4 @@ Read from the hospitals' own job sites.
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Universal Health Services (Check availability) | [New Grad RN Residency Program All Specialties (February 2027 Cohort)](https://nursingjobs.now/jobs/universal-health-services/new-grad-rn-residency-program-all-specialties-february-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | WASHINGTON, Washington, DC | $41.70/hr |  | Oct 4 |
+| Universal Health Services (Check availability) | [New Grad RN Residency Program All Specialties (February 2027 Cohort)](https://nursingjobs.now/jobs/universal-health-services/new-grad-rn-residency-program-all-specialties-february-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Washington, DC | $41.70/hr |  | Oct 4 |

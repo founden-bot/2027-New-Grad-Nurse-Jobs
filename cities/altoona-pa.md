@@ -19,7 +19,7 @@ description: "6 new grad nurse jobs and nurse residencies in Altoona, Pennsylvan
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  |  | Nov 27 |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Nov 27 |
 | UPMC | [Graduate Nurse: UPMC Altoona (Summer 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-summer-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |
 | UPMC | [Graduate Nurse: UPMC Altoona (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |
 | UPMC | [Graduate Nurse: UPMC Altoona (Fall/Winter 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-fall-winter-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |

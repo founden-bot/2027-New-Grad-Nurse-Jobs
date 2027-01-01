@@ -19,5 +19,5 @@ description: "4 new grad nurse jobs and nurse residencies in Pensacola, Florida,
 |---|---|---|---|---|---|
 | Ascension | [New Grad Registered Nurse Med Surg Observation](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-med-surg-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $48.10/hr |  | Dec 30 |
 | Ascension | [New Grad Registered Nurse ED](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-ed?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $48.10/hr |  | Dec 30 |
-| Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL and 3 more places | $34.07 to $56.11/hr |  | Dec 29 |
+| Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $56.11/hr |  | Dec 29 |
 | Baptist Health Care (Pensacola) | [Baptist Nurse Residency -Fall 2026](https://nursingjobs.now/jobs/baptist-health-care-pensacola/baptist-nurse-residency-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL |  |  | Oct 26 |

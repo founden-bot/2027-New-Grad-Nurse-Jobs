@@ -17,7 +17,7 @@ description: "4 new grad nurse jobs and nurse residencies in Newark, Delaware, a
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| BAYADA Home Health Care | [Nurse Residency Program - RN Grads](https://nursingjobs.now/jobs/bayada/nurse-residency-program-rn-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Newark, DE 19711 | $43/hr |  | Dec 8 |
-| ChristianaCare | [Nurse Residency Program: Progressive Care Track](https://nursingjobs.now/jobs/christianacare/nurse-residency-program-progressive-care-track?utm_source=github&utm_medium=new-grad-nurse-list) | Christiana Hospital; Wilmington Hospital | $39.38/hr |  | Nov 25 |
-| ChristianaCare | [Nurse Residency Program: Medical or Surgical Track (Wilmington & Newark)](https://nursingjobs.now/jobs/christianacare/nurse-residency-program-medical-or-surgical-track-wilmington-newark?utm_source=github&utm_medium=new-grad-nurse-list) | Christiana Hospital; Wilmington Hospital | $39.38/hr |  | Nov 25 |
-| ChristianaCare | [Nurse Residency Program: Float Pool Track](https://nursingjobs.now/jobs/christianacare/nurse-residency-program-float-pool-track?utm_source=github&utm_medium=new-grad-nurse-list) | Christiana Hospital; Wilmington Hospital | $39.38/hr |  | Nov 25 |
+| BAYADA Home Health Care | [Nurse Residency Program - RN Grads](https://nursingjobs.now/jobs/bayada/nurse-residency-program-rn-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Newark, DE | $43/hr |  | Dec 8 |
+| ChristianaCare | [Nurse Residency Program: Progressive Care Track](https://nursingjobs.now/jobs/christianacare/nurse-residency-program-progressive-care-track?utm_source=github&utm_medium=new-grad-nurse-list) | Newark, DE | $39.38/hr |  | Nov 25 |
+| ChristianaCare | [Nurse Residency Program: Medical or Surgical Track (Wilmington & Newark)](https://nursingjobs.now/jobs/christianacare/nurse-residency-program-medical-or-surgical-track-wilmington-newark?utm_source=github&utm_medium=new-grad-nurse-list) | Newark, DE | $39.38/hr |  | Nov 25 |
+| ChristianaCare | [Nurse Residency Program: Float Pool Track](https://nursingjobs.now/jobs/christianacare/nurse-residency-program-float-pool-track?utm_source=github&utm_medium=new-grad-nurse-list) | Newark, DE | $39.38/hr |  | Nov 25 |

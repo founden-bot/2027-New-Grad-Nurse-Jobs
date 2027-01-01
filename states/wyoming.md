@@ -22,7 +22,7 @@ Before you sign: [what Wyoming law lets an employer ask back from a nurse who le
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Sheridan Memorial Hospital | [Clinic Registered Nurse (RN) – New Graduate](https://nursingjobs.now/jobs/sheridan-memorial-hospital/clinic-registered-nurse-rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Sheridan, WY |  |  | Dec 30 |
-| Banner Health | [RN New Graduate Medical Surgical Unit](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-medical-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Platte County Memorial Hosp (201 14th St) |  |  | Dec 16 |
-| Banner Health | [RN New Graduate Inpatient Medical Surgical Unit](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-inpatient-medical-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Washakie Medical Center (400 S 15th St) |  |  | Dec 10 |
-| Banner Health | [RN New Graduate Neurology PCU](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-neurology-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Wyoming Medical Center Central (1233 E Second St) |  |  | Dec 3 |
-| Banner Health | [RN New Graduate Medical Unit](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Wyoming Medical Center Central (1233 E Second St) |  |  | Oct 1 |
+| Banner Health | [RN New Graduate Medical Surgical Unit](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-medical-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Wheatland, WY |  |  | Dec 16 |
+| Banner Health | [RN New Graduate Inpatient Medical Surgical Unit](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-inpatient-medical-surgical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Worland, WY |  |  | Dec 10 |
+| Banner Health | [RN New Graduate Neurology PCU](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-neurology-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Casper, WY |  |  | Dec 3 |
+| Banner Health | [RN New Graduate Medical Unit](https://nursingjobs.now/jobs/banner-health/rn-new-graduate-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Casper, WY |  |  | Oct 1 |

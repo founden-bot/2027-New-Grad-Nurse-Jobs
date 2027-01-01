@@ -17,6 +17,6 @@ description: "3 new grad nurse jobs and nurse residencies in Ocala, Florida, at 
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| AdventHealth | [Nurse Residency Program Winter Cohort](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-winter-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Ocala, FL and 6 more places | $31.85 to $52.76/hr |  | Dec 21 |
+| AdventHealth | [Nurse Residency Program Winter Cohort](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-winter-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Ocala, FL | $31.85 to $52.76/hr |  | Dec 21 |
 | AdventHealth | [Nurse Residency Program Spring Cohort](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-spring-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Ocala, FL | $31.85 to $52.76/hr |  | Dec 21 |
 | UnitedHealth Group | [RN HH Graduate Nurse](https://nursingjobs.now/jobs/unitedhealth-group/rn-hh-graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Ocala, FL | $32.65 to $48.97/hr |  | Nov 25 |

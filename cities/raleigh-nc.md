@@ -18,5 +18,5 @@ description: "3 new grad nurse jobs and nurse residencies in Raleigh, North Caro
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Duke Health | [New Grad RN Welcome - Clinical Nurse I - Emergency Department (February Cohort)](https://nursingjobs.now/jobs/duke-health/new-grad-rn-welcome-clinical-nurse-i-emergency-department-february-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Raleigh, NC |  |  | Dec 14 |
-| BAYADA Home Health Care | [RN New Grad Residency](https://nursingjobs.now/jobs/bayada/rn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Raleigh, NC 27601 | $28 to $30/hr |  | Oct 6 |
-| BAYADA Home Health Care | [LPN New Grad Residency](https://nursingjobs.now/jobs/bayada/lpn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Raleigh, NC 27601 | $27 to $29/hr |  | Oct 6 |
+| BAYADA Home Health Care | [RN New Grad Residency](https://nursingjobs.now/jobs/bayada/rn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Raleigh, NC | $28 to $30/hr |  | Oct 6 |
+| BAYADA Home Health Care | [LPN New Grad Residency](https://nursingjobs.now/jobs/bayada/lpn-new-grad-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Raleigh, NC | $27 to $29/hr |  | Oct 6 |

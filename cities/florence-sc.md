@@ -17,5 +17,5 @@ description: "4 new grad nurse jobs and nurse residencies in Florence, South Car
 |---|---|---|---|---|---|
 | McLeod Health | [Graduate Nurse - RN - Nephrology](https://nursingjobs.now/jobs/mcleod-health/graduate-nurse-rn-nephrology?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, SC |  |  | Jul 31 |
 | McLeod Health | [Graduate Nurse - RN - Medical](https://nursingjobs.now/jobs/mcleod-health/graduate-nurse-rn-medical?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, SC |  |  | Jul 31 |
-| MUSC Health | [New Graduate Registered Nurse (RN)- MUSC Florence Campus](https://nursingjobs.now/jobs/musc-health/new-graduate-registered-nurse-rn-musc-florence-campus?utm_source=github&utm_medium=new-grad-nurse-list) | Florence |  |  | May 14 |
+| MUSC Health | [New Graduate Registered Nurse (RN)- MUSC Florence Campus](https://nursingjobs.now/jobs/musc-health/new-graduate-registered-nurse-rn-musc-florence-campus?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, SC |  |  | May 14 |
 | McLeod Health | [New Graduate Nurse - RN - Cardiovascular Surgery - PRN](https://nursingjobs.now/jobs/mcleod-health/new-graduate-nurse-rn-cardiovascular-surgery-prn?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, SC |  |  | Aug 6, 2025 |

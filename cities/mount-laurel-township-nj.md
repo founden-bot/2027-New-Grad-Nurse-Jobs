@@ -17,6 +17,6 @@ description: "3 new grad nurse jobs and nurse residencies in Mount Laurel Townsh
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Care Options for Kids | [New Graduate Licensed Practical Nurse](https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-licensed-practical-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Laurel, NJ and 1 more place |  |  | Nov 5 |
-| BAYADA Home Health Care | [New Grad Registered Nurse - RN Nurse Residency](https://nursingjobs.now/jobs/bayada/new-grad-registered-nurse-rn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Laurel, NJ 08054 | $30 to $34/hr |  | Aug 11 |
-| BAYADA Home Health Care | [New Grad Licensed Practical Nurse - LPN Nurse Residency](https://nursingjobs.now/jobs/bayada/new-grad-licensed-practical-nurse-lpn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Laurel, NJ 08054 | $28 to $31/hr |  | Aug 11 |
+| Care Options for Kids | [New Graduate Licensed Practical Nurse](https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-licensed-practical-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Laurel Township, NJ |  |  | Nov 5 |
+| BAYADA Home Health Care | [New Grad Registered Nurse - RN Nurse Residency](https://nursingjobs.now/jobs/bayada/new-grad-registered-nurse-rn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Laurel Township, NJ | $30 to $34/hr |  | Aug 11 |
+| BAYADA Home Health Care | [New Grad Licensed Practical Nurse - LPN Nurse Residency](https://nursingjobs.now/jobs/bayada/new-grad-licensed-practical-nurse-lpn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Laurel Township, NJ | $28 to $31/hr |  | Aug 11 |

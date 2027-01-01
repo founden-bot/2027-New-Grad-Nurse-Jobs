@@ -17,6 +17,6 @@ description: "3 new grad nurse jobs and nurse residencies in Columbia, Missouri,
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| BAYADA Home Health Care | [New Graduate Residency for Private Duty Nursing](https://nursingjobs.now/jobs/bayada/new-graduate-residency-for-private-duty-nursing?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia, MO 65202 and 1 more place |  |  | Dec 8 |
-| BAYADA Home Health Care | [RN Nurse Residency Program for Private Duty Nursing](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program-for-private-duty-nursing?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia, MO 65202 and 1 more place |  |  | Nov 6 |
+| BAYADA Home Health Care | [New Graduate Residency for Private Duty Nursing](https://nursingjobs.now/jobs/bayada/new-graduate-residency-for-private-duty-nursing?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia, MO |  |  | Dec 8 |
+| BAYADA Home Health Care | [RN Nurse Residency Program for Private Duty Nursing](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program-for-private-duty-nursing?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia, MO |  |  | Nov 6 |
 | MU Health Care | [2026/2027 Graduate Nurse - Various Shifts & Locations Available](https://nursingjobs.now/jobs/mu-health-care/2026-2027-graduate-nurse-various-shifts-locations-available?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia, MO | $28.35/hr |  | Jun 30 |

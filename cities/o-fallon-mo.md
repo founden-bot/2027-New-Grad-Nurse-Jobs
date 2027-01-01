@@ -19,6 +19,6 @@ description: "3 new grad nurse jobs and nurse residencies in O'Fallon, Missouri,
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Pediatric Home Service | [New Graduate Pediatric RN/LPN Opportunities / Missouri](https://nursingjobs.now/jobs/pediatric-home-service/new-graduate-pediatric-rn-lpn-opportunities-missouri?utm_source=github&utm_medium=new-grad-nurse-list) | Adrian, MO; Arnold, MO; Ashland, MO; Belle, MO; Blue Springs, MO; Cadet, MO; Cape Girardeau, MO; Catawissa, MO; Chesterfield, MO; Florissant, MO; Granby, MO; Green Ridge, MO; Jonesburg, MO; O Fallon, MO; Piedmont, MO; Saint Louis, MO; Weatherby, MO |  |  | Dec 17 |
+| Pediatric Home Service | [New Graduate Pediatric RN/LPN Opportunities / Missouri](https://nursingjobs.now/jobs/pediatric-home-service/new-graduate-pediatric-rn-lpn-opportunities-missouri?utm_source=github&utm_medium=new-grad-nurse-list) | O'Fallon, MO |  |  | Dec 17 |
 | BJC HealthCare (Check availability) | [New Graduate Nurse at Progress West Hospital](https://nursingjobs.now/jobs/bjc-healthcare/new-graduate-nurse-at-progress-west-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | O'Fallon, MO | $32 to $48.28/hr |  | Oct 1 |
-| Cooperative Home Care | [New Grad Nurse LPN Positions](https://nursingjobs.now/jobs/cooperative-home-care/new-grad-nurse-lpn-positions?utm_source=github&utm_medium=new-grad-nurse-list) | St. Louis, MO and 1 more place | $32 to $35/hr |  | Jul 6 |
+| Cooperative Home Care | [New Grad Nurse LPN Positions](https://nursingjobs.now/jobs/cooperative-home-care/new-grad-nurse-lpn-positions?utm_source=github&utm_medium=new-grad-nurse-list) | O'Fallon, MO | $32 to $35/hr |  | Jul 6 |

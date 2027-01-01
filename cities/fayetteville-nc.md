@@ -17,6 +17,6 @@ description: "3 new grad nurse jobs and nurse residencies in Fayetteville, North
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| BAYADA Home Health Care | [RN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Saint Cloud, MN 56301 and 4 more places | $26/hr |  | Dec 24 |
-| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN 55802 and 4 more places | $25/hr |  | Dec 24 |
-| Cape Fear Valley Health | [New Graduate RN / Residency](https://nursingjobs.now/jobs/cape-fear-valley-health/new-graduate-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | CFV |  |  | May 12 |
+| BAYADA Home Health Care | [RN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, NC | $26/hr |  | Dec 24 |
+| BAYADA Home Health Care | [LPN Nurse Residency Program](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, NC | $25/hr |  | Dec 24 |
+| Cape Fear Valley Health | [New Graduate RN / Residency](https://nursingjobs.now/jobs/cape-fear-valley-health/new-graduate-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, NC |  |  | May 12 |

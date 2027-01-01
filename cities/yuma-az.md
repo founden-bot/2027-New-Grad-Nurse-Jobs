@@ -16,5 +16,5 @@ description: "3 new grad nurse jobs and nurse residencies in Yuma, Arizona, at O
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Onvida Health | [Registered Nurse New Grad / Tower 3 / Night Shift / - Yuma, AZ](https://nursingjobs.now/jobs/onvida-health/registered-nurse-new-grad-tower-3-night-shift-yuma-az?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ |  |  | Dec 29 |
-| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ and 7 more places |  |  | Dec 29 |
+| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ |  |  | Dec 29 |
 | Onvida Health | [Registered Nurse New Grad / 2 West / Day Shift / - Yuma, AZ](https://nursingjobs.now/jobs/onvida-health/registered-nurse-new-grad-2-west-day-shift-yuma-az?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ |  |  | Dec 14 |

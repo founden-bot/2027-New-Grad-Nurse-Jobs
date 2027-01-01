@@ -19,12 +19,12 @@ description: "9 new grad nurse jobs and nurse residencies in Daytona Beach, Flor
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| AdventHealth | [Nurse Residency Program Winter Cohort](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-winter-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Ocala, FL and 6 more places | $31.85 to $52.76/hr |  | Dec 21 |
-| Halifax Health | [RN Resident- Halifax Behavioral Services (Child & Adolescents)](https://nursingjobs.now/jobs/halifax-health/rn-resident-halifax-behavioral-services-child-adolescents?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach |  |  | Nov 24 |
-| Halifax Health | [RN Resident: General Medicine (7-East)](https://nursingjobs.now/jobs/halifax-health/rn-resident-general-medicine-7-east?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach |  |  | Nov 9 |
-| Halifax Health | [RN Resident- Cardiac Telemetry](https://nursingjobs.now/jobs/halifax-health/rn-resident-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach |  |  | Aug 20 |
-| Halifax Health | [RN Resident- Adult Psychiatry](https://nursingjobs.now/jobs/halifax-health/rn-resident-adult-psychiatry?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach |  |  | Jul 30 |
-| Halifax Health | [RN Resident- Neuroscience](https://nursingjobs.now/jobs/halifax-health/rn-resident-neuroscience?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach |  |  | Jul 27 |
-| Halifax Health | [RN Resident- Clinical Decision Unit](https://nursingjobs.now/jobs/halifax-health/rn-resident-clinical-decision-unit?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach |  |  | Jul 27 |
-| Halifax Health | [RN Resident- Cardiac Intermediate Care](https://nursingjobs.now/jobs/halifax-health/rn-resident-cardiac-intermediate-care?utm_source=github&utm_medium=new-grad-nurse-list) | US-FL-Daytona Beach and 1 more place |  |  | Jul 27 |
+| AdventHealth | [Nurse Residency Program Winter Cohort](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-winter-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Daytona Beach, FL | $31.85 to $52.76/hr |  | Dec 21 |
+| Halifax Health | [RN Resident- Halifax Behavioral Services (Child & Adolescents)](https://nursingjobs.now/jobs/halifax-health/rn-resident-halifax-behavioral-services-child-adolescents?utm_source=github&utm_medium=new-grad-nurse-list) | Daytona Beach, FL |  |  | Nov 24 |
+| Halifax Health | [RN Resident: General Medicine (7-East)](https://nursingjobs.now/jobs/halifax-health/rn-resident-general-medicine-7-east?utm_source=github&utm_medium=new-grad-nurse-list) | Daytona Beach, FL |  |  | Nov 9 |
+| Halifax Health | [RN Resident- Cardiac Telemetry](https://nursingjobs.now/jobs/halifax-health/rn-resident-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Daytona Beach, FL |  |  | Aug 20 |
+| Halifax Health | [RN Resident- Adult Psychiatry](https://nursingjobs.now/jobs/halifax-health/rn-resident-adult-psychiatry?utm_source=github&utm_medium=new-grad-nurse-list) | Daytona Beach, FL |  |  | Jul 30 |
+| Halifax Health | [RN Resident- Neuroscience](https://nursingjobs.now/jobs/halifax-health/rn-resident-neuroscience?utm_source=github&utm_medium=new-grad-nurse-list) | Daytona Beach, FL |  |  | Jul 27 |
+| Halifax Health | [RN Resident- Clinical Decision Unit](https://nursingjobs.now/jobs/halifax-health/rn-resident-clinical-decision-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Daytona Beach, FL |  |  | Jul 27 |
+| Halifax Health | [RN Resident- Cardiac Intermediate Care](https://nursingjobs.now/jobs/halifax-health/rn-resident-cardiac-intermediate-care?utm_source=github&utm_medium=new-grad-nurse-list) | Daytona Beach, FL |  |  | Jul 27 |
 | AdventHealth | [Nurse Residency Program Winter Cohort (Greater Daytona)](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-winter-cohort-greater-daytona?utm_source=github&utm_medium=new-grad-nurse-list) | Daytona Beach, FL | $31.53 to $52.24/hr |  | Dec 18, 2025 |

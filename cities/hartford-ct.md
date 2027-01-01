@@ -17,7 +17,7 @@ description: "19 new grad nurse jobs and nurse residencies in Hartford, Connecti
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Trinity Health | [Graduate Registered Nurse Residency Program](https://nursingjobs.now/jobs/trinity-health/graduate-registered-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Stafford Springs, CT and 2 more places | $37.25 to $63.81/hr |  | Dec 29 |
+| Trinity Health | [Graduate Registered Nurse Residency Program](https://nursingjobs.now/jobs/trinity-health/graduate-registered-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT | $37.25 to $63.81/hr |  | Dec 29 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Neuro Surgical](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-neuro-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Dec 29 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Oncology](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Dec 17 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Neurosurgery. Graduate Nurses Welcome to Apply!!!](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-neurosurgery-graduate-nurses-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Dec 15 |

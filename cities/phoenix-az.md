@@ -17,7 +17,7 @@ description: "4 new grad nurse jobs and nurse residencies in Phoenix, Arizona, a
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| HonorHealth | [RN Intermediate Care Unit Nights - New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-intermediate-care-unit-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Deer Valley - 19829 N 27th Ave Phoenix, AZ 85027 |  |  | Dec 30 |
-| HonorHealth | [RN Med Surg Tele Nights - New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-tele-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | John C Lincoln - 250 E Dunlap Ave Phoenix, AZ 85020 |  |  | Dec 28 |
-| Banner Health | [Registered Nurse RN New Grad Medical Surgical Bariatric](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-medical-surgical-bariatric?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Phoenix (1111 E McDowell Rd) |  |  | Dec 28 |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  |  | Nov 27 |
+| HonorHealth | [RN Intermediate Care Unit Nights - New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-intermediate-care-unit-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Phoenix, AZ |  |  | Dec 30 |
+| HonorHealth | [RN Med Surg Tele Nights - New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-tele-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Phoenix, AZ |  |  | Dec 28 |
+| Banner Health | [Registered Nurse RN New Grad Medical Surgical Bariatric](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-medical-surgical-bariatric?utm_source=github&utm_medium=new-grad-nurse-list) | Phoenix, AZ |  |  | Dec 28 |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Phoenix, AZ |  |  | Nov 27 |

@@ -17,6 +17,6 @@ description: "3 new grad nurse jobs and nurse residencies in Wheat Ridge, Colora
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Intermountain Health | [New Grad RN Acuity Adaptable](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-acuity-adaptable?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Lutheran Hospital | $37.45 to $57.29/hr |  | Dec 15 |
-| Intermountain Health | [Acuity Adaptable New Grad RN](https://nursingjobs.now/jobs/intermountain-health/acuity-adaptable-new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Lutheran Hospital | $37.45 to $57.29/hr |  | Nov 19 |
-| Intermountain Health | [New Graduate RN Surgical Trauma Mixed Acuity](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-surgical-trauma-mixed-acuity?utm_source=github&utm_medium=new-grad-nurse-list) | Intermountain Health Lutheran Hospital | $37.45 to $57.29/hr |  | Nov 18 |
+| Intermountain Health | [New Grad RN Acuity Adaptable](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-acuity-adaptable?utm_source=github&utm_medium=new-grad-nurse-list) | Wheat Ridge, CO | $37.45 to $57.29/hr |  | Dec 15 |
+| Intermountain Health | [Acuity Adaptable New Grad RN](https://nursingjobs.now/jobs/intermountain-health/acuity-adaptable-new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Wheat Ridge, CO | $37.45 to $57.29/hr |  | Nov 19 |
+| Intermountain Health | [New Graduate RN Surgical Trauma Mixed Acuity](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-surgical-trauma-mixed-acuity?utm_source=github&utm_medium=new-grad-nurse-list) | Wheat Ridge, CO | $37.45 to $57.29/hr |  | Nov 18 |

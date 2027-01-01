@@ -17,9 +17,9 @@ description: "6 new grad nurse jobs and nurse residencies in Tucson, Arizona, at
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Banner Health | [Registered Nurse RN New Graduate Medical Surgical](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-graduate-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC South Tucson (2800 E Ajo Way) |  |  | Dec 28 |
-| Banner Health | [Registered Nurse RN New Grad Neuro Progressive Care PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-neuro-progressive-care-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) |  |  | Dec 28 |
-| Banner Health | [Registered Nurse RN New Grad Medical Surgical PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-medical-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) and 1 more place |  |  | Dec 28 |
-| Banner Health | [Registered Nurse New Grad RN Medical Surgical PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-new-grad-rn-medical-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | BUMC Tucson (1625 N Campbell Ave) |  |  | Dec 28 |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  |  | Nov 27 |
+| Banner Health | [Registered Nurse RN New Graduate Medical Surgical](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-graduate-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  |  | Dec 28 |
+| Banner Health | [Registered Nurse RN New Grad Neuro Progressive Care PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-neuro-progressive-care-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  |  | Dec 28 |
+| Banner Health | [Registered Nurse RN New Grad Medical Surgical PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-medical-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  |  | Dec 28 |
+| Banner Health | [Registered Nurse New Grad RN Medical Surgical PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-new-grad-rn-medical-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  |  | Dec 28 |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  |  | Nov 27 |
 | Tenet Healthcare | [New Grad Registered Nurse (RN) - Telemetry](https://nursingjobs.now/jobs/tenet-healthcare/new-grad-registered-nurse-rn-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  |  | Aug 26 |

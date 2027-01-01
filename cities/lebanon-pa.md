@@ -17,7 +17,7 @@ description: "4 new grad nurse jobs and nurse residencies in Lebanon, Pennsylvan
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  |  | Nov 27 |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Lebanon, PA |  |  | Nov 27 |
 | WellSpan Health | [Graduate Nurse - Medical Surgical Telemetry](https://nursingjobs.now/jobs/wellspan-health/graduate-nurse-medical-surgical-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Lebanon, PA |  |  | Sep 2 |
 | WellSpan Health | [Graduate Nurse - Behavioral Health Extended Acute Inpatient](https://nursingjobs.now/jobs/wellspan-health/graduate-nurse-behavioral-health-extended-acute-inpatient?utm_source=github&utm_medium=new-grad-nurse-list) | Lebanon, PA |  |  | Nov 20, 2025 |
 | WellSpan Health | [Graduate Nurse - Behavioral Health Inpatient](https://nursingjobs.now/jobs/wellspan-health/graduate-nurse-behavioral-health-inpatient?utm_source=github&utm_medium=new-grad-nurse-list) | Lebanon, PA |  |  | Oct 31, 2025 |

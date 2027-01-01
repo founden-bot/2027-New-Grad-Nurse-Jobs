@@ -17,9 +17,9 @@ description: "6 new grad nurse jobs and nurse residencies in Indianapolis, India
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL and 3 more places | $34.07 to $56.11/hr |  | Dec 29 |
+| Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Indianapolis, IN | $34.07 to $56.11/hr |  | Dec 29 |
 | Franciscan Health | [New Graduate RN Acute Care Specialty Units](https://nursingjobs.now/jobs/franciscan-health/new-graduate-rn-acute-care-specialty-units?utm_source=github&utm_medium=new-grad-nurse-list) | Indianapolis, IN |  |  | Dec 1 |
-| BAYADA Home Health Care | [RN New Grad, Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-new-grad-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Fort Wayne, IN 46802 and 1 more place | $31 to $33/hr |  | Oct 5 |
-| BAYADA Home Health Care | [LPN, New Grad Nurse Residency](https://nursingjobs.now/jobs/bayada/lpn-new-grad-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Fort Wayne, IN 46802 and 1 more place | $24 to $28/hr |  | Oct 5 |
-| Ascension | [Graduate Nurse Residency](https://nursingjobs.now/jobs/ascension/graduate-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Indianapolis, IN; Fishers, IN; Kokomo, IN; Carmel, IN; Anderson, IN | $31.10 to $40.26/hr |  | Sep 28 |
+| BAYADA Home Health Care | [RN New Grad, Nurse Residency Program](https://nursingjobs.now/jobs/bayada/rn-new-grad-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Indianapolis, IN | $31 to $33/hr |  | Oct 5 |
+| BAYADA Home Health Care | [LPN, New Grad Nurse Residency](https://nursingjobs.now/jobs/bayada/lpn-new-grad-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Indianapolis, IN | $24 to $28/hr |  | Oct 5 |
+| Ascension | [Graduate Nurse Residency](https://nursingjobs.now/jobs/ascension/graduate-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Indianapolis, IN | $31.10 to $40.26/hr |  | Sep 28 |
 | IU Health | [Clinical Nurse Resident (RN) - New & Upcoming Grads](https://nursingjobs.now/jobs/iu-health/clinical-nurse-resident-rn-new-upcoming-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Indianapolis, IN |  |  | Sep 9 |

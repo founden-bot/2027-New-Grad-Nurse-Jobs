@@ -17,6 +17,6 @@ description: "3 new grad nurse jobs and nurse residencies in Toms River Township
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| BAYADA Home Health Care | [New Grad LPN](https://nursingjobs.now/jobs/bayada/new-grad-lpn?utm_source=github&utm_medium=new-grad-nurse-list) | Sewell, NJ 08080 and 1 more place | $27 to $29/hr |  | Dec 30 |
-| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ and 7 more places |  |  | Dec 29 |
-| BAYADA Home Health Care | [New Grad- Registered Nurse](https://nursingjobs.now/jobs/bayada/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Toms River, NJ 08754 and 2 more places | $30 to $34/hr |  | Nov 17 |
+| BAYADA Home Health Care | [New Grad LPN](https://nursingjobs.now/jobs/bayada/new-grad-lpn?utm_source=github&utm_medium=new-grad-nurse-list) | Toms River Township, NJ | $27 to $29/hr |  | Dec 30 |
+| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Toms River Township, NJ |  |  | Dec 29 |
+| BAYADA Home Health Care | [New Grad- Registered Nurse](https://nursingjobs.now/jobs/bayada/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Toms River Township, NJ | $30 to $34/hr |  | Nov 17 |

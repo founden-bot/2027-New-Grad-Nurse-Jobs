@@ -123,12 +123,31 @@ def pay(job):
     return ". ".join(parts)
 
 
-def where(job):
+def where(job, state=None, city=None):
+    # State and city pages use the same structured towns that admitted the
+    # opening. The first location on a multistate posting can be elsewhere.
+    if city and state:
+        return text(f"{city}, {state}")
+    towns = dict.fromkeys(f"{t['name']}, {t['state']}" for t in job.get("towns", [])
+                          if not state or t["state"] == state)
+    if towns:
+        # A campus name alone does not tell a nurse which city to choose.
+        # Preserve every location for exact city filtering, even on national lists.
+        if not state:
+            named = {t["state"] for t in job["towns"]}
+            towns.update(dict.fromkeys(code for code in job["states"] if code not in named))
+        return text("; ".join(towns))
+    if state and len(job["states"]) > 1:
+        return text(state)
     places = job.get("places") or []
     if not places:
         return ", ".join(job.get("states") or [])
     more = len(places) - 1
-    return text(places[0]) + (f" and {more} more place{'s' if more > 1 else ''}" if more else "")
+    label = text(places[0]) + (f" and {more} more place{'s' if more > 1 else ''}" if more else "")
+    codes = job.get("states") or []
+    if len(codes) == 1 and not (label == codes[0] or label.endswith(", " + codes[0])):
+        return f"{label}, {codes[0]}"
+    return label
 
 
 def names(items, n):
@@ -280,11 +299,11 @@ def main():
         name = text(j["employer"])
         return name + (" (Check availability)" if j["employer_slug"] in down else "")
 
-    def rows(some):
+    def rows(some, state=None, city=None):
         out = ["| Employer | Job | Where | Pay in the posting | Apply by | Posted on |", "|---|---|---|---|---|---|"]
         for j in some:
             last = apply_by.get(j["url"])
-            out.append(f"| {hospital_label(j)} | [{text(j['title'])}]({link(j['url'])}) | {where(j)} | {pay(j)} | {'**' + day(last) + '**' if last else ''} | {day(j['posted'])} |")
+            out.append(f"| {hospital_label(j)} | [{text(j['title'])}]({link(j['url'])}) | {where(j, state, city)} | {pay(j)} | {'**' + day(last) + '**' if last else ''} | {day(j['posted'])} |")
         return out
 
     def employers_of(some):
@@ -458,7 +477,7 @@ def main():
              [f"**{n} listings at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
               f"Read from the hospitals' own job sites.{'' if code in applications else more}", "",
               *([f"[Compare new grad pay and incentives in {s['name']}](../starting-pay.md#{s['slug']})", ""] if code in by_pay else []),
-              *compare_applications([code], "state"), job_alert(code), "", *local_licenses, *near, *local_dates(code, s["name"]), note, "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
+              *compare_applications([code], "state"), job_alert(code), "", *local_licenses, *near, *local_dates(code, s["name"]), note, "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some, code))
     for key, some in big:
         name = some[0]["employer"]
         # Also include states with a published residency application window
@@ -480,7 +499,7 @@ def main():
         page(f"cities/{slug(city)}-{code.lower()}.md", f"{me['group']} in {city}, {code} (2027)",
              f"{len(some)} {me['what']} in {city}, {states[code]['name']}, at {names(who, 3)}. Updated every day.",
              [f"**{len(some)} listings at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "", *whole, note, "",
-              *compare_applications([code], "city"), job_alert(code), "", f"{back} · [All of {states[code]['name']}](../states/{states[code]['slug']}.md) · [Other cities](../README.md#by-city)", ""] + rows(some))
+              *compare_applications([code], "city"), job_alert(code), "", f"{back} · [All of {states[code]['name']}](../states/{states[code]['slug']}.md) · [Other cities](../README.md#by-city)", ""] + rows(some, code, city))
     for (key, name), some in specialties:
         who = employers_of(some)
         u = units.get(key)

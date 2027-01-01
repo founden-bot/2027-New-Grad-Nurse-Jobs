@@ -17,6 +17,6 @@ description: "3 new grad nurse jobs and nurse residencies in Dahlonega, Georgia,
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Northeast Georgia Health System | [RN Residency Program: Fall 2027 Cohort](https://nursingjobs.now/jobs/northeast-georgia-health-system/rn-residency-program-fall-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Gainesville, GA; Demorest, GA; Dahlonega, GA; Braselton, GA; Winder, GA |  |  | Sep 23 |
-| Northeast Georgia Health System | [RN Residency Program: Winter 2027 Cohort](https://nursingjobs.now/jobs/northeast-georgia-health-system/rn-residency-program-winter-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Gainesville, GA; Demorest, GA; Dahlonega, GA; Braselton, GA; Winder, GA |  |  | Jul 20 |
-| Northeast Georgia Health System | [RN Residency Program: Summer 2027 Cohort](https://nursingjobs.now/jobs/northeast-georgia-health-system/rn-residency-program-summer-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Gainesville, GA; Demorest, GA; Dahlonega, GA; Braselton, GA; Winder, GA |  |  | Jul 20 |
+| Northeast Georgia Health System | [RN Residency Program: Fall 2027 Cohort](https://nursingjobs.now/jobs/northeast-georgia-health-system/rn-residency-program-fall-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Dahlonega, GA |  |  | Sep 23 |
+| Northeast Georgia Health System | [RN Residency Program: Winter 2027 Cohort](https://nursingjobs.now/jobs/northeast-georgia-health-system/rn-residency-program-winter-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Dahlonega, GA |  |  | Jul 20 |
+| Northeast Georgia Health System | [RN Residency Program: Summer 2027 Cohort](https://nursingjobs.now/jobs/northeast-georgia-health-system/rn-residency-program-summer-2027-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Dahlonega, GA |  |  | Jul 20 |

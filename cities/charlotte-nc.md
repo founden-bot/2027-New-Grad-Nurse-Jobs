@@ -20,5 +20,5 @@ description: "3 new grad nurse jobs and nurse residencies in Charlotte, North Ca
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Maxim Healthcare Services | [Homecare RN - Recent Graduate](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-rn-recent-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC | $32/hr |  | Dec 14 |
-| BAYADA Home Health Care | [Registered Nurse, New Graduate RN](https://nursingjobs.now/jobs/bayada/registered-nurse-new-graduate-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC 28205 | $28 to $32/hr |  | Dec 4 |
-| BAYADA Home Health Care | [Licensed Practical Nurse - New Grad](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC 28212 | $26 to $30/hr |  | Apr 20 |
+| BAYADA Home Health Care | [Registered Nurse, New Graduate RN](https://nursingjobs.now/jobs/bayada/registered-nurse-new-graduate-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC | $28 to $32/hr |  | Dec 4 |
+| BAYADA Home Health Care | [Licensed Practical Nurse - New Grad](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC | $26 to $30/hr |  | Apr 20 |

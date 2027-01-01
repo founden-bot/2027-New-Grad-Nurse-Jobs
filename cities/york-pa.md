@@ -20,5 +20,5 @@ description: "3 new grad nurse jobs and nurse residencies in York, Pennsylvania,
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | WellSpan Health | [Graduate Nurse - IMCU - Full-Time](https://nursingjobs.now/jobs/wellspan-health/graduate-nurse-imcu-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | York, PA |  |  | Dec 15 |
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  |  | Nov 27 |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | York, PA |  |  | Nov 27 |
 | WellSpan Health | [Graduate Nurse - Behavioral Health Adult](https://nursingjobs.now/jobs/wellspan-health/graduate-nurse-behavioral-health-adult?utm_source=github&utm_medium=new-grad-nurse-list) | York, PA |  |  | Nov 17 |

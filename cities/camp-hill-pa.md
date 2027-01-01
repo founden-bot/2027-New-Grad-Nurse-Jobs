@@ -19,9 +19,9 @@ description: "6 new grad nurse jobs and nurse residencies in Camp Hill, Pennsylv
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Penn State Health | [Graduate Nurse - IP Telemetry Care Unit 8 West](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-ip-telemetry-care-unit-8-west?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Dec 28 |
-| Penn State Health | [Graduate Nurse Telemetry - 7 Main](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-telemetry-7-main?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Dec 1 |
-| Penn State Health | [GN Graduate Nurse Neuro/Trauma - Med Surg 7 East](https://nursingjobs.now/jobs/penn-state-health/gn-graduate-nurse-neuro-trauma-med-surg-7-east?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Nov 30 |
-| Penn State Health | [GN Graduate Registered Nurse - Nursing Resources](https://nursingjobs.now/jobs/penn-state-health/gn-graduate-registered-nurse-nursing-resources?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Oct 22 |
-| Penn State Health | [Graduate Nurse - Inpatient Nursing Critical Care 2](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-inpatient-nursing-critical-care-2?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Aug 20 |
-| Penn State Health | [Graduate Nurse Neuro/Trauma - Med Surg 7 East](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-neuro-trauma-med-surg-7-east?utm_source=github&utm_medium=new-grad-nurse-list) | Camp HIll, PA |  |  | Jul 31 |
+| Penn State Health | [Graduate Nurse - IP Telemetry Care Unit 8 West](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-ip-telemetry-care-unit-8-west?utm_source=github&utm_medium=new-grad-nurse-list) | Camp Hill, PA |  |  | Dec 28 |
+| Penn State Health | [Graduate Nurse Telemetry - 7 Main](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-telemetry-7-main?utm_source=github&utm_medium=new-grad-nurse-list) | Camp Hill, PA |  |  | Dec 1 |
+| Penn State Health | [GN Graduate Nurse Neuro/Trauma - Med Surg 7 East](https://nursingjobs.now/jobs/penn-state-health/gn-graduate-nurse-neuro-trauma-med-surg-7-east?utm_source=github&utm_medium=new-grad-nurse-list) | Camp Hill, PA |  |  | Nov 30 |
+| Penn State Health | [GN Graduate Registered Nurse - Nursing Resources](https://nursingjobs.now/jobs/penn-state-health/gn-graduate-registered-nurse-nursing-resources?utm_source=github&utm_medium=new-grad-nurse-list) | Camp Hill, PA |  |  | Oct 22 |
+| Penn State Health | [Graduate Nurse - Inpatient Nursing Critical Care 2](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-inpatient-nursing-critical-care-2?utm_source=github&utm_medium=new-grad-nurse-list) | Camp Hill, PA |  |  | Aug 20 |
+| Penn State Health | [Graduate Nurse Neuro/Trauma - Med Surg 7 East](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-neuro-trauma-med-surg-7-east?utm_source=github&utm_medium=new-grad-nurse-list) | Camp Hill, PA |  |  | Jul 31 |

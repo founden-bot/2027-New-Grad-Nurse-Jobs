@@ -15,6 +15,6 @@ description: "3 new grad nurse jobs and nurse residencies in Evansville, Indiana
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL and 3 more places | $34.07 to $56.11/hr |  | Dec 29 |
+| Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Evansville, IN | $34.07 to $56.11/hr |  | Dec 29 |
 | CSL Plasma | [New Grads & Experienced Welcome! Medical Staff Associate ( RN , LPN , or Paramedic ) - Evansville, IN](https://nursingjobs.now/jobs/csl-plasma/new-grads-experienced-welcome-medical-staff-associate-rn-lpn-or-paramedic-evansville-in?utm_source=github&utm_medium=new-grad-nurse-list) | Evansville, IN |  |  | Nov 30 |
 | Ascension | [Graduate Nurse Resident](https://nursingjobs.now/jobs/ascension/graduate-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Evansville, IN | $33.44 to $40.26/hr |  | Sep 28 |

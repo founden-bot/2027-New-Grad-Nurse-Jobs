@@ -17,7 +17,7 @@ description: "4 new grad nurse jobs and nurse residencies in Scottsdale, Arizona
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| HonorHealth | [RN Med Surgical - New Grads May Apply - Nights](https://nursingjobs.now/jobs/honorhealth/rn-med-surgical-new-grads-may-apply-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Osborn Medical Center - 7400 E Osborn Rd Scottsdale, AZ 85251 |  |  | Dec 30 |
-| HonorHealth | [RN Med Surg - New Grads May Apply - Nights](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-new-grads-may-apply-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Osborn Medical Center - 7400 E Osborn Rd Scottsdale, AZ 85251 |  |  | Dec 29 |
-| HonorHealth | [RN Med/Surg / Nights / New Grads Welcome](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-nights-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Osborn Medical Center - 7400 E Osborn Rd Scottsdale, AZ 85251 |  |  | Dec 23 |
-| HonorHealth | [RN Med/Surg BMT IP- New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-bmt-ip-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Shea Medical Center - 9003 E Shea Blvd Scottsdale, AZ 85260 |  |  | Dec 23 |
+| HonorHealth | [RN Med Surgical - New Grads May Apply - Nights](https://nursingjobs.now/jobs/honorhealth/rn-med-surgical-new-grads-may-apply-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Scottsdale, AZ |  |  | Dec 30 |
+| HonorHealth | [RN Med Surg - New Grads May Apply - Nights](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-new-grads-may-apply-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Scottsdale, AZ |  |  | Dec 29 |
+| HonorHealth | [RN Med/Surg / Nights / New Grads Welcome](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-nights-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Scottsdale, AZ |  |  | Dec 23 |
+| HonorHealth | [RN Med/Surg BMT IP- New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-bmt-ip-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Scottsdale, AZ |  |  | Dec 23 |

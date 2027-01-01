@@ -19,7 +19,7 @@ description: "8 new grad nurse jobs and nurse residencies in Erie, Pennsylvania,
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Upper Darby, PA 19082 and 65 more places |  |  | Nov 27 |
+| BAYADA Home Health Care | [Residency Program - New Nurse Graduates](https://nursingjobs.now/jobs/bayada/residency-program-new-nurse-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Erie, PA |  |  | Nov 27 |
 | Allegheny Health Network | [Graduate Nurse - Multiple Opportunities, St. Vincent - Erie, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-st-vincent-erie-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Erie, PA |  |  | Nov 10 |
 | UPMC | [Graduate Nurse Rotational Program: UPMC Hamot – Med/Surg Track Summer 2027 Grads](https://nursingjobs.now/jobs/upmc/graduate-nurse-rotational-program-upmc-hamot-med-surg-track-summer-2027-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Erie, PA | $39.50 to $46.39/hr |  | Sep 7 |
 | UPMC | [Graduate Nurse: UPMC Hamot Summer 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-hamot-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Erie, PA | $39.50 to $46.39/hr |  | Aug 16 |

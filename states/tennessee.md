@@ -36,7 +36,7 @@ Before you sign: [what Tennessee law lets an employer ask back from a nurse who 
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ and 7 more places |  |  | Dec 29 |
+| Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Kingsport, TN; Knoxville, TN |  |  | Dec 29 |
 | East Tennessee Children's Hospital | [June 2027 Nurse Residency, Pediatric Intensive Care Unit (PICU)](https://nursingjobs.now/jobs/east-tennessee-childrens-hospital/june-2027-nurse-residency-pediatric-intensive-care-unit-picu?utm_source=github&utm_medium=new-grad-nurse-list) | Knoxville, TN |  |  | Dec 8 |
 | East Tennessee Children's Hospital | [June 2027 Nurse Residency, Neonatal Intensive Care Unit (NICU)](https://nursingjobs.now/jobs/east-tennessee-childrens-hospital/june-2027-nurse-residency-neonatal-intensive-care-unit-nicu?utm_source=github&utm_medium=new-grad-nurse-list) | Knoxville, TN |  |  | Dec 8 |
 | East Tennessee Children's Hospital | [June 2027 Nurse Residency, 3rd/ Medical & Surgical](https://nursingjobs.now/jobs/east-tennessee-childrens-hospital/june-2027-nurse-residency-3rd-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Knoxville, TN |  |  | Dec 8 |

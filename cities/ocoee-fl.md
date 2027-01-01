@@ -17,6 +17,6 @@ description: "3 new grad nurse jobs and nurse residencies in Ocoee, Florida, at 
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Orlando Health (Check availability) | [Nurse Resident, Acute Care](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | OCOEE, FL |  |  | Dec 17 |
-| Orlando Health (Check availability) | [Nurse Resident- Variable-FT PCU- Nights](https://nursingjobs.now/jobs/orlando-health/nurse-resident-variable-ft-pcu-nights?utm_source=github&utm_medium=new-grad-nurse-list) | OCOEE, FL |  |  | Dec 15 |
-| Orlando Health (Check availability) | [Graduate Nurse- Variable FT- Health Central - MultiSystem PCU- Days](https://nursingjobs.now/jobs/orlando-health/graduate-nurse-variable-ft-health-central-multisystem-pcu-days?utm_source=github&utm_medium=new-grad-nurse-list) | OCOEE, FL |  |  | Dec 15 |
+| Orlando Health (Check availability) | [Nurse Resident, Acute Care](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Ocoee, FL |  |  | Dec 17 |
+| Orlando Health (Check availability) | [Nurse Resident- Variable-FT PCU- Nights](https://nursingjobs.now/jobs/orlando-health/nurse-resident-variable-ft-pcu-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Ocoee, FL |  |  | Dec 15 |
+| Orlando Health (Check availability) | [Graduate Nurse- Variable FT- Health Central - MultiSystem PCU- Days](https://nursingjobs.now/jobs/orlando-health/graduate-nurse-variable-ft-health-central-multisystem-pcu-days?utm_source=github&utm_medium=new-grad-nurse-list) | Ocoee, FL |  |  | Dec 15 |

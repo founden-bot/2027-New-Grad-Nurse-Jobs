@@ -18,7 +18,7 @@ description: "5 new grad nurse jobs and nurse residencies in Stuart, Florida, at
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg and Urology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-and-urology?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 29 |
-| Cleveland Clinic | [New Grad RN Resident - Med/Surg &Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH and 1 more place |  |  | Dec 24 |
+| Cleveland Clinic | [New Grad RN Resident - Med/Surg &Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 24 |
 | Cleveland Clinic | [New Grad RN Resident - Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 22 |
 | Cleveland Clinic | [New Grad RN Resident - Medical/Surgical and Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-medical-surgical-and-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 22 |
 | Cleveland Clinic | [New Grad RN Resident - Medical Renal and Urology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-medical-renal-and-urology?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 22 |

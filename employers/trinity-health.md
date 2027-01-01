@@ -17,10 +17,10 @@ Read from its own job site. [Trinity Health on NursingJobs.Now](https://nursingj
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Trinity Health | [Graduate Registered Nurse Residency Program](https://nursingjobs.now/jobs/trinity-health/graduate-registered-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Stafford Springs, CT and 2 more places | $37.25 to $63.81/hr |  | Dec 29 |
+| Trinity Health | [Graduate Registered Nurse Residency Program](https://nursingjobs.now/jobs/trinity-health/graduate-registered-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Stafford Springs, CT; Waterbury, CT; Hartford, CT | $37.25 to $63.81/hr |  | Dec 29 |
 | Trinity Health | [RN - Registered Nurse - New Grads](https://nursingjobs.now/jobs/trinity-health/rn-registered-nurse-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, OH | $38.76 to $54.02/hr |  | Dec 25 |
 | Trinity Health | [Nurse Residency Program - 2027 Spring/Summer Graduates](https://nursingjobs.now/jobs/trinity-health/nurse-residency-program-2027-spring-summer-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Boise, ID |  |  | Dec 1 |
-| Trinity Health | [Jumpstart RN Progressive Care Unit New Grads](https://nursingjobs.now/jobs/trinity-health/jumpstart-rn-progressive-care-unit-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | DES MOINES, IA |  |  | Nov 5 |
+| Trinity Health | [Jumpstart RN Progressive Care Unit New Grads](https://nursingjobs.now/jobs/trinity-health/jumpstart-rn-progressive-care-unit-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Des Moines, IA |  |  | Nov 5 |
 | Trinity Health | [New Graduate Nurse Nurse Opportunity](https://nursingjobs.now/jobs/trinity-health/new-graduate-nurse-nurse-opportunity?utm_source=github&utm_medium=new-grad-nurse-list) | Athens, GA |  | **Jan 8** | Oct 8 |
 | Trinity Health | [RN Resident - Vizient Nurse Residency Program](https://nursingjobs.now/jobs/trinity-health/rn-resident-vizient-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Syracuse, NY | $39.90 to $40.90/hr |  | Sep 28 |
 | Trinity Health | [Mount Carmel College of Nursing - New Grad RN](https://nursingjobs.now/jobs/trinity-health/mount-carmel-college-of-nursing-new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Columbus, OH |  |  | Aug 21 |

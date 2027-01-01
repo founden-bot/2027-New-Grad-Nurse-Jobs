@@ -19,7 +19,7 @@ description: "6 new grad nurse jobs and nurse residencies in Madison, Wisconsin,
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| SSM Health | [Graduate Nurse - Registered Nurse - Post-Licensure](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI and 1 more place |  |  | Dec 30 |
+| SSM Health | [Graduate Nurse - Registered Nurse - Post-Licensure](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-post-licensure?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI |  |  | Dec 30 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Cardiovascular Care Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-cardiovascular-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI |  |  | Dec 7 |
 | SSM Health | [Graduate Nurse - Registered Nurse - Medical Surgical](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-registered-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI |  |  | Oct 8 |
 | UW Health | [Nurse Resident - Inpatient Summer 2027](https://nursingjobs.now/jobs/uw-health/nurse-resident-inpatient-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Madison, WI | $41.19 to $61.78/hr |  | Oct 1 |

@@ -15,7 +15,7 @@ description: "4 new grad nurse jobs and nurse residencies in Concord, New Hampsh
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Encompass Health | [Registered Nurse Residency](https://nursingjobs.now/jobs/encompass-health/registered-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA and 4 more places |  |  | Nov 4 |
-| Concord Hospital | [RN / Surgical Specialties / Day/Nights / New Grads Welcome to Apply](https://nursingjobs.now/jobs/concord-hospital/rn-surgical-specialties-day-nights-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, New Hampshire |  |  | Jul 23 |
-| Concord Hospital | [RN / Full Time Nights / New Grads Welcome to Apply!](https://nursingjobs.now/jobs/concord-hospital/rn-full-time-nights-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, New Hampshire |  |  | Jul 15 |
-| Concord Hospital | [RN / Surgical Specialties / Full Time Nights / New Grad's RN Welcome to Apply](https://nursingjobs.now/jobs/concord-hospital/rn-surgical-specialties-full-time-nights-new-grad-s-rn-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, New Hampshire |  |  | Jun 8 |
+| Encompass Health | [Registered Nurse Residency](https://nursingjobs.now/jobs/encompass-health/registered-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, NH |  |  | Nov 4 |
+| Concord Hospital | [RN / Surgical Specialties / Day/Nights / New Grads Welcome to Apply](https://nursingjobs.now/jobs/concord-hospital/rn-surgical-specialties-day-nights-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, NH |  |  | Jul 23 |
+| Concord Hospital | [RN / Full Time Nights / New Grads Welcome to Apply!](https://nursingjobs.now/jobs/concord-hospital/rn-full-time-nights-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, NH |  |  | Jul 15 |
+| Concord Hospital | [RN / Surgical Specialties / Full Time Nights / New Grad's RN Welcome to Apply](https://nursingjobs.now/jobs/concord-hospital/rn-surgical-specialties-full-time-nights-new-grad-s-rn-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Concord, NH |  |  | Jun 8 |

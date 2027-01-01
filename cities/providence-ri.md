@@ -15,6 +15,6 @@ description: "3 new grad nurse jobs and nurse residencies in Providence, Rhode I
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| BAYADA Home Health Care | [LPN - Nurse Residency](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Providence, RI 02901 |  |  | Dec 22 |
+| BAYADA Home Health Care | [LPN - Nurse Residency](https://nursingjobs.now/jobs/bayada/lpn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Providence, RI |  |  | Dec 22 |
 | Vibra Healthcare (Check availability) | [RN New Grad Registered Nurse RN 12K Full Time](https://nursingjobs.now/jobs/vibra-healthcare/rn-new-grad-registered-nurse-rn-12k-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Providence, RI | $39 to $45/hr |  | Oct 23 |
 | Vibra Healthcare (Check availability) | [LPN Licensed Practical Nurse Full Time Nights NEW GRADS 8K](https://nursingjobs.now/jobs/vibra-healthcare/lpn-licensed-practical-nurse-full-time-nights-new-grads-8k?utm_source=github&utm_medium=new-grad-nurse-list) | Providence, RI | $31 to $40/hr |  | Oct 23 |

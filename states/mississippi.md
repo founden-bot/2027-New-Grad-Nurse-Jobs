@@ -19,7 +19,7 @@ Read from the hospitals' own job sites. [Mississippi on NursingJobs.Now](https:/
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| North Mississippi Health Services | [Graduate Registered Nurse](https://nursingjobs.now/jobs/north-mississippi-health-services/graduate-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tupelo - Women's Center and 4 more places | $28.42 to $42.63/hr |  | Dec 29 |
+| North Mississippi Health Services | [Graduate Registered Nurse](https://nursingjobs.now/jobs/north-mississippi-health-services/graduate-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tupelo, MS; Baldwyn, MS | $28.42 to $42.63/hr |  | Dec 29 |
 | Singing River Health System | [New Grad Registered Nurse / Nurse Residency Program](https://nursingjobs.now/jobs/singing-river-health-system/new-grad-registered-nurse-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Pascagoula, MS; Gulfport, MS; Ocean Springs, MS |  |  | Dec 7 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Meridian, MS](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-meridian-ms?utm_source=github&utm_medium=new-grad-nurse-list) | Meridian, MS |  |  | Nov 9 |
 | ScionHealth | [LPN/RN New Grad](https://nursingjobs.now/jobs/scionhealth/lpn-rn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, MS |  |  | Oct 13 |
