@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Minnesota (2027)"
-description: "21 new grad nurse jobs and nurse residencies in Minnesota, at BAYADA Home Health Care, Essentia Health, Fairview Health Services and others. Updated every day."
+description: "20 new grad nurse jobs and nurse residencies in Minnesota, at BAYADA Home Health Care, Essentia Health, Fairview Health Services and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Minnesota (2027)
 
-**21 listings at 9 employers, newest first. Updated Jan 1, 2027.**
+**20 listings at 8 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Minnesota on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/minnesota?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -32,6 +32,7 @@ Before you sign: [what Minnesota law lets an employer ask back from a nurse who 
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Allina Health | [RN New Graduate](https://nursingjobs.now/jobs/allina-health/rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN | $44.64/hr |  | Jan 1 |
 | Pediatric Home Service | [Pediatric RN/LPNs New Grads 1:1 Home Health / Minneapolis & Twin Cities](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-rn-lpns-new-grads-1-1-home-health-minneapolis-twin-cities?utm_source=github&utm_medium=new-grad-nurse-list) | Roseville, MN | $25 to $31/hr |  | Dec 31 |
 | Cura Health | [New Grad Licensed Practical Nurse (LPN) at Cura of Sauk Centre](https://nursingjobs.now/jobs/cura-health/new-grad-licensed-practical-nurse-lpn-at-cura-of-sauk-centre?utm_source=github&utm_medium=new-grad-nurse-list) | Sauk Centre, MN | $28.50/hr |  | Dec 30 |
 | BAYADA Home Health Care | [Registered Nurse / RN New Grad Residency / St. Paul](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-new-grad-residency-st-paul?utm_source=github&utm_medium=new-grad-nurse-list) | St. Paul, MN | $35 to $37/hr |  | Dec 24 |
@@ -45,8 +46,6 @@ Before you sign: [what Minnesota law lets an employer ask back from a nurse who 
 | Fairview Health Services (Check availability) | [RN Heart Center (will consider new grads)](https://nursingjobs.now/jobs/fairview-health-services/rn-heart-center-will-consider-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Edina, MN | $44.68 to $74.32/hr |  | Dec 11 |
 | Essentia Health | [RN - New Grad Nurse Resident - Duluth, MN](https://nursingjobs.now/jobs/essentia-health/rn-new-grad-nurse-resident-duluth-mn?utm_source=github&utm_medium=new-grad-nurse-list) | Duluth, MN |  |  | Nov 17 |
 | Essentia Health | [New Grad Registered Nurse - Nurse Resident - Brainerd, MN](https://nursingjobs.now/jobs/essentia-health/new-grad-registered-nurse-nurse-resident-brainerd-mn?utm_source=github&utm_medium=new-grad-nurse-list) | Brainerd, MN |  |  | Nov 3 |
-| Allina Health | [RN New Graduate](https://nursingjobs.now/jobs/allina-health/rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN | $44.64/hr |  | Oct 6 |
-| CentraCare | [Graduate Nurse Residency Program](https://nursingjobs.now/jobs/centracare/graduate-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | St. Cloud, MN; Paynesville, MN; Long Prairie, MN; Melrose, MN; Sauk Centre, MN; Willmar, MN | $44.57 to $74.37/hr |  | Oct 1 |
 | Essentia Health | [New Grad RN - Nurse Resident - Detroit Lakes, MN](https://nursingjobs.now/jobs/essentia-health/new-grad-rn-nurse-resident-detroit-lakes-mn?utm_source=github&utm_medium=new-grad-nurse-list) | Detroit Lakes, MN |  |  | Sep 23 |
 | Sanford Health | [New Graduate RN or LPN - Canby Care Center](https://nursingjobs.now/jobs/sanford-health/new-graduate-rn-or-lpn-canby-care-center?utm_source=github&utm_medium=new-grad-nurse-list) | Canby, MN |  |  | Aug 25 |
 | Essentia Health | [New Grad RN – Nurse Resident - Graceville, MN](https://nursingjobs.now/jobs/essentia-health/new-grad-rn-nurse-resident-graceville-mn?utm_source=github&utm_medium=new-grad-nurse-list) | Graceville, MN |  |  | Jul 17 |

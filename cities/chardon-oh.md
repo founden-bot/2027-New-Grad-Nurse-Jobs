@@ -11,13 +11,15 @@ description: "4 new grad nurse jobs and nurse residencies in Chardon, Ohio, at U
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
+**Compare graduate RN openings across employers by posted location** in [Ohio](https://nursingjobs.now/new-grad-nurse-jobs/ohio?firstState=OH&utm_campaign=graduate-applications&utm_content=city&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
 [Get new graduate nurse jobs in Ohio by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=OH&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Ohio](../states/ohio.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| University Hospitals | [New Grad RN (Geauga OR)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-geauga-or?utm_source=github&utm_medium=new-grad-nurse-list) | Chardon, OH |  |  | Dec 31 |
 | University Hospitals | [Registered Nurse RN New Grad - Med/Surg](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-new-grad-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Chardon, OH |  |  | Dec 23 |
 | University Hospitals | [Registered Nurse RN New Grad - Stepdown/Med Surg Flex](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-new-grad-stepdown-med-surg-flex?utm_source=github&utm_medium=new-grad-nurse-list) | Chardon, OH |  |  | Oct 22 |
 | University Hospitals | [Registered Nurse RN New Grad - Med Surg/Stepdown Flex](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-new-grad-med-surg-stepdown-flex?utm_source=github&utm_medium=new-grad-nurse-list) | Chardon, OH |  |  | Oct 22 |
-| University Hospitals | [New Grad RN (Geauga OR)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-geauga-or?utm_source=github&utm_medium=new-grad-nurse-list) | Chardon, OH |  |  | Oct 1 |

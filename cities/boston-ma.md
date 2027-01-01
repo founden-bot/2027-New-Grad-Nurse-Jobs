@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Boston, MA (2027)"
-description: "6 new grad nurse jobs and nurse residencies in Boston, Massachusetts, at Beth Israel Lahey Health, Boston Children's Hospital, Boston Medical Center and others. Updated every day."
+description: "7 new grad nurse jobs and nurse residencies in Boston, Massachusetts, at Beth Israel Lahey Health, Boston Medical Center, Boston Children's Hospital and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Boston, MA (2027)
 
-**6 listings at 5 employers, newest first. Updated Jan 1, 2027.**
+**7 listings at 5 employers, newest first. Updated Jan 1, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Boston, MA area](https://nursingjobs.now/nurse-residency-programs/in/boston-ma?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 10 employers side by side, with their units, start dates and pay.
 
@@ -19,6 +19,7 @@ description: "6 new grad nurse jobs and nurse residencies in Boston, Massachuset
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Boston Medical Center | [New Graduate RN Residency, Adult Emergency Department (Start Date: February 2027)](https://nursingjobs.now/jobs/boston-medical-center/new-graduate-rn-residency-adult-emergency-department-start-date-february-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $41.59 to $102/hr |  | Dec 31 |
 | Mass General Brigham | [Graduate Nurse TPP - Neurology Unit - MGH](https://nursingjobs.now/jobs/mass-general-brigham/graduate-nurse-tpp-neurology-unit-mgh?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $41.72 to $108.29/hr |  | Dec 29 |
 | Beth Israel Lahey Health | [New Graduate Nurse Residency- Cardiology, Klarman 9](https://nursingjobs.now/jobs/beth-israel-lahey-health/new-graduate-nurse-residency-cardiology-klarman-9?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $38 to $98.19/hr |  | Dec 29 |
 | Beth Israel Lahey Health | [Nurse Resident- Rosenberg 6- Surgical Ortho Trauma- 36hr Rotating](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-rosenberg-6-surgical-ortho-trauma-36hr-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $38 to $98.19/hr |  | Dec 17 |

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Florida (2027)"
-description: "86 new grad nurse jobs and nurse residencies in Florida, at Orlando Health, Halifax Health, AdventHealth and others. Updated every day."
+description: "91 new grad nurse jobs and nurse residencies in Florida, at Orlando Health, Halifax Health, AdventHealth and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Florida (2027)
 
-**86 listings at 15 employers, newest first. Updated Jan 1, 2027.**
+**91 listings at 15 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites.
 
@@ -49,6 +49,11 @@ Read from the hospitals' own job sites.
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Memorial Healthcare System (South Florida) | [RN Fellowship Spring Cohort - Pediatric ER - FT - JDCH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-fellowship-spring-cohort-pediatric-er-ft-jdch?utm_source=github&utm_medium=new-grad-nurse-list) | Hollywood, FL |  |  | Dec 31 |
+| Memorial Healthcare System (South Florida) | [RN Fellowship Spring Cohort - Oncology - FT - MHS](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-fellowship-spring-cohort-oncology-ft-mhs?utm_source=github&utm_medium=new-grad-nurse-list) | Hollywood, FL; Pembroke Pines, FL |  |  | Dec 31 |
+| Memorial Healthcare System (South Florida) | [RN Fellowship Spring Cohort - IMCU - FT - MHW](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-fellowship-spring-cohort-imcu-ft-mhw?utm_source=github&utm_medium=new-grad-nurse-list) | Hollywood, FL; Pembroke Pines, FL |  |  | Dec 31 |
+| Memorial Healthcare System (South Florida) | [RN Fellowship Spring Cohort - ICU- FT - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-fellowship-spring-cohort-icu-ft-mrh?utm_source=github&utm_medium=new-grad-nurse-list) | Hollywood, FL |  |  | Dec 31 |
+| Memorial Healthcare System (South Florida) | [RN Fellowship Spring Cohort - Delivery Room - FT - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-fellowship-spring-cohort-delivery-room-ft-mrh?utm_source=github&utm_medium=new-grad-nurse-list) | Hollywood, FL |  |  | Dec 31 |
 | Ascension | [New Grad Registered Nurse Med Surg Observation](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-med-surg-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $48.10/hr |  | Dec 30 |
 | Ascension | [New Grad Registered Nurse ED](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-ed?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $48.10/hr |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg and Urology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-and-urology?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 29 |

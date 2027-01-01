@@ -7,7 +7,9 @@ description: "49 new grad nurse jobs and nurse residencies in Virginia, at Centr
 
 **49 listings at 10 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/virginia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+Read from the hospitals' own job sites.
+
+**Compare graduate RN openings across employers by posted location** in [Virginia](https://nursingjobs.now/new-grad-nurse-jobs/virginia?firstState=VA&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 [Get new graduate nurse jobs in Virginia by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=VA&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -36,6 +38,8 @@ Before you sign: [what Virginia law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Sentara Health | [Registered Nurse Vascular IMC - New Grads Welcome!](https://nursingjobs.now/jobs/sentara-health/registered-nurse-vascular-imc-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Norfolk, VA | $41.93 to $61.01/hr |  | Dec 31 |
+| Carilion Clinic | [Rise RN Nurse Residency](https://nursingjobs.now/jobs/carilion-clinic/rise-rn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | VA | $33.52 to $50.28/hr |  | Dec 31 |
 | Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Bristol, VA |  |  | Dec 29 |
 | Mary Washington Healthcare | [2027 New Grad-RN-SICU-1st Cohort-Through March 2027 grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-sicu-1st-cohort-through-march-2027-grads-able-to-start-by-june-30th?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg, VA | $41.37 to $53.73/hr |  | Dec 28 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Critical Care and Step Downs- MW and Stafford-1st Cohort-through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-critical-care-and-step-downs-mw-and-stafford-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg, VA | $39.40 to $51.17/hr |  | Dec 28 |
@@ -60,7 +64,6 @@ Before you sign: [what Virginia law lets an employer ask back from a nurse who l
 | VCU Health | [New Graduate Registered Nurse (RN) - Cellular Immunotherapies and Transplant Inpatient Unit - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-registered-nurse-rn-cellular-immunotherapies-and-transplant-inpatient-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr |  | Dec 9 |
 | VCU Health | [New Graduate RN - Acute Neuroscience/Progressive Care - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-rn-acute-neuroscience-progressive-care-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr |  | Dec 8 |
 | VCU Health | [New Graduate RN – Cardiology - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-rn-cardiology-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr |  | Dec 1 |
-| Carilion Clinic | [Rise RN Nurse Residency](https://nursingjobs.now/jobs/carilion-clinic/rise-rn-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | VA | $33.52 to $50.28/hr |  | Dec 1 |
 | UVA Health | [RN New Grad Residency- Critical Care Unit](https://nursingjobs.now/jobs/uva-health/rn-new-grad-residency-critical-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Manassas, VA | $33.70 to $56.91/hr |  | Nov 24 |
 | Centra Health | [2026 DECEMBER RN NEW GRAD ONLY-BMH Emergency Room-FT 3p-3a](https://nursingjobs.now/jobs/centra-health/2026-december-rn-new-grad-only-bmh-emergency-room-ft-3p-3a?utm_source=github&utm_medium=new-grad-nurse-list) | Bedford, VA | $31.05 to $48.13/hr |  | Nov 24 |
 | Sentara Health | [Registered Nurse (RN) - Intermediate Care Unit (Stepdown) - New Grads](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-intermediate-care-unit-stepdown-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Norfolk, VA | $36 to $61.01/hr |  | Nov 20 |
@@ -70,7 +73,6 @@ Before you sign: [what Virginia law lets an employer ask back from a nurse who l
 | Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY- (LGH D35 Diabetic Renal, FT, 7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-d35-diabetic-renal-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Nov 5 |
 | Centra Health | [DECEMBER 2026 RN NEW GRAD ONLY (LGH B21 Orthopedics, FT, 7p-7a)](https://nursingjobs.now/jobs/centra-health/december-2026-rn-new-grad-only-lgh-b21-orthopedics-ft-7p-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Lynchburg, VA | $31.05 to $48.13/hr |  | Nov 5 |
 | LifePoint Health | [RN New Grad/Nurse Residency](https://nursingjobs.now/jobs/lifepoint-health/rn-new-grad-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Martinsville, VA; Danville, VA |  |  | Oct 23 |
-| Sentara Health | [Registered Nurse Vascular IMC - New Grads Welcome! (Days)](https://nursingjobs.now/jobs/sentara-health/registered-nurse-vascular-imc-new-grads-welcome-days?utm_source=github&utm_medium=new-grad-nurse-list) | Norfolk, VA | $41.93 to $61.01/hr |  | Oct 20 |
 | Sentara Health | [Registered Nurse New Graduate Fast-Track Application/Nurse Residency Program – Sentara RMH Medical Center](https://nursingjobs.now/jobs/sentara-health/registered-nurse-new-graduate-fast-track-application-nurse-residency-program-sentara-rmh?utm_source=github&utm_medium=new-grad-nurse-list) | Harrisonburg, VA | $36/hr |  | Oct 6 |
 | Sentara Health | [Registered Nurse New Graduate Fast-Track Application/Nurse Residency Program – Sentara Obici Hospital](https://nursingjobs.now/jobs/sentara-health/registered-nurse-new-graduate-fast-track-application-nurse-residency-program-sentara?utm_source=github&utm_medium=new-grad-nurse-list) | Suffolk, VA; Norfolk, VA; Virginia Beach, VA; Charlottesville, VA; Williamsburg, VA; South Boston, VA; Hampton, VA | $36/hr |  | Oct 6 |
 | Inova | [Registered Nurse Fellow (RN) Acute Care Unit](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-acute-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Leesburg, VA | $39 to $64.25/hr |  | Oct 3 |

@@ -11,6 +11,8 @@ description: "12 new grad nurse jobs and nurse residencies in Denver, Colorado, 
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
+**Compare graduate RN openings across employers by posted location** in [Colorado](https://nursingjobs.now/new-grad-nurse-jobs/colorado?firstState=CO&utm_campaign=graduate-applications&utm_content=city&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
 [Get new graduate nurse jobs in Colorado by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=CO&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Colorado](../states/colorado.md) · [Other cities](../README.md#by-city)
@@ -19,8 +21,8 @@ description: "12 new grad nurse jobs and nurse residencies in Denver, Colorado, 
 |---|---|---|---|---|---|
 | Denver Health | [New Graduate Registered Nurse (RN) - Labor & Delivery](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $39.60/hr |  | Dec 30 |
 | AdventHealth | [New Grad RN](https://nursingjobs.now/jobs/adventhealth/new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $34.60 to $59.83/hr |  | Dec 9 |
-| Intermountain Health | [Perioperative Services Registered Nurse NEW GRAD](https://nursingjobs.now/jobs/intermountain-health/perioperative-services-registered-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $37.45 to $57.29/hr |  | Dec 8 |
 | Denver Health | [New Graduate Registered Nurse (RN) - Acute Care Float Pool](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-acute-care-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $36 to $57.77/hr |  | Dec 7 |
+| Intermountain Health | [Perioperative Services Registered Nurse NEW GRAD](https://nursingjobs.now/jobs/intermountain-health/perioperative-services-registered-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $37.45 to $57.29/hr |  | Dec 4 |
 | Denver Health | [New Graduate Registered Nurse (RN) - Ortho Trauma](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-ortho-trauma?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $36 to $57.77/hr |  | Dec 4 |
 | Denver Health | [New Graduate Registered Nurse (RN) - Med/Surg/8A](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-med-surg-8a?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $36 to $57.77/hr |  | Dec 4 |
 | Denver Health | [New Graduate Registered Nurse (RN) - 9A Medicine/Oncology](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-9a-medicine-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $36 to $57.77/hr |  | Dec 4 |

@@ -1,11 +1,11 @@
 ---
 title: "New Grad ICU Nurse Jobs and Residencies (2027)"
-description: "53 new grad nurse jobs and nurse residencies for a new ICU nurse, at Mercy, Cleveland Clinic, OhioHealth and others. Updated every day."
+description: "54 new grad nurse jobs and nurse residencies for a new ICU nurse, at Mercy, Cleveland Clinic, OhioHealth and others. Updated every day."
 ---
 
 # New Grad ICU Nurse Jobs and Residencies (2027)
 
-**53 listings at 31 employers in 19 states, newest first. Updated Jan 1, 2027.**
+**54 listings at 31 employers in 19 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
@@ -19,6 +19,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Memorial Healthcare System (South Florida) | [RN Fellowship Spring Cohort - ICU- FT - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-fellowship-spring-cohort-icu-ft-mrh?utm_source=github&utm_medium=new-grad-nurse-list) | Hollywood, FL |  |  | Dec 31 |
 | Providence | [RN Resident - ICU](https://nursingjobs.now/jobs/providence/rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Newberg, OR | $56.76 to $80.39/hr |  | Dec 30 |
 | Mercy | [Nurse Resident – ICU Step Down / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-icu-step-down-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident - Surgical ICU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-surgical-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 30 |

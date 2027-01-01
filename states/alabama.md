@@ -1,13 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in Alabama (2027)"
-description: "8 new grad nurse jobs and nurse residencies in Alabama, at CHS (Community Health Systems), Fresenius Medical Care, LifePoint Health and others. Updated every day."
+description: "7 new grad nurse jobs and nurse residencies in Alabama, at Fresenius Medical Care, LifePoint Health, CHS (Community Health Systems) and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Alabama (2027)
 
-**8 listings at 5 employers, newest first. Updated Jan 1, 2027.**
+**7 listings at 5 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites. [Alabama on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/alabama?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+Read from the hospitals' own job sites.
+
+**Compare graduate RN openings across employers by posted location** in [Alabama](https://nursingjobs.now/new-grad-nurse-jobs/alabama?firstState=AL&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 [Get new graduate nurse jobs in Alabama by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=AL&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -19,7 +21,6 @@ Read from the hospitals' own job sites. [Alabama on NursingJobs.Now](https://nur
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| CHS (Community Health Systems) | [NI/ RN New Grad MI3- AB](https://nursingjobs.now/jobs/chs-community-health-systems/ni-rn-new-grad-mi3-ab?utm_source=github&utm_medium=new-grad-nurse-list) | Dothan, AL |  |  | Dec 30 |
 | CHS (Community Health Systems) | [NI/ New Grad LPN 4S](https://nursingjobs.now/jobs/chs-community-health-systems/ni-new-grad-lpn-4s?utm_source=github&utm_medium=new-grad-nurse-list) | Dothan, AL |  |  | Dec 30 |
 | Jackson Hospital and Clinic | [RN New Graduate Residency](https://nursingjobs.now/jobs/jackson-hospital-and-clinic/rn-new-graduate-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Montgomery, AL |  |  | Dec 26 |
 | Fresenius Medical Care | [New Graduate Nurse - RN - Meridianville, AL](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-meridianville-al?utm_source=github&utm_medium=new-grad-nurse-list) | Meridianville, AL |  |  | Dec 24 |

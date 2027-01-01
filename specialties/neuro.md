@@ -1,15 +1,15 @@
 ---
 title: "New Grad Neuro Nurse Jobs and Residencies (2027)"
-description: "79 new grad nurse jobs and nurse residencies for a new Neuro nurse, at Mercy, Cleveland Clinic, Allegheny Health Network and others. Updated every day."
+description: "77 new grad nurse jobs and nurse residencies for a new Neuro nurse, at Mercy, Cleveland Clinic, Allegheny Health Network and others. Updated every day."
 ---
 
 # New Grad Neuro Nurse Jobs and Residencies (2027)
 
-**79 listings at 32 employers in 23 states, newest first. Updated Jan 1, 2027.**
+**77 listings at 30 employers in 22 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Neuro nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/neuro?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 31 employers side by side, with their pay, start dates and states.
+**[New grad Neuro nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/neuro?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 29 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -17,7 +17,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Providence | [RN Resident - Neuroscience](https://nursingjobs.now/jobs/providence/rn-resident-neuroscience?utm_source=github&utm_medium=new-grad-nurse-list) | Portland, OR | $57.90 to $84.50/hr |  | Dec 30 |
+| Cleveland Clinic | [New Grad RN Resident - Pediatric Epilepsy Monitoring, Neuro Expansion](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-pediatric-epilepsy-monitoring-neuro-expansion?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 31 |
 | Cleveland Clinic | [New Grad RN Resident – Neuro Med/Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 30 |
 | Mass General Brigham | [Graduate Nurse TPP - Neurology Unit - MGH](https://nursingjobs.now/jobs/mass-general-brigham/graduate-nurse-tpp-neurology-unit-mgh?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $41.72 to $108.29/hr |  | Dec 29 |
 | Hartford HealthCare | [Registered Nurse (RN, GN) - Neuro Surgical](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-neuro-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Hartford, CT |  |  | Dec 29 |
@@ -31,7 +31,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Cleveland Clinic | [New Grad RN Resident - Neuro](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Mayfield Heights, OH; Cleveland, OH |  |  | Dec 23 |
 | WVU Medicine | [UHC: Graduate Nurse, 5S (Ortho/Neuro) (Day)](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-5s-ortho-neuro-day?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeport, WV |  |  | Dec 22 |
 | Bon Secours | [Registered Nurse (RN) - New Grad - Neurology Telemetry Unit - Maryview Medical Center](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-new-grad-neurology-telemetry-unit-maryview-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Portsmouth, VA | $34.33 to $54.93/hr |  | Dec 18 |
-| Cleveland Clinic | [New Grad RN Resident - Pediatric Epilepsy Monitoring, Neuro Expansion](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-pediatric-epilepsy-monitoring-neuro-expansion?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 17 |
 | Mercy Health (Ohio and Kentucky) | [New Grad Registered Nurse (RN) - Orthopedics Neurology - Lourdes Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/new-grad-registered-nurse-rn-orthopedics-neurology-lourdes-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Paducah, KY |  |  | Dec 16 |
 | Cleveland Clinic | [New Grad RN Resident - Neurosciences](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neurosciences?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 16 |
 | Ascension | [Registered Nurse Resident Neurology Oncology](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-neurology-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr |  | Dec 16 |
@@ -76,7 +75,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Orlando Health (Check availability) | [Nurse Resident - Neuro Med Surg - Days - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-neuro-med-surg-days-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Oct 28 |
 | Ascension | [New Grad Registered Nurse Residency Ortho Neuro](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-ortho-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Oct 26 |
 | Mercy | [RN Oncology/Neurology Full-time Nights (New Graduate Nurses Welcome to Apply)](https://nursingjobs.now/jobs/mercy/rn-oncology-neurology-full-time-nights-new-graduate-nurses-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK | $10,000 new grad incentive (Graduate nurses) |  | Oct 23 |
-| Intermountain Health | [New Grad Registered Nurse Neuro Trauma Night Shift](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse-neuro-trauma-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr |  | Oct 21 |
 | Cleveland Clinic | [New Grad RN Resident – Neuro Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Oct 19 |
 | ThedaCare | [Neuro Stepdown RN - New Grads to Apply](https://nursingjobs.now/jobs/thedacare/neuro-stepdown-rn-new-grads-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Neenah, WI |  |  | Oct 12 |
 | Mercy | [RN/GN (Neuro) - Part time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-neuro-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Festus, MO | $10,000 new grad incentive (Premium night shift) |  | Oct 7 |

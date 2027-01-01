@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Arizona (2027)"
-description: "20 new grad nurse jobs and nurse residencies in Arizona, at HonorHealth, Banner Health, Onvida Health and others. Updated every day."
+description: "15 new grad nurse jobs and nurse residencies in Arizona, at Banner Health, Onvida Health, BAYADA Home Health Care and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Arizona (2027)
 
-**20 listings at 10 employers, newest first. Updated Jan 1, 2027.**
+**15 listings at 10 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Arizona on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/arizona?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -13,7 +13,7 @@ Read from the hospitals' own job sites. [Arizona on NursingJobs.Now](https://nur
 
 [When Arizona employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=AZ&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
-**City by city, with the hospitals, units and pay side by side:** [Tucson, AZ](https://nursingjobs.now/nurse-residency-programs/in/tucson-az?utm_source=github&utm_medium=new-grad-nurse-list), [Phoenix, AZ](https://nursingjobs.now/nurse-residency-programs/in/phoenix-az?utm_source=github&utm_medium=new-grad-nurse-list).
+**City by city, with the hospitals, units and pay side by side:** [Tucson, AZ](https://nursingjobs.now/nurse-residency-programs/in/tucson-az?utm_source=github&utm_medium=new-grad-nurse-list).
 
 ## When to apply in Arizona
 
@@ -31,12 +31,8 @@ Read from the hospitals' own job sites. [Arizona on NursingJobs.Now](https://nur
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| HonorHealth | [RN Med Surgical - New Grads May Apply - Nights](https://nursingjobs.now/jobs/honorhealth/rn-med-surgical-new-grads-may-apply-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Scottsdale, AZ |  |  | Dec 30 |
-| HonorHealth | [RN Intermediate Care Unit Nights - New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-intermediate-care-unit-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Phoenix, AZ |  |  | Dec 30 |
 | Onvida Health | [Registered Nurse New Grad / Tower 3 / Night Shift / - Yuma, AZ](https://nursingjobs.now/jobs/onvida-health/registered-nurse-new-grad-tower-3-night-shift-yuma-az?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ |  |  | Dec 29 |
-| HonorHealth | [RN Med Surg - New Grads May Apply - Nights](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-new-grads-may-apply-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Scottsdale, AZ |  |  | Dec 29 |
 | Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ |  |  | Dec 29 |
-| HonorHealth | [RN Med Surg Tele Nights - New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-tele-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Phoenix, AZ |  |  | Dec 28 |
 | CHS (Community Health Systems) | [New Grad RN - Tele Days](https://nursingjobs.now/jobs/chs-community-health-systems/new-grad-rn-tele-days?utm_source=github&utm_medium=new-grad-nurse-list) | Oro Valley, AZ |  |  | Dec 28 |
 | Banner Health | [Registered Nurse RN New Graduate Medical Surgical](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-graduate-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  |  | Dec 28 |
 | Banner Health | [Registered Nurse RN New Grad Neuro Progressive Care PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-neuro-progressive-care-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  |  | Dec 28 |
@@ -44,7 +40,6 @@ Read from the hospitals' own job sites. [Arizona on NursingJobs.Now](https://nur
 | Banner Health | [Registered Nurse RN New Grad Medical Surgical Bariatric](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-medical-surgical-bariatric?utm_source=github&utm_medium=new-grad-nurse-list) | Phoenix, AZ |  |  | Dec 28 |
 | Banner Health | [Registered Nurse New Grad RN Medical Surgical PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-new-grad-rn-medical-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  |  | Dec 28 |
 | HonorHealth | [RN Med/Surg / Nights / New Grads Welcome](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-nights-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Scottsdale, AZ |  |  | Dec 23 |
-| HonorHealth | [RN Med/Surg BMT IP- New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-bmt-ip-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Scottsdale, AZ |  |  | Dec 23 |
 | LifePoint Health | [Registered Nurse (RN) New Grad](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Lake Havasu City, AZ |  |  | Dec 18 |
 | Onvida Health | [Registered Nurse New Grad / 2 West / Day Shift / - Yuma, AZ](https://nursingjobs.now/jobs/onvida-health/registered-nurse-new-grad-2-west-day-shift-yuma-az?utm_source=github&utm_medium=new-grad-nurse-list) | Yuma, AZ |  |  | Dec 14 |
 | Kingman Regional Medical Center | [Registered Nurse (RN) New Graduate (May 2026-January 2027 Graduates)](https://nursingjobs.now/jobs/kingman-regional-medical-center/registered-nurse-rn-new-graduate-may-2026-january-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Kingman, AZ |  |  | Dec 11 |

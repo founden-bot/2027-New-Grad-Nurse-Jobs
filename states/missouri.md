@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Missouri (2027)"
-description: "137 new grad nurse jobs and nurse residencies in Missouri, at Mercy, BJC HealthCare, SSM Health and others. Updated every day."
+description: "136 new grad nurse jobs and nurse residencies in Missouri, at Mercy, BJC HealthCare, SSM Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Missouri (2027)
 
-**137 listings at 21 employers, newest first. Updated Jan 1, 2027.**
+**136 listings at 21 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites.
 
@@ -75,7 +75,6 @@ Before you sign: [what Missouri law lets an employer ask back from a nurse who l
 | SSM Health | [Graduate Nurse - Vascular, Ear, Nose, and Throat](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-vascular-ear-nose-and-throat?utm_source=github&utm_medium=new-grad-nurse-list) | St. Louis, MO |  |  | Nov 24 |
 | SSM Health | [Graduate Nurse - Telemetry and Stroke](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-telemetry-and-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | St. Louis, MO |  |  | Nov 24 |
 | Mercy | [Registered Nurse or Graduate Nurse- Cardiac Medical Intermediate 4B](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-cardiac-medical-intermediate-4b?utm_source=github&utm_medium=new-grad-nurse-list) | Springfield, MO | $5,000 new grad incentive (Night shift only) |  | Nov 24 |
-| Mercy | [RN or Graduate Nurse Resident (RN/GN) - Cardiac Pavilion (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-cardiac-pavilion-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Nov 24 |
 | Mercy | [Mercy Joplin New Graduate Nurse - MedSurg Opportunities!](https://nursingjobs.now/jobs/mercy/mercy-joplin-new-graduate-nurse-medsurg-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | Joplin, MO |  |  | Nov 24 |
 | Western Missouri Medical Center | [ED Graduate Nurse (Nights)](https://nursingjobs.now/jobs/western-missouri-medical-center/ed-graduate-nurse-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Warrensburg, MO |  |  | Nov 23 |
 | Mercy | [RN/GN - Neuro Trauma Intermediate 6D](https://nursingjobs.now/jobs/mercy/rn-gn-neuro-trauma-intermediate-6d?utm_source=github&utm_medium=new-grad-nurse-list) | Springfield, MO | Up to $5,000 new grad incentive (Select departments only) |  | Nov 23 |

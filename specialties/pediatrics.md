@@ -1,15 +1,15 @@
 ---
 title: "New Grad Pediatric Nurse Jobs and Residencies (2027)"
-description: "30 new grad nurse jobs and nurse residencies for a new Pediatric nurse, at Pediatric Home Service, Care Options for Kids, MUSC Health and others. Updated every day."
+description: "31 new grad nurse jobs and nurse residencies for a new Pediatric nurse, at Pediatric Home Service, Care Options for Kids, MUSC Health and others. Updated every day."
 ---
 
 # New Grad Pediatric Nurse Jobs and Residencies (2027)
 
-**30 listings at 14 employers in 12 states, newest first. Updated Jan 1, 2027.**
+**31 listings at 15 employers in 13 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Pediatric nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/pediatrics?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 13 employers side by side, with their pay, start dates and states.
+**[New grad Pediatric nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/pediatrics?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 14 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -20,6 +20,8 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Pediatric Home Service | [Pediatric RN/LPNs New Grads 1:1 Home Health / Western Nebraska](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-rn-lpns-new-grads-1-1-home-health-western-nebraska?utm_source=github&utm_medium=new-grad-nurse-list) | Omaha, NE |  |  | Dec 31 |
 | Pediatric Home Service | [Pediatric RN/LPNs New Grads 1:1 Home Health / Minneapolis & Twin Cities](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-rn-lpns-new-grads-1-1-home-health-minneapolis-twin-cities?utm_source=github&utm_medium=new-grad-nurse-list) | Roseville, MN | $25 to $31/hr |  | Dec 31 |
 | Pediatric Home Service | [Pediatric RN/LPNs New Grads 1:1 Home Health / Grand Island, NE](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-rn-lpns-new-grads-1-1-home-health-grand-island-ne?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Island, NE |  |  | Dec 31 |
+| Memorial Healthcare System (South Florida) | [RN Fellowship Spring Cohort - Pediatric ER - FT - JDCH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-fellowship-spring-cohort-pediatric-er-ft-jdch?utm_source=github&utm_medium=new-grad-nurse-list) | Hollywood, FL |  |  | Dec 31 |
+| Cleveland Clinic | [New Grad RN Resident - Pediatric Epilepsy Monitoring, Neuro Expansion](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-pediatric-epilepsy-monitoring-neuro-expansion?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 31 |
 | Pediatric Home Service | [New Grads / Pediatric RNs & LPNs near Kansas City Kansas & Topeka](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-rns-lpns-near-kansas-city-kansas-topeka?utm_source=github&utm_medium=new-grad-nurse-list) | Atchison, KS; Blue Rapids, KS; Gardner, KS; Garnett, KS; Kansas City, KS; Lawrence, KS; Leavenworth, KS; Louisburg, KS; Manhattan, KS; Olathe, KS; Overland Park, KS; Ozawkie, KS; Paola, KS; Prairie Village, KS; Shawnee, KS; Tonganoxie, KS |  |  | Dec 23 |
 | Pediatric Home Service | [New Grads / Pediatric Home Health RNs & LPNs near Wichita, KS](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-home-health-rns-lpns-near-wichita-ks?utm_source=github&utm_medium=new-grad-nurse-list) | Arkansas City, KS; Augusta, KS; Cheney, KS; Clay Center, KS; Derby, KS; Emporia, KS; Goddard, KS; Hutchinson, KS; Salina, KS; Wellington, KS; Wichita, KS |  |  | Dec 23 |
 | Pediatric Home Service | [New Grads / Pediatric Home Health RNs & LPNs near Western Kansas](https://nursingjobs.now/jobs/pediatric-home-service/new-grads-pediatric-home-health-rns-lpns-near-western-kansas?utm_source=github&utm_medium=new-grad-nurse-list) | Dodge City, KS; Garden City, KS; Kinsley, KS; Liberal, KS; McPherson, KS; Ulysses, KS |  |  | Dec 23 |
@@ -29,7 +31,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Pediatric Home Service | [December New Graduate Peds RN & LVN in Dallas, TX and Surrounding Areas](https://nursingjobs.now/jobs/pediatric-home-service/december-new-graduate-peds-rn-lvn-in-dallas-tx-and-surrounding-areas?utm_source=github&utm_medium=new-grad-nurse-list) | Dallas, TX; Richardson, TX |  |  | Dec 17 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Adult & Pediatric Operating Rooms](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-adult-pediatric-operating-rooms?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston, SC |  |  | Dec 17 |
 | Inova | [Registered Nurse Fellow (RN) Pediatric Emergency Department](https://nursingjobs.now/jobs/inova/registered-nurse-fellow-rn-pediatric-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Falls Church, VA | $39 to $64.25/hr |  | Dec 17 |
-| Cleveland Clinic | [New Grad RN Resident - Pediatric Epilepsy Monitoring, Neuro Expansion](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-pediatric-epilepsy-monitoring-neuro-expansion?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 17 |
 | Ro Health | [RN Pediatric School Nurse (New Grads Welcome - Paid Training) St. Louis](https://nursingjobs.now/jobs/ro-health/rn-pediatric-school-nurse-new-grads-welcome-paid-training-st-louis?utm_source=github&utm_medium=new-grad-nurse-list) | St. Louis, MO | $35 to $38/hr |  | Dec 14 |
 | Ro Health | [RN Pediatric School Nurse (New Grads Welcome - Paid Training)](https://nursingjobs.now/jobs/ro-health/rn-pediatric-school-nurse-new-grads-welcome-paid-training?utm_source=github&utm_medium=new-grad-nurse-list) | Walnut Creek, CA | $41 to $45/hr |  | Dec 14 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - SJCH Pediatric Pre/Post](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-sjch-pediatric-pre-post?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston, SC |  |  | Dec 14 |

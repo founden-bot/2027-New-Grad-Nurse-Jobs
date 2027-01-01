@@ -1,15 +1,15 @@
 ---
 title: "UPMC: new grad nurse jobs and nurse residencies (2027)"
-description: "67 new grad nurse jobs and nurse residencies at UPMC. Updated every day."
+description: "65 new grad nurse jobs and nurse residencies at UPMC. Updated every day."
 ---
 
 # UPMC: new grad nurse jobs and nurse residencies (2027)
 
-**67 listings, newest first. Updated Jan 1, 2027.**
+**65 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [UPMC on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/upmc?utm_source=github&utm_medium=new-grad-nurse-list).
 
-**Compare graduate RN openings across employers by posted location** in [New York](https://nursingjobs.now/new-grad-nurse-jobs/new-york?firstState=NY&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Pennsylvania](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?firstState=PA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+**Compare graduate RN openings across employers by posted location** in [Pennsylvania](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?firstState=PA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -50,10 +50,8 @@ Read from its own job site. [UPMC on NursingJobs.Now](https://nursingjobs.now/nu
 | UPMC | [Graduate Nurse: UPMC Somerset (Union) - Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-somerset-union-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Somerset, PA |  |  | Aug 7 |
 | UPMC | [Graduate Nurse: UPMC Jameson (Summer 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-jameson-summer-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | New Castle, PA | $39.50 to $46.39/hr |  | Aug 7 |
 | UPMC | [Graduate Nurse: UPMC Jameson (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-jameson-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | New Castle, PA | $39.50 to $46.39/hr |  | Aug 7 |
-| UPMC | [Graduate Nurse: UPMC Jameson (Fall/Winter 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-jameson-fall-winter-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | New Castle, PA | $39.50 to $46.39/hr |  | Aug 7 |
 | UPMC | [Graduate Nurse: UPMC Horizon (Summer 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-horizon-summer-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Farrell, PA | $39.50 to $46.39/hr |  | Aug 7 |
 | UPMC | [Graduate Nurse: UPMC Horizon (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-horizon-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Farrell, PA | $39.50 to $46.39/hr |  | Aug 7 |
-| UPMC | [Graduate Nurse: UPMC Horizon (Fall/Winter 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-horizon-fall-winter-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Farrell, PA | $39.50 to $46.39/hr |  | Aug 7 |
 | UPMC | [Graduate Nurse: UPMC Somerset (Union) - December 2026](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-somerset-union-december-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Somerset, PA |  |  | Aug 6 |
 | UPMC | [Graduate Nurse: UPMC Altoona (Summer 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-summer-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |
 | UPMC | [Graduate Nurse: UPMC Altoona (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |

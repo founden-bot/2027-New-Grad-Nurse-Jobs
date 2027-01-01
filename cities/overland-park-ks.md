@@ -11,6 +11,8 @@ description: "4 new grad nurse jobs and nurse residencies in Overland Park, Kans
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
+**Compare graduate RN openings across employers by posted location** in [Kansas](https://nursingjobs.now/new-grad-nurse-jobs/kansas?firstState=KS&utm_campaign=graduate-applications&utm_content=city&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
 [Get new graduate nurse jobs in Kansas by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=KS&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Kansas](../states/kansas.md) · [Other cities](../README.md#by-city)

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Texas (2027)"
-description: "33 new grad nurse jobs and nurse residencies in Texas, at Tenet Healthcare, Ascension, Ardent Health and others. Updated every day."
+description: "35 new grad nurse jobs and nurse residencies in Texas, at Tenet Healthcare, Ascension, Ardent Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Texas (2027)
 
-**33 listings at 11 employers, newest first. Updated Jan 1, 2027.**
+**35 listings at 11 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites.
 
@@ -44,6 +44,8 @@ Read from the hospitals' own job sites.
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Ascension | [Registered Nurse Fellowship L&D](https://nursingjobs.now/jobs/ascension/registered-nurse-fellowship-l-d?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $37.09 to $53.82/hr |  | Dec 31 |
+| AdventHealth | [Nurse Resident Rollins Brook Med Surg FT Days](https://nursingjobs.now/jobs/adventhealth/nurse-resident-rollins-brook-med-surg-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Lampasas, TX | $33.61 to $62.53/hr |  | Dec 31 |
 | Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Lubbock, TX |  |  | Dec 29 |
 | Maxim Healthcare Services | [LPN New Grad Homecare Humble](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-new-grad-homecare-humble?utm_source=github&utm_medium=new-grad-nurse-list) | Atascocita, TX | $26 to $30/hr |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Residency Urology Stroke](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-urology-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Dec 28 |

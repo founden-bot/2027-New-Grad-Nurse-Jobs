@@ -1,11 +1,11 @@
 ---
 title: "New Grad Med-Surg Nurse Jobs and Residencies (2027)"
-description: "179 new grad nurse jobs and nurse residencies for a new Med-Surg nurse, at Cleveland Clinic, UPMC, Banner Health and others. Updated every day."
+description: "176 new grad nurse jobs and nurse residencies for a new Med-Surg nurse, at Cleveland Clinic, UPMC, Banner Health and others. Updated every day."
 ---
 
 # New Grad Med-Surg Nurse Jobs and Residencies (2027)
 
-**179 listings at 66 employers in 32 states, newest first. Updated Jan 1, 2027.**
+**176 listings at 66 employers in 31 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
@@ -19,19 +19,17 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Mayo Clinic | [Nurse Residency-Medical Surgical/Transitional Care-RN](https://nursingjobs.now/jobs/mayo-clinic/nurse-residency-medical-surgical-transitional-care-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Sparta, WI | $36.78/hr |  | Dec 30 |
-| HonorHealth | [RN Med Surgical - New Grads May Apply - Nights](https://nursingjobs.now/jobs/honorhealth/rn-med-surgical-new-grads-may-apply-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Scottsdale, AZ |  |  | Dec 30 |
+| Intermountain Health | [Registered Nurse New Graduate Med/Surg](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Sandy, UT | $32.27/hr |  | Dec 31 |
+| AdventHealth | [Nurse Resident Rollins Brook Med Surg FT Days](https://nursingjobs.now/jobs/adventhealth/nurse-resident-rollins-brook-med-surg-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Lampasas, TX | $33.61 to $62.53/hr |  | Dec 31 |
+| Mayo Clinic | [Nurse Residency - Medical Surgical/Transitional Care - RN](https://nursingjobs.now/jobs/mayo-clinic/nurse-residency-medical-surgical-transitional-care-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Sparta, WI | $36.78/hr |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident – Neuro Med/Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident – Med/Surg & Telemetry Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident - Med Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH; Dover, OH; Medina, OH; Mayfield Heights, OH; Mentor, OH; Cleveland, OH |  |  | Dec 30 |
 | Ascension | [New Grad Registered Nurse Med Surg Observation](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-med-surg-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $48.10/hr |  | Dec 30 |
-| Providence | [RN Resident - Medical Surgical](https://nursingjobs.now/jobs/providence/rn-resident-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Milwaukie, OR | $56.07 to $80.10/hr |  | Dec 29 |
 | Intermountain Health | [Registered Nurse New Graduate Med/Surg Unit](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-med-surg-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Logan, UT | $32.27/hr |  | Dec 29 |
 | Intermountain Health | [New Grad Registered Nurse Medical Surgical](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Spanish Fork, UT | $32.27/hr |  | Dec 29 |
-| HonorHealth | [RN Med Surg - New Grads May Apply - Nights](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-new-grads-may-apply-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Scottsdale, AZ |  |  | Dec 29 |
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg and Urology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-and-urology?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 29 |
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg & Post-Op Surgery](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-post-op-surgery?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 29 |
-| HonorHealth | [RN Med Surg Tele Nights - New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-tele-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Phoenix, AZ |  |  | Dec 28 |
 | Hartford HealthCare | [Registered Nurse - Graduate Nurse (RN, GN) - Med Surg A3](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-graduate-nurse-rn-gn-med-surg-a3?utm_source=github&utm_medium=new-grad-nurse-list) | Norwich, CT |  |  | Dec 28 |
 | Cleveland Clinic | [New Grad RN Resident – Med/Surg Post-Operative Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-post-operative-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Warrensville Heights, OH |  |  | Dec 28 |
 | Banner Health | [Registered Nurse RN New Graduate Medical Surgical](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-graduate-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  |  | Dec 28 |
@@ -44,7 +42,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Saratoga Hospital | [Registered Nurse/Graduate Nurse (RN/GN) - Medical/Surgical/Telemetry D1](https://nursingjobs.now/jobs/saratoga-hospital/registered-nurse-graduate-nurse-rn-gn-medical-surgical-telemetry-d1?utm_source=github&utm_medium=new-grad-nurse-list) | Saratoga Springs, NY | $38 to $60/hr |  | Dec 23 |
 | SSM Health | [Graduate Nurse - Medical Surgical](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO; St. Louis, MO; Lake St. Louis, MO |  |  | Dec 23 |
 | HonorHealth | [RN Med/Surg / Nights / New Grads Welcome](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-nights-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Scottsdale, AZ |  |  | Dec 23 |
-| HonorHealth | [RN Med/Surg BMT IP- New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-bmt-ip-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Scottsdale, AZ |  |  | Dec 23 |
 | GBMC HealthCare | [Unit 38 - Med/Surg/Tele - New Graduate Registered Nurse 1 - Nightshift (7P-7:30A) with $5,000 SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/unit-38-med-surg-tele-new-graduate-registered-nurse-1-nightshift-7p-7-30a-with-5-000-sign?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD | $32.18 to $49.46/hr |  | Dec 23 |
 | GBMC HealthCare | [Unit 38 - Med/Surg/Tele - New Graduate Registered Nurse 1 - Dayshift (7A-7:30P)](https://nursingjobs.now/jobs/gbmc-healthcare/unit-38-med-surg-tele-new-graduate-registered-nurse-1-dayshift-7a-7-30p?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD | $32.18 to $49.46/hr |  | Dec 23 |
 | Cleveland Clinic | [New Grad RN Resident - Medical/Surgical](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Dover, OH |  |  | Dec 23 |

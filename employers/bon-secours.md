@@ -9,6 +9,8 @@ description: "5 new grad nurse jobs and nurse residencies at Bon Secours. Update
 
 Read from its own job site. [Bon Secours on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/bon-secours?utm_source=github&utm_medium=new-grad-nurse-list).
 
+**Compare graduate RN openings across employers by posted location** in [South Carolina](https://nursingjobs.now/new-grad-nurse-jobs/south-carolina?firstState=SC&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Virginia](https://nursingjobs.now/new-grad-nurse-jobs/virginia?firstState=VA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)

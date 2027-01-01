@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in North Carolina (2027)"
-description: "53 new grad nurse jobs and nurse residencies in North Carolina, at BAYADA Home Health Care, LifePoint Health, FirstHealth of the Carolinas and others. Updated every day."
+description: "52 new grad nurse jobs and nurse residencies in North Carolina, at BAYADA Home Health Care, LifePoint Health, FirstHealth of the Carolinas and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in North Carolina (2027)
 
-**53 listings at 19 employers, newest first. Updated Jan 1, 2027.**
+**52 listings at 19 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites.
 
@@ -46,7 +46,6 @@ Read from the hospitals' own job sites.
 | FirstHealth of the Carolinas (Check availability) | [RN New Grad - May 2027](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/rn-new-grad-may-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Rockingham, NC |  |  | Dec 17 |
 | Maxim Healthcare Services | [Homecare RN - Recent Graduate](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-rn-recent-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC | $32/hr |  | Dec 14 |
 | FirstHealth of the Carolinas (Check availability) | [New Grad- RN May 2027](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/new-grad-rn-may-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Pinehurst, NC |  |  | Dec 14 |
-| Duke Health | [New Grad RN Welcome - Clinical Nurse I - Emergency Department (February Cohort)](https://nursingjobs.now/jobs/duke-health/new-grad-rn-welcome-clinical-nurse-i-emergency-department-february-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Raleigh, NC |  |  | Dec 14 |
 | Advocate Health | [New Graduate Registered Nurse (RN) - Critical Care](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-critical-care?utm_source=github&utm_medium=new-grad-nurse-list) | Lexington, NC | $38.20 to $57.30/hr |  | Dec 14 |
 | FirstHealth of the Carolinas (Check availability) | [Med/Surg New Grad RN - December 2026](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/med-surg-new-grad-rn-december-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Rockingham, NC |  |  | Dec 10 |
 | LifePoint Health | [Registered Nurse (RN) New Graduate Neuro Science](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-graduate-neuro-science?utm_source=github&utm_medium=new-grad-nurse-list) | Hickory, NC |  |  | Dec 9 |

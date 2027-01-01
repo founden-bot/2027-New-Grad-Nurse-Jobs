@@ -1,11 +1,11 @@
 ---
 title: "New Grad Ortho Nurse Jobs and Residencies (2027)"
-description: "43 new grad nurse jobs and nurse residencies for a new Ortho nurse, at Cleveland Clinic, Advocate Health, Beth Israel Lahey Health and others. Updated every day."
+description: "44 new grad nurse jobs and nurse residencies for a new Ortho nurse, at Cleveland Clinic, Advocate Health, Beth Israel Lahey Health and others. Updated every day."
 ---
 
 # New Grad Ortho Nurse Jobs and Residencies (2027)
 
-**43 listings at 26 employers in 18 states, newest first. Updated Jan 1, 2027.**
+**44 listings at 26 employers in 19 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
@@ -17,6 +17,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Intermountain Health | [Registered Nurse New Graduate Medical/Orthopedic Unit](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-medical-orthopedic-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Murray, UT | $32.27/hr |  | Dec 31 |
 | Mercy | [Registered Nurse or Graduate Nurse Ortho 3C Full Time Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-ortho-3c-full-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Springfield, MO | $5,000 new grad incentive (Night shift only) |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident – Acute Care Orthopaedic Surgery and Ortho Trauma Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-acute-care-orthopaedic-surgery-and-ortho-trauma-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Akron, OH |  |  | Dec 30 |
 | Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Ortho/surgical](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-ortho-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 29 |

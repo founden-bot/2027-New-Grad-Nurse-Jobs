@@ -1,15 +1,15 @@
 ---
 title: "New Grad Oncology Nurse Jobs and Residencies (2027)"
-description: "49 new grad nurse jobs and nurse residencies for a new Oncology nurse, at University Hospitals, Allegheny Health Network, Cleveland Clinic and others. Updated every day."
+description: "46 new grad nurse jobs and nurse residencies for a new Oncology nurse, at University Hospitals, Cleveland Clinic, Allegheny Health Network and others. Updated every day."
 ---
 
 # New Grad Oncology Nurse Jobs and Residencies (2027)
 
-**49 listings at 28 employers in 21 states, newest first. Updated Jan 1, 2027.**
+**46 listings at 27 employers in 20 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Oncology nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/oncology?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 26 employers side by side, with their pay, start dates and states.
+**[New grad Oncology nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/oncology?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 25 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -19,11 +19,10 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Memorial Healthcare System (South Florida) | [RN Fellowship Spring Cohort - Oncology - FT - MHS](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-fellowship-spring-cohort-oncology-ft-mhs?utm_source=github&utm_medium=new-grad-nurse-list) | Hollywood, FL; Pembroke Pines, FL |  |  | Dec 31 |
 | Mercy | [Registered Nurse- Oncology Neuro- Nights- Full-Time (New Grads Welcome To Apply)](https://nursingjobs.now/jobs/mercy/registered-nurse-oncology-neuro-nights-full-time-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Oncology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, FL | $35.97 to $50.77/hr |  | Dec 28 |
-| University of Maryland Medical System | [Registered Nurse (RN), New Graduate, MS Oncology](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-ms-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Glen Burnie, MD |  |  | Dec 23 |
 | Sanford Health | [Oncology RN Inpatient- May 2027 New Grad](https://nursingjobs.now/jobs/sanford-health/oncology-rn-inpatient-may-2027-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Bismarck, ND | $33 to $48/hr |  | Dec 23 |
-| HonorHealth | [RN Med/Surg BMT IP- New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-bmt-ip-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Scottsdale, AZ |  |  | Dec 23 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Medical Care/Comprehensive Medical/Oncology-1st Cohort-Through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-medical-care-comprehensive-medical-oncology-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg, VA | $39.40 to $51.17/hr |  | Dec 22 |
 | Mercy | [RN or Graduate Nurse Resident - Oncology (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-oncology-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO | Up to $7,500 new grad incentive (New RNs) |  | Dec 21 |
 | Hurley Medical Center | [Graduate Nurse-Oncology-PT100](https://nursingjobs.now/jobs/hurley-medical-center/graduate-nurse-oncology-pt100?utm_source=github&utm_medium=new-grad-nurse-list) | Flint, MI |  |  | Dec 21 |
@@ -51,13 +50,11 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Allegheny Health Network | [RN - Oncology (New Grad) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-oncology-new-grad-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 24 |
 | Intermountain Health | [New Graduate Registered Nurse Oncology](https://nursingjobs.now/jobs/intermountain-health/new-graduate-registered-nurse-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $26.50/hr |  | Nov 19 |
 | Intermountain Health | [New Graduate Respiratory Oncology Ortho RN](https://nursingjobs.now/jobs/intermountain-health/new-graduate-respiratory-oncology-ortho-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $37.45 to $57.29/hr |  | Nov 17 |
-| Allegheny Health Network | [Graduate Nurse 9A Oncology, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-9a-oncology-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [RN - Oncology (NEW GRADS) Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-oncology-new-grads-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
 | GBMC HealthCare | [Unit 42 (Medicine/Telemetry/Oncology), New Graduate Registered Nurse 1 - Nightshift (7pm-7:30am) with $5,000 SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/unit-42-medicine-telemetry-oncology-new-graduate-registered-nurse-1-nightshift-7pm-7-30am?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD | $32.18 to $49.46/hr |  | Nov 5 |
 | MultiCare Health System | [RN Resident/Fellow Med/Oncology Valley February 22rd cohort](https://nursingjobs.now/jobs/multicare-health-system/rn-resident-fellow-med-oncology-valley-february-22rd-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Spokane Valley, WA | $43.85 to $80.58/hr |  | Nov 4 |
 | University Hospitals | [Registered Nurse (RN) Surgical Oncology / MICU Stepdown (New Grad)](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-surgical-oncology-micu-stepdown-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Nov 3 |
 | Kaweah Health | [Registered Nurse - M/S Oncology 3S: Full Time Day and Night Shifts, Sign on Bonus up to $10k and Relocation Assistance Available. New Grad Nurses Welcome to Apply!](https://nursingjobs.now/jobs/kaweah-health/registered-nurse-m-s-oncology-3s-full-time-day-and-night-shifts-sign-on-bonus-up-to-10k?utm_source=github&utm_medium=new-grad-nurse-list) | Visalia, CA | $48.30 to $72.45/hr |  | Oct 28 |
-| University of Maryland Medical System | [Registered Nurse (RN), New Graduate, MS Oncology, Nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-ms-oncology-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Glen Burnie, MD |  |  | Oct 26 |
 | Mercy | [RN Oncology/Neurology Full-time Nights (New Graduate Nurses Welcome to Apply)](https://nursingjobs.now/jobs/mercy/rn-oncology-neurology-full-time-nights-new-graduate-nurses-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK | $10,000 new grad incentive (Graduate nurses) |  | Oct 23 |
 | University Hospitals | [Registered Nurse (RN) Bone Marrow Transplant (New Grad)](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-bone-marrow-transplant-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Oct 22 |
 | Moffitt Cancer Center | [3C- NURSE RESIDENT RN I BMT CI- Night Shift](https://nursingjobs.now/jobs/moffitt-cancer-center/3c-nurse-resident-rn-i-bmt-ci-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Tampa, FL | $38.45 to $57.65/hr |  | Oct 19 |

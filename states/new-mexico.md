@@ -7,7 +7,9 @@ description: "8 new grad nurse jobs and nurse residencies in New Mexico, at Arde
 
 **8 listings at 3 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites. [New Mexico on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-mexico?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+Read from the hospitals' own job sites.
+
+**Compare graduate RN openings across employers by posted location** in [New Mexico](https://nursingjobs.now/new-grad-nurse-jobs/new-mexico?firstState=NM&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 [Get new graduate nurse jobs in New Mexico by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=NM&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 

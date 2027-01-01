@@ -1,15 +1,15 @@
 ---
 title: "AdventHealth: new grad nurse jobs and nurse residencies (2027)"
-description: "22 new grad nurse jobs and nurse residencies at AdventHealth. Updated every day."
+description: "23 new grad nurse jobs and nurse residencies at AdventHealth. Updated every day."
 ---
 
 # AdventHealth: new grad nurse jobs and nurse residencies (2027)
 
-**22 listings, newest first. Updated Jan 1, 2027.**
+**23 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [AdventHealth on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/adventhealth?utm_source=github&utm_medium=new-grad-nurse-list).
 
-**Compare graduate RN openings across employers by posted location** in [Florida](https://nursingjobs.now/new-grad-nurse-jobs/florida?firstState=FL&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Illinois](https://nursingjobs.now/new-grad-nurse-jobs/illinois?firstState=IL&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [North Carolina](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?firstState=NC&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Texas](https://nursingjobs.now/new-grad-nurse-jobs/texas?firstState=TX&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Wisconsin](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?firstState=WI&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+**Compare graduate RN openings across employers by posted location** in [Colorado](https://nursingjobs.now/new-grad-nurse-jobs/colorado?firstState=CO&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Florida](https://nursingjobs.now/new-grad-nurse-jobs/florida?firstState=FL&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Georgia](https://nursingjobs.now/new-grad-nurse-jobs/georgia?firstState=GA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Illinois](https://nursingjobs.now/new-grad-nurse-jobs/illinois?firstState=IL&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Kansas](https://nursingjobs.now/new-grad-nurse-jobs/kansas?firstState=KS&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [North Carolina](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?firstState=NC&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Texas](https://nursingjobs.now/new-grad-nurse-jobs/texas?firstState=TX&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Wisconsin](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?firstState=WI&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -17,6 +17,7 @@ Read from its own job site. [AdventHealth on NursingJobs.Now](https://nursingjob
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| AdventHealth | [Nurse Resident Rollins Brook Med Surg FT Days](https://nursingjobs.now/jobs/adventhealth/nurse-resident-rollins-brook-med-surg-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Lampasas, TX | $33.61 to $62.53/hr |  | Dec 31 |
 | AdventHealth | [Nurse Residency Program - Kansas Locations](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-kansas-locations?utm_source=github&utm_medium=new-grad-nurse-list) | Overland Park, KS; Ottawa, KS; Lenexa, KS | $32.83 to $61.05/hr |  | Dec 30 |
 | AdventHealth | [Nurse Residency Program - Durand](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-durand?utm_source=github&utm_medium=new-grad-nurse-list) | Durand, WI | $34.96 to $53.01/hr |  | Dec 30 |
 | AdventHealth | [Nurse Residency Program Winter Cohort](https://nursingjobs.now/jobs/adventhealth/nurse-residency-program-winter-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Ocala, FL; Daytona Beach, FL; DeLand, FL; Palm Coast, FL; New Smyrna Beach, FL; Orange City, FL; Tavares, FL | $31.85 to $52.76/hr |  | Dec 21 |

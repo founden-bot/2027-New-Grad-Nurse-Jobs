@@ -9,7 +9,7 @@ description: "9 new grad nurse jobs and nurse residencies at Trinity Health. Upd
 
 Read from its own job site. [Trinity Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/trinity-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
-**Compare graduate RN openings across employers by posted location** in [Michigan](https://nursingjobs.now/new-grad-nurse-jobs/michigan?firstState=MI&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [New York](https://nursingjobs.now/new-grad-nurse-jobs/new-york?firstState=NY&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+**Compare graduate RN openings across employers by posted location** in [Georgia](https://nursingjobs.now/new-grad-nurse-jobs/georgia?firstState=GA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Michigan](https://nursingjobs.now/new-grad-nurse-jobs/michigan?firstState=MI&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Ohio](https://nursingjobs.now/new-grad-nurse-jobs/ohio?firstState=OH&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

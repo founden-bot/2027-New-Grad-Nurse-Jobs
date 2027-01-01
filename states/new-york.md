@@ -7,9 +7,7 @@ description: "57 new grad nurse jobs and nurse residencies in New York, at Roche
 
 **57 listings at 24 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites.
-
-**Compare graduate RN openings across employers by posted location** in [New York](https://nursingjobs.now/new-grad-nurse-jobs/new-york?firstState=NY&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-york?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
 [Get new graduate nurse jobs in New York by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=NY&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 

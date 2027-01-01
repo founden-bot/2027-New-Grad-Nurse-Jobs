@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies starting February 2027"
-description: "7 new grad nurse jobs and nurse residencies whose title names February 2027, at Finger Lakes Health, Inova, Mercy and others. Updated every day."
+description: "8 new grad nurse jobs and nurse residencies whose title names February 2027, at Finger Lakes Health, Boston Medical Center, Inova and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies starting February 2027
 
-**7 listings at 6 employers, newest first. Updated Jan 1, 2027.**
+**8 listings at 7 employers, newest first. Updated Jan 1, 2027.**
 
 **[February 2027 nurse residency programs, hospital by hospital](https://nursingjobs.now/nurse-residency-programs/cohort/february-2027?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now, with units, pay and states.
 
@@ -17,6 +17,7 @@ Only jobs whose title names this start are here. Many postings leave the date ou
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Boston Medical Center | [New Graduate RN Residency, Adult Emergency Department (Start Date: February 2027)](https://nursingjobs.now/jobs/boston-medical-center/new-graduate-rn-residency-adult-emergency-department-start-date-february-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $41.59 to $102/hr |  | Dec 31 |
 | Providence | [RN Resident – Cohort February 2027](https://nursingjobs.now/jobs/providence/rn-resident-cohort-february-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Walla Walla, WA | $41.79 to $76.73/hr |  | Dec 30 |
 | Inova | [Registered Nurse (RN) New Graduate (February 2027 - May 2027 Graduate)](https://nursingjobs.now/jobs/inova/registered-nurse-rn-new-graduate-february-2027-may-2027-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | VA | $37 to $44.25/hr |  | Dec 15 |
 | Finger Lakes Health | [RN New Grad Residency Program February 2027 Med/Surg III North](https://nursingjobs.now/jobs/finger-lakes-health/rn-new-grad-residency-program-february-2027-med-surg-iii-north?utm_source=github&utm_medium=new-grad-nurse-list) | Geneva, NY | $41.93/hr |  | Nov 25 |

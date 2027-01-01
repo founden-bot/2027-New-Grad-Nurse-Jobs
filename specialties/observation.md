@@ -17,6 +17,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| University Hospitals | [New Grad RN (Adult Acute Care + Observation)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-adult-acute-care-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Ravenna, OH |  |  | Dec 31 |
 | Ascension | [New Grad Registered Nurse Med Surg Observation](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-med-surg-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $48.10/hr |  | Dec 30 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Observation-1st Cohort-Through March 2027 Grads-Able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-observation-1st-cohort-through-march-2027-grads-able-to-start-by-june?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg, VA | $39.40 to $51.17/hr |  | Dec 22 |
 | Cleveland Clinic | [New Grad RN Resident – Med/Surg & Observation Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-observation-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Warrensville Heights, OH |  |  | Dec 21 |
@@ -31,7 +32,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | University Hospitals | [New Grad RN (Observation)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Beachwood, OH |  |  | Nov 17 |
 | Orlando Health (Check availability) | [Nurse Resident, Observations Unit](https://nursingjobs.now/jobs/orlando-health/nurse-resident-observations-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 10 |
 | SSM Health | [Graduate Nurse - Observation Unit](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-observation-unit?utm_source=github&utm_medium=new-grad-nurse-list) | St. Louis, MO |  |  | Oct 15 |
-| University Hospitals | [New Grad RN (Adult Acute Care + Observation)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-adult-acute-care-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Ravenna, OH |  |  | Oct 1 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - C2 Observation/Telemetry - FT Nights](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-c2-observation-telemetry-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, MI |  |  | Sep 9 |
 | AtlantiCare | [New Graduate Registered Nurse - 4 Michigan Observation](https://nursingjobs.now/jobs/atlanticare/new-graduate-registered-nurse-4-michigan-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Atlantic City, NJ | $42.50 to $62/hr |  | Sep 2 |
 | University Hospitals | [Registered Nurse (New Grad) Observation](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-new-grad-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Westlake, OH |  |  | Jul 8 |

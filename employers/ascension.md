@@ -1,11 +1,11 @@
 ---
 title: "Ascension: new grad nurse jobs and nurse residencies (2027)"
-description: "20 new grad nurse jobs and nurse residencies at Ascension. Updated every day."
+description: "19 new grad nurse jobs and nurse residencies at Ascension. Updated every day."
 ---
 
 # Ascension: new grad nurse jobs and nurse residencies (2027)
 
-**20 listings, newest first. Updated Jan 1, 2027.**
+**19 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/ascension?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -17,10 +17,10 @@ Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.n
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Ascension | [Registered Nurse Fellowship L&D](https://nursingjobs.now/jobs/ascension/registered-nurse-fellowship-l-d?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $37.09 to $53.82/hr |  | Dec 31 |
 | Ascension | [New Grad Registered Nurse Med Surg Observation](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-med-surg-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $48.10/hr |  | Dec 30 |
 | Ascension | [New Grad Registered Nurse ED](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-ed?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $48.10/hr |  | Dec 30 |
 | Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL; Hoffman Estates, IL; Evansville, IN; Indianapolis, IN; Anderson, IN; Carmel, IN; Fishers, IN; Kokomo, IN | $34.07 to $56.11/hr |  | Dec 29 |
-| Ascension | [Registered Nurse Resident Stepdown](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Residency Urology Stroke](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-urology-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Residency Med Surg](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Oncology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, FL | $35.97 to $50.77/hr |  | Dec 28 |
@@ -34,6 +34,5 @@ Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.n
 | Ascension | [Registered Nurse Resident Telemetry](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Hoffman Estates, IL | $39.75 to $56.11/hr |  | Dec 15 |
 | Ascension | [New Grad Registered Nurse Residency Ortho Neuro](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-ortho-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Oct 26 |
 | Ascension | [New Grad Registered Nurse](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tulsa, OK; Owasso, OK; Bartlesville, OK; Sapulpa, OK; Jenks, OK; Broken Arrow, OK | $31.28 to $45/hr |  | Oct 19 |
-| Ascension | [New Graduate Nurse Residency](https://nursingjobs.now/jobs/ascension/new-graduate-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Nashville, TN | $35.97 to $50.77/hr |  | Sep 28 |
 | Ascension | [Graduate Nurse Resident](https://nursingjobs.now/jobs/ascension/graduate-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Evansville, IN | $33.44 to $40.26/hr |  | Sep 28 |
 | Ascension | [Graduate Nurse Residency](https://nursingjobs.now/jobs/ascension/graduate-nurse-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Indianapolis, IN; Fishers, IN; Kokomo, IN; Carmel, IN; Anderson, IN | $31.10 to $40.26/hr |  | Sep 28 |

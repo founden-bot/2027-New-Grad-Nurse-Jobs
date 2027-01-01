@@ -1,11 +1,11 @@
 ---
 title: "Penn State Health: new grad nurse jobs and nurse residencies (2027)"
-description: "13 new grad nurse jobs and nurse residencies at Penn State Health. Updated every day."
+description: "14 new grad nurse jobs and nurse residencies at Penn State Health. Updated every day."
 ---
 
 # Penn State Health: new grad nurse jobs and nurse residencies (2027)
 
-**13 listings, newest first. Updated Jan 1, 2027.**
+**14 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [Penn State Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/penn-state-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -17,6 +17,7 @@ Read from its own job site. [Penn State Health on NursingJobs.Now](https://nursi
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Penn State Health | [GN Graduate Nurse - Nursing Resources](https://nursingjobs.now/jobs/penn-state-health/gn-graduate-nurse-nursing-resources?utm_source=github&utm_medium=new-grad-nurse-list) | Camp Hill, PA |  |  | Dec 31 |
 | Penn State Health | [Graduate Nurse - Womens Services](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-womens-services?utm_source=github&utm_medium=new-grad-nurse-list) | Enola, PA |  |  | Dec 28 |
 | Penn State Health | [Graduate Nurse - IP Telemetry Care Unit 8 West](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-ip-telemetry-care-unit-8-west?utm_source=github&utm_medium=new-grad-nurse-list) | Camp Hill, PA |  |  | Dec 28 |
 | Penn State Health | [RN Registered Nurse Resident - Med/Surg 1 North](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-resident-med-surg-1-north?utm_source=github&utm_medium=new-grad-nurse-list) | Reading, PA |  |  | Dec 15 |

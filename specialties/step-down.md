@@ -1,15 +1,15 @@
 ---
 title: "New Grad Step-Down and PCU Nurse Jobs and Residencies (2027)"
-description: "89 new grad nurse jobs and nurse residencies for a new Step-Down and PCU nurse, at Cleveland Clinic, Orlando Health, University Hospitals and others. Updated every day."
+description: "88 new grad nurse jobs and nurse residencies for a new Step-Down and PCU nurse, at Cleveland Clinic, Orlando Health, University Hospitals and others. Updated every day."
 ---
 
 # New Grad Step-Down and PCU Nurse Jobs and Residencies (2027)
 
-**89 listings at 34 employers in 22 states, newest first. Updated Jan 1, 2027.**
+**88 listings at 32 employers in 22 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Step-Down and PCU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/step-down?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 31 employers side by side, with their pay, start dates and states.
+**[New grad Step-Down and PCU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/step-down?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 29 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -19,15 +19,16 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| University Hospitals | [New Grad RN (Cardiothoracic Stepdown)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-cardiothoracic-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 31 |
+| University Hospitals | [New Grad RN (Cardiac Acute Care + Stepdown)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-cardiac-acute-care-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 31 |
+| Sentara Health | [Registered Nurse Vascular IMC - New Grads Welcome!](https://nursingjobs.now/jobs/sentara-health/registered-nurse-vascular-imc-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list) | Norfolk, VA | $41.93 to $61.01/hr |  | Dec 31 |
+| Johns Hopkins Medicine | [New Grad RN - Surgical Progressive Care Unit - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-surgical-progressive-care-unit-baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Dec 31 |
 | Mercy | [Nurse Resident – ICU Step Down / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-icu-step-down-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  |  | Dec 30 |
-| HonorHealth | [RN Intermediate Care Unit Nights - New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-intermediate-care-unit-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Phoenix, AZ |  |  | Dec 30 |
 | Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Progressive Care Unit](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 29 |
-| Johns Hopkins Medicine | [New Grad RN - Telemetry/Progressive Care - Columbia, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-telemetry-progressive-care-columbia-md?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia, MD |  |  | Dec 29 |
 | Mary Washington Healthcare | [2027 New Grad-RN-Critical Care and Step Downs- MW and Stafford-1st Cohort-through March 2027 Grads-able to start by June 30th](https://nursingjobs.now/jobs/mary-washington-healthcare/2027-new-grad-rn-critical-care-and-step-downs-mw-and-stafford-1st-cohort-through-march?utm_source=github&utm_medium=new-grad-nurse-list) | Fredericksburg, VA | $39.40 to $51.17/hr |  | Dec 28 |
 | Banner Health | [Registered Nurse RN New Grad Neuro Progressive Care PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-neuro-progressive-care-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  |  | Dec 28 |
 | Banner Health | [Registered Nurse RN New Grad Medical Surgical PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-new-grad-medical-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  |  | Dec 28 |
 | Banner Health | [Registered Nurse New Grad RN Medical Surgical PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-new-grad-rn-medical-surgical-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | Tucson, AZ |  |  | Dec 28 |
-| Ascension | [Registered Nurse Resident Stepdown](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr |  | Dec 28 |
 | SSM Health | [Graduate Nurse - Stepdown](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeton, MO; St. Louis, MO |  |  | Dec 23 |
 | Cleveland Clinic | [New Grad RN Resident - Trauma Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-trauma-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 23 |
 | VCU Health | [New Graduate RN - Trauma Surgery/Progressive Care - Rotating](https://nursingjobs.now/jobs/vcu-health/new-graduate-rn-trauma-surgery-progressive-care-rotating?utm_source=github&utm_medium=new-grad-nurse-list) | Richmond, VA | $34 to $49.50/hr |  | Dec 22 |
@@ -94,13 +95,11 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | University Hospitals | [Registered Nurse RN New Grad - Stepdown/Med Surg Flex](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-new-grad-stepdown-med-surg-flex?utm_source=github&utm_medium=new-grad-nurse-list) | Chardon, OH |  |  | Oct 22 |
 | University Hospitals | [Registered Nurse RN New Grad - Med Surg/Stepdown Flex](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-new-grad-med-surg-stepdown-flex?utm_source=github&utm_medium=new-grad-nurse-list) | Chardon, OH |  |  | Oct 22 |
 | Tenet Healthcare | [Registered Nurse New Graduate (RN) - PCU](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-new-graduate-rn-pcu?utm_source=github&utm_medium=new-grad-nurse-list) | San Antonio, TX |  |  | Oct 20 |
-| Sentara Health | [Registered Nurse Vascular IMC - New Grads Welcome! (Days)](https://nursingjobs.now/jobs/sentara-health/registered-nurse-vascular-imc-new-grads-welcome-days?utm_source=github&utm_medium=new-grad-nurse-list) | Norfolk, VA | $41.93 to $61.01/hr |  | Oct 20 |
 | Cleveland Clinic | [New Grad RN Resident – Neuro Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Oct 19 |
 | ThedaCare | [Neuro Stepdown RN - New Grads to Apply](https://nursingjobs.now/jobs/thedacare/neuro-stepdown-rn-new-grads-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Neenah, WI |  |  | Oct 12 |
 | Freeman Health System | [Graduate Nurse / Freeman West ICU Step-Down Unit / Full-Time Nights - $6,000 Sign-On Bonus](https://nursingjobs.now/jobs/freeman-health-system/graduate-nurse-freeman-west-icu-step-down-unit-full-time-nights-6-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | Joplin, MO |  |  | Oct 7 |
 | Freeman Health System | [Graduate Nurse / Freeman West ICU Step-Down Unit / Full-Time Days / $6,000 Sign-On Bonus](https://nursingjobs.now/jobs/freeman-health-system/graduate-nurse-freeman-west-icu-step-down-unit-full-time-days-6-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | Joplin, MO |  |  | Oct 7 |
 | University Hospitals | [Registered Nurse (RN) Surgical Oncology Stepdown (New Grad)](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-surgical-oncology-stepdown-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Oct 5 |
-| University Hospitals | [New Grad RN (Cardiac Acute Care + Stepdown)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-cardiac-acute-care-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Oct 1 |
 | Rutland Regional Medical Center | [RN New Graduate Internship Program - Progressive Care Unit](https://nursingjobs.now/jobs/rutland-regional-medical-center/rn-new-graduate-internship-program-progressive-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Rutland, VT | $37.34 to $63.16/hr |  | Sep 29 |
 | Mercy | [GN/RN Stepdown (4D) to ICU Pathway](https://nursingjobs.now/jobs/mercy/gn-rn-stepdown-4d-to-icu-pathway?utm_source=github&utm_medium=new-grad-nurse-list) | Springfield, MO |  |  | Sep 22 |
 | Halifax Health | [RN Resident- Cardiac Intermediate Care](https://nursingjobs.now/jobs/halifax-health/rn-resident-cardiac-intermediate-care?utm_source=github&utm_medium=new-grad-nurse-list) | Daytona Beach, FL |  |  | Jul 27 |

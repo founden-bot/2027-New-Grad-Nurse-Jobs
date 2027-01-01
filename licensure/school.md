@@ -1,11 +1,11 @@
 ---
 title: "New grad nursing jobs: Before graduation"
-description: "96 nursing openings with the hiring requirements from each posting, organized by state."
+description: "94 nursing openings with the hiring requirements from each posting, organized by state."
 ---
 
 # New grad nursing jobs: Before graduation
 
-**96 openings at 24 employers. Updated Jan 1, 2027.**
+**94 openings at 22 employers. Updated Jan 1, 2027.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=school&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 
@@ -80,8 +80,6 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 
 ## Minnesota
 
-- **[RN New Graduate](https://nursingjobs.now/jobs/allina-health/rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list)** · Allina Health · Minneapolis, MN. Apply before graduation with a current résumé. You need your Minnesota or Wisconsin RN license at hire, depending on where you work.
-- **[Graduate Nurse Residency Program](https://nursingjobs.now/jobs/centracare/graduate-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list)** · CentraCare · St. Cloud, MN; Paynesville, MN; Long Prairie, MN; Melrose, MN; Sauk Centre, MN; Willmar, MN. Apply in your final semester or after graduation. Graduate and have your Minnesota RN license by your start date.
 - **[New Grad RN - Nurse Resident - Detroit Lakes, MN](https://nursingjobs.now/jobs/essentia-health/new-grad-rn-nurse-resident-detroit-lakes-mn?utm_source=github&utm_medium=new-grad-nurse-list)** · Essentia Health · Detroit Lakes, MN. Students enrolled in an accredited RN program can apply. You need a nursing license in the state of employment at hire.
 - **[New Grad RN – Nurse Resident - Fosston, MN](https://nursingjobs.now/jobs/essentia-health/new-grad-rn-nurse-resident-fosston-mn?utm_source=github&utm_medium=new-grad-nurse-list)** · Essentia Health · Fosston, MN. Students enrolled in an accredited RN program can apply. You need a nursing license in the state of employment at hire.
 - **[New Grad RN – Nurse Resident - Graceville, MN](https://nursingjobs.now/jobs/essentia-health/new-grad-rn-nurse-resident-graceville-mn?utm_source=github&utm_medium=new-grad-nurse-list)** · Essentia Health · Graceville, MN. Students enrolled in an accredited RN program can apply. You need a nursing license in the state of employment at hire.

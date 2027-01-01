@@ -9,12 +9,16 @@ description: "22 new grad nurse jobs and nurse residencies at Intermountain Heal
 
 Read from its own job site. [Intermountain Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/intermountain-health?utm_source=github&utm_medium=new-grad-nurse-list).
 
+**Compare graduate RN openings across employers by posted location** in [Colorado](https://nursingjobs.now/new-grad-nurse-jobs/colorado?firstState=CO&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Intermountain Health | [Registered Nurse New Graduate Medical/Orthopedic Unit](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-medical-orthopedic-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Murray, UT | $32.27/hr |  | Dec 31 |
+| Intermountain Health | [Registered Nurse New Graduate Med/Surg](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Sandy, UT | $32.27/hr |  | Dec 31 |
 | Intermountain Health | [Registered Nurse New Graduate Inpatient Rehabilitation](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-inpatient-rehabilitation?utm_source=github&utm_medium=new-grad-nurse-list) | Ogden, UT | $32.27/hr |  | Dec 30 |
 | Intermountain Health | [New Graduate Nurse: Resource Pool](https://nursingjobs.now/jobs/intermountain-health/new-graduate-nurse-resource-pool?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45/hr |  | Dec 30 |
 | Intermountain Health | [Registered Nurse New Graduate Surgical Inpatient Unit](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-surgical-inpatient-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Salt Lake City, UT | $32.27/hr |  | Dec 29 |
@@ -24,7 +28,7 @@ Read from its own job site. [Intermountain Health on NursingJobs.Now](https://nu
 | Intermountain Health | [New Graduate RN Surgical](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr |  | Dec 21 |
 | Intermountain Health | [Resource Pool New Grad RNs](https://nursingjobs.now/jobs/intermountain-health/resource-pool-new-grad-rns?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr |  | Dec 17 |
 | Intermountain Health | [New Grad RN Acuity Adaptable](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-acuity-adaptable?utm_source=github&utm_medium=new-grad-nurse-list) | Wheat Ridge, CO | $37.45 to $57.29/hr |  | Dec 15 |
-| Intermountain Health | [Perioperative Services Registered Nurse NEW GRAD](https://nursingjobs.now/jobs/intermountain-health/perioperative-services-registered-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $37.45 to $57.29/hr |  | Dec 8 |
+| Intermountain Health | [Perioperative Services Registered Nurse NEW GRAD](https://nursingjobs.now/jobs/intermountain-health/perioperative-services-registered-nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $37.45 to $57.29/hr |  | Dec 4 |
 | Intermountain Health | [New Graduate Registered Nurse Oncology](https://nursingjobs.now/jobs/intermountain-health/new-graduate-registered-nurse-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $26.50/hr |  | Nov 19 |
 | Intermountain Health | [Acuity Adaptable New Grad RN](https://nursingjobs.now/jobs/intermountain-health/acuity-adaptable-new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Wheat Ridge, CO | $37.45 to $57.29/hr |  | Nov 19 |
 | Intermountain Health | [New Graduate RN Surgical Trauma Mixed Acuity](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-surgical-trauma-mixed-acuity?utm_source=github&utm_medium=new-grad-nurse-list) | Wheat Ridge, CO | $37.45 to $57.29/hr |  | Nov 18 |
@@ -34,6 +38,4 @@ Read from its own job site. [Intermountain Health on NursingJobs.Now](https://nu
 | Intermountain Health | [New Grad RN Cardiovascular Telemetry](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-cardiovascular-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $37.45 to $57.29/hr |  | Nov 17 |
 | Intermountain Health | [New Graduate Nurse Residency Spring Cohort Med Surg ICU Hybrid](https://nursingjobs.now/jobs/intermountain-health/new-graduate-nurse-residency-spring-cohort-med-surg-icu-hybrid?utm_source=github&utm_medium=new-grad-nurse-list) | Miles City, MT | $34.62 to $52.51/hr |  | Nov 16 |
 | Intermountain Health | [New Grad Registered Nurse](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Lafayette, CO | $37.45/hr |  | Nov 14 |
-| Intermountain Health | [New Grad Registered Nurse Neuro Trauma Night Shift](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse-neuro-trauma-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr |  | Oct 21 |
 | Intermountain Health | [RN New Graduate Spring 2027 Cohort St Vincent Hospital](https://nursingjobs.now/jobs/intermountain-health/rn-new-graduate-spring-2027-cohort-st-vincent-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Billings, MT | $38.37/hr |  | Oct 14 |
-| Intermountain Health | [New Graduate RN Cardiac Telemetry](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr |  | Oct 2 |

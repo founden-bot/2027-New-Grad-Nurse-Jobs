@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Maryland (2027)"
-description: "25 new grad nurse jobs and nurse residencies in Maryland, at University of Maryland Medical System, GBMC HealthCare, Johns Hopkins Medicine and others. Updated every day."
+description: "21 new grad nurse jobs and nurse residencies in Maryland, at GBMC HealthCare, University of Maryland Medical System, Fresenius Medical Care and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Maryland (2027)
 
-**25 listings at 7 employers, newest first. Updated Jan 1, 2027.**
+**21 listings at 7 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/maryland?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -33,11 +33,9 @@ Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nu
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Johns Hopkins Medicine | [New Grad RN - Surgical Progressive Care Unit - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-surgical-progressive-care-unit-baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Dec 31 |
 | University of Maryland Medical System | [RN New Graduate • Telemetry • Nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/rn-new-graduate-telemetry-nights?utm_source=github&utm_medium=new-grad-nurse-list) | La Plata, MD | $40.54/hr |  | Dec 30 |
-| Johns Hopkins Medicine | [New Grad RN - Inpatient Surgical - Columbia, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-inpatient-surgical-columbia-md?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia, MD |  |  | Dec 30 |
-| Johns Hopkins Medicine | [New Grad RN - Telemetry/Progressive Care - Columbia, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-telemetry-progressive-care-columbia-md?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia, MD |  |  | Dec 29 |
 | Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Salisbury, MD |  |  | Dec 29 |
-| University of Maryland Medical System | [Registered Nurse (RN), New Graduate, MS Oncology](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-ms-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Glen Burnie, MD |  |  | Dec 23 |
 | Johns Hopkins Medicine | [New Grad - Registered Nurse I - Ortho Trauma General Surgery Unit - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-registered-nurse-i-ortho-trauma-general-surgery-unit-baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Dec 23 |
 | GBMC HealthCare | [Unit 38 - Med/Surg/Tele - New Graduate Registered Nurse 1 - Nightshift (7P-7:30A) with $5,000 SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/unit-38-med-surg-tele-new-graduate-registered-nurse-1-nightshift-7p-7-30a-with-5-000-sign?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD | $32.18 to $49.46/hr |  | Dec 23 |
 | GBMC HealthCare | [Unit 38 - Med/Surg/Tele - New Graduate Registered Nurse 1 - Dayshift (7A-7:30P)](https://nursingjobs.now/jobs/gbmc-healthcare/unit-38-med-surg-tele-new-graduate-registered-nurse-1-dayshift-7a-7-30p?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD | $32.18 to $49.46/hr |  | Dec 23 |
@@ -49,8 +47,6 @@ Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nu
 | GBMC HealthCare | [Unit 58 Post- Surgery Ortho/Neurosurgery/ENT, New Graduate Registered Nurse 1, 7PM - 7:30AM with $7,500 SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/unit-58-post-surgery-ortho-neurosurgery-ent-new-graduate-registered-nurse-1-7pm-7-30am?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD | $32.18 to $49.46/hr |  | Nov 18 |
 | University of Maryland Medical System | [Registered Nurse (RN) New Grad, Acute Neurosciences](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-grad-acute-neurosciences?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Nov 5 |
 | GBMC HealthCare | [Unit 42 (Medicine/Telemetry/Oncology), New Graduate Registered Nurse 1 - Nightshift (7pm-7:30am) with $5,000 SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/unit-42-medicine-telemetry-oncology-new-graduate-registered-nurse-1-nightshift-7pm-7-30am?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD | $32.18 to $49.46/hr |  | Nov 5 |
-| Calvert Health System | [Graduate Nurse](https://nursingjobs.now/jobs/calvert-health-system/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Prince Frederick, MD |  |  | Nov 5 |
-| University of Maryland Medical System | [Registered Nurse (RN), New Graduate, MS Oncology, Nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-ms-oncology-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Glen Burnie, MD |  |  | Oct 26 |
 | GBMC HealthCare | [Unit 58 Post-Surgery Ortho/Neurosurgery & ENT New Graduate Registered Nurse 1, 7AM-7:30PM](https://nursingjobs.now/jobs/gbmc-healthcare/unit-58-post-surgery-ortho-neurosurgery-ent-new-graduate-registered-nurse-1-7am-7-30pm?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD | $32.18 to $49.46/hr |  | Sep 18 |
 | University of Maryland Medical System | [Registered Nurse (RN) New Graduate, Neuro ICU, Day](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-neuro-icu-day?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Aug 17 |
 | UPMC | [Graduate Nurse: UPMC Western Maryland - Summer 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-western-maryland-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Cumberland, MD | $39.50 to $42.89/hr |  | Aug 11 |

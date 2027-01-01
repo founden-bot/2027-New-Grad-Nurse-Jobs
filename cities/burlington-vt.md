@@ -11,6 +11,8 @@ description: "6 new grad nurse jobs and nurse residencies in Burlington, Vermont
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
+**Compare graduate RN openings across employers by posted location** in [Vermont](https://nursingjobs.now/new-grad-nurse-jobs/vermont?firstState=VT&utm_campaign=graduate-applications&utm_content=city&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
 [Get new graduate nurse jobs in Vermont by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=VT&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Vermont](../states/vermont.md) · [Other cities](../README.md#by-city)

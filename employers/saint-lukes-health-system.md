@@ -9,7 +9,7 @@ description: "8 new grad nurse jobs and nurse residencies at Saint Luke's Health
 
 Read from its own job site. [Saint Luke's Health System on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/saint-lukes-health-system?utm_source=github&utm_medium=new-grad-nurse-list).
 
-**Compare graduate RN openings across employers by posted location** in [Missouri](https://nursingjobs.now/new-grad-nurse-jobs/missouri?firstState=MO&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+**Compare graduate RN openings across employers by posted location** in [Kansas](https://nursingjobs.now/new-grad-nurse-jobs/kansas?firstState=KS&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Missouri](https://nursingjobs.now/new-grad-nurse-jobs/missouri?firstState=MO&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

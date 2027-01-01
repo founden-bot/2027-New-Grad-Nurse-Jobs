@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in New Castle, PA (2027)"
-description: "5 new grad nurse jobs and nurse residencies in New Castle, Pennsylvania, at UPMC. Updated every day."
+description: "4 new grad nurse jobs and nurse residencies in New Castle, Pennsylvania, at UPMC. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in New Castle, PA (2027)
 
-**5 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**4 listings at 1 employer, newest first. Updated Jan 1, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Pittsburgh, PA area](https://nursingjobs.now/nurse-residency-programs/in/pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 4 employers side by side, with their units, start dates and pay.
 
@@ -21,6 +21,5 @@ description: "5 new grad nurse jobs and nurse residencies in New Castle, Pennsyl
 |---|---|---|---|---|---|
 | UPMC | [Graduate Nurse: UPMC Jameson (Summer 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-jameson-summer-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | New Castle, PA | $39.50 to $46.39/hr |  | Aug 7 |
 | UPMC | [Graduate Nurse: UPMC Jameson (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-jameson-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | New Castle, PA | $39.50 to $46.39/hr |  | Aug 7 |
-| UPMC | [Graduate Nurse: UPMC Jameson (Fall/Winter 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-jameson-fall-winter-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | New Castle, PA | $39.50 to $46.39/hr |  | Aug 7 |
 | UPMC | [Graduate Nurse Rotational Program: UPMC Jameson - Med/Surg Track (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-rotational-program-upmc-jameson-med-surg-track-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | New Castle, PA | $39.50 to $46.39/hr |  | May 28 |
 | UPMC | [Graduate Nurse Rotational Program: UPMC Jameson - Med/Surg Track (Fall 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-rotational-program-upmc-jameson-med-surg-track-fall-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | New Castle, PA | $39.50 to $46.39/hr |  | May 28 |

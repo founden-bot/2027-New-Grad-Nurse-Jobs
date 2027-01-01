@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Pittsburgh, PA (2027)"
-description: "33 new grad nurse jobs and nurse residencies in Pittsburgh, Pennsylvania, at Allegheny Health Network, UPMC, Care Options for Kids and others. Updated every day."
+description: "32 new grad nurse jobs and nurse residencies in Pittsburgh, Pennsylvania, at Allegheny Health Network, UPMC, Care Options for Kids and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Pittsburgh, PA (2027)
 
-**33 listings at 4 employers, newest first. Updated Jan 1, 2027.**
+**32 listings at 4 employers, newest first. Updated Jan 1, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Pittsburgh, PA area](https://nursingjobs.now/nurse-residency-programs/in/pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 4 employers side by side, with their units, start dates and pay.
 
@@ -32,7 +32,6 @@ description: "33 new grad nurse jobs and nurse residencies in Pittsburgh, Pennsy
 | Allegheny Health Network | [RN E8 Rapid Transfer/PCU (New Grad), West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-e8-rapid-transfer-pcu-new-grad-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse Ortho Trauma Spine, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-ortho-trauma-spine-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse 9C Neuro Trauma Telemetry, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-9c-neuro-trauma-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
-| Allegheny Health Network | [Graduate Nurse 9A Oncology, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-9a-oncology-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse 8A Surgical Transplant, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-8a-surgical-transplant-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse 6A Stepdown, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-6a-stepdown-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [RN Graduate Nurse, Multiple Opportunities, West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-graduate-nurse-multiple-opportunities-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 10 |

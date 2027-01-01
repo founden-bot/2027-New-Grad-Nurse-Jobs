@@ -9,7 +9,7 @@ description: "81 new grad nurse jobs and nurse residencies at Cleveland Clinic. 
 
 Read from its own job site. [Cleveland Clinic on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/cleveland-clinic?utm_source=github&utm_medium=new-grad-nurse-list).
 
-**Compare graduate RN openings across employers by posted location** in [Florida](https://nursingjobs.now/new-grad-nurse-jobs/florida?firstState=FL&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+**Compare graduate RN openings across employers by posted location** in [Florida](https://nursingjobs.now/new-grad-nurse-jobs/florida?firstState=FL&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Ohio](https://nursingjobs.now/new-grad-nurse-jobs/ohio?firstState=OH&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -17,6 +17,8 @@ Read from its own job site. [Cleveland Clinic on NursingJobs.Now](https://nursin
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Cleveland Clinic | [New Grad RN Resident - Pediatric Epilepsy Monitoring, Neuro Expansion](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-pediatric-epilepsy-monitoring-neuro-expansion?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 31 |
+| Cleveland Clinic | [New Grad RN Resident - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH; Garfield Heights, OH; Canton, OH |  |  | Dec 31 |
 | Cleveland Clinic | [RN New Grad – Complex Medicine Unit](https://nursingjobs.now/jobs/cleveland-clinic/rn-new-grad-complex-medicine-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 30 |
 | Cleveland Clinic | [RN New Grad – Advanced Renal Medical Unit](https://nursingjobs.now/jobs/cleveland-clinic/rn-new-grad-advanced-renal-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 30 |
 | Cleveland Clinic | [RN New Grad - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/rn-new-grad-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Euclid, OH |  |  | Dec 30 |
@@ -27,7 +29,6 @@ Read from its own job site. [Cleveland Clinic on NursingJobs.Now](https://nursin
 | Cleveland Clinic | [New Grad RN Resident - Surgical ICU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-surgical-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident - Med Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH; Dover, OH; Medina, OH; Mayfield Heights, OH; Mentor, OH; Cleveland, OH |  |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident - ICU](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-icu?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH; Cleveland, OH |  |  | Dec 30 |
-| Cleveland Clinic | [New Grad RN Resident - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH; Cleveland, OH; Canton, OH |  |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg and Urology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-and-urology?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 29 |
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg & Post-Op Surgery](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-post-op-surgery?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 29 |
 | Cleveland Clinic | [New Grad RN Resident – Surgical Medical Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-surgical-medical-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Warrensville Heights, OH |  |  | Dec 28 |
@@ -50,7 +51,6 @@ Read from its own job site. [Cleveland Clinic on NursingJobs.Now](https://nursin
 | Cleveland Clinic | [New Grad RN Resident – Acute Care Lymphoma/Myeloma](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-acute-care-lymphoma-myeloma?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 18 |
 | Cleveland Clinic | [New Grad RN Resident - Internal Medicine](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-internal-medicine?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 18 |
 | Cleveland Clinic | [New Grad RN Resident - Dialysis](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-dialysis?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 18 |
-| Cleveland Clinic | [New Grad RN Resident - Pediatric Epilepsy Monitoring, Neuro Expansion](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-pediatric-epilepsy-monitoring-neuro-expansion?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 17 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiovascular Medicine Stepdown Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiovascular-medicine-stepdown-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 17 |
 | Cleveland Clinic | [New Grad RN Resident - Surgery Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-surgery-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 16 |
 | Cleveland Clinic | [New Grad RN Resident - Neurosciences](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neurosciences?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 16 |

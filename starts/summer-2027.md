@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies starting Summer 2027"
-description: "50 new grad nurse jobs and nurse residencies whose title names Summer 2027, at UPMC, Piedmont Healthcare, Emory Healthcare and others. Updated every day."
+description: "53 new grad nurse jobs and nurse residencies whose title names Summer 2027, at UPMC, Piedmont Healthcare, Emory Healthcare and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies starting Summer 2027
 
-**50 listings at 12 employers, newest first. Updated Jan 1, 2027.**
+**53 listings at 13 employers, newest first. Updated Jan 1, 2027.**
 
 **[Summer 2027 nurse residency programs, hospital by hospital](https://nursingjobs.now/nurse-residency-programs/cohort/summer-2027?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now, with units, pay and states.
 
@@ -17,6 +17,9 @@ Only jobs whose title names this start are here. Many postings leave the date ou
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Wellstar Health System | [West GA Summer 2027 RN Residency](https://nursingjobs.now/jobs/wellstar-health-system/west-ga-summer-2027-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | LaGrange, GA |  |  | Jan 1 |
+| Wellstar Health System | [Spalding Summer 2027 RN Residency](https://nursingjobs.now/jobs/wellstar-health-system/spalding-summer-2027-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Griffin, GA |  |  | Jan 1 |
+| Wellstar Health System | [RN New Graduate Nurse Residency Program / Metro-Atlanta Summer 2027](https://nursingjobs.now/jobs/wellstar-health-system/rn-new-graduate-nurse-residency-program-metro-atlanta-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Marietta, GA |  |  | Jan 1 |
 | University of Rochester Medical Center | [Adult Critical Care Nurse Residency Program RN level 1(Hiring Now For Summer 2027 )](https://nursingjobs.now/jobs/university-of-rochester-medical-center/adult-critical-care-nurse-residency-program-rn-level-1-hiring-now-for-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Rochester, NY | $39.25 to $52.99/hr |  | Dec 18 |
 | Piedmont Healthcare (Check availability) | [RN Residency Summer 2027- Piedmont Henry](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-henry?utm_source=github&utm_medium=new-grad-nurse-list) | Stockbridge, GA |  |  | Dec 17 |
 | Piedmont Healthcare (Check availability) | [RN Residency Summer 2027 – Piedmont Fayette](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-fayette?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, GA |  |  | Dec 17 |

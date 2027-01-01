@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Pennsylvania (2027)"
-description: "180 new grad nurse jobs and nurse residencies in Pennsylvania, at UPMC, Allegheny Health Network, Penn State Health and others. Updated every day."
+description: "178 new grad nurse jobs and nurse residencies in Pennsylvania, at UPMC, Allegheny Health Network, Penn State Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Pennsylvania (2027)
 
-**180 listings at 18 employers, newest first. Updated Jan 1, 2027.**
+**178 listings at 18 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites.
 
@@ -24,6 +24,7 @@ Read from the hospitals' own job sites.
 [Pennsylvania deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=PA&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Pennsylvania dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=PA&utm_source=github&utm_medium=new-grad-nurse-list)
 
 - **[Main Line Health](https://nursingjobs.now/nurse-residency-deadlines?state=PA&utm_source=github&utm_medium=new-grad-nurse-list#main-line-health-by-2027-01-21)**, Wynnewood, PA. Apply by Jan 21, 2027.
+- **[Main Line Health](https://nursingjobs.now/nurse-residency-deadlines?state=PA&utm_source=github&utm_medium=new-grad-nurse-list#main-line-health-by-2027-02-28)**, Bryn Mawr, PA. Apply by Feb 28, 2027.
 
 ## Jobs
 
@@ -35,6 +36,9 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Penn State Health | [GN Graduate Nurse - Nursing Resources](https://nursingjobs.now/jobs/penn-state-health/gn-graduate-nurse-nursing-resources?utm_source=github&utm_medium=new-grad-nurse-list) | Camp Hill, PA |  |  | Dec 31 |
+| Allegheny Health Network | [Graduate Nurse, Multiple Opportunities - Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 31 |
+| Allegheny Health Network | [Graduate Nurse - Multiple Opportunities, Jefferson - Sign On Bonus - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-jefferson-sign-on-bonus-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Dec 31 |
 | Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Mechanicsburg, PA |  |  | Dec 29 |
 | Penn State Health | [Graduate Nurse - Womens Services](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-womens-services?utm_source=github&utm_medium=new-grad-nurse-list) | Enola, PA |  |  | Dec 28 |
 | Penn State Health | [Graduate Nurse - IP Telemetry Care Unit 8 West](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-ip-telemetry-care-unit-8-west?utm_source=github&utm_medium=new-grad-nurse-list) | Camp Hill, PA |  |  | Dec 28 |
@@ -74,7 +78,7 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | St. Luke's University Health Network | [Graduate Nurse and Registered Nurse Critical Care Internship/Fellowship (Opportunities at Multiple Campuses) Summer 2027 Cohort](https://nursingjobs.now/jobs/st-lukes-university-health-network/graduate-nurse-and-registered-nurse-critical-care-internship-fellowship-opportunities-at?utm_source=github&utm_medium=new-grad-nurse-list) | Lehighton, PA; Coaldale, PA; Quakertown, PA; Stroudsburg, PA; Easton, PA; Allentown, PA; Orwigsburg, PA; Sellersville, PA; Bethlehem, PA |  |  | Dec 1 |
 | St. Luke's University Health Network | [Graduate Nurse and Registered Nurse Behavioral Health Internship, In-Patient Network](https://nursingjobs.now/jobs/st-lukes-university-health-network/graduate-nurse-and-registered-nurse-behavioral-health-internship-in-patient-network?utm_source=github&utm_medium=new-grad-nurse-list) | Allentown, PA; Sellersville, PA; Quakertown, PA; Lehighton, PA |  |  | Dec 1 |
 | Penn State Health | [Graduate Nurse Telemetry - 7 Main](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-telemetry-7-main?utm_source=github&utm_medium=new-grad-nurse-list) | Camp Hill, PA |  |  | Dec 1 |
-| Main Line Health | [Nurse Residency Program / Nurse Graduates - All Main Line Health Hospitals - Bryn Mawr, PA](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-nurse-graduates-all-main-line-health-hospitals-bryn-mawr-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Bryn Mawr, PA | $45/hr |  | Dec 1 |
+| Main Line Health | [Nurse Residency Program / Nurse Graduates - All Main Line Health Hospitals - Bryn Mawr, PA](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-nurse-graduates-all-main-line-health-hospitals-bryn-mawr-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Bryn Mawr, PA | $45/hr | **Feb 28** | Dec 1 |
 | Penn State Health | [GN Graduate Nurse Neuro/Trauma - Med Surg 7 East](https://nursingjobs.now/jobs/penn-state-health/gn-graduate-nurse-neuro-trauma-med-surg-7-east?utm_source=github&utm_medium=new-grad-nurse-list) | Camp Hill, PA |  |  | Nov 30 |
 | BAYADA Home Health Care | [Nurse - Nurse Residency Program](https://nursingjobs.now/jobs/bayada/nurse-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Willow Grove, PA; Lansdale, PA; Philadelphia, PA | $27 to $29/hr |  | Nov 30 |
 | BAYADA Home Health Care | [Nurse - New Grad](https://nursingjobs.now/jobs/bayada/nurse-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Philadelphia, PA; Sellersville, PA | $27 to $31/hr |  | Nov 30 |
@@ -91,7 +95,6 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | Allegheny Health Network | [RN E8 Rapid Transfer/PCU (New Grad), West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-e8-rapid-transfer-pcu-new-grad-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse Ortho Trauma Spine, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-ortho-trauma-spine-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse 9C Neuro Trauma Telemetry, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-9c-neuro-trauma-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
-| Allegheny Health Network | [Graduate Nurse 9A Oncology, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-9a-oncology-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse 8A Surgical Transplant, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-8a-surgical-transplant-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse 6A Stepdown, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-6a-stepdown-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [RN Graduate Nurse, Multiple Opportunities, West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-graduate-nurse-multiple-opportunities-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 10 |
@@ -113,11 +116,9 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | Allegheny Health Network | [Graduate Nurse- Multiple Opportunities, Wexford Hospital - Wexford, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-wexford-hospital-wexford-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Wexford, PA |  |  | Nov 10 |
 | Allegheny Health Network | [Graduate Nurse- Multiple Opportunities, AHN Grove City - Grove City, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-ahn-grove-city-grove-city-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Grove City, PA |  |  | Nov 10 |
 | Allegheny Health Network | [Graduate Nurse, Multiple Opportunities, Forbes Hospital - Monroeville, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-forbes-hospital-monroeville-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Monroeville, PA |  |  | Nov 10 |
-| Allegheny Health Network | [Graduate Nurse, Multiple Opportunities, Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Nov 10 |
 | Allegheny Health Network | [Graduate Nurse, AVH, Full Time, Rotating Schedule, Multiple Areas - Natrona Heights, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-avh-full-time-rotating-schedule-multiple-areas-natrona-heights-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Natrona Heights, PA |  |  | Nov 10 |
 | Allegheny Health Network | [Graduate Nurse 5C Medicine Telemetry, Allegheny General Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-5c-medicine-telemetry-allegheny-general-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 10 |
 | Allegheny Health Network | [Graduate Nurse - Multiple Opportunities, St. Vincent - Erie, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-st-vincent-erie-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Erie, PA |  |  | Nov 10 |
-| Allegheny Health Network | [Graduate Nurse - Multiple Opportunities, Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
 | Allegheny Health Network | [Graduate Nurse - Multiple Opportunities, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 10 |
 | Allegheny Health Network | [Graduate Nurse - Multiple Opportunities - Allegheny Valley Hospital - Natrona Heights, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-allegheny-valley-hospital-natrona-heights-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Natrona Heights, PA |  |  | Nov 10 |
 | UPMC | [Graduate Nurse - 6A General Surgery](https://nursingjobs.now/jobs/upmc/graduate-nurse-6a-general-surgery?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA | $39.50 to $46.39/hr |  | Nov 5 |
@@ -168,10 +169,8 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | UPMC | [Graduate Nurse: UPMC Somerset (Union) - Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-somerset-union-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Somerset, PA |  |  | Aug 7 |
 | UPMC | [Graduate Nurse: UPMC Jameson (Summer 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-jameson-summer-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | New Castle, PA | $39.50 to $46.39/hr |  | Aug 7 |
 | UPMC | [Graduate Nurse: UPMC Jameson (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-jameson-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | New Castle, PA | $39.50 to $46.39/hr |  | Aug 7 |
-| UPMC | [Graduate Nurse: UPMC Jameson (Fall/Winter 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-jameson-fall-winter-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | New Castle, PA | $39.50 to $46.39/hr |  | Aug 7 |
 | UPMC | [Graduate Nurse: UPMC Horizon (Summer 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-horizon-summer-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Farrell, PA | $39.50 to $46.39/hr |  | Aug 7 |
 | UPMC | [Graduate Nurse: UPMC Horizon (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-horizon-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Farrell, PA | $39.50 to $46.39/hr |  | Aug 7 |
-| UPMC | [Graduate Nurse: UPMC Horizon (Fall/Winter 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-horizon-fall-winter-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Farrell, PA | $39.50 to $46.39/hr |  | Aug 7 |
 | UPMC | [Graduate Nurse: UPMC Somerset (Union) - December 2026](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-somerset-union-december-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Somerset, PA |  |  | Aug 6 |
 | UPMC | [Graduate Nurse: UPMC Altoona (Summer 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-summer-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |
 | UPMC | [Graduate Nurse: UPMC Altoona (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |

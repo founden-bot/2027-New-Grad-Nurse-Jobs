@@ -1,11 +1,11 @@
 ---
 title: "New grad nursing jobs: Before the NCLEX"
-description: "29 nursing openings with the hiring requirements from each posting, organized by state."
+description: "28 nursing openings with the hiring requirements from each posting, organized by state."
 ---
 
 # New grad nursing jobs: Before the NCLEX
 
-**29 openings at 11 employers. Updated Jan 1, 2027.**
+**28 openings at 11 employers. Updated Jan 1, 2027.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=exam&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 
@@ -18,7 +18,6 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 
 ## Maryland
 
-- **[Graduate Nurse](https://nursingjobs.now/jobs/calvert-health-system/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list)** · Calvert Health System · Prince Frederick, MD. Graduate nurses must take the NCLEX within 90 days of hire. You cannot stay in the graduate role after a failed attempt.
 - **[Graduate Nurse - ICU](https://nursingjobs.now/jobs/calvert-health-system/graduate-nurse-icu?utm_source=github&utm_medium=new-grad-nurse-list)** · Calvert Health System · Prince Frederick, MD. Graduate nurses must take the NCLEX within 90 days of hire. You cannot stay in the graduate role after a failed attempt.
 
 ## Michigan

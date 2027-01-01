@@ -7,7 +7,9 @@ description: "12 new grad nurse jobs and nurse residencies in Kansas, at Pediatr
 
 **12 listings at 8 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kansas?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+Read from the hospitals' own job sites.
+
+**Compare graduate RN openings across employers by posted location** in [Kansas](https://nursingjobs.now/new-grad-nurse-jobs/kansas?firstState=KS&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 [Get new graduate nurse jobs in Kansas by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=KS&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 

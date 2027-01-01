@@ -1,11 +1,11 @@
 ---
 title: "Allegheny Health Network: new grad nurse jobs and nurse residencies (2027)"
-description: "48 new grad nurse jobs and nurse residencies at Allegheny Health Network. Updated every day."
+description: "47 new grad nurse jobs and nurse residencies at Allegheny Health Network. Updated every day."
 ---
 
 # Allegheny Health Network: new grad nurse jobs and nurse residencies (2027)
 
-**48 listings, newest first. Updated Jan 1, 2027.**
+**47 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [Allegheny Health Network on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/allegheny-health-network?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -17,6 +17,8 @@ Read from its own job site. [Allegheny Health Network on NursingJobs.Now](https:
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Allegheny Health Network | [Graduate Nurse, Multiple Opportunities - Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 31 |
+| Allegheny Health Network | [Graduate Nurse - Multiple Opportunities, Jefferson - Sign On Bonus - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-jefferson-sign-on-bonus-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Dec 31 |
 | Allegheny Health Network | [Graduate Nurse 7A Neurovascular Telemetry, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-7a-neurovascular-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 25 |
 | Allegheny Health Network | [RN - Telemetry/Med Surg (NEW GRAD) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-telemetry-med-surg-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 19 |
 | Allegheny Health Network | [RN - ICU (New Grad) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-icu-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 19 |
@@ -36,7 +38,6 @@ Read from its own job site. [Allegheny Health Network on NursingJobs.Now](https:
 | Allegheny Health Network | [RN E8 Rapid Transfer/PCU (New Grad), West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-e8-rapid-transfer-pcu-new-grad-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse Ortho Trauma Spine, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-ortho-trauma-spine-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse 9C Neuro Trauma Telemetry, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-9c-neuro-trauma-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
-| Allegheny Health Network | [Graduate Nurse 9A Oncology, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-9a-oncology-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse 8A Surgical Transplant, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-8a-surgical-transplant-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [Graduate Nurse 6A Stepdown, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-6a-stepdown-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 11 |
 | Allegheny Health Network | [RN Graduate Nurse, Multiple Opportunities, West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-graduate-nurse-multiple-opportunities-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 10 |
@@ -58,10 +59,8 @@ Read from its own job site. [Allegheny Health Network on NursingJobs.Now](https:
 | Allegheny Health Network | [Graduate Nurse- Multiple Opportunities, Wexford Hospital - Wexford, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-wexford-hospital-wexford-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Wexford, PA |  |  | Nov 10 |
 | Allegheny Health Network | [Graduate Nurse- Multiple Opportunities, AHN Grove City - Grove City, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-ahn-grove-city-grove-city-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Grove City, PA |  |  | Nov 10 |
 | Allegheny Health Network | [Graduate Nurse, Multiple Opportunities, Forbes Hospital - Monroeville, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-forbes-hospital-monroeville-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Monroeville, PA |  |  | Nov 10 |
-| Allegheny Health Network | [Graduate Nurse, Multiple Opportunities, Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Nov 10 |
 | Allegheny Health Network | [Graduate Nurse, AVH, Full Time, Rotating Schedule, Multiple Areas - Natrona Heights, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-avh-full-time-rotating-schedule-multiple-areas-natrona-heights-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Natrona Heights, PA |  |  | Nov 10 |
 | Allegheny Health Network | [Graduate Nurse 5C Medicine Telemetry, Allegheny General Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-5c-medicine-telemetry-allegheny-general-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 10 |
 | Allegheny Health Network | [Graduate Nurse - Multiple Opportunities, St. Vincent - Erie, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-st-vincent-erie-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Erie, PA |  |  | Nov 10 |
-| Allegheny Health Network | [Graduate Nurse - Multiple Opportunities, Jefferson - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-jefferson-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Nov 10 |
 | Allegheny Health Network | [Graduate Nurse - Multiple Opportunities, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 10 |
 | Allegheny Health Network | [Graduate Nurse - Multiple Opportunities - Allegheny Valley Hospital - Natrona Heights, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-allegheny-valley-hospital-natrona-heights-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Natrona Heights, PA |  |  | Nov 10 |

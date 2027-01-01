@@ -11,13 +11,15 @@ description: "5 new grad nurse jobs and nurse residencies in Canton, Ohio, at Cl
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
+**Compare graduate RN openings across employers by posted location** in [Ohio](https://nursingjobs.now/new-grad-nurse-jobs/ohio?firstState=OH&utm_campaign=graduate-applications&utm_content=city&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+
 [Get new graduate nurse jobs in Ohio by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=OH&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [All of Ohio](../states/ohio.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Cleveland Clinic | [New Grad RN Resident - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Canton, OH |  |  | Dec 30 |
+| Cleveland Clinic | [New Grad RN Resident - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Canton, OH |  |  | Dec 31 |
 | Cleveland Clinic | [New Grad RN Resident - Cardiac Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-cardiac-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Canton, OH |  |  | Dec 10 |
 | Cleveland Clinic | [New Grad RN Resident - Orthopaedics](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-orthopaedics?utm_source=github&utm_medium=new-grad-nurse-list) | Canton, OH |  |  | Dec 8 |
 | Cleveland Clinic | [New Grad RN Resident - Neuro Medical Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-medical-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Canton, OH |  |  | Dec 8 |

@@ -1,6 +1,6 @@
 ---
 title: "New grad nurse jobs and residencies in Illinois (2027)"
-description: "24 new grad nurse jobs and nurse residencies in Illinois, at Ascension, Endeavor Health, OSF HealthCare and others. Updated every day."
+description: "24 new grad nurse jobs and nurse residencies in Illinois, at Endeavor Health, Ascension, OSF HealthCare and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Illinois (2027)
@@ -19,7 +19,7 @@ Read from the hospitals' own job sites.
 
 [Illinois deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=IL&utm_source=github&utm_medium=new-grad-nurse-list) · [Save Illinois dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=IL&utm_source=github&utm_medium=new-grad-nurse-list)
 
-- **[VA Chicago](https://nursingjobs.now/nurse-residency-deadlines?state=IL&utm_source=github&utm_medium=new-grad-nurse-list#va-chicago-2027-01-01)**, Chicago, IL. Apply Jan 1, 2027 to May 14, 2027. Starts September 2027.
+- **[VA Chicago](https://nursingjobs.now/nurse-residency-deadlines?state=IL&utm_source=github&utm_medium=new-grad-nurse-list#va-chicago-2027-01-01)**, Chicago, IL. Open now, apply by May 14, 2027. Starts September 2027.
 - **[Lurie Children's Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=IL&utm_source=github&utm_medium=new-grad-nurse-list#lurie-childrens-2027-02-15)**, Chicago, IL. Apply Feb 15, 2027 to Feb 22, 2027 at 9 am CT. Starts August 23 or October 18, 2027.
 - **[Advocate Health Care](https://nursingjobs.now/nurse-residency-deadlines?state=IL&utm_source=github&utm_medium=new-grad-nurse-list#advocate-health-illinois-2027-03-01)**, Illinois. Applications open Mar 1, 2027, no deadline given.
 
@@ -33,8 +33,8 @@ Before you sign: [what Illinois law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Endeavor Health | [Registered Nurse - Transition to Practice - Emergency Department - Evening](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-transition-to-practice-emergency-department-evening?utm_source=github&utm_medium=new-grad-nurse-list) | Naperville, IL | $37.25 to $57.74/hr |  | Dec 31 |
 | Ascension | [Registered Nurse Resident](https://nursingjobs.now/jobs/ascension/registered-nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Hoffman Estates, IL | $34.07 to $56.11/hr |  | Dec 29 |
-| Ascension | [Registered Nurse Resident Stepdown](https://nursingjobs.now/jobs/ascension/registered-nurse-resident-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Elk Grove Village, IL | $39.75 to $56.11/hr |  | Dec 28 |
 | SSM Health | [Graduate Nurse Opportunities](https://nursingjobs.now/jobs/ssm-health/graduate-nurse-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | Mount Vernon, IL; Centralia, IL | $34.41 to $55.06/hr |  | Dec 24 |
 | Memorial Health (Illinois) | [Registered Nurse (RN) - New Graduate - Jacksonville Memorial Hospital (Jacksonville, Illinois) - Jacksonville, IL](https://nursingjobs.now/jobs/memorial-health-illinois/registered-nurse-rn-new-graduate-jacksonville-memorial-hospital-jacksonville-illinois?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, IL | $30.23 to $48.37/hr |  | Dec 23 |
 | Memorial Health (Illinois) | [New Grad Registered Nurse (RN) - Medical Nursing - Decatur, IL](https://nursingjobs.now/jobs/memorial-health-illinois/new-grad-registered-nurse-rn-medical-nursing-decatur-il?utm_source=github&utm_medium=new-grad-nurse-list) | Decatur, IL | $30.23 to $48.37/hr |  | Dec 22 |

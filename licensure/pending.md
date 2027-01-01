@@ -1,11 +1,11 @@
 ---
 title: "New grad nursing jobs: License pending"
-description: "22 nursing openings with the hiring requirements from each posting, organized by state."
+description: "18 nursing openings with the hiring requirements from each posting, organized by state."
 ---
 
 # New grad nursing jobs: License pending
 
-**22 openings at 4 employers. Updated Jan 1, 2027.**
+**18 openings at 4 employers. Updated Jan 1, 2027.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=pending&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 
@@ -25,11 +25,7 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 ## Ohio
 
 - **[RN Resident - Orthopaedic and Spine](https://nursingjobs.now/jobs/cleveland-clinic/rn-resident-orthopaedic-and-spine?utm_source=github&utm_medium=new-grad-nurse-list)** · Cleveland Clinic · Cleveland, OH. The posting accepts current or pending RN licensure. Check when the license must be active.
-- **[New Grad RN (Acute Care of The Elderly)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-acute-care-of-the-elderly?utm_source=github&utm_medium=new-grad-nurse-list)** · University Hospitals · Cleveland, OH. You can be considered without an Ohio RN license. The hospital may make an offer conditional on getting licensed by the date you agree on at acceptance.
-- **[New Grad RN (Adult Acute Care + Observation)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-adult-acute-care-observation?utm_source=github&utm_medium=new-grad-nurse-list)** · University Hospitals · Ravenna, OH. You can be considered without an Ohio RN license. The hospital may make an offer conditional on getting licensed by the date you agree on at acceptance.
 - **[New Grad RN (Ahuja Find Your Fit)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-ahuja-find-your-fit?utm_source=github&utm_medium=new-grad-nurse-list)** · University Hospitals · Beachwood, OH. You can be considered without an Ohio RN license. The hospital may make an offer conditional on getting licensed by the date you agree on at acceptance.
-- **[New Grad RN (Cardiac Acute Care + Stepdown)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-cardiac-acute-care-stepdown?utm_source=github&utm_medium=new-grad-nurse-list)** · University Hospitals · Cleveland, OH. You can be considered without an Ohio RN license. The hospital may make an offer conditional on getting licensed by the date you agree on at acceptance.
-- **[New Grad RN (Multi-Specialty Unit + Telemetry)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-multi-specialty-unit-telemetry?utm_source=github&utm_medium=new-grad-nurse-list)** · University Hospitals · Cleveland, OH. You can be considered without an Ohio RN license. The hospital may make an offer conditional on getting licensed by the date you agree on at acceptance.
 - **[New Grad RN (Neuro)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-neuro?utm_source=github&utm_medium=new-grad-nurse-list)** · University Hospitals · Cleveland, OH. You can be considered without an Ohio RN license. The hospital may make an offer conditional on getting licensed by the date you agree on at acceptance.
 - **[New Grad RN (Ortho Acute Care)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-ortho-acute-care?utm_source=github&utm_medium=new-grad-nurse-list)** · University Hospitals · Cleveland, OH. You can be considered without an Ohio RN license. The hospital may make an offer conditional on getting licensed by the date you agree on at acceptance.
 - **[New Grad RN (Post-Transplant Surgical)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-post-transplant-surgical?utm_source=github&utm_medium=new-grad-nurse-list)** · University Hospitals · Cleveland, OH. You can be considered without an Ohio RN license. The hospital may make an offer conditional on getting licensed by the date you agree on at acceptance.

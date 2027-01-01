@@ -1,15 +1,15 @@
 ---
 title: "New Grad Telemetry Nurse Jobs and Residencies (2027)"
-description: "71 new grad nurse jobs and nurse residencies for a new Telemetry nurse, at Allegheny Health Network, Cleveland Clinic, Mercy and others. Updated every day."
+description: "68 new grad nurse jobs and nurse residencies for a new Telemetry nurse, at Allegheny Health Network, Cleveland Clinic, Mercy and others. Updated every day."
 ---
 
 # New Grad Telemetry Nurse Jobs and Residencies (2027)
 
-**71 listings at 30 employers in 22 states, newest first. Updated Jan 1, 2027.**
+**68 listings at 29 employers in 22 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Telemetry nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/telemetry?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 30 employers side by side, with their pay, start dates and states.
+**[New grad Telemetry nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/telemetry?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 29 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -19,12 +19,11 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| University Hospitals | [New Grad RN (Complex Medical Care with Telemetry)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-complex-medical-care-with-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 31 |
 | University of Maryland Medical System | [RN New Graduate • Telemetry • Nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/rn-new-graduate-telemetry-nights?utm_source=github&utm_medium=new-grad-nurse-list) | La Plata, MD | $40.54/hr |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident – Telemetry Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-telemetry-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Euclid, OH |  |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident – Med/Surg & Telemetry Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 30 |
-| Johns Hopkins Medicine | [New Grad RN - Telemetry/Progressive Care - Columbia, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-telemetry-progressive-care-columbia-md?utm_source=github&utm_medium=new-grad-nurse-list) | Columbia, MD |  |  | Dec 29 |
 | Penn State Health | [Graduate Nurse - IP Telemetry Care Unit 8 West](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-ip-telemetry-care-unit-8-west?utm_source=github&utm_medium=new-grad-nurse-list) | Camp Hill, PA |  |  | Dec 28 |
-| HonorHealth | [RN Med Surg Tele Nights - New Grads May Apply](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-tele-nights-new-grads-may-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Phoenix, AZ |  |  | Dec 28 |
 | Hartford HealthCare | [Registered Nurse (GN, RN) - Telemetry](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-gn-rn-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Torrington, CT |  |  | Dec 28 |
 | Cleveland Clinic | [New Grad RN Resident – Stroke/Telemetry](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-stroke-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Warrensville Heights, OH |  |  | Dec 28 |
 | CHS (Community Health Systems) | [New Grad RN - Tele Days](https://nursingjobs.now/jobs/chs-community-health-systems/new-grad-rn-tele-days?utm_source=github&utm_medium=new-grad-nurse-list) | Oro Valley, AZ |  |  | Dec 28 |
@@ -56,7 +55,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Hartford HealthCare | [Graduate Nurse (GN, RN) - Medical Telemetry](https://nursingjobs.now/jobs/hartford-healthcare/graduate-nurse-gn-rn-medical-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Meriden, CT |  |  | Nov 24 |
 | Mercy | [RN or Graduate Nurse Resident (RN/GN) - Medical Telemetry (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-medical-telemetry-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO | Up to $7,500 new grad incentive (New RNs) |  | Nov 23 |
 | Allegheny Health Network | [RN - Tele/Med Surg (New Grad) Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-tele-med-surg-new-grad-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Nov 20 |
-| University Hospitals | [New Grad RN (Multi-Specialty Unit + Telemetry)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-multi-specialty-unit-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Nov 17 |
 | Intermountain Health | [New Grad RN Cardiovascular Telemetry](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-cardiovascular-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $37.45 to $57.29/hr |  | Nov 17 |
 | Hartford HealthCare | [Graduate Nurse (GN) - Telemetry/Stroke](https://nursingjobs.now/jobs/hartford-healthcare/graduate-nurse-gn-telemetry-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Meriden, CT |  |  | Nov 13 |
 | Allegheny Health Network | [RN T9 Progressive Care/Telemetry (New Grad), West Penn Hospital - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-t9-progressive-care-telemetry-new-grad-west-penn-hospital-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Nov 13 |
@@ -72,7 +70,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Spartanburg Regional Healthcare System | [New Grad Registered Nurse (RN)- Med Surg Tele (Nights)- Cherokee Medical Center](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/new-grad-registered-nurse-rn-med-surg-tele-nights-cherokee-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Gaffney, SC |  |  | Oct 7 |
 | Mercy | [Registered Nurse or Graduate Nurse Medical Telemetry 7D](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-medical-telemetry-7d?utm_source=github&utm_medium=new-grad-nurse-list) | Springfield, MO | $5,000 new grad incentive (Night shift only) |  | Oct 6 |
 | Mercy | [Registered Nurse or Graduate Nurse Medical Telemetry 4C](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-medical-telemetry-4c?utm_source=github&utm_medium=new-grad-nurse-list) | Springfield, MO | $5,000 new grad incentive (Night shift only) |  | Oct 6 |
-| Intermountain Health | [New Graduate RN Cardiac Telemetry](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-cardiac-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | St Mary's Regional Hospital | $37.45 to $57.29/hr |  | Oct 2 |
 | Baystate Health | [Registered Nurse Resident- Medical Surgical, Telemetry](https://nursingjobs.now/jobs/baystate-health/registered-nurse-resident-medical-surgical-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Greenfield, MA | $37.98 to $62.87/hr |  | Oct 1 |
 | Mercy | [New Grad RN Residency - Telemetry 2-ICU Career Path](https://nursingjobs.now/jobs/mercy/new-grad-rn-residency-telemetry-2-icu-career-path?utm_source=github&utm_medium=new-grad-nurse-list) | St. Louis, MO |  |  | Sep 29 |
 | AtlantiCare | [New Graduate Registered Nurse - 2 Pines Acute Care/Cardiac/Tele/Stroke](https://nursingjobs.now/jobs/atlanticare/new-graduate-registered-nurse-2-pines-acute-care-cardiac-tele-stroke?utm_source=github&utm_medium=new-grad-nurse-list) | Galloway Township, NJ | $42.50 to $62/hr |  | Sep 25 |

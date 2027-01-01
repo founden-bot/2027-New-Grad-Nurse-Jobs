@@ -1,11 +1,11 @@
 ---
 title: "WVU Medicine: new grad nurse jobs and nurse residencies (2027)"
-description: "14 new grad nurse jobs and nurse residencies at WVU Medicine. Updated every day."
+description: "16 new grad nurse jobs and nurse residencies at WVU Medicine. Updated every day."
 ---
 
 # WVU Medicine: new grad nurse jobs and nurse residencies (2027)
 
-**14 listings, newest first. Updated Jan 1, 2027.**
+**16 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [WVU Medicine on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/wvu-medicine?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -24,6 +24,8 @@ Read from its own job site. [WVU Medicine on NursingJobs.Now](https://nursingjob
 | WVU Medicine | [UHC-Graduate Nurse-LPN Non Specific Unite](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-lpn-non-specific-unite?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeport, WV |  |  | Nov 4 |
 | WVU Medicine | [UHC Graduate Nurse Non Specific Unit](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-non-specific-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeport, WV |  |  | Nov 4 |
 | WVU Medicine | [UHC- Graduate Nurse- Days-7 North](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-days-7-north?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeport, WV |  |  | Nov 3 |
+| WVU Medicine | [UHC-Graduate Nurse (GN)-Emergency Department - Night Shift](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-gn-emergency-department-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeport, WV |  |  | Oct 27 |
+| WVU Medicine | [UHC- ED Graduate Nurse- Night Shift](https://nursingjobs.now/jobs/wvu-medicine/uhc-ed-graduate-nurse-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeport, WV |  |  | Oct 27 |
 | WVU Medicine | [UHC - Graduate Nurse- Long Term Care (Nights)](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-long-term-care-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeport, WV |  |  | Oct 27 |
 | WVU Medicine | [UHC:Graduate Nurse (RN) Nights North](https://nursingjobs.now/jobs/wvu-medicine/uhc-graduate-nurse-rn-nights-north?utm_source=github&utm_medium=new-grad-nurse-list) | Bridgeport, WV |  |  | Oct 16 |
 | WVU Medicine | [Graduate Nurse Behavioral Health Center](https://nursingjobs.now/jobs/wvu-medicine/graduate-nurse-behavioral-health-center?utm_source=github&utm_medium=new-grad-nurse-list) | Bluefield, WV |  |  | Sep 14 |

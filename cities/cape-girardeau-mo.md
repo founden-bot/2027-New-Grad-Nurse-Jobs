@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Cape Girardeau, MO (2027)"
-description: "31 new grad nurse jobs and nurse residencies in Cape Girardeau, Missouri, at Mercy, Saint Francis Healthcare System, Pediatric Home Service and others. Updated every day."
+description: "30 new grad nurse jobs and nurse residencies in Cape Girardeau, Missouri, at Mercy, Saint Francis Healthcare System, Pediatric Home Service and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Cape Girardeau, MO (2027)
 
-**31 listings at 4 employers, newest first. Updated Jan 1, 2027.**
+**30 listings at 4 employers, newest first. Updated Jan 1, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Cape Girardeau, MO area](https://nursingjobs.now/nurse-residency-programs/in/cape-girardeau-mo?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 
@@ -31,7 +31,6 @@ description: "31 new grad nurse jobs and nurse residencies in Cape Girardeau, Mi
 | Saint Francis Healthcare System | [Graduate Nurse (GN)/ Registered Nurse (RN) - Progressive Care Unit, Weekend Option](https://nursingjobs.now/jobs/saint-francis-healthcare-system/graduate-nurse-gn-registered-nurse-rn-progressive-care-unit-weekend-option?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Dec 14 |
 | Universal Health Services (Check availability) | [Registered Nurse (RN) - New Graduate](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO | $42 to $60/hr |  | Dec 2 |
 | Mercy | [RN or Graduate Nurse Resident - OR (FT, Days)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-or-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO | Up to $7,500 new grad incentive (New RNs) |  | Dec 2 |
-| Mercy | [RN or Graduate Nurse Resident (RN/GN) - Cardiac Pavilion (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-cardiac-pavilion-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Nov 24 |
 | Mercy | [RN or Graduate Nurse Resident - Neuro (PT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-neuro-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO | Up to $7,500 new grad incentive (New RNs) |  | Nov 23 |
 | Mercy | [RN or Graduate Nurse Resident - Neuro (FT, Days)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-neuro-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO | Up to $7,500 new grad incentive (New RNs) |  | Nov 23 |
 | Mercy | [RN or Graduate Nurse Resident (RN/GN) - Medical Telemetry (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-medical-telemetry-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO | Up to $7,500 new grad incentive (New RNs) |  | Nov 23 |

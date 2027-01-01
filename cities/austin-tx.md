@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Austin, TX (2027)"
-description: "4 new grad nurse jobs and nurse residencies in Austin, Texas, at Ascension. Updated every day."
+description: "5 new grad nurse jobs and nurse residencies in Austin, Texas, at Ascension. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Austin, TX (2027)
 
-**4 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**5 listings at 1 employer, newest first. Updated Jan 1, 2027.**
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -17,6 +17,7 @@ description: "4 new grad nurse jobs and nurse residencies in Austin, Texas, at A
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Ascension | [Registered Nurse Fellowship L&D](https://nursingjobs.now/jobs/ascension/registered-nurse-fellowship-l-d?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $37.09 to $53.82/hr |  | Dec 31 |
 | Ascension | [New Grad Registered Nurse Residency Med Surg](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Residency Pulmonary](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-pulmonary?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 27 |
 | Ascension | [New Grad Registered Nurse Residency Neurology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-neurology?utm_source=github&utm_medium=new-grad-nurse-list) | Austin, TX | $34 to $49.33/hr |  | Dec 27 |

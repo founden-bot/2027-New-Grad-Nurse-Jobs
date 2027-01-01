@@ -17,7 +17,7 @@ description: "4 new grad nurse jobs and nurse residencies in Minneapolis, Minnes
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Allina Health | [RN New Graduate](https://nursingjobs.now/jobs/allina-health/rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN | $44.64/hr |  | Jan 1 |
 | BAYADA Home Health Care | [RN Nurse Residency Program / New Grad / Minneapolis](https://nursingjobs.now/jobs/bayada/rn-nurse-residency-program-new-grad-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN | $35 to $37/hr |  | Dec 24 |
 | BAYADA Home Health Care | [New Grad LPN - Nurse Residency in Minneapolis](https://nursingjobs.now/jobs/bayada/new-grad-lpn-nurse-residency-in-minneapolis?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN | $25 to $27/hr |  | Dec 24 |
-| Allina Health | [RN New Graduate](https://nursingjobs.now/jobs/allina-health/rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN | $44.64/hr |  | Oct 6 |
 | Walker Methodist | [LPN and RN, LTC & TCU, new grads](https://nursingjobs.now/jobs/walker-methodist/lpn-and-rn-ltc-tcu-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN |  |  | Jul 17, 2017 |

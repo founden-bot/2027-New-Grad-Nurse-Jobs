@@ -1,11 +1,11 @@
 ---
 title: "New grad nursing jobs: License required"
-description: "51 nursing openings with the hiring requirements from each posting, organized by state."
+description: "50 nursing openings with the hiring requirements from each posting, organized by state."
 ---
 
 # New grad nursing jobs: License required
 
-**51 openings at 5 employers. Updated Jan 1, 2027.**
+**50 openings at 5 employers. Updated Jan 1, 2027.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=required&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 
@@ -31,7 +31,6 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 - **[LPN GN-Neuro- PT Days](https://nursingjobs.now/jobs/mercy/lpn-gn-neuro-pt-days?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · St. Louis, MO. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
 - **[RN GN Cardiac Stepdown- FT Days](https://nursingjobs.now/jobs/mercy/rn-gn-cardiac-stepdown-ft-days?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · St. Louis, MO. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
 - **[RN or Graduate Nurse Resident (RN/GN) - CDU (FT, Days)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-cdu-ft-days?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Cape Girardeau, MO. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
-- **[RN or Graduate Nurse Resident (RN/GN) - Cardiac Pavilion (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-cardiac-pavilion-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Cape Girardeau, MO. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
 - **[RN or Graduate Nurse Resident (RN/GN) - Medical Telemetry (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-medical-telemetry-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Cape Girardeau, MO. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
 - **[RN or Graduate Nurse Resident (RN/GN) - Neuro (PT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-neuro-pt-nights?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Cape Girardeau, MO. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.
 - **[RN or Graduate Nurse Resident - ICU (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-icu-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list)** · Mercy · Cape Girardeau, MO. This role calls for current RN licensure in the hiring state or through the compact. Ask whether you can apply while your license is pending.

@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Farrell, PA (2027)"
-description: "4 new grad nurse jobs and nurse residencies in Farrell, Pennsylvania, at UPMC. Updated every day."
+description: "3 new grad nurse jobs and nurse residencies in Farrell, Pennsylvania, at UPMC. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Farrell, PA (2027)
 
-**4 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**3 listings at 1 employer, newest first. Updated Jan 1, 2027.**
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -19,5 +19,4 @@ description: "4 new grad nurse jobs and nurse residencies in Farrell, Pennsylvan
 |---|---|---|---|---|---|
 | UPMC | [Graduate Nurse: UPMC Horizon (Summer 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-horizon-summer-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Farrell, PA | $39.50 to $46.39/hr |  | Aug 7 |
 | UPMC | [Graduate Nurse: UPMC Horizon (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-horizon-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Farrell, PA | $39.50 to $46.39/hr |  | Aug 7 |
-| UPMC | [Graduate Nurse: UPMC Horizon (Fall/Winter 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-horizon-fall-winter-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Farrell, PA | $39.50 to $46.39/hr |  | Aug 7 |
 | UPMC | [Graduate Nurse Rotational Program: UPMC Horizon - Med/Surg Track (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-rotational-program-upmc-horizon-med-surg-track-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Farrell, PA | $39.50 to $46.39/hr |  | May 28 |

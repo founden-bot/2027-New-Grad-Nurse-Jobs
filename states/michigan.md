@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Michigan (2027)"
-description: "58 new grad nurse jobs and nurse residencies in Michigan, at Munson Healthcare, Bronson Healthcare, Corewell Health and others. Updated every day."
+description: "57 new grad nurse jobs and nurse residencies in Michigan, at Munson Healthcare, Bronson Healthcare, Corewell Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Michigan (2027)
 
-**58 listings at 17 employers, newest first. Updated Jan 1, 2027.**
+**57 listings at 16 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites.
 
@@ -34,7 +34,6 @@ Read from the hospitals' own job sites.
 | Hurley Medical Center | [Graduate Nurse-Oncology-PT100](https://nursingjobs.now/jobs/hurley-medical-center/graduate-nurse-oncology-pt100?utm_source=github&utm_medium=new-grad-nurse-list) | Flint, MI |  |  | Dec 21 |
 | Munson Healthcare | [Graduate Nurse- B4 General Medical- FT/Night Shift](https://nursingjobs.now/jobs/munson-healthcare/graduate-nurse-b4-general-medical-ft-night-shift?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, MI |  |  | Dec 17 |
 | Mary Free Bed Rehabilitation Hospital | [New Grad Registered Nurse](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Saginaw, MI | $32.05/hr |  | Dec 16 |
-| Fresenius Medical Care | [New Graduate Nurse- RN - Lansing, MI](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-lansing-mi?utm_source=github&utm_medium=new-grad-nurse-list) | Lansing, MI |  |  | Dec 16 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - All Specialties and Shifts - Munson Healthcare Paul Oliver](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-all-specialties-and-shifts-munson-healthcare-paul?utm_source=github&utm_medium=new-grad-nurse-list) | Frankfort, MI |  |  | Dec 14 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - All Specialties and Shifts - Munson Healthcare Otsego Memorial](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-all-specialties-and-shifts-munson-healthcare-otsego?utm_source=github&utm_medium=new-grad-nurse-list) | Gaylord, MI |  |  | Dec 14 |
 | Munson Healthcare | [Registered Nurse or Graduate Nurse - All Specialties and Shifts - Munson Healthcare Manistee](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-or-graduate-nurse-all-specialties-and-shifts-munson-healthcare-manistee?utm_source=github&utm_medium=new-grad-nurse-list) | Manistee, MI |  |  | Dec 14 |

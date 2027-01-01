@@ -1,11 +1,11 @@
 ---
 title: "Mercy: new grad nurse jobs and nurse residencies (2027)"
-description: "78 new grad nurse jobs and nurse residencies at Mercy. Updated every day."
+description: "77 new grad nurse jobs and nurse residencies at Mercy. Updated every day."
 ---
 
 # Mercy: new grad nurse jobs and nurse residencies (2027)
 
-**78 listings, newest first. Updated Jan 1, 2027.**
+**77 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [Mercy on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/mercy?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -38,7 +38,6 @@ Read from its own job site. [Mercy on NursingJobs.Now](https://nursingjobs.now/n
 | Mercy | [RN or Graduate Nurse Resident - OR (FT, Days)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-or-ft-days?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO | Up to $7,500 new grad incentive (New RNs) |  | Dec 2 |
 | Mercy | [RN/GN (Med A) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-med-a-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Festus, MO |  |  | Nov 25 |
 | Mercy | [Registered Nurse or Graduate Nurse- Cardiac Medical Intermediate 4B](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-cardiac-medical-intermediate-4b?utm_source=github&utm_medium=new-grad-nurse-list) | Springfield, MO | $5,000 new grad incentive (Night shift only) |  | Nov 24 |
-| Mercy | [RN or Graduate Nurse Resident (RN/GN) - Cardiac Pavilion (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-cardiac-pavilion-ft-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Cape Girardeau, MO |  |  | Nov 24 |
 | Mercy | [Mercy Joplin New Graduate Nurse - MedSurg Opportunities!](https://nursingjobs.now/jobs/mercy/mercy-joplin-new-graduate-nurse-medsurg-opportunities?utm_source=github&utm_medium=new-grad-nurse-list) | Joplin, MO |  |  | Nov 24 |
 | Mercy | [RN/GN - Neuro Trauma Intermediate 6D](https://nursingjobs.now/jobs/mercy/rn-gn-neuro-trauma-intermediate-6d?utm_source=github&utm_medium=new-grad-nurse-list) | Springfield, MO | Up to $5,000 new grad incentive (Select departments only) |  | Nov 23 |
 | Mercy | [RN/GN - Medical ICU 6A](https://nursingjobs.now/jobs/mercy/rn-gn-medical-icu-6a?utm_source=github&utm_medium=new-grad-nurse-list) | Springfield, MO | Up to $2,000 new grad incentive (Select departments only) |  | Nov 23 |

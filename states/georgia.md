@@ -1,13 +1,15 @@
 ---
 title: "New grad nurse jobs and residencies in Georgia (2027)"
-description: "50 new grad nurse jobs and nurse residencies in Georgia, at Piedmont Healthcare, Emory Healthcare, Advocate Health and others. Updated every day."
+description: "55 new grad nurse jobs and nurse residencies in Georgia, at Piedmont Healthcare, Emory Healthcare, Wellstar Health System and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Georgia (2027)
 
-**50 listings at 16 employers, newest first. Updated Jan 1, 2027.**
+**55 listings at 17 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/georgia?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
+Read from the hospitals' own job sites.
+
+**Compare graduate RN openings across employers by posted location** in [Georgia](https://nursingjobs.now/new-grad-nurse-jobs/georgia?firstState=GA&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 [Get new graduate nurse jobs in Georgia by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=GA&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -34,6 +36,11 @@ Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nur
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Wellstar Health System | [West GA Summer 2027 RN Residency](https://nursingjobs.now/jobs/wellstar-health-system/west-ga-summer-2027-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | LaGrange, GA |  |  | Jan 1 |
+| Wellstar Health System | [Spalding Summer 2027 RN Residency](https://nursingjobs.now/jobs/wellstar-health-system/spalding-summer-2027-rn-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Griffin, GA |  |  | Jan 1 |
+| Wellstar Health System | [RN New Graduate Nurse Residency Program / Metro-Atlanta Summer 2027](https://nursingjobs.now/jobs/wellstar-health-system/rn-new-graduate-nurse-residency-program-metro-atlanta-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Marietta, GA |  |  | Jan 1 |
+| Wellstar Health System | [RN New Graduate Nurse Residency Program / Metro-Atlanta Fall 2027](https://nursingjobs.now/jobs/wellstar-health-system/rn-new-graduate-nurse-residency-program-metro-atlanta-fall-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Marietta, GA |  |  | Jan 1 |
+| Grady Health System | [RN Residency (Session 2)](https://nursingjobs.now/jobs/grady-health-system/rn-residency-session-2?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  |  | Jan 1 |
 | Fresenius Medical Care | [New Graduate Nurse - RN - Fayetteville, GA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-fayetteville-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, GA |  |  | Dec 29 |
 | Piedmont Healthcare (Check availability) | [RN Residency Summer 2027- Piedmont Henry](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-henry?utm_source=github&utm_medium=new-grad-nurse-list) | Stockbridge, GA |  |  | Dec 17 |
 | Piedmont Healthcare (Check availability) | [RN Residency Summer 2027 – Piedmont Fayette](https://nursingjobs.now/jobs/piedmont-healthcare/rn-residency-summer-2027-piedmont-fayette?utm_source=github&utm_medium=new-grad-nurse-list) | Fayetteville, GA |  |  | Dec 17 |
