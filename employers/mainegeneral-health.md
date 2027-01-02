@@ -5,7 +5,7 @@ description: "6 new grad nurse jobs and nurse residencies at MaineGeneral Health
 
 # MaineGeneral Health: new grad nurse jobs and nurse residencies (2027)
 
-**6 listings, newest first. Updated Jan 1, 2027.**
+**6 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [MaineGeneral Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/mainegeneral-health?utm_source=github&utm_medium=new-grad-nurse-list).
 

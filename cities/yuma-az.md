@@ -5,11 +5,9 @@ description: "3 new grad nurse jobs and nurse residencies in Yuma, Arizona, at O
 
 # New grad nurse jobs and residencies in Yuma, AZ (2027)
 
-**3 listings at 2 employers, newest first. Updated Jan 1, 2027.**
+**3 listings at 2 employers, newest first. Updated Jan 2, 2027.**
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
-
-**Compare graduate RN openings across employers by posted location** in [Arizona](https://nursingjobs.now/new-grad-nurse-jobs/arizona?firstState=AZ&utm_campaign=graduate-applications&utm_content=city&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 [Get new graduate nurse jobs in Arizona by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=AZ&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 

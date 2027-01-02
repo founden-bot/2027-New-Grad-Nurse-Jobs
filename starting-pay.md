@@ -5,7 +5,7 @@ description: "Graduate nurse pay terms by opening, including shift restrictions 
 
 # New grad RN hiring rates, shift pay and incentives
 
-Updated Jan 1, 2027. [All graduate openings](README.md)
+Updated Jan 2, 2027. [All graduate openings](README.md)
 
 Compare the hiring rate separately from extra shift pay and incentives. Ask which hours qualify, when the bonus pays out and what you would owe if you leave early.
 

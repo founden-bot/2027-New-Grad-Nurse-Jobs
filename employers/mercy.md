@@ -5,7 +5,7 @@ description: "77 new grad nurse jobs and nurse residencies at Mercy. Updated eve
 
 # Mercy: new grad nurse jobs and nurse residencies (2027)
 
-**77 listings, newest first. Updated Jan 1, 2027.**
+**77 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Mercy on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/mercy?utm_source=github&utm_medium=new-grad-nurse-list).
 

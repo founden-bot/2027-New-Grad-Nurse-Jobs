@@ -5,7 +5,7 @@ description: "3 new grad nurse jobs and nurse residencies in Little Rock, Arkans
 
 # New grad nurse jobs and residencies in Little Rock, AR (2027)
 
-**3 listings at 2 employers, newest first. Updated Jan 1, 2027.**
+**3 listings at 2 employers, newest first. Updated Jan 2, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Little Rock, AR area](https://nursingjobs.now/nurse-residency-programs/in/little-rock-ar?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 2 employers side by side, with their units, start dates and pay.
 

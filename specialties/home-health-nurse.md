@@ -5,7 +5,7 @@ description: "11 new grad nurse jobs and nurse residencies for a new Home health
 
 # New Grad Home Health RN Jobs and Residencies (2027)
 
-**11 listings at 6 employers in 7 states, newest first. Updated Jan 1, 2027.**
+**11 listings at 6 employers in 7 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 

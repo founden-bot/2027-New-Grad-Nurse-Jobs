@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Mississippi (2027)"
-description: "5 new grad nurse jobs and nurse residencies in Mississippi, at Fresenius Medical Care, Magnolia Regional Health Center, North Mississippi Health Services and others. Updated every day."
+description: "4 new grad nurse jobs and nurse residencies in Mississippi, at Magnolia Regional Health Center, North Mississippi Health Services, ScionHealth and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Mississippi (2027)
 
-**5 listings at 5 employers, newest first. Updated Jan 1, 2027.**
+**4 listings at 4 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Mississippi on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/mississippi?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -21,6 +21,5 @@ Read from the hospitals' own job sites. [Mississippi on NursingJobs.Now](https:/
 |---|---|---|---|---|---|
 | North Mississippi Health Services | [Graduate Registered Nurse](https://nursingjobs.now/jobs/north-mississippi-health-services/graduate-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Tupelo, MS; Baldwyn, MS | $28.42 to $42.63/hr |  | Dec 29 |
 | Singing River Health System | [New Grad Registered Nurse / Nurse Residency Program](https://nursingjobs.now/jobs/singing-river-health-system/new-grad-registered-nurse-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Pascagoula, MS; Gulfport, MS; Ocean Springs, MS |  |  | Dec 7 |
-| Fresenius Medical Care | [New Graduate Registered Nurse - RN - Meridian, MS](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-meridian-ms?utm_source=github&utm_medium=new-grad-nurse-list) | Meridian, MS |  |  | Nov 9 |
 | ScionHealth | [LPN/RN New Grad](https://nursingjobs.now/jobs/scionhealth/lpn-rn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, MS |  |  | Oct 13 |
 | Magnolia Regional Health Center | [Nurse Resident](https://nursingjobs.now/jobs/magnolia-regional-health-center/nurse-resident?utm_source=github&utm_medium=new-grad-nurse-list) | Corinth, MS |  |  | Jun 1 |

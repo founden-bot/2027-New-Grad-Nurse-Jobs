@@ -5,7 +5,7 @@ description: "28 new grad nurse jobs and nurse residencies at Orlando Health. Up
 
 # Orlando Health: new grad nurse jobs and nurse residencies (2027)
 
-**28 listings, newest first. Updated Jan 1, 2027.**
+**28 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Orlando Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/orlando-health?utm_source=github&utm_medium=new-grad-nurse-list).
 

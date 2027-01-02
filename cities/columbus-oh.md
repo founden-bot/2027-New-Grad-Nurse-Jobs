@@ -5,7 +5,7 @@ description: "9 new grad nurse jobs and nurse residencies in Columbus, Ohio, at 
 
 # New grad nurse jobs and residencies in Columbus, OH (2027)
 
-**9 listings at 3 employers, newest first. Updated Jan 1, 2027.**
+**9 listings at 3 employers, newest first. Updated Jan 2, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Columbus, OH area](https://nursingjobs.now/nurse-residency-programs/in/columbus-oh?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 

@@ -1,15 +1,13 @@
 ---
 title: "New grad nurse jobs and residencies in Michigan (2027)"
-description: "57 new grad nurse jobs and nurse residencies in Michigan, at Munson Healthcare, Bronson Healthcare, Corewell Health and others. Updated every day."
+description: "56 new grad nurse jobs and nurse residencies in Michigan, at Munson Healthcare, Bronson Healthcare, Corewell Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Michigan (2027)
 
-**57 listings at 16 employers, newest first. Updated Jan 1, 2027.**
+**56 listings at 15 employers, newest first. Updated Jan 2, 2027.**
 
-Read from the hospitals' own job sites.
-
-**Compare graduate RN openings across employers by posted location** in [Michigan](https://nursingjobs.now/new-grad-nurse-jobs/michigan?firstState=MI&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/michigan?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
 [Get new graduate nurse jobs in Michigan by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=MI&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -45,7 +43,6 @@ Read from the hospitals' own job sites.
 | State of Michigan (State Hospitals & Veterans Homes) | [Graduate Nurse - Southern Region](https://nursingjobs.now/jobs/michigan-state-nursing/graduate-nurse-southern-region?utm_source=github&utm_medium=new-grad-nurse-list) | Various, MI | $42.04/hr |  | Dec 8 |
 | State of Michigan (State Hospitals & Veterans Homes) | [Graduate Nurse - Northern Region](https://nursingjobs.now/jobs/michigan-state-nursing/graduate-nurse-northern-region?utm_source=github&utm_medium=new-grad-nurse-list) | Various, MI | $42.04/hr |  | Dec 8 |
 | Henry Ford Health | [Nurse Resident- Clinical Decision Observation Unit](https://nursingjobs.now/jobs/henry-ford-health/nurse-resident-clinical-decision-observation-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Warren, MI |  |  | Dec 7 |
-| Maxim Healthcare Services | [RN - New Graduate](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Rapids, MI | $33 to $37/hr |  | Dec 2 |
 | Henry Ford Health | [Nurse Resident-7W Cardiology Unit](https://nursingjobs.now/jobs/henry-ford-health/nurse-resident-7w-cardiology-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Warren, MI |  |  | Dec 2 |
 | Beacon Health System | [Graduate Nurse KAL, Full-time Days](https://nursingjobs.now/jobs/beacon-health-system/graduate-nurse-kal-full-time-days?utm_source=github&utm_medium=new-grad-nurse-list) | Portage, MI |  |  | Dec 2 |
 | ProMedica | [RN Residency Program - RN Resident - Monroe Regional Hospital](https://nursingjobs.now/jobs/promedica/rn-residency-program-rn-resident-monroe-regional-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | Monroe, MI |  |  | Dec 1 |

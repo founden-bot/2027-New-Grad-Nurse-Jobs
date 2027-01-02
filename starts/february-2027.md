@@ -5,7 +5,7 @@ description: "8 new grad nurse jobs and nurse residencies whose title names Febr
 
 # New grad nurse jobs and residencies starting February 2027
 
-**8 listings at 7 employers, newest first. Updated Jan 1, 2027.**
+**8 listings at 7 employers, newest first. Updated Jan 2, 2027.**
 
 **[February 2027 nurse residency programs, hospital by hospital](https://nursingjobs.now/nurse-residency-programs/cohort/february-2027?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now, with units, pay and states.
 

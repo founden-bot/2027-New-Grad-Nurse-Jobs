@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Maryland (2027)"
-description: "21 new grad nurse jobs and nurse residencies in Maryland, at GBMC HealthCare, University of Maryland Medical System, Fresenius Medical Care and others. Updated every day."
+description: "28 new grad nurse jobs and nurse residencies in Maryland, at Adventist HealthCare, GBMC HealthCare, Johns Hopkins Medicine and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Maryland (2027)
 
-**21 listings at 7 employers, newest first. Updated Jan 1, 2027.**
+**28 listings at 8 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/maryland?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -33,6 +33,13 @@ Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nu
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Johns Hopkins Medicine | [New Grad RN - Registered Nurse I - Surgical Oncology Unit - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-registered-nurse-i-surgical-oncology-unit-baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Jan 1 |
+| Johns Hopkins Medicine | [New Grad RN - Cardiovascular Progressive Care Unit - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-cardiovascular-progressive-care-unit-baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Jan 1 |
+| Adventist HealthCare | [Nurse Residency Program - White Oak Medical Center (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-residency-program-white-oak-medical-center-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Silver Spring, MD | $37 to $55/hr |  | Jan 1 |
+| Adventist HealthCare | [Nurse Residency Program - Shady Grove Medical Center (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-residency-program-shady-grove-medical-center-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Rockville, MD | $37 to $55/hr |  | Jan 1 |
+| Adventist HealthCare | [Nurse Residency Program - Rehab Silver Spring (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-residency-program-rehab-silver-spring-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Silver Spring, MD | $37 to $55/hr |  | Jan 1 |
+| Adventist HealthCare | [Nurse Residency Program - Rehab Rockville (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-residency-program-rehab-rockville-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Rockville, MD | $37 to $55/hr |  | Jan 1 |
+| Adventist HealthCare | [Nurse Residency Program - Fort Washington Medical Center (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-residency-program-fort-washington-medical-center-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Fort Washington, MD | $37 to $55/hr |  | Jan 1 |
 | Johns Hopkins Medicine | [New Grad RN - Surgical Progressive Care Unit - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-surgical-progressive-care-unit-baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Dec 31 |
 | University of Maryland Medical System | [RN New Graduate • Telemetry • Nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/rn-new-graduate-telemetry-nights?utm_source=github&utm_medium=new-grad-nurse-list) | La Plata, MD | $40.54/hr |  | Dec 30 |
 | Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Salisbury, MD |  |  | Dec 29 |

@@ -5,7 +5,7 @@ description: "8 new grad nurse jobs and nurse residencies in Erie, Pennsylvania,
 
 # New grad nurse jobs and residencies in Erie, PA (2027)
 
-**8 listings at 3 employers, newest first. Updated Jan 1, 2027.**
+**8 listings at 3 employers, newest first. Updated Jan 2, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Erie, PA area](https://nursingjobs.now/nurse-residency-programs/in/erie-pa?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 

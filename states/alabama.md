@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Alabama (2027)"
-description: "7 new grad nurse jobs and nurse residencies in Alabama, at Fresenius Medical Care, LifePoint Health, CHS (Community Health Systems) and others. Updated every day."
+description: "6 new grad nurse jobs and nurse residencies in Alabama, at LifePoint Health, CHS (Community Health Systems), Fresenius Medical Care and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Alabama (2027)
 
-**7 listings at 5 employers, newest first. Updated Jan 1, 2027.**
+**6 listings at 5 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 
@@ -27,4 +27,3 @@ Read from the hospitals' own job sites.
 | LifePoint Health | [Registered Nurse (RN) New Grad](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, AL |  |  | Dec 18 |
 | UAB Medicine | [RN-OR Registered Nurse - Operating Room - Multiple Shifts (New Grad)](https://nursingjobs.now/jobs/uab-medicine/rn-or-registered-nurse-operating-room-multiple-shifts-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Birmingham, AL | $33.75 to $51.75/hr |  | Dec 3 |
 | LifePoint Health | [RN New Grad](https://nursingjobs.now/jobs/lifepoint-health/rn-new-grad?utm_source=github&utm_medium=new-grad-nurse-list) | Florence, AL |  |  | Nov 23 |
-| Fresenius Medical Care | [New Graduate Registered Nurse - Birmingham, AL](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-birmingham-al?utm_source=github&utm_medium=new-grad-nurse-list) | Birmingham, AL |  |  | Nov 9 |

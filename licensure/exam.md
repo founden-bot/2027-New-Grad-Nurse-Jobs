@@ -5,7 +5,7 @@ description: "28 nursing openings with the hiring requirements from each posting
 
 # New grad nursing jobs: Before the NCLEX
 
-**28 openings at 11 employers. Updated Jan 1, 2027.**
+**28 openings at 11 employers. Updated Jan 2, 2027.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=exam&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 

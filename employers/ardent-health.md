@@ -5,7 +5,7 @@ description: "12 new grad nurse jobs and nurse residencies at Ardent Health. Upd
 
 # Ardent Health: new grad nurse jobs and nurse residencies (2027)
 
-**12 listings, newest first. Updated Jan 1, 2027.**
+**12 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Ardent Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/ardent-health?utm_source=github&utm_medium=new-grad-nurse-list).
 

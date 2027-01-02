@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Utah (2027)"
-description: "7 new grad nurse jobs and nurse residencies in Utah, at Intermountain Health. Updated every day."
+description: "4 new grad nurse jobs and nurse residencies in Utah, at Intermountain Health. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Utah (2027)
 
-**7 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**4 listings at 1 employer, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Utah on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/utah?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -30,7 +30,4 @@ Read from the hospitals' own job sites. [Utah on NursingJobs.Now](https://nursin
 | Intermountain Health | [Registered Nurse New Graduate Medical/Orthopedic Unit](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-medical-orthopedic-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Murray, UT | $32.27/hr |  | Dec 31 |
 | Intermountain Health | [Registered Nurse New Graduate Med/Surg](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Sandy, UT | $32.27/hr |  | Dec 31 |
 | Intermountain Health | [Registered Nurse New Graduate Inpatient Rehabilitation](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-inpatient-rehabilitation?utm_source=github&utm_medium=new-grad-nurse-list) | Ogden, UT | $32.27/hr |  | Dec 30 |
-| Intermountain Health | [Registered Nurse New Graduate Surgical Inpatient Unit](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-surgical-inpatient-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Salt Lake City, UT | $32.27/hr |  | Dec 29 |
-| Intermountain Health | [Registered Nurse New Graduate Med/Surg Unit](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-med-surg-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Logan, UT | $32.27/hr |  | Dec 29 |
 | Intermountain Health | [New Grad Registered Nurse Medical Surgical](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Spanish Fork, UT | $32.27/hr |  | Dec 29 |
-| Intermountain Health | [New Grad Registered Nurse Operating Room](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse-operating-room?utm_source=github&utm_medium=new-grad-nurse-list) | Salt Lake City, UT | $32.27/hr |  | Dec 28 |

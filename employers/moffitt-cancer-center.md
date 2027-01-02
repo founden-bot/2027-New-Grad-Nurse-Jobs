@@ -5,7 +5,7 @@ description: "9 new grad nurse jobs and nurse residencies at Moffitt Cancer Cent
 
 # Moffitt Cancer Center: new grad nurse jobs and nurse residencies (2027)
 
-**9 listings, newest first. Updated Jan 1, 2027.**
+**9 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Moffitt Cancer Center on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/moffitt-cancer-center?utm_source=github&utm_medium=new-grad-nurse-list).
 

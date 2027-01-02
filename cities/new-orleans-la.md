@@ -5,7 +5,7 @@ description: "3 new grad nurse jobs and nurse residencies in New Orleans, Louisi
 
 # New grad nurse jobs and residencies in New Orleans, LA (2027)
 
-**3 listings at 2 employers, newest first. Updated Jan 1, 2027.**
+**3 listings at 2 employers, newest first. Updated Jan 2, 2027.**
 
 **[New grad RN jobs and nurse residencies in the New Orleans, LA area](https://nursingjobs.now/nurse-residency-programs/in/new-orleans-la?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 2 employers side by side, with their units, start dates and pay.
 

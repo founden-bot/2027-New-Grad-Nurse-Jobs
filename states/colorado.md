@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Colorado (2027)"
-description: "30 new grad nurse jobs and nurse residencies in Colorado, at Intermountain Health, Denver Health, Universal Health Services and others. Updated every day."
+description: "31 new grad nurse jobs and nurse residencies in Colorado, at Intermountain Health, Denver Health, Universal Health Services and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Colorado (2027)
 
-**30 listings at 10 employers, newest first. Updated Jan 1, 2027.**
+**31 listings at 11 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Colorado on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/colorado?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -35,6 +35,7 @@ Before you sign: [what Colorado law lets an employer ask back from a nurse who l
 |---|---|---|---|---|---|
 | Intermountain Health | [New Graduate Nurse: Resource Pool](https://nursingjobs.now/jobs/intermountain-health/new-graduate-nurse-resource-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Junction, CO | $37.45/hr |  | Dec 30 |
 | Denver Health | [New Graduate Registered Nurse (RN) - Labor & Delivery](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $39.60/hr |  | Dec 30 |
+| All Med Search | [RNs - All Units - Anything on website except new grads - Montrose, CO](https://nursingjobs.now/jobs/all-med-search/rns-all-units-anything-on-website-except-new-grads-montrose-co?utm_source=github&utm_medium=new-grad-nurse-list) | Montrose, CO | $32.15 to $51.44/hr |  | Dec 28 |
 | Intermountain Health | [New Graduate RN Surgical](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Junction, CO | $37.45 to $57.29/hr |  | Dec 21 |
 | Intermountain Health | [Resource Pool New Grad RNs](https://nursingjobs.now/jobs/intermountain-health/resource-pool-new-grad-rns?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Junction, CO | $37.45 to $57.29/hr |  | Dec 17 |
 | Banner Health | [New Grad Registered Nurse RN MedSurg Float Pool](https://nursingjobs.now/jobs/banner-health/new-grad-registered-nurse-rn-medsurg-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Greeley, CO | $32.65 to $54.41/hr |  | Dec 17 |

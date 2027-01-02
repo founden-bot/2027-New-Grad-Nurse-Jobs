@@ -5,7 +5,7 @@ description: "7 new grad nurse jobs and nurse residencies at Inova. Updated ever
 
 # Inova: new grad nurse jobs and nurse residencies (2027)
 
-**7 listings, newest first. Updated Jan 1, 2027.**
+**7 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Inova on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/inova?utm_source=github&utm_medium=new-grad-nurse-list).
 

@@ -1,15 +1,15 @@
 ---
 title: "Maxim Healthcare Services: new grad nurse jobs and nurse residencies (2027)"
-description: "10 new grad nurse jobs and nurse residencies at Maxim Healthcare Services. Updated every day."
+description: "9 new grad nurse jobs and nurse residencies at Maxim Healthcare Services. Updated every day."
 ---
 
 # Maxim Healthcare Services: new grad nurse jobs and nurse residencies (2027)
 
-**10 listings, newest first. Updated Jan 1, 2027.**
+**9 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/maxim-healthcare-services?utm_source=github&utm_medium=new-grad-nurse-list).
 
-**Compare graduate RN openings across employers by posted location** in [California](https://nursingjobs.now/new-grad-nurse-jobs/california?firstState=CA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Massachusetts](https://nursingjobs.now/new-grad-nurse-jobs/massachusetts?firstState=MA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Michigan](https://nursingjobs.now/new-grad-nurse-jobs/michigan?firstState=MI&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [North Carolina](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?firstState=NC&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Pennsylvania](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?firstState=PA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Texas](https://nursingjobs.now/new-grad-nurse-jobs/texas?firstState=TX&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+**Compare graduate RN openings across employers by posted location** in [California](https://nursingjobs.now/new-grad-nurse-jobs/california?firstState=CA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Massachusetts](https://nursingjobs.now/new-grad-nurse-jobs/massachusetts?firstState=MA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [North Carolina](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?firstState=NC&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Pennsylvania](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?firstState=PA&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications), [Texas](https://nursingjobs.now/new-grad-nurse-jobs/texas?firstState=TX&utm_campaign=graduate-applications&utm_content=hospital&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -26,4 +26,3 @@ Read from its own job site. [Maxim Healthcare Services on NursingJobs.Now](https
 | Maxim Healthcare Services | [Homecare RN - Recent Graduate](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-rn-recent-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Charlotte, NC | $32/hr |  | Dec 14 |
 | Maxim Healthcare Services | [New Graduate Registered Nurse (RN) – Homecare / Worcester, MA / $45-$50/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/new-graduate-registered-nurse-rn-homecare-worcester-ma-45-50-hr?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA | $45 to $50/hr |  | Dec 8 |
 | Maxim Healthcare Services | [New Graduate Licensed Practical Nurse (LPN) – Homecare / $35–$40/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/new-graduate-licensed-practical-nurse-lpn-homecare-35-40-hr?utm_source=github&utm_medium=new-grad-nurse-list) | Worcester, MA | $40 to $43/hr |  | Dec 8 |
-| Maxim Healthcare Services | [RN - New Graduate](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Rapids, MI | $33 to $37/hr |  | Dec 2 |

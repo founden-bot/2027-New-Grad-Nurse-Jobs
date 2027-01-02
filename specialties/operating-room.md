@@ -1,11 +1,11 @@
 ---
 title: "New Grad OR and Perioperative Nurse Jobs and Residencies (2027)"
-description: "22 new grad nurse jobs and nurse residencies for a new OR and Perioperative nurse, at Allegheny Health Network, Intermountain Health, MUSC Health and others. Updated every day."
+description: "21 new grad nurse jobs and nurse residencies for a new OR and Perioperative nurse, at Allegheny Health Network, MUSC Health, Mercy and others. Updated every day."
 ---
 
 # New Grad OR and Perioperative Nurse Jobs and Residencies (2027)
 
-**22 listings at 15 employers in 12 states, newest first. Updated Jan 1, 2027.**
+**21 listings at 15 employers in 11 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
@@ -20,7 +20,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | University Hospitals | [New Grad RN (Cleveland - MOSC Operating Room)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-cleveland-mosc-operating-room?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 31 |
-| Intermountain Health | [New Grad Registered Nurse Operating Room](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse-operating-room?utm_source=github&utm_medium=new-grad-nurse-list) | Salt Lake City, UT | $32.27/hr |  | Dec 28 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - ART PACU](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-art-pacu?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston, SC |  |  | Dec 21 |
 | Beth Israel Lahey Health | [Nurse Resident, Operating Room- Full-time](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-operating-room-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Exeter, NH | $35 to $63.15/hr |  | Dec 21 |
 | Main Line Health | [Nurse Residency Program / Operating Room - Wynnewood, PA](https://nursingjobs.now/jobs/main-line-health/nurse-residency-program-operating-room-wynnewood-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Wynnewood, PA | $45/hr | **Jan 21** | Dec 18 |

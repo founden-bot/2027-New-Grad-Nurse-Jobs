@@ -1,15 +1,15 @@
 ---
 title: "New Grad Rehab Nurse Jobs and Residencies (2027)"
-description: "14 new grad nurse jobs and nurse residencies for a new Rehab nurse, at ThedaCare, Allegheny Health Network, Mary Free Bed Rehabilitation Hospital and others. Updated every day."
+description: "16 new grad nurse jobs and nurse residencies for a new Rehab nurse, at ThedaCare, Adventist HealthCare, Allegheny Health Network and others. Updated every day."
 ---
 
 # New Grad Rehab Nurse Jobs and Residencies (2027)
 
-**14 listings at 9 employers in 7 states, newest first. Updated Jan 1, 2027.**
+**16 listings at 10 employers in 8 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Rehab nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/rehabilitation?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 8 employers side by side, with their pay, start dates and states.
+**[New grad Rehab nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/rehabilitation?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 9 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -17,6 +17,8 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Adventist HealthCare | [Nurse Residency Program - Rehab Silver Spring (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-residency-program-rehab-silver-spring-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Silver Spring, MD | $37 to $55/hr |  | Jan 1 |
+| Adventist HealthCare | [Nurse Residency Program - Rehab Rockville (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-residency-program-rehab-rockville-summer-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Rockville, MD | $37 to $55/hr |  | Jan 1 |
 | ThedaCare | [Peabody Registered Nurse (RN) - Short-Term Rehab - Flexible Schedule - Sign On Bonus - New Grads Welcome](https://nursingjobs.now/jobs/thedacare/peabody-registered-nurse-rn-short-term-rehab-flexible-schedule-sign-on-bonus-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Appleton, WI |  |  | Dec 30 |
 | Mercy | [RN/GN (Acute Rehab) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-acute-rehab-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Festus, MO | $10,000 new grad incentive (Premium night shift) |  | Dec 30 |
 | Intermountain Health | [Registered Nurse New Graduate Inpatient Rehabilitation](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-inpatient-rehabilitation?utm_source=github&utm_medium=new-grad-nurse-list) | Ogden, UT | $32.27/hr |  | Dec 30 |

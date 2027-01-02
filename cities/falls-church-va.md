@@ -5,9 +5,9 @@ description: "3 new grad nurse jobs and nurse residencies in Falls Church, Virgi
 
 # New grad nurse jobs and residencies in Falls Church, VA (2027)
 
-**3 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**3 listings at 1 employer, newest first. Updated Jan 2, 2027.**
 
-**[New grad RN jobs and nurse residencies in the Washington, DC area](https://nursingjobs.now/nurse-residency-programs/in/washington-dc?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 5 employers side by side, with their units, start dates and pay.
+**[New grad RN jobs and nurse residencies in the Washington, DC area](https://nursingjobs.now/nurse-residency-programs/in/washington-dc?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 6 employers side by side, with their units, start dates and pay.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

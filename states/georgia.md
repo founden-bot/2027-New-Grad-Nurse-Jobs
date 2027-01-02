@@ -1,19 +1,17 @@
 ---
 title: "New grad nurse jobs and residencies in Georgia (2027)"
-description: "55 new grad nurse jobs and nurse residencies in Georgia, at Piedmont Healthcare, Emory Healthcare, Wellstar Health System and others. Updated every day."
+description: "54 new grad nurse jobs and nurse residencies in Georgia, at Piedmont Healthcare, Emory Healthcare, Wellstar Health System and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Georgia (2027)
 
-**55 listings at 17 employers, newest first. Updated Jan 1, 2027.**
+**54 listings at 17 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 
 **Compare graduate RN openings across employers by posted location** in [Georgia](https://nursingjobs.now/new-grad-nurse-jobs/georgia?firstState=GA&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
 
 [Get new graduate nurse jobs in Georgia by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=GA&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
-
-[When Georgia employers require a license and who can apply before the NCLEX](https://nursingjobs.now/nurse-residency-programs?gradState=GA&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex)
 
 **City by city, with the hospitals, units and pay side by side:** [Atlanta, GA](https://nursingjobs.now/nurse-residency-programs/in/atlanta-ga?utm_source=github&utm_medium=new-grad-nurse-list), [Gainesville, GA](https://nursingjobs.now/nurse-residency-programs/in/gainesville-ga?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -67,7 +65,6 @@ Read from the hospitals' own job sites.
 | Emory Healthcare (Check availability) | [RN Nurse Residency Program, Summer 2027 - Acute Care](https://nursingjobs.now/jobs/emory-healthcare/rn-nurse-residency-program-summer-2027-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  | **Jan 15** | Dec 17 |
 | Children's Healthcare of Atlanta | [Nurse Residency Program, May 2027 New Grad RNs](https://nursingjobs.now/jobs/childrens-healthcare-of-atlanta/nurse-residency-program-may-2027-new-grad-rns?utm_source=github&utm_medium=new-grad-nurse-list) | Atlanta, GA |  |  | Dec 7 |
 | Upson Regional Medical Center | [RN Nurse Resident - January 2027 Residency](https://nursingjobs.now/jobs/upson-regional-medical-center/rn-nurse-resident-january-2027-residency?utm_source=github&utm_medium=new-grad-nurse-list) | Thomaston, GA |  |  | Nov 16 |
-| Fresenius Medical Care | [New Graduate Registered Nurse - RN - Warner Robins, GA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-warner-robins-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Warner Robins, GA |  |  | Nov 9 |
 | Wellstar Health System | [New Graduate Nurse - Registered Nurse (RN) Residency - Columbia County / Grovetown - All Specialties](https://nursingjobs.now/jobs/wellstar-health-system/new-graduate-nurse-registered-nurse-rn-residency-columbia-county-grovetown-all-specialties?utm_source=github&utm_medium=new-grad-nurse-list) | Grovetown, GA |  |  | Nov 4 |
 | Phoebe Putney Health System | [Fall 2026 New Graduate LPN Phoebe Sumter - Americus, GA](https://nursingjobs.now/jobs/phoebe-putney-health-system/fall-2026-new-graduate-lpn-phoebe-sumter-americus-ga?utm_source=github&utm_medium=new-grad-nurse-list) | Americus, GA |  |  | Nov 1 |
 | Sanzie HealthCare Services | [\*New Grad Home Health Registered Nurse](https://nursingjobs.now/jobs/sanzie-healthcare-services/new-grad-home-health-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Lula, GA; Gainesville, GA; Cornelia, GA; McDonough, GA; Barnesville, GA; Toccoa, GA; Griffin, GA; Fairburn, GA; Jonesboro, GA | $50 to $70/hr |  | Oct 19 |

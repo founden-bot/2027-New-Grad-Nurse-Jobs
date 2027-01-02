@@ -5,7 +5,7 @@ description: "7 new grad nurse jobs and nurse residencies at OhioHealth. Updated
 
 # OhioHealth: new grad nurse jobs and nurse residencies (2027)
 
-**7 listings, newest first. Updated Jan 1, 2027.**
+**7 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [OhioHealth on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/ohiohealth?utm_source=github&utm_medium=new-grad-nurse-list).
 

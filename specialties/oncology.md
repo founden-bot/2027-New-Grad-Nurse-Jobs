@@ -1,15 +1,15 @@
 ---
 title: "New Grad Oncology Nurse Jobs and Residencies (2027)"
-description: "46 new grad nurse jobs and nurse residencies for a new Oncology nurse, at University Hospitals, Cleveland Clinic, Allegheny Health Network and others. Updated every day."
+description: "47 new grad nurse jobs and nurse residencies for a new Oncology nurse, at University Hospitals, Cleveland Clinic, Allegheny Health Network and others. Updated every day."
 ---
 
 # New Grad Oncology Nurse Jobs and Residencies (2027)
 
-**46 listings at 27 employers in 20 states, newest first. Updated Jan 1, 2027.**
+**47 listings at 28 employers in 20 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Oncology nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/oncology?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 25 employers side by side, with their pay, start dates and states.
+**[New grad Oncology nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/oncology?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 26 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -19,6 +19,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Johns Hopkins Medicine | [New Grad RN - Registered Nurse I - Surgical Oncology Unit - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-registered-nurse-i-surgical-oncology-unit-baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Jan 1 |
 | Memorial Healthcare System (South Florida) | [RN Fellowship Spring Cohort - Oncology - FT - MHS](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-fellowship-spring-cohort-oncology-ft-mhs?utm_source=github&utm_medium=new-grad-nurse-list) | Hollywood, FL; Pembroke Pines, FL |  |  | Dec 31 |
 | Mercy | [Registered Nurse- Oncology Neuro- Nights- Full-Time (New Grads Welcome To Apply)](https://nursingjobs.now/jobs/mercy/registered-nurse-oncology-neuro-nights-full-time-new-grads-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK |  |  | Dec 28 |
 | Ascension | [New Grad Registered Nurse Oncology](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Jacksonville, FL | $35.97 to $50.77/hr |  | Dec 28 |

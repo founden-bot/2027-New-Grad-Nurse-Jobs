@@ -5,7 +5,7 @@ description: "13 new grad nurse jobs and nurse residencies at Beth Israel Lahey 
 
 # Beth Israel Lahey Health: new grad nurse jobs and nurse residencies (2027)
 
-**13 listings, newest first. Updated Jan 1, 2027.**
+**13 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Beth Israel Lahey Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/beth-israel-lahey-health?utm_source=github&utm_medium=new-grad-nurse-list).
 

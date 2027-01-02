@@ -1,11 +1,11 @@
 ---
 title: "UPMC: new grad nurse jobs and nurse residencies (2027)"
-description: "65 new grad nurse jobs and nurse residencies at UPMC. Updated every day."
+description: "64 new grad nurse jobs and nurse residencies at UPMC. Updated every day."
 ---
 
 # UPMC: new grad nurse jobs and nurse residencies (2027)
 
-**65 listings, newest first. Updated Jan 1, 2027.**
+**64 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [UPMC on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/upmc?utm_source=github&utm_medium=new-grad-nurse-list).
 
@@ -55,7 +55,6 @@ Read from its own job site. [UPMC on NursingJobs.Now](https://nursingjobs.now/nu
 | UPMC | [Graduate Nurse: UPMC Somerset (Union) - December 2026](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-somerset-union-december-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Somerset, PA |  |  | Aug 6 |
 | UPMC | [Graduate Nurse: UPMC Altoona (Summer 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-summer-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |
 | UPMC | [Graduate Nurse: UPMC Altoona (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |
-| UPMC | [Graduate Nurse: UPMC Altoona (Fall/Winter 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-fall-winter-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |
 | UPMC | [Graduate Nurse: Journey to ICU- Acute Care Track (UPMC Williamsport)](https://nursingjobs.now/jobs/upmc/graduate-nurse-journey-to-icu-acute-care-track-upmc-williamsport?utm_source=github&utm_medium=new-grad-nurse-list) | Williamsport, PA | $41 to $53.28/hr |  | Aug 3 |
 | UPMC | [Graduate Nurse Rotational Program: UPMC Presbyterian - Prepare to Travel (August 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-rotational-program-upmc-presbyterian-prepare-to-travel-august-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA | $40 to $49.66/hr |  | Aug 3 |
 | UPMC | [Graduate Nurse: UPMC Williamsport Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-williamsport-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Williamsport, PA | $41 to $53.28/hr |  | Aug 2 |

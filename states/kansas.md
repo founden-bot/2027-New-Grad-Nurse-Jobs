@@ -5,7 +5,7 @@ description: "12 new grad nurse jobs and nurse residencies in Kansas, at Pediatr
 
 # New grad nurse jobs and residencies in Kansas (2027)
 
-**12 listings at 8 employers, newest first. Updated Jan 1, 2027.**
+**12 listings at 8 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 

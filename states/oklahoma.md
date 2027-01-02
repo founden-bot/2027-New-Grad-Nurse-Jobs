@@ -5,7 +5,7 @@ description: "20 new grad nurse jobs and nurse residencies in Oklahoma, at INTEG
 
 # New grad nurse jobs and residencies in Oklahoma (2027)
 
-**20 listings at 8 employers, newest first. Updated Jan 1, 2027.**
+**20 listings at 8 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 

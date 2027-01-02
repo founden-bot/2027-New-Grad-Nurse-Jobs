@@ -5,7 +5,7 @@ description: "8 new grad nurse jobs and nurse residencies at Baptist Health (Ken
 
 # Baptist Health (Kentucky): new grad nurse jobs and nurse residencies (2027)
 
-**8 listings, newest first. Updated Jan 1, 2027.**
+**8 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Baptist Health (Kentucky) on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/baptist-health-kentucky?utm_source=github&utm_medium=new-grad-nurse-list).
 

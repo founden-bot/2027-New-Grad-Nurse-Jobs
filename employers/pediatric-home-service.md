@@ -5,7 +5,7 @@ description: "8 new grad nurse jobs and nurse residencies at Pediatric Home Serv
 
 # Pediatric Home Service: new grad nurse jobs and nurse residencies (2027)
 
-**8 listings, newest first. Updated Jan 1, 2027.**
+**8 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Pediatric Home Service on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/pediatric-home-service?utm_source=github&utm_medium=new-grad-nurse-list).
 

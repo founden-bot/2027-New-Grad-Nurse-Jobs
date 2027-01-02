@@ -5,7 +5,7 @@ description: "44 new grad nurse jobs and nurse residencies for a new Ortho nurse
 
 # New Grad Ortho Nurse Jobs and Residencies (2027)
 
-**44 listings at 26 employers in 19 states, newest first. Updated Jan 1, 2027.**
+**44 listings at 26 employers in 19 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 

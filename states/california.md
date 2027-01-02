@@ -5,7 +5,7 @@ description: "23 new grad nurse jobs and nurse residencies in California, at Pal
 
 # New grad nurse jobs and residencies in California (2027)
 
-**23 listings at 7 employers, newest first. Updated Jan 1, 2027.**
+**23 listings at 7 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 

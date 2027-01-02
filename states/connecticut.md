@@ -5,7 +5,7 @@ description: "32 new grad nurse jobs and nurse residencies in Connecticut, at Ha
 
 # New grad nurse jobs and residencies in Connecticut (2027)
 
-**32 listings at 3 employers, newest first. Updated Jan 1, 2027.**
+**32 listings at 3 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Connecticut on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/connecticut?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

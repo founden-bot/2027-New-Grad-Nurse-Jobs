@@ -1,11 +1,11 @@
 ---
 title: "New Grad Med-Surg Nurse Jobs and Residencies (2027)"
-description: "176 new grad nurse jobs and nurse residencies for a new Med-Surg nurse, at Cleveland Clinic, UPMC, Banner Health and others. Updated every day."
+description: "175 new grad nurse jobs and nurse residencies for a new Med-Surg nurse, at Cleveland Clinic, UPMC, Banner Health and others. Updated every day."
 ---
 
 # New Grad Med-Surg Nurse Jobs and Residencies (2027)
 
-**176 listings at 66 employers in 31 states, newest first. Updated Jan 1, 2027.**
+**175 listings at 66 employers in 31 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
@@ -26,7 +26,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Cleveland Clinic | [New Grad RN Resident – Med/Surg & Telemetry Unit](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-telemetry-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH |  |  | Dec 30 |
 | Cleveland Clinic | [New Grad RN Resident - Med Surg](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Garfield Heights, OH; Dover, OH; Medina, OH; Mayfield Heights, OH; Mentor, OH; Cleveland, OH |  |  | Dec 30 |
 | Ascension | [New Grad Registered Nurse Med Surg Observation](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-med-surg-observation?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL | $34.07 to $48.10/hr |  | Dec 30 |
-| Intermountain Health | [Registered Nurse New Graduate Med/Surg Unit](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-new-graduate-med-surg-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Logan, UT | $32.27/hr |  | Dec 29 |
 | Intermountain Health | [New Grad Registered Nurse Medical Surgical](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Spanish Fork, UT | $32.27/hr |  | Dec 29 |
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg and Urology](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-and-urology?utm_source=github&utm_medium=new-grad-nurse-list) | Stuart, FL |  |  | Dec 29 |
 | Cleveland Clinic | [New Grad RN Resident - Med/Surg & Post-Op Surgery](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-med-surg-post-op-surgery?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 29 |

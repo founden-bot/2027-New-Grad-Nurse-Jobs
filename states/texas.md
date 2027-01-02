@@ -5,7 +5,7 @@ description: "35 new grad nurse jobs and nurse residencies in Texas, at Tenet He
 
 # New grad nurse jobs and residencies in Texas (2027)
 
-**35 listings at 11 employers, newest first. Updated Jan 1, 2027.**
+**35 listings at 11 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 

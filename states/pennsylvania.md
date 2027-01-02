@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Pennsylvania (2027)"
-description: "178 new grad nurse jobs and nurse residencies in Pennsylvania, at UPMC, Allegheny Health Network, Penn State Health and others. Updated every day."
+description: "176 new grad nurse jobs and nurse residencies in Pennsylvania, at UPMC, Allegheny Health Network, Penn State Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Pennsylvania (2027)
 
-**178 listings at 18 employers, newest first. Updated Jan 1, 2027.**
+**176 listings at 18 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 
@@ -40,7 +40,6 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | Allegheny Health Network | [Graduate Nurse, Multiple Opportunities - Canonsburg - Canonsburg, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-canonsburg-canonsburg-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Canonsburg, PA |  |  | Dec 31 |
 | Allegheny Health Network | [Graduate Nurse - Multiple Opportunities, Jefferson - Sign On Bonus - Jefferson Hills, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-multiple-opportunities-jefferson-sign-on-bonus-jefferson-hills-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Jefferson Hills, PA |  |  | Dec 31 |
 | Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Mechanicsburg, PA |  |  | Dec 29 |
-| Penn State Health | [Graduate Nurse - Womens Services](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-womens-services?utm_source=github&utm_medium=new-grad-nurse-list) | Enola, PA |  |  | Dec 28 |
 | Penn State Health | [Graduate Nurse - IP Telemetry Care Unit 8 West](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-ip-telemetry-care-unit-8-west?utm_source=github&utm_medium=new-grad-nurse-list) | Camp Hill, PA |  |  | Dec 28 |
 | Jefferson Health | [Graduate Nurse](https://nursingjobs.now/jobs/jefferson-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Allentown, PA; Bethlehem, PA; East Stroudsburg, PA; Pottsville, PA; Lehighton, PA; Dickson City, PA; Hazleton, PA; Easton, PA |  |  | Dec 28 |
 | Allegheny Health Network | [Graduate Nurse 7A Neurovascular Telemetry, Allegheny General - Pittsburgh, PA](https://nursingjobs.now/jobs/allegheny-health-network/graduate-nurse-7a-neurovascular-telemetry-allegheny-general-pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA |  |  | Dec 25 |
@@ -174,7 +173,6 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | UPMC | [Graduate Nurse: UPMC Somerset (Union) - December 2026](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-somerset-union-december-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Somerset, PA |  |  | Aug 6 |
 | UPMC | [Graduate Nurse: UPMC Altoona (Summer 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-summer-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |
 | UPMC | [Graduate Nurse: UPMC Altoona (Spring 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-spring-2027-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |
-| UPMC | [Graduate Nurse: UPMC Altoona (Fall/Winter 2026 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-altoona-fall-winter-2026-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Altoona, PA |  |  | Aug 5 |
 | UPMC | [Graduate Nurse: Journey to ICU- Acute Care Track (UPMC Williamsport)](https://nursingjobs.now/jobs/upmc/graduate-nurse-journey-to-icu-acute-care-track-upmc-williamsport?utm_source=github&utm_medium=new-grad-nurse-list) | Williamsport, PA | $41 to $53.28/hr |  | Aug 3 |
 | UPMC | [Graduate Nurse Rotational Program: UPMC Presbyterian - Prepare to Travel (August 2027 Graduates)](https://nursingjobs.now/jobs/upmc/graduate-nurse-rotational-program-upmc-presbyterian-prepare-to-travel-august-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Pittsburgh, PA | $40 to $49.66/hr |  | Aug 3 |
 | UPMC | [Graduate Nurse: UPMC Williamsport Spring 2027](https://nursingjobs.now/jobs/upmc/graduate-nurse-upmc-williamsport-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Williamsport, PA | $41 to $53.28/hr |  | Aug 2 |

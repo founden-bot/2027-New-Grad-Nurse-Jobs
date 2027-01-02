@@ -1,11 +1,11 @@
 ---
 title: "New grad nursing jobs: Permit or temporary license"
-description: "39 nursing openings with the hiring requirements from each posting, organized by state."
+description: "35 nursing openings with the hiring requirements from each posting, organized by state."
 ---
 
 # New grad nursing jobs: Permit or temporary license
 
-**39 openings at 8 employers. Updated Jan 1, 2027.**
+**35 openings at 8 employers. Updated Jan 2, 2027.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=permit&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 
@@ -15,7 +15,6 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 ## Alabama
 
 - **[New Graduate Nurse - RN - Meridianville, AL](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-meridianville-al?utm_source=github&utm_medium=new-grad-nurse-list)** · Fresenius Medical Care · Meridianville, AL. Have a current state temporary permit. Get licensed and registered within 90 days of hire or by the state deadline, whichever comes first.
-- **[New Graduate Registered Nurse - Birmingham, AL](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-birmingham-al?utm_source=github&utm_medium=new-grad-nurse-list)** · Fresenius Medical Care · Birmingham, AL. Have a current state temporary permit. Get licensed and registered within 90 days of hire or by the state deadline, whichever comes first.
 
 ## Colorado
 
@@ -25,17 +24,9 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 
 - **[New Graduate Registered Nurse - Dover, DE](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-dover-de?utm_source=github&utm_medium=new-grad-nurse-list)** · Fresenius Medical Care · Dover, DE. Have a current state temporary permit. Get licensed and registered within 90 days of hire or by the state deadline, whichever comes first.
 
-## Florida
-
-- **[New Graduate Registered Nurse - RN - St Petersburg, FL](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-st-petersburg-fl?utm_source=github&utm_medium=new-grad-nurse-list)** · Fresenius Medical Care · St. Petersburg, FL. Have a current state temporary permit. Get licensed and registered within 90 days of hire or by the state deadline, whichever comes first.
-
 ## Kentucky
 
 - **[New Graduate Nurse - Morehead, KY](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-morehead-ky?utm_source=github&utm_medium=new-grad-nurse-list)** · Fresenius Medical Care · Morehead, KY. Have a current state temporary permit. Get licensed and registered within 90 days of hire or by the state deadline, whichever comes first.
-
-## Louisiana
-
-- **[New Graduate Registered Nurse - RN - Shreveport, LA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-shreveport-la?utm_source=github&utm_medium=new-grad-nurse-list)** · Fresenius Medical Care · Shreveport, LA. Have a current state temporary permit. Get licensed and registered within 90 days of hire or by the state deadline, whichever comes first.
 
 ## Massachusetts
 
@@ -83,7 +74,6 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 - **[Graduate Nurse - Acute Care 6 Medicine Specialties](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-acute-care-6-medicine-specialties?utm_source=github&utm_medium=new-grad-nurse-list)** · Penn State Health · Hershey, PA. The hospital accepts a graduate nurse with a temporary practice permit, a state RN license or a multistate RN license.
 - **[Graduate Nurse - IP Telemetry Care Unit 8 West](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-ip-telemetry-care-unit-8-west?utm_source=github&utm_medium=new-grad-nurse-list)** · Penn State Health · Camp Hill, PA. The hospital accepts a graduate nurse with a temporary practice permit, a state RN license or a multistate RN license.
 - **[Graduate Nurse - Medical/Surgical](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-medical-surgical?utm_source=github&utm_medium=new-grad-nurse-list)** · Penn State Health · Enola, PA. The hospital accepts a graduate nurse with a temporary practice permit, a state RN license or a multistate RN license.
-- **[Graduate Nurse - Womens Services](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-womens-services?utm_source=github&utm_medium=new-grad-nurse-list)** · Penn State Health · Enola, PA. The hospital accepts a graduate nurse with a temporary practice permit, a state RN license or a multistate RN license.
 - **[Graduate Nurse Neuro/Trauma - Med Surg 7 East](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-neuro-trauma-med-surg-7-east?utm_source=github&utm_medium=new-grad-nurse-list)** · Penn State Health · Camp Hill, PA. The hospital accepts a graduate nurse with a temporary practice permit, a state RN license or a multistate RN license.
 - **[RN Registered Nurse Resident - Med/Surg 1 North](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-resident-med-surg-1-north?utm_source=github&utm_medium=new-grad-nurse-list)** · Penn State Health · Reading, PA. The hospital accepts a graduate nurse with a temporary practice permit, a state RN license or a multistate RN license.
 

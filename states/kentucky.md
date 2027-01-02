@@ -5,7 +5,7 @@ description: "17 new grad nurse jobs and nurse residencies in Kentucky, at Bapti
 
 # New grad nurse jobs and residencies in Kentucky (2027)
 
-**17 listings at 8 employers, newest first. Updated Jan 1, 2027.**
+**17 listings at 8 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Kentucky on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kentucky?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

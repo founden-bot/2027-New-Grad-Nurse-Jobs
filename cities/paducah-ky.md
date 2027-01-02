@@ -5,7 +5,7 @@ description: "4 new grad nurse jobs and nurse residencies in Paducah, Kentucky, 
 
 # New grad nurse jobs and residencies in Paducah, KY (2027)
 
-**4 listings at 2 employers, newest first. Updated Jan 1, 2027.**
+**4 listings at 2 employers, newest first. Updated Jan 2, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Paducah, KY area](https://nursingjobs.now/nurse-residency-programs/in/paducah-ky?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 2 employers side by side, with their units, start dates and pay.
 

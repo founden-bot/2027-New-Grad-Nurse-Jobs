@@ -5,7 +5,7 @@ description: "5 new grad nurse jobs and nurse residencies in Wyoming, at Banner 
 
 # New grad nurse jobs and residencies in Wyoming (2027)
 
-**5 listings at 2 employers, newest first. Updated Jan 1, 2027.**
+**5 listings at 2 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Wyoming on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/wyoming?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

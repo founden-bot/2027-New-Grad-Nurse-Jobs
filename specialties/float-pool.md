@@ -5,7 +5,7 @@ description: "33 new grad nurse jobs and nurse residencies for a new Float Pool 
 
 # New Grad Float Pool Nurse Jobs and Residencies (2027)
 
-**33 listings at 15 employers in 11 states, newest first. Updated Jan 1, 2027.**
+**33 listings at 15 employers in 11 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 

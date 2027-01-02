@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Tennessee (2027)"
-description: "15 new grad nurse jobs and nurse residencies in Tennessee, at Ballad Health, East Tennessee Children's Hospital, Tenet Healthcare and others. Updated every day."
+description: "16 new grad nurse jobs and nurse residencies in Tennessee, at Ballad Health, East Tennessee Children's Hospital, Tenet Healthcare and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Tennessee (2027)
 
-**15 listings at 7 employers, newest first. Updated Jan 1, 2027.**
+**16 listings at 8 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 
@@ -37,6 +37,7 @@ Before you sign: [what Tennessee law lets an employer ask back from a nurse who 
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| St. Jude Children's Research Hospital | [Graduate Nurse](https://nursingjobs.now/jobs/st-jude-childrens-research-hospital/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Memphis, TN | $33.08/hr |  | Jan 1 |
 | Encompass Health | [Graduate Nurse](https://nursingjobs.now/jobs/encompass-health/graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Kingsport, TN; Knoxville, TN |  |  | Dec 29 |
 | East Tennessee Children's Hospital | [June 2027 Nurse Residency, Pediatric Intensive Care Unit (PICU)](https://nursingjobs.now/jobs/east-tennessee-childrens-hospital/june-2027-nurse-residency-pediatric-intensive-care-unit-picu?utm_source=github&utm_medium=new-grad-nurse-list) | Knoxville, TN |  |  | Dec 8 |
 | East Tennessee Children's Hospital | [June 2027 Nurse Residency, Neonatal Intensive Care Unit (NICU)](https://nursingjobs.now/jobs/east-tennessee-childrens-hospital/june-2027-nurse-residency-neonatal-intensive-care-unit-nicu?utm_source=github&utm_medium=new-grad-nurse-list) | Knoxville, TN |  |  | Dec 8 |

@@ -5,7 +5,7 @@ description: "19 new grad nurse jobs and nurse residencies for a new Observation
 
 # New Grad Observation Unit Nurse Jobs and Residencies (2027)
 
-**19 listings at 13 employers in 9 states, newest first. Updated Jan 1, 2027.**
+**19 listings at 13 employers in 9 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 

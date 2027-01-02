@@ -5,7 +5,7 @@ description: "52 new grad nurse jobs and nurse residencies in North Carolina, at
 
 # New grad nurse jobs and residencies in North Carolina (2027)
 
-**52 listings at 19 employers, newest first. Updated Jan 1, 2027.**
+**52 listings at 19 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 

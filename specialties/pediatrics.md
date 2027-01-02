@@ -5,7 +5,7 @@ description: "31 new grad nurse jobs and nurse residencies for a new Pediatric n
 
 # New Grad Pediatric Nurse Jobs and Residencies (2027)
 
-**31 listings at 15 employers in 13 states, newest first. Updated Jan 1, 2027.**
+**31 listings at 15 employers in 13 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 

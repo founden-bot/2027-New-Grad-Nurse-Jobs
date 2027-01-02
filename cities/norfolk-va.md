@@ -5,7 +5,7 @@ description: "4 new grad nurse jobs and nurse residencies in Norfolk, Virginia, 
 
 # New grad nurse jobs and residencies in Norfolk, VA (2027)
 
-**4 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**4 listings at 1 employer, newest first. Updated Jan 2, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Virginia Beach, VA area](https://nursingjobs.now/nurse-residency-programs/in/virginia-beach-va?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 2 employers side by side, with their units, start dates and pay.
 

@@ -1,22 +1,25 @@
 ---
 title: "New Grad Cardiac Nurse Jobs and Residencies (2027)"
-description: "54 new grad nurse jobs and nurse residencies for a new Cardiac nurse, at Cleveland Clinic, Mercy, Hartford HealthCare and others. Updated every day."
+description: "55 new grad nurse jobs and nurse residencies for a new Cardiac nurse, at Cleveland Clinic, Mercy, Hartford HealthCare and others. Updated every day."
 ---
 
 # New Grad Cardiac Nurse Jobs and Residencies (2027)
 
-**54 listings at 24 employers in 14 states, newest first. Updated Jan 1, 2027.**
+**55 listings at 25 employers in 15 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 20 employers side by side, with their pay, start dates and states.
+**[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 21 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
+
+[Cardiac nurse pay, state by state](https://nursingjobs.now/salaries/telemetry-nurse?utm_source=github&utm_medium=new-grad-nurse-list)
 
 [All new grad nurse jobs and nurse residencies](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Johns Hopkins Medicine | [New Grad RN - Cardiovascular Progressive Care Unit - Baltimore, MD](https://nursingjobs.now/jobs/johns-hopkins-medicine/new-grad-rn-cardiovascular-progressive-care-unit-baltimore-md?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Jan 1 |
 | University Hospitals | [New Grad RN (Cardiothoracic Stepdown)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-cardiothoracic-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 31 |
 | University Hospitals | [New Grad RN (Cardiac Acute Care + Stepdown)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-cardiac-acute-care-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 31 |
 | Beth Israel Lahey Health | [New Graduate Nurse Residency- Cardiology, Klarman 9](https://nursingjobs.now/jobs/beth-israel-lahey-health/new-graduate-nurse-residency-cardiology-klarman-9?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $38 to $98.19/hr |  | Dec 29 |

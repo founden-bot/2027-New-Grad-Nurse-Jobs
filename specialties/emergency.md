@@ -1,11 +1,11 @@
 ---
 title: "New Grad ER Nurse Jobs and Residencies (2027)"
-description: "52 new grad nurse jobs and nurse residencies for a new ER nurse, at Endeavor Health, Inova, MUSC Health and others. Updated every day."
+description: "51 new grad nurse jobs and nurse residencies for a new ER nurse, at Inova, MUSC Health, Mercy and others. Updated every day."
 ---
 
 # New Grad ER Nurse Jobs and Residencies (2027)
 
-**52 listings at 36 employers in 19 states, newest first. Updated Jan 1, 2027.**
+**51 listings at 36 employers in 19 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
@@ -19,7 +19,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Endeavor Health | [Registered Nurse - Transition to Practice - Emergency Department - Evening](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-transition-to-practice-emergency-department-evening?utm_source=github&utm_medium=new-grad-nurse-list) | Naperville, IL | $37.25 to $57.74/hr |  | Dec 31 |
 | Cleveland Clinic | [New Grad RN Resident - Emergency Department](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH; Garfield Heights, OH; Canton, OH |  |  | Dec 31 |
 | Boston Medical Center | [New Graduate RN Residency, Adult Emergency Department (Start Date: February 2027)](https://nursingjobs.now/jobs/boston-medical-center/new-graduate-rn-residency-adult-emergency-department-start-date-february-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Boston, MA | $41.59 to $102/hr |  | Dec 31 |
 | SSM Health | [Registered Nurse Resident Post Licensure - Emergency Department](https://nursingjobs.now/jobs/ssm-health/registered-nurse-resident-post-licensure-emergency-department?utm_source=github&utm_medium=new-grad-nurse-list) | Fond du Lac, WI |  |  | Dec 30 |

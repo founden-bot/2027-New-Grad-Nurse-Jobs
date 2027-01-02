@@ -1,11 +1,11 @@
 ---
 title: "New grad nursing jobs: License deadline"
-description: "39 nursing openings with the hiring requirements from each posting, organized by state."
+description: "37 nursing openings with the hiring requirements from each posting, organized by state."
 ---
 
 # New grad nursing jobs: License deadline
 
-**39 openings at 16 employers. Updated Jan 1, 2027.**
+**37 openings at 16 employers. Updated Jan 2, 2027.**
 
 [Filter by state on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs?licensure=deadline&utm_source=github&utm_medium=new-grad-nurse-list#before-nclex) · [All new grad nurse jobs and nurse residencies](../README.md)
 
@@ -21,10 +21,6 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 - **[Registered Nurse (GN, RN) - New grads welcome](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-gn-rn-new-grads-welcome?utm_source=github&utm_medium=new-grad-nurse-list)** · Hartford HealthCare · New Britain, CT. Obtain your Connecticut RN license within 90 days of hire.
 - **[Registered Nurse (RN, GN) - ICU](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-icu?utm_source=github&utm_medium=new-grad-nurse-list)** · Hartford HealthCare · Torrington, CT. Have a Connecticut RN license before starting.
 - **[Registered Nurse (RN, GN) Medicine-to-ED Bridge Program](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-gn-medicine-to-ed-bridge-program?utm_source=github&utm_medium=new-grad-nurse-list)** · Hartford HealthCare · Hartford, CT. Have a Connecticut RN license before starting.
-
-## Georgia
-
-- **[New Graduate Registered Nurse - RN - Warner Robins, GA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-warner-robins-ga?utm_source=github&utm_medium=new-grad-nurse-list)** · Fresenius Medical Care · Warner Robins, GA. Obtain your nursing license within 90 days of hire.
 
 ## Iowa
 
@@ -43,10 +39,6 @@ Each note describes the linked posting. A deadline to get licensed does not tell
 ## Missouri
 
 - **[New Graduate Registered Nurse - RN - Kansas City, MO](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-kansas-city-mo?utm_source=github&utm_medium=new-grad-nurse-list)** · Fresenius Medical Care · Kansas City, MO. Obtain your nursing license within 90 days of hire.
-
-## Mississippi
-
-- **[New Graduate Registered Nurse - RN - Meridian, MS](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-meridian-ms?utm_source=github&utm_medium=new-grad-nurse-list)** · Fresenius Medical Care · Meridian, MS. Obtain your nursing license within 90 days of hire.
 
 ## North Carolina
 

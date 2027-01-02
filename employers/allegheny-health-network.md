@@ -5,7 +5,7 @@ description: "47 new grad nurse jobs and nurse residencies at Allegheny Health N
 
 # Allegheny Health Network: new grad nurse jobs and nurse residencies (2027)
 
-**47 listings, newest first. Updated Jan 1, 2027.**
+**47 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Allegheny Health Network on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/allegheny-health-network?utm_source=github&utm_medium=new-grad-nurse-list).
 

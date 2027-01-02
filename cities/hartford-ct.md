@@ -5,7 +5,7 @@ description: "19 new grad nurse jobs and nurse residencies in Hartford, Connecti
 
 # New grad nurse jobs and residencies in Hartford, CT (2027)
 
-**19 listings at 3 employers, newest first. Updated Jan 1, 2027.**
+**19 listings at 3 employers, newest first. Updated Jan 2, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Hartford, CT area](https://nursingjobs.now/nurse-residency-programs/in/hartford-ct?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 

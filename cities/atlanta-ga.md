@@ -5,7 +5,7 @@ description: "11 new grad nurse jobs and nurse residencies in Atlanta, Georgia, 
 
 # New grad nurse jobs and residencies in Atlanta, GA (2027)
 
-**11 listings at 5 employers, newest first. Updated Jan 1, 2027.**
+**11 listings at 5 employers, newest first. Updated Jan 2, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Atlanta, GA area](https://nursingjobs.now/nurse-residency-programs/in/atlanta-ga?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 7 employers side by side, with their units, start dates and pay.
 

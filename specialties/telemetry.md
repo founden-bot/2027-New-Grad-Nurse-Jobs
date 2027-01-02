@@ -5,7 +5,7 @@ description: "68 new grad nurse jobs and nurse residencies for a new Telemetry n
 
 # New Grad Telemetry Nurse Jobs and Residencies (2027)
 
-**68 listings at 29 employers in 22 states, newest first. Updated Jan 1, 2027.**
+**68 listings at 29 employers in 22 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 

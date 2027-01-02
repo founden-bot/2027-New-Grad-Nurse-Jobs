@@ -5,7 +5,7 @@ description: "136 new grad nurse jobs and nurse residencies in Missouri, at Merc
 
 # New grad nurse jobs and residencies in Missouri (2027)
 
-**136 listings at 21 employers, newest first. Updated Jan 1, 2027.**
+**136 listings at 21 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 

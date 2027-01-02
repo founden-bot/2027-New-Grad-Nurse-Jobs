@@ -1,15 +1,15 @@
 ---
 title: "New Grad Psych and Behavioral Health Nurse Jobs and Residencies (2027)"
-description: "34 new grad nurse jobs and nurse residencies for a new Psych and Behavioral Health nurse, at Universal Health Services, MUSC Health, UPMC and others. Updated every day."
+description: "33 new grad nurse jobs and nurse residencies for a new Psych and Behavioral Health nurse, at Universal Health Services, MUSC Health, UPMC and others. Updated every day."
 ---
 
 # New Grad Psych and Behavioral Health Nurse Jobs and Residencies (2027)
 
-**34 listings at 22 employers in 14 states, newest first. Updated Jan 1, 2027.**
+**33 listings at 21 employers in 14 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
-**[New grad Psych and Behavioral Health nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 21 employers side by side, with their pay, start dates and states.
+**[New grad Psych and Behavioral Health nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/behavioral-health?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 20 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -27,7 +27,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Institute of Psychiatry: Senior Care Unit](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-institute-of-psychiatry-senior-care-unit?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston, SC |  |  | Dec 14 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Institute of Psychiatry: Emergency DPOD](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-institute-of-psychiatry-emergency-dpod?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston, SC |  |  | Dec 14 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - Institute of Psychiatry: Adult Inpatient](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-institute-of-psychiatry-adult-inpatient?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston, SC |  |  | Dec 14 |
-| Cleveland Clinic | [New Grad RN Resident - Adult Psych](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-adult-psych?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Dec 11 |
 | Universal Health Services (Check availability) | [Registered Nurse (New Grads Welcome!) - Behavioral Health (Nights)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Highlands Ranch, CO | $38.87 to $58.31/hr |  | Dec 1 |
 | Universal Health Services (Check availability) | [Registered Nurse (New Grads Welcome!) - Behavioral Health (Days)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-days?utm_source=github&utm_medium=new-grad-nurse-list) | Highlands Ranch, CO | $38.87 to $58.31/hr |  | Dec 1 |
 | St. Luke's University Health Network | [Graduate Nurse and Registered Nurse Behavioral Health Internship, In-Patient Network](https://nursingjobs.now/jobs/st-lukes-university-health-network/graduate-nurse-and-registered-nurse-behavioral-health-internship-in-patient-network?utm_source=github&utm_medium=new-grad-nurse-list) | Allentown, PA; Sellersville, PA; Quakertown, PA; Lehighton, PA |  |  | Dec 1 |

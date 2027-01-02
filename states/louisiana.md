@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Louisiana (2027)"
-description: "14 new grad nurse jobs and nurse residencies in Louisiana, at LCMC Health, CHRISTUS Health, Fresenius Medical Care and others. Updated every day."
+description: "13 new grad nurse jobs and nurse residencies in Louisiana, at LCMC Health, CHRISTUS Health, Lake Charles Memorial Health System and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Louisiana (2027)
 
-**14 listings at 8 employers, newest first. Updated Jan 1, 2027.**
+**13 listings at 7 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Louisiana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/louisiana?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -26,7 +26,6 @@ Read from the hospitals' own job sites. [Louisiana on NursingJobs.Now](https://n
 | LCMC Health | [New Grad RN Acute Care](https://nursingjobs.now/jobs/lcmc-health/new-grad-rn-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | New Orleans, LA |  |  | Dec 9 |
 | St. Tammany Health System | [RN - Nurse Residency Program - Adult Health](https://nursingjobs.now/jobs/st-tammany-health-system/rn-nurse-residency-program-adult-health?utm_source=github&utm_medium=new-grad-nurse-list) | Covington, LA |  |  | Nov 18 |
 | Thibodaux Regional Health System | [RN New Graduate](https://nursingjobs.now/jobs/thibodaux-regional-health-system/rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Thibodaux, LA |  |  | Nov 13 |
-| Fresenius Medical Care | [New Graduate Registered Nurse - RN - Shreveport, LA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-shreveport-la?utm_source=github&utm_medium=new-grad-nurse-list) | Shreveport, LA |  |  | Nov 9 |
 | LCMC Health | [New Grad Nurse RN - East Jefferson - Pathways To Other Specialties](https://nursingjobs.now/jobs/lcmc-health/new-grad-nurse-rn-east-jefferson-pathways-to-other-specialties?utm_source=github&utm_medium=new-grad-nurse-list) | Metairie, LA |  |  | Oct 3 |
 | LCMC Health | [New Grad Registered Nurse RN - New Med Surg Unit - Full-Time](https://nursingjobs.now/jobs/lcmc-health/new-grad-registered-nurse-rn-new-med-surg-unit-full-time?utm_source=github&utm_medium=new-grad-nurse-list) | Metairie, LA |  |  | Oct 1 |
 | Ochsner LSU Health System of North Louisiana | [RN New Grad - All Locations - NLA - Residency for Select Units](https://nursingjobs.now/jobs/ochsner-lsu-health-system-of-north-louisiana/rn-new-grad-all-locations-nla-residency-for-select-units?utm_source=github&utm_medium=new-grad-nurse-list) | Shreveport, LA; Monroe, LA |  |  | Sep 23 |

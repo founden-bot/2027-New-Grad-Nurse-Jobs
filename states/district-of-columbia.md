@@ -5,7 +5,7 @@ description: "1 new grad nurse jobs and nurse residencies in District of Columbi
 
 # New grad nurse jobs and residencies in District of Columbia (2027)
 
-**1 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**1 listings at 1 employer, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 
@@ -15,8 +15,6 @@ Read from the hospitals' own job sites.
 
 [District of Columbia deadlines and email alerts](https://nursingjobs.now/nurse-residency-deadlines?state=DC&utm_source=github&utm_medium=new-grad-nurse-list) · [Save District of Columbia dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?state=DC&utm_source=github&utm_medium=new-grad-nurse-list)
 
-- **[MedStar Georgetown University Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=DC&utm_source=github&utm_medium=new-grad-nurse-list#medstar-health-georgetown-2027-01-01)**, Washington, DC. Published deadline Jan 1, 2027. Check application availability. Starts February 2027.
-- **[MedStar Washington Hospital Center](https://nursingjobs.now/nurse-residency-deadlines?state=DC&utm_source=github&utm_medium=new-grad-nurse-list#medstar-health-washington-hospital-center-2027-01-01)**, Washington, DC. Published deadline Jan 1, 2027. Check application availability. Starts February 2027.
 - **[Children's National Hospital](https://nursingjobs.now/nurse-residency-deadlines?state=DC&utm_source=github&utm_medium=new-grad-nurse-list#childrens-national-hospital-2027-01-16)**, Washington, DC. Apply Jan 16, 2027 to Jan 24, 2027. Starts summer 2027.
 - **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=DC&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-mid-atlantic-2027-01-25)**, Maryland, DC and Northern Virginia. Apply Jan 25, 2027 to Feb 1, 2027 at 8:59 pm PT. Starts March 22, 2027.
 - **[Kaiser Permanente](https://nursingjobs.now/nurse-residency-deadlines?state=DC&utm_source=github&utm_medium=new-grad-nurse-list#kaiser-permanente-mid-atlantic-2027-06-14)**, Maryland, DC and Northern Virginia. Apply Jun 14, 2027 to Jun 21, 2027 at 8:59 pm PT. Starts August 9, 2027.

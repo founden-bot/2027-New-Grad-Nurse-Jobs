@@ -5,7 +5,7 @@ description: "8 new grad nurse jobs and nurse residencies in Sellersville, Penns
 
 # New grad nurse jobs and residencies in Sellersville, PA (2027)
 
-**8 listings at 2 employers, newest first. Updated Jan 1, 2027.**
+**8 listings at 2 employers, newest first. Updated Jan 2, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Philadelphia, PA area](https://nursingjobs.now/nurse-residency-programs/in/philadelphia-pa?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 7 employers side by side, with their units, start dates and pay.
 

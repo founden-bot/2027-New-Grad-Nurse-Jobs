@@ -5,7 +5,7 @@ description: "77 new grad nurse jobs and nurse residencies for a new Neuro nurse
 
 # New Grad Neuro Nurse Jobs and Residencies (2027)
 
-**77 listings at 30 employers in 22 states, newest first. Updated Jan 1, 2027.**
+**77 listings at 30 employers in 22 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.
 
@@ -75,7 +75,6 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Orlando Health (Check availability) | [Nurse Resident - Neuro Med Surg - Days - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-neuro-med-surg-days-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Oct 28 |
 | Ascension | [New Grad Registered Nurse Residency Ortho Neuro](https://nursingjobs.now/jobs/ascension/new-grad-registered-nurse-residency-ortho-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Waco, TX | $37.86 to $53.44/hr |  | Oct 26 |
 | Mercy | [RN Oncology/Neurology Full-time Nights (New Graduate Nurses Welcome to Apply)](https://nursingjobs.now/jobs/mercy/rn-oncology-neurology-full-time-nights-new-graduate-nurses-welcome-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Oklahoma City, OK | $10,000 new grad incentive (Graduate nurses) |  | Oct 23 |
-| Cleveland Clinic | [New Grad RN Resident – Neuro Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Oct 19 |
 | ThedaCare | [Neuro Stepdown RN - New Grads to Apply](https://nursingjobs.now/jobs/thedacare/neuro-stepdown-rn-new-grads-to-apply?utm_source=github&utm_medium=new-grad-nurse-list) | Neenah, WI |  |  | Oct 12 |
 | Mercy | [RN/GN (Neuro) - Part time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-neuro-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=new-grad-nurse-list) | Festus, MO | $10,000 new grad incentive (Premium night shift) |  | Oct 7 |
 | Freeman Health System | [Graduate Nurse / Freeman West Stroke Unit / Full-Time Nights / $6,000 Sign-On Bonus](https://nursingjobs.now/jobs/freeman-health-system/graduate-nurse-freeman-west-stroke-unit-full-time-nights-6-000-sign-on-bonus?utm_source=github&utm_medium=new-grad-nurse-list) | Joplin, MO |  |  | Oct 7 |
@@ -94,3 +93,4 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Munson Healthcare | [Graduate Nurse - A7 Dedicated Stroke & Neuro- FT/Night](https://nursingjobs.now/jobs/munson-healthcare/graduate-nurse-a7-dedicated-stroke-neuro-ft-night?utm_source=github&utm_medium=new-grad-nurse-list) | Traverse City, MI |  |  | Jun 2 |
 | University Hospitals | [New Grad RN (Neuro)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-neuro?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Apr 28 |
 | University of Maryland Medical System | [Registered Nurse (RN) New Graduate, Neuro ICU, Night](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-new-graduate-neuro-icu-night?utm_source=github&utm_medium=new-grad-nurse-list) | Baltimore, MD |  |  | Apr 24 |
+| Cleveland Clinic | [New Grad RN Resident - Neuro Stepdown](https://nursingjobs.now/jobs/cleveland-clinic/new-grad-rn-resident-neuro-stepdown?utm_source=github&utm_medium=new-grad-nurse-list) | Cleveland, OH |  |  | Mar 6, 2026 |

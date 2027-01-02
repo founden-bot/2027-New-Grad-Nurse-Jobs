@@ -5,7 +5,7 @@ description: "8 new grad nurse jobs and nurse residencies in New Mexico, at Arde
 
 # New grad nurse jobs and residencies in New Mexico (2027)
 
-**8 listings at 3 employers, newest first. Updated Jan 1, 2027.**
+**8 listings at 3 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 

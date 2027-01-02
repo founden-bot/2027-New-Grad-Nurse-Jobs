@@ -5,7 +5,7 @@ description: "3 new grad nurse jobs and nurse residencies in New Britain, Connec
 
 # New grad nurse jobs and residencies in New Britain, CT (2027)
 
-**3 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**3 listings at 1 employer, newest first. Updated Jan 2, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Hartford, CT area](https://nursingjobs.now/nurse-residency-programs/in/hartford-ct?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 

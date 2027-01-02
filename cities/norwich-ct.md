@@ -5,7 +5,7 @@ description: "4 new grad nurse jobs and nurse residencies in Norwich, Connecticu
 
 # New grad nurse jobs and residencies in Norwich, CT (2027)
 
-**4 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**4 listings at 1 employer, newest first. Updated Jan 2, 2027.**
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

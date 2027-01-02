@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Minnesota (2027)"
-description: "20 new grad nurse jobs and nurse residencies in Minnesota, at BAYADA Home Health Care, Essentia Health, Fairview Health Services and others. Updated every day."
+description: "21 new grad nurse jobs and nurse residencies in Minnesota, at BAYADA Home Health Care, Essentia Health, Fairview Health Services and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Minnesota (2027)
 
-**20 listings at 8 employers, newest first. Updated Jan 1, 2027.**
+**21 listings at 9 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Minnesota on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/minnesota?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -32,6 +32,7 @@ Before you sign: [what Minnesota law lets an employer ask back from a nurse who 
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mayo Clinic | [Nurse Residency - New Grad RN](https://nursingjobs.now/jobs/mayo-clinic/nurse-residency-new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Rochester, MN | $35.84 to $66.84/hr |  | Jan 1 |
 | Allina Health | [RN New Graduate](https://nursingjobs.now/jobs/allina-health/rn-new-graduate?utm_source=github&utm_medium=new-grad-nurse-list) | Minneapolis, MN | $44.64/hr |  | Jan 1 |
 | Pediatric Home Service | [Pediatric RN/LPNs New Grads 1:1 Home Health / Minneapolis & Twin Cities](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-rn-lpns-new-grads-1-1-home-health-minneapolis-twin-cities?utm_source=github&utm_medium=new-grad-nurse-list) | Roseville, MN | $25 to $31/hr |  | Dec 31 |
 | Cura Health | [New Grad Licensed Practical Nurse (LPN) at Cura of Sauk Centre](https://nursingjobs.now/jobs/cura-health/new-grad-licensed-practical-nurse-lpn-at-cura-of-sauk-centre?utm_source=github&utm_medium=new-grad-nurse-list) | Sauk Centre, MN | $28.50/hr |  | Dec 30 |

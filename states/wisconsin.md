@@ -5,7 +5,7 @@ description: "42 new grad nurse jobs and nurse residencies in Wisconsin, at Advo
 
 # New grad nurse jobs and residencies in Wisconsin (2027)
 
-**42 listings at 10 employers, newest first. Updated Jan 1, 2027.**
+**42 listings at 10 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 

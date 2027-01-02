@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies starting Spring 2027"
-description: "60 new grad nurse jobs and nurse residencies whose title names Spring 2027, at MUSC Health, UPMC, Saint Luke's Health System and others. Updated every day."
+description: "59 new grad nurse jobs and nurse residencies whose title names Spring 2027, at MUSC Health, UPMC, Saint Luke's Health System and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies starting Spring 2027
 
-**60 listings at 16 employers, newest first. Updated Jan 1, 2027.**
+**59 listings at 15 employers, newest first. Updated Jan 2, 2027.**
 
 **[Spring 2027 nurse residency programs, hospital by hospital](https://nursingjobs.now/nurse-residency-programs/cohort/spring-2027?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now, with units, pay and states.
 
@@ -44,7 +44,6 @@ Only jobs whose title names this start are here. Many postings leave the date ou
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - ART Heart & Vascular Acute Care](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-art-heart-vascular-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston, SC |  |  | Dec 14 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - ART Adult Endoscopy](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-art-adult-endoscopy?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston, SC |  |  | Dec 14 |
 | MUSC Health | [Registered Nurse I (Spring 2027 New Grad Blitz) - ART Acute Care & Surgical Acute Care](https://nursingjobs.now/jobs/musc-health/registered-nurse-i-spring-2027-new-grad-blitz-art-acute-care-surgical-acute-care?utm_source=github&utm_medium=new-grad-nurse-list) | Charleston, SC |  |  | Dec 14 |
-| Trinity Health | [Nurse Residency Program - 2027 Spring/Summer Graduates](https://nursingjobs.now/jobs/trinity-health/nurse-residency-program-2027-spring-summer-graduates?utm_source=github&utm_medium=new-grad-nurse-list) | Boise, ID |  |  | Dec 1 |
 | Baptist Health (Kentucky) | [New-Graduate Registered Nurse Spring 2027](https://nursingjobs.now/jobs/baptist-health-kentucky/new-graduate-registered-nurse-spring-2027?utm_source=github&utm_medium=new-grad-nurse-list) | Louisville, KY |  |  | Nov 19 |
 | UVM Health | [New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort](https://nursingjobs.now/jobs/uvm-health/new-graduate-nurse-residency-vermont-new-york-winter-spring-27-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT |  |  | Nov 9 |
 | Porter Medical Center | [New Graduate Nurse Residency - Vermont & New York Winter/Spring '27 Cohort](https://nursingjobs.now/jobs/porter-medical-center/new-graduate-nurse-residency-vermont-new-york-winter-spring-27-cohort?utm_source=github&utm_medium=new-grad-nurse-list) | Burlington, VT; Elizabethtown, NY; Colchester, VT; Berlin, VT; Plattsburgh, NY; Malone, NY; Middlebury, VT |  |  | Nov 9 |

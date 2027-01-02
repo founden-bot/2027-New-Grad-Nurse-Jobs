@@ -5,7 +5,7 @@ description: "49 new grad nurse jobs and nurse residencies in Virginia, at Centr
 
 # New grad nurse jobs and residencies in Virginia (2027)
 
-**49 listings at 10 employers, newest first. Updated Jan 1, 2027.**
+**49 listings at 10 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 

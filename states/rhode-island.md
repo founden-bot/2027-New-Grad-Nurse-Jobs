@@ -5,7 +5,7 @@ description: "4 new grad nurse jobs and nurse residencies in Rhode Island, at BA
 
 # New grad nurse jobs and residencies in Rhode Island (2027)
 
-**4 listings at 2 employers, newest first. Updated Jan 1, 2027.**
+**4 listings at 2 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Rhode Island on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/rhode-island?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 

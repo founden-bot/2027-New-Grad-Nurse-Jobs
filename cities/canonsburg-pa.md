@@ -5,7 +5,7 @@ description: "7 new grad nurse jobs and nurse residencies in Canonsburg, Pennsyl
 
 # New grad nurse jobs and residencies in Canonsburg, PA (2027)
 
-**7 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**7 listings at 1 employer, newest first. Updated Jan 2, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Pittsburgh, PA area](https://nursingjobs.now/nurse-residency-programs/in/pittsburgh-pa?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 4 employers side by side, with their units, start dates and pay.
 

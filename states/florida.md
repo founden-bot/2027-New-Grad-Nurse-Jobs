@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Florida (2027)"
-description: "91 new grad nurse jobs and nurse residencies in Florida, at Orlando Health, Halifax Health, AdventHealth and others. Updated every day."
+description: "90 new grad nurse jobs and nurse residencies in Florida, at Orlando Health, Halifax Health, AdventHealth and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Florida (2027)
 
-**91 listings at 15 employers, newest first. Updated Jan 1, 2027.**
+**90 listings at 14 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 
@@ -109,7 +109,6 @@ Read from the hospitals' own job sites.
 | Orlando Health (Check availability) | [Nurse Resident - Surgical PCU - M/S A5 (Days)](https://nursingjobs.now/jobs/orlando-health/nurse-resident-surgical-pcu-m-s-a5-days?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 10 |
 | Orlando Health (Check availability) | [Nurse Resident - Acute Care - Nights - Care Team - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-acute-care-nights-care-team-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Nov 10 |
 | Halifax Health | [RN Resident: General Medicine (7-East)](https://nursingjobs.now/jobs/halifax-health/rn-resident-general-medicine-7-east?utm_source=github&utm_medium=new-grad-nurse-list) | Daytona Beach, FL |  |  | Nov 9 |
-| Fresenius Medical Care | [New Graduate Registered Nurse - RN - St Petersburg, FL](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-st-petersburg-fl?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Nov 9 |
 | Orlando Health (Check availability) | [Nurse Resident, Ortho Trauma- Orlando Regional Medical Center](https://nursingjobs.now/jobs/orlando-health/nurse-resident-ortho-trauma-orlando-regional-medical-center?utm_source=github&utm_medium=new-grad-nurse-list) | Orlando, FL |  |  | Nov 3 |
 | Orlando Health (Check availability) | [Nurse Resident - Neuro Med Surg - Days - Bayfront Hospital](https://nursingjobs.now/jobs/orlando-health/nurse-resident-neuro-med-surg-days-bayfront-hospital?utm_source=github&utm_medium=new-grad-nurse-list) | St. Petersburg, FL |  |  | Oct 28 |
 | Baptist Health Care (Pensacola) | [Baptist Nurse Residency -Fall 2026](https://nursingjobs.now/jobs/baptist-health-care-pensacola/baptist-nurse-residency-fall-2026?utm_source=github&utm_medium=new-grad-nurse-list) | Pensacola, FL |  |  | Oct 26 |

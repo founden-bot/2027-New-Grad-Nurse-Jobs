@@ -5,7 +5,7 @@ description: "30 new grad nurse jobs and nurse residencies in Cape Girardeau, Mi
 
 # New grad nurse jobs and residencies in Cape Girardeau, MO (2027)
 
-**30 listings at 4 employers, newest first. Updated Jan 1, 2027.**
+**30 listings at 4 employers, newest first. Updated Jan 2, 2027.**
 
 **[New grad RN jobs and nurse residencies in the Cape Girardeau, MO area](https://nursingjobs.now/nurse-residency-programs/in/cape-girardeau-mo?utm_source=github&utm_medium=new-grad-nurse-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 

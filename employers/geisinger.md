@@ -5,7 +5,7 @@ description: "12 new grad nurse jobs and nurse residencies at Geisinger. Updated
 
 # Geisinger: new grad nurse jobs and nurse residencies (2027)
 
-**12 listings, newest first. Updated Jan 1, 2027.**
+**12 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Geisinger on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/geisinger?utm_source=github&utm_medium=new-grad-nurse-list).
 

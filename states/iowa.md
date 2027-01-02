@@ -1,11 +1,11 @@
 ---
 title: "New grad nurse jobs and residencies in Iowa (2027)"
-description: "6 new grad nurse jobs and nurse residencies in Iowa, at ChildServe, Fresenius Medical Care, Great River Health and others. Updated every day."
+description: "5 new grad nurse jobs and nurse residencies in Iowa, at ChildServe, Fresenius Medical Care, Great River Health and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Iowa (2027)
 
-**6 listings at 6 employers, newest first. Updated Jan 1, 2027.**
+**5 listings at 5 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Iowa on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/iowa?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
@@ -31,7 +31,6 @@ Before you sign: [what Iowa law lets an employer ask back from a nurse who leave
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| University of Iowa Health Care | [UI Health Care - Nurse Residency Program](https://nursingjobs.now/jobs/university-of-iowa-health-care/ui-health-care-nurse-residency-program?utm_source=github&utm_medium=new-grad-nurse-list) | Iowa City, IA |  |  | Dec 22 |
 | Fresenius Medical Care | [New Graduate Registered Nurse - RN - Des Moines, IA](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-registered-nurse-rn-des-moines-ia?utm_source=github&utm_medium=new-grad-nurse-list) | Des Moines, IA |  |  | Dec 11 |
 | Nebraska Methodist Health System | [Summer Nurse Fellowship](https://nursingjobs.now/jobs/nebraska-methodist-health-system/summer-nurse-fellowship?utm_source=github&utm_medium=new-grad-nurse-list) | Council Bluffs, IA |  | **Feb 10** | Dec 9 |
 | Trinity Health | [Jumpstart RN Progressive Care Unit New Grads](https://nursingjobs.now/jobs/trinity-health/jumpstart-rn-progressive-care-unit-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Des Moines, IA |  |  | Nov 5 |

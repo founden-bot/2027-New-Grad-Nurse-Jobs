@@ -5,7 +5,7 @@ description: "9 new grad nurse jobs and nurse residencies in Nebraska, at Great 
 
 # New grad nurse jobs and residencies in Nebraska (2027)
 
-**9 listings at 6 employers, newest first. Updated Jan 1, 2027.**
+**9 listings at 6 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites.
 
