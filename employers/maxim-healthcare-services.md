@@ -17,7 +17,7 @@ Read from its own job site. [Maxim Healthcare Services on NursingJobs.Now](https
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Maxim Healthcare Services | [Registered Nurse - Homecare - New Grads](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-homecare-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Oakland, CA; San Francisco, CA | $40 to $50/hr |  | Dec 29 |
+| Maxim Healthcare Services | [Registered Nurse - Homecare - New Grads](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-homecare-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | San Francisco, CA; Oakland, CA | $40 to $50/hr |  | Dec 29 |
 | Maxim Healthcare Services | [RN - New Graduate Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-new-graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Novato, CA | $40 to $50/hr |  | Dec 29 |
 | Maxim Healthcare Services | [LVN - New Graduate Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/lvn-new-graduate-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Novato, CA | $30 to $40/hr |  | Dec 29 |
 | Maxim Healthcare Services | [LPN New Grad Homecare Humble](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-new-grad-homecare-humble?utm_source=github&utm_medium=new-grad-nurse-list) | Atascocita, TX | $26 to $30/hr |  | Dec 28 |

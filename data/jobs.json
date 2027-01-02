@@ -1052,7 +1052,9 @@
    "places": [
     "St Mary's Regional Hospital"
    ],
-   "states": [],
+   "states": [
+    "CO"
+   ],
    "pay_per_hour": {
     "low": 37.45,
     "high": 37.45
@@ -1741,8 +1743,8 @@
    "job_site_down": false,
    "title": "Registered Nurse - Homecare - New Grads",
    "places": [
-    "Oakland, CA",
-    "San Francisco, CA"
+    "San Francisco, CA",
+    "Oakland, CA"
    ],
    "states": [
     "CA"
@@ -4454,7 +4456,9 @@
    "places": [
     "St Mary's Regional Hospital"
    ],
-   "states": [],
+   "states": [
+    "CO"
+   ],
    "pay_per_hour": {
     "low": 37.45,
     "high": 57.29
@@ -6268,7 +6272,9 @@
    "places": [
     "St Mary's Regional Hospital"
    ],
-   "states": [],
+   "states": [
+    "CO"
+   ],
    "pay_per_hour": {
     "low": 37.45,
     "high": 57.29
@@ -15039,7 +15045,9 @@
    "places": [
     "St Mary's Regional Hospital"
    ],
-   "states": [],
+   "states": [
+    "CO"
+   ],
    "pay_per_hour": {
     "low": 26.5,
     "high": 26.5
@@ -15613,7 +15621,9 @@
    "places": [
     "St Mary's Regional Hospital"
    ],
-   "states": [],
+   "states": [
+    "CO"
+   ],
    "pay_per_hour": {
     "low": 37.45,
     "high": 57.29

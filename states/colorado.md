@@ -1,15 +1,13 @@
 ---
 title: "New grad nurse jobs and residencies in Colorado (2027)"
-description: "25 new grad nurse jobs and nurse residencies in Colorado, at Intermountain Health, Denver Health, Universal Health Services and others. Updated every day."
+description: "30 new grad nurse jobs and nurse residencies in Colorado, at Intermountain Health, Denver Health, Universal Health Services and others. Updated every day."
 ---
 
 # New grad nurse jobs and residencies in Colorado (2027)
 
-**25 listings at 10 employers, newest first. Updated Jan 1, 2027.**
+**30 listings at 10 employers, newest first. Updated Jan 1, 2027.**
 
-Read from the hospitals' own job sites.
-
-**Compare graduate RN openings across employers by posted location** in [Colorado](https://nursingjobs.now/new-grad-nurse-jobs/colorado?firstState=CO&utm_campaign=graduate-applications&utm_content=state&utm_source=github&utm_medium=new-grad-nurse-list#applications).
+Read from the hospitals' own job sites. [Colorado on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/colorado?utm_source=github&utm_medium=new-grad-nurse-list) has the same jobs with pay and filters.
 
 [Get new graduate nurse jobs in Colorado by email](https://nursingjobs.now/job-alerts?alert=new-grad&state=CO&utm_campaign=job-alerts&utm_source=github&utm_medium=new-grad-nurse-list)
 
@@ -35,7 +33,10 @@ Before you sign: [what Colorado law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Intermountain Health | [New Graduate Nurse: Resource Pool](https://nursingjobs.now/jobs/intermountain-health/new-graduate-nurse-resource-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Junction, CO | $37.45/hr |  | Dec 30 |
 | Denver Health | [New Graduate Registered Nurse (RN) - Labor & Delivery](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $39.60/hr |  | Dec 30 |
+| Intermountain Health | [New Graduate RN Surgical](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-surgical?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Junction, CO | $37.45 to $57.29/hr |  | Dec 21 |
+| Intermountain Health | [Resource Pool New Grad RNs](https://nursingjobs.now/jobs/intermountain-health/resource-pool-new-grad-rns?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Junction, CO | $37.45 to $57.29/hr |  | Dec 17 |
 | Banner Health | [New Grad Registered Nurse RN MedSurg Float Pool](https://nursingjobs.now/jobs/banner-health/new-grad-registered-nurse-rn-medsurg-float-pool?utm_source=github&utm_medium=new-grad-nurse-list) | Greeley, CO | $32.65 to $54.41/hr |  | Dec 17 |
 | Intermountain Health | [New Grad RN Acuity Adaptable](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-acuity-adaptable?utm_source=github&utm_medium=new-grad-nurse-list) | Wheat Ridge, CO | $37.45 to $57.29/hr |  | Dec 15 |
 | Fresenius Medical Care | [New Graduate RN - Walsenburg, CO](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-rn-walsenburg-co?utm_source=github&utm_medium=new-grad-nurse-list) | Walsenburg, CO | $32.95 to $49.78/hr |  | Dec 14 |
@@ -48,10 +49,12 @@ Before you sign: [what Colorado law lets an employer ask back from a nurse who l
 | Universal Health Services (Check availability) | [Registered Nurse (New Grads Welcome!) - Behavioral Health (Nights)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Highlands Ranch, CO | $38.87 to $58.31/hr |  | Dec 1 |
 | Universal Health Services (Check availability) | [Registered Nurse (New Grads Welcome!) - Behavioral Health (Days)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-days?utm_source=github&utm_medium=new-grad-nurse-list) | Highlands Ranch, CO | $38.87 to $58.31/hr |  | Dec 1 |
 | Universal Health Services (Check availability) | [Registered Nurse (New Grads Welcome!) - Behavioral Health (Part-Time/Nights)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-part-time-nights?utm_source=github&utm_medium=new-grad-nurse-list) | Highlands Ranch, CO | $38.87 to $58.31/hr |  | Nov 24 |
+| Intermountain Health | [New Graduate Registered Nurse Oncology](https://nursingjobs.now/jobs/intermountain-health/new-graduate-registered-nurse-oncology?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Junction, CO | $26.50/hr |  | Nov 19 |
 | Intermountain Health | [Acuity Adaptable New Grad RN](https://nursingjobs.now/jobs/intermountain-health/acuity-adaptable-new-grad-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Wheat Ridge, CO | $37.45 to $57.29/hr |  | Nov 19 |
 | Intermountain Health | [New Graduate RN Surgical Trauma Mixed Acuity](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-surgical-trauma-mixed-acuity?utm_source=github&utm_medium=new-grad-nurse-list) | Wheat Ridge, CO | $37.45 to $57.29/hr |  | Nov 18 |
 | Intermountain Health | [New Graduate Respiratory Oncology Ortho RN](https://nursingjobs.now/jobs/intermountain-health/new-graduate-respiratory-oncology-ortho-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $37.45 to $57.29/hr |  | Nov 17 |
 | Intermountain Health | [New Graduate RN Med Surg](https://nursingjobs.now/jobs/intermountain-health/new-graduate-rn-med-surg?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $37.45 to $57.29/hr |  | Nov 17 |
+| Intermountain Health | [New Graduate Ortho Medical RN](https://nursingjobs.now/jobs/intermountain-health/new-graduate-ortho-medical-rn?utm_source=github&utm_medium=new-grad-nurse-list) | Grand Junction, CO | $37.45 to $57.29/hr |  | Nov 17 |
 | Intermountain Health | [New Grad RN Cardiovascular Telemetry](https://nursingjobs.now/jobs/intermountain-health/new-grad-rn-cardiovascular-telemetry?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $37.45 to $57.29/hr |  | Nov 17 |
 | Intermountain Health | [New Grad Registered Nurse](https://nursingjobs.now/jobs/intermountain-health/new-grad-registered-nurse?utm_source=github&utm_medium=new-grad-nurse-list) | Lafayette, CO | $37.45/hr |  | Nov 14 |
 | Denver Health | [New Graduate Registered Nurse (RN) - Med/Surg 7A](https://nursingjobs.now/jobs/denver-health/new-graduate-registered-nurse-rn-med-surg-7a?utm_source=github&utm_medium=new-grad-nurse-list) | Denver, CO | $36 to $57.77/hr |  | Nov 13 |

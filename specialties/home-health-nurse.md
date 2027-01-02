@@ -18,7 +18,7 @@ Only jobs whose title names the unit or the license are here. Many hospitals hir
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | BAYADA Home Health Care | [New Grad Registered Nurse - Homecare 1:1](https://nursingjobs.now/jobs/bayada/new-grad-registered-nurse-homecare-1-1?utm_source=github&utm_medium=new-grad-nurse-list) | Mays Landing, NJ | $30 to $32/hr |  | Dec 30 |
-| Maxim Healthcare Services | [Registered Nurse - Homecare - New Grads](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-homecare-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | Oakland, CA; San Francisco, CA | $40 to $50/hr |  | Dec 29 |
+| Maxim Healthcare Services | [Registered Nurse - Homecare - New Grads](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-homecare-new-grads?utm_source=github&utm_medium=new-grad-nurse-list) | San Francisco, CA; Oakland, CA | $40 to $50/hr |  | Dec 29 |
 | University Hospitals | [Registered Nurse RN New Grad - Home Care - North Olmsted](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-new-grad-home-care-north-olmsted?utm_source=github&utm_medium=new-grad-nurse-list) | Warrensville Heights, OH |  |  | Dec 22 |
 | BAYADA Home Health Care | [New Graduate, RN / Home Care](https://nursingjobs.now/jobs/bayada/new-graduate-rn-home-care?utm_source=github&utm_medium=new-grad-nurse-list) | Winston-Salem, NC |  |  | Dec 18 |
 | Maxim Healthcare Services | [RN / LPN New Grad Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-lpn-new-grad-homecare?utm_source=github&utm_medium=new-grad-nurse-list) | Holyoke, MA; Pittsfield, MA | $48/hr |  | Dec 15 |
